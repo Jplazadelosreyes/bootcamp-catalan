@@ -1,0 +1,839 @@
+{
+  "id": "a2-u04",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B2)",
+  "unitNumber": 4,
+  "title": "Futuro Simple y Planes Cercanos",
+  "subtitle": "Por qué en catalán no se abusa de 'vaig a + inf.' y cómo sonar natural al hacer planes",
+  "estimatedMinutes": 30,
+  "objective": "Expresar planes, decisiones, promesas y previsiones con el futur simple (regular e irregular) y el presente cercano, abandonando el calco 'vaig a + infinitiu' cuando no hay desplazamiento físico real.",
+  "theory": {
+    "summary": "En español hablado casi todo el futuro se forma con 'voy a + infinitivo', pero en catalán trasladar ese hábito (*Demà vaig a estudiar*) suena artificial y además confunde el oído con el pasado perifrástico ('vaig estudiar' = estudié). En catalán genuino los planes y previsiones se dicen con el futur simple ('Demà estudiaré') o, si son planes cerrados y cercanos, con el presente ('Divendres sopem junts'). La perífrasis 'anar a + infinitiu' se reserva para movimiento físico literal hacia un sitio ('Ara vaig a obrir la porta').",
+    "phoneticFocus": {
+      "title": "Tónicas agudas en el futuro: -é cerrada [é] vs -em/-eu abiertas [ɛ́m / ɛ́w]",
+      "rule": "Todas las formas del futuro son agudas (acento en la última sílaba). Observa el timbre de la 'e': la 1.ª persona singular (-é) lleva e cerrada [é] con acento agudo ('faré' [fə-ré]), mientras que 'nosaltres' (-em) y 'vosaltres' (-eu) llevan e abierta [ɛ́] y NO llevan tilde ('farem' [fə-rɛ́m], 'fareu' [fə-rɛ́w]). En los verbos en -re, la 'e' final del infinitivo cae antes de añadir las terminaciones ('prendre → prendré').",
+      "examples": [
+        {
+          "ca": "faré / farem",
+          "pron": "[fə-ré] / [fə-rɛ́m]",
+          "es": "haré / haremos",
+          "note": "E cerrada [é] con tilde en 'faré' frente a e abierta [ɛ́] sin tilde en 'farem'.",
+          "speak": "Demà faré l'informe i divendres farem la reunió."
+        },
+        {
+          "ca": "tindré",
+          "pron": "[tin-dré]",
+          "es": "tendré",
+          "note": "Siempre con 'i' (nunca *tendré) y con la 'd' epentética bien articulada.",
+          "speak": "La setmana que ve tindré més temps lliure."
+        },
+        {
+          "ca": "vindré",
+          "pron": "[bin-dré]",
+          "es": "vendré",
+          "note": "De 'venir' (con 'i'); cuidado porque 'vendré' [bən-dré] es el futuro de 'vendre' (vender).",
+          "speak": "Vindré a les vuit en punt."
+        },
+        {
+          "ca": "podré / voldré",
+          "pron": "[pu-ðré] / [bul-dré]",
+          "es": "podré / querré",
+          "note": "La 'o' inicial átona de ambos verbos se cierra a [u] en Barcelona.",
+          "speak": "No sé si podré venir, però voldré saber com ha anat."
+        },
+        {
+          "ca": "hauré",
+          "pron": "[əw-ré]",
+          "es": "habré / tendré (que)",
+          "note": "De 'haver': el diptongo inicial átono 'au' suena [əw].",
+          "speak": "Demà hauré d'agafar el primer tren."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u04-t1",
+        "title": "Futuro simple regular: infinitivo (sin -e en -re) + -é, -às, -à, -em, -eu, -an",
+        "headers": ["Persona", "Terminación", "1.ª conj. (parlar)", "2.ª conj. (prendre)", "3.ª conj. (dormir)"],
+        "rows": [
+          {
+            "cells": ["jo", "-é", "parlaré", "prendré", "dormiré"],
+            "pron": "[pər-lə-ré] / [prən-dré] / [dur-mi-ré]",
+            "es": "hablaré / tomaré / dormiré",
+            "speak": "Aquesta nit dormiré aviat i demà parlaré amb ells."
+          },
+          {
+            "cells": ["tu", "-às", "parlaràs", "prendràs", "dormiràs"],
+            "pron": "[pər-lə-rás] / [prən-drás]",
+            "es": "hablarás / tomarás / dormirás",
+            "speak": "Què prendràs per esmorzar demà?"
+          },
+          {
+            "cells": ["ell / ella / vostè", "-à", "parlarà", "prendrà", "dormirà"],
+            "pron": "[pər-lə-rá] / [prən-drá]",
+            "es": "hablará / tomará / dormirá",
+            "speak": "La Marta parlarà a la presentació de dimarts."
+          },
+          {
+            "cells": ["nosaltres", "-em (sin tilde)", "parlarem", "prendrem", "dormirem"],
+            "pron": "[pər-lə-rɛ́m] / [prən-drɛ́m]",
+            "es": "hablaremos / tomaremos / dormiremos",
+            "speak": "Demà en parlarem amb calma a l'oficina."
+          },
+          {
+            "cells": ["vosaltres", "-eu (sin tilde)", "parlareu", "prendreu", "dormireu"],
+            "pron": "[pər-lə-rɛ́w] / [prən-drɛ́w]",
+            "es": "hablaréis / tomaréis / dormiréis",
+            "speak": "On dormireu durant el cap de setmana a Girona?"
+          },
+          {
+            "cells": ["ells / elles / vostès", "-an (sin tilde)", "parlaran", "prendran", "dormiran"],
+            "pron": "[pər-lə-rán] / [prən-drán]",
+            "es": "hablarán / tomarán / dormirán",
+            "speak": "Els veïns prendran una decisió a la reunió."
+          }
+        ]
+      },
+      {
+        "id": "a2-u04-t2",
+        "title": "Futuros irregulares imprescindibles (raíz especial + terminación regular)",
+        "headers": ["Infinitivo", "jo / tu / ell", "nosaltres / vosaltres / ells", "Pronunciación (jo)"],
+        "rows": [
+          {
+            "cells": ["fer", "faré, faràs, farà", "farem, fareu, faran", "[fə-ré]"],
+            "pron": "[fə-ré]",
+            "es": "haré, harás, hará...",
+            "speak": "Dissabte farem una excursió al Montseny."
+          },
+          {
+            "cells": ["tenir", "tindré, tindràs, tindrà", "tindrem, tindreu, tindran", "[tin-dré]"],
+            "pron": "[tin-dré]",
+            "es": "tendré, tendrás, tendrá...",
+            "speak": "Aquest mes tindrem molta feina."
+          },
+          {
+            "cells": ["venir", "vindré, vindràs, vindrà", "vindrem, vindreu, vindran", "[bin-dré]"],
+            "pron": "[bin-dré]",
+            "es": "vendré, vendrás, vendrá...",
+            "speak": "Vindràs al sopar de divendres?"
+          },
+          {
+            "cells": ["poder", "podré, podràs, podrà", "podrem, podreu, podran", "[pu-ðré]"],
+            "pron": "[pu-ðré]",
+            "es": "podré, podrás, podrá...",
+            "speak": "D'aquí a mitja hora et podré trucar."
+          },
+          {
+            "cells": ["saber", "sabré, sabràs, sabrà", "sabrem, sabreu, sabran", "[sə-βré]"],
+            "pron": "[sə-βré]",
+            "es": "sabré, sabrás, sabrá...",
+            "speak": "Demà sabrem els resultats de la prova."
+          },
+          {
+            "cells": ["voler", "voldré, voldràs, voldrà", "voldrem, voldreu, voldran", "[bul-dré]"],
+            "pron": "[bul-dré]",
+            "es": "querré, querrás, querrá...",
+            "speak": "Després de caminar tant, voldrem descansar."
+          },
+          {
+            "cells": ["haver", "hauré, hauràs, haurà", "haurem, haureu, hauran", "[əw-ré]"],
+            "pron": "[əw-ré]",
+            "es": "habré / tendré (que)...",
+            "speak": "Hauràs de renovar la targeta del metro."
+          },
+          {
+            "cells": ["anar", "aniré, aniràs, anirà", "anirem, anireu, aniran", "[ə-ni-ré]"],
+            "pron": "[ə-ni-ré]",
+            "es": "iré, irás, irá...",
+            "speak": "A l'estiu anirem uns dies a la Garrotxa."
+          }
+        ]
+      },
+      {
+        "id": "a2-u04-t3",
+        "title": "Cómo expresar el futuro de manera 100% catalana (sin abusar de 'vaig a')",
+        "headers": ["Situación", "Estructura catalana", "Ejemplo correcto (y qué evitar)"],
+        "rows": [
+          {
+            "cells": ["Planes, promesas y previsiones", "Futur simple", "Demà estudiaré català. (NO *Demà vaig a estudiar)"],
+            "pron": "[də-má əs-tu-ðjə-ré kə-tə-lá]",
+            "es": "Mañana estudiaré / voy a estudiar catalán.",
+            "speak": "Demà estudiaré català."
+          },
+          {
+            "cells": ["Planes cerrados y cercanos", "Present d'indicatiu", "Divendres sopem a casa de la Laia."],
+            "pron": "[di-βɛ́n-drəs su-pɛ́m ə ká-zə ðə lə lá-jə]",
+            "es": "El viernes cenamos / vamos a cenar en casa de Laia.",
+            "speak": "Divendres sopem a casa de la Laia."
+          },
+          {
+            "cells": ["Desplazamiento físico literal ahora", "Anar a + infinitiu", "Ara vaig al forn a comprar una barra de pa."],
+            "pron": "[á-rə βádʒ əl fórn ə kum-prá u-nə βá-rə ðə pá]",
+            "es": "Ahora voy (me desplazo) a la panadería a comprar pan.",
+            "speak": "Ara vaig al forn a comprar una barra de pa."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "La setmana que ve començaré el curs de nivell Bàsic 2 al CPNL.",
+        "es": "La semana que viene empezaré el curso de nivel Básico 2 en el CPNL.",
+        "pron": "[lə səm-má-nə kə βé ku-mən-sə-ré əl kúrz ðə ni-βɛ́ʎ bá-zik dós]",
+        "context": "Estudios",
+        "note": "En catalán, un plan de la próxima semana pide futuro simple ('començaré'), no '*vaig a començar'.",
+        "speak": "La setmana que ve començaré el curs de nivell Bàsic 2 al CPNL."
+      },
+      {
+        "ca": "Demà farà sol a Barcelona, però a la tarda bufarà una mica de vent.",
+        "es": "Mañana hará sol en Barcelona, pero por la tarde soplará un poco de viento.",
+        "pron": "[də-má fə-rá sɔ́l ə βər-sə-ló-nə pə-rɔ́ ə lə tár-ðə βu-fə-rá u-nə mí-kə ðə βén]",
+        "context": "Previsión del tiempo",
+        "note": "Predicción meteorológica en futuro simple ('farà', 'bufarà').",
+        "speak": "Demà farà sol a Barcelona, però a la tarda bufarà una mica de vent."
+      },
+      {
+        "ca": "Vindràs al sopar d'aniversari d'en Marc aquest dissabte?",
+        "es": "¿Vendrás a la cena de cumpleaños de Marc este sábado?",
+        "pron": "[bin-dráz əl su-pá ðə-ni-βər-sá-ri ðəm márk ə-kɛ́t di-sáp-tə?]",
+        "context": "Amigos",
+        "note": "Futuro irregular de 'venir': 'vindràs' (siempre con i).",
+        "speak": "Vindràs al sopar d'aniversari d'en Marc aquest dissabte?"
+      },
+      {
+        "ca": "No et preocupis, d'aquí a una hora t'enviaré el pressupost actualitzat.",
+        "es": "No te preocupes, dentro de una hora te enviaré el presupuesto actualizado.",
+        "pron": "[nó t prə-u-kú-pis də-kí ə u-nə ɔ́-rə təm-bi-ə-ré əl prə-su-pɔ́st ək-tu-ə-li-dzát]",
+        "context": "Trabajo",
+        "note": "'d'aquí a + temps' es la forma natural de decir 'dentro de + tiempo'.",
+        "speak": "No et preocupis, d'aquí a una hora t'enviaré el pressupost actualitzat."
+      },
+      {
+        "ca": "El mes vinent anirem a passar el cap de setmana a la Garrotxa.",
+        "es": "El mes que viene iremos a pasar el fin de semana a la Garrotxa.",
+        "pron": "[əl méz βi-nɛ́n ə-ni-rɛ́m ə pə-sá əl káp də səm-má-nə ə lə ɣə-rɔ́-tʃə]",
+        "context": "Escapada",
+        "note": "Futuro de 'anar': 'anirem' (con i, nunca '*anarem').",
+        "speak": "El mes vinent anirem a passar el cap de setmana a la Garrotxa."
+      },
+      {
+        "ca": "Demà passat sabrem si ens concedeixen l'ajut del lloguer.",
+        "es": "Pasado mañana sabremos si nos conceden la ayuda del alquiler.",
+        "pron": "[də-má pə-sát sə-βrɛ́m si ənz kun-sə-ðɛ́-ʃən lə-ʒút dəl ʎu-ɣé]",
+        "context": "Trámites",
+        "note": "'demà passat' = pasado mañana; 'sabrem' (sin tilde) = futuro de saber.",
+        "speak": "Demà passat sabrem si ens concedeixen l'ajut del lloguer."
+      },
+      {
+        "ca": "Aquest divendres no podré quedar perquè tindré una reunió fins a les set.",
+        "es": "Este viernes no podré quedar porque tendré una reunión hasta las siete.",
+        "pron": "[ə-kɛ́t di-βɛ́n-drəs nó pu-ðré kə-ðá pər-kɛ́ tin-dré u-nə rə-w-njó fínz ə ləs sɛ́t]",
+        "context": "Agenda",
+        "note": "Dos irregulares muy frecuentes: 'podré' y 'tindré'.",
+        "speak": "Aquest divendres no podré quedar perquè tindré una reunió fins a les set."
+      },
+      {
+        "ca": "Si no reserves taula avui, dissabte no trobarem lloc al restaurant.",
+        "es": "Si no reservas mesa hoy, el sábado no encontraremos sitio en el restaurante.",
+        "pron": "[si nó rə-zɛ́r-βəs táw-lə ə-βúj di-sáp-tə nó tru-βə-rɛ́m ʎɔ́k əl rəs-təw-rán]",
+        "context": "Restaurante",
+        "note": "Condicional real (si + presente) pide futuro simple en la consecuencia ('trobarem').",
+        "speak": "Si no reserves taula avui, dissabte no trobarem lloc al restaurant."
+      },
+      {
+        "ca": "Aquesta tarda quedem a les sis a la sortida del metro de Fontana.",
+        "es": "Esta tarde quedamos a las seis en la salida del metro de Fontana.",
+        "pron": "[ə-kɛ́s-tə tár-ðə kə-ðɛ́m ə ləs sís ə lə sur-tí-ðə ðəl mɛ́-tru ðə fun-tá-nə]",
+        "context": "Quedar en Barcelona",
+        "note": "Para citas ya acordadas y cercanas, el presente ('quedem') suena súper natural.",
+        "speak": "Aquesta tarda quedem a les sis a la sortida del metro de Fontana."
+      },
+      {
+        "ca": "Ara vaig a la farmàcia a buscar la recepta i torno en cinc minuts.",
+        "es": "Ahora voy a la farmacia a buscar la receta y vuelvo en cinco minutos.",
+        "pron": "[á-rə βádʒ ə lə fər-má-sjə ə βus-ká lə rə-sɛ́p-tə i tɔ́r-nu ən síŋ mi-núts]",
+        "context": "Desplazamiento real",
+        "note": "Aquí 'vaig a...' es 100% correcto porque te estás moviendo físicamente hacia la farmacia ahora mismo.",
+        "speak": "Ara vaig a la farmàcia a buscar la recepta i torno en cinc minuts."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Demà vaig a estudiar molt i la setmana que ve vaig a fer l'examen.",
+        "correct": "Demà estudiaré molt i la setmana que ve faré l'examen.",
+        "explanation": "Evita calcar 'voy a + infinitivo' para planes futuros sin desplazamiento inmediato. Usa el futur simple ('estudiaré', 'faré').",
+        "speak": "Demà estudiaré molt i la setmana que ve faré l'examen."
+      },
+      {
+        "wrong": "L'estiu que ve anarem a Menorca i tendrem unes vacances genials.",
+        "correct": "L'estiu que ve anirem a Menorca i tindrem unes vacances genials.",
+        "explanation": "El futuro de 'anar' es 'aniré/anirem' (con i) y el de 'tenir' es 'tindré/tindrem' (también con i, nunca *tendrem).",
+        "speak": "L'estiu que ve anirem a Menorca i tindrem unes vacances genials."
+      },
+      {
+        "wrong": "No et preocupis, demà vendré d'hora a l'oficina.",
+        "correct": "No et preocupis, demà vindré d'hora a l'oficina.",
+        "explanation": "'vendré' significa 'venderé' (de vendre). Para 'vendré' (de venir) se escribe SIEMPRE con i: 'vindré'.",
+        "speak": "No et preocupis, demà vindré d'hora a l'oficina."
+      },
+      {
+        "wrong": "Nosaltres parlarém amb el propietari i vosaltres signaréu el contracte.",
+        "correct": "Nosaltres parlarem amb el propietari i vosaltres signareu el contracte.",
+        "explanation": "En el futuro, las personas 'nosaltres' (-em) y 'vosaltres' (-eu) NO llevan nunca tilde (las palabras agudas acabadas en -m o -u no se acentúan).",
+        "speak": "Nosaltres parlarem amb el propietari i vosaltres signareu el contracte."
+      },
+      {
+        "wrong": "D'aquí a mitja hora prendreré un te i escriureré la resposta.",
+        "correct": "D'aquí a mitja hora prendré un te i escriuré la resposta.",
+        "explanation": "Todos los verbos terminados en -re pierden la 'e' final antes de añadir las desinencias del futuro: prendr- + é, escriur- + é.",
+        "speak": "D'aquí a mitja hora prendré un te i escriuré la resposta."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "demà",
+        "pron": "[də-má]",
+        "translation": "mañana",
+        "pos": "adv.",
+        "example": "Demà començaré a treballar a les nou.",
+        "exampleEs": "Mañana empezaré a trabajar a las nueve.",
+        "speak": "demà",
+        "speakExample": "Demà començaré a treballar a les nou."
+      },
+      {
+        "term": "demà passat",
+        "pron": "[də-má pə-sát]",
+        "translation": "pasado mañana",
+        "pos": "expr.",
+        "example": "Demà passat vindran els meus pares de visita.",
+        "exampleEs": "Pasado mañana vendrán mis padres de visita.",
+        "speak": "demà passat",
+        "speakExample": "Demà passat vindran els meus pares de visita."
+      },
+      {
+        "term": "la setmana que ve",
+        "pron": "[lə səm-má-nə kə βé]",
+        "translation": "la semana que viene",
+        "pos": "expr.",
+        "example": "La setmana que ve tindrem la reunió trimestral.",
+        "exampleEs": "La semana que viene tendremos la reunión trimestral.",
+        "speak": "la setmana que ve",
+        "speakExample": "La setmana que ve tindrem la reunió trimestral."
+      },
+      {
+        "term": "el mes vinent",
+        "pron": "[əl méz βi-nɛ́n]",
+        "translation": "el mes próximo / el mes que viene",
+        "pos": "expr.",
+        "example": "El mes vinent obrirem una oficina nova a Girona.",
+        "exampleEs": "El mes próximo abriremos una oficina nueva en Girona.",
+        "speak": "el mes vinent",
+        "speakExample": "El mes vinent obrirem una oficina nova a Girona."
+      },
+      {
+        "term": "d'aquí a",
+        "pron": "[də-kí ə]",
+        "translation": "dentro de (tiempo futuro)",
+        "pos": "loc. prep.",
+        "example": "El tren sortirà d'aquí a deu minuts.",
+        "exampleEs": "El tren saldrá dentro de diez minutos.",
+        "speak": "d'aquí a",
+        "speakExample": "El tren sortirà d'aquí a deu minuts."
+      },
+      {
+        "term": "aviat",
+        "pron": "[ə-βját]",
+        "translation": "pronto",
+        "pos": "adv.",
+        "example": "Aviat sabrem la data definitiva del concert.",
+        "exampleEs": "Pronto sabremos la fecha definitiva del concierto.",
+        "speak": "aviat",
+        "speakExample": "Aviat sabrem la data definitiva del concert."
+      },
+      {
+        "term": "aniré",
+        "pron": "[ə-ni-ré]",
+        "translation": "iré (futuro de anar)",
+        "pos": "verb",
+        "example": "Dissabte al matí aniré al mercat del Ninot.",
+        "exampleEs": "El sábado por la mañana iré al mercado del Ninot.",
+        "speak": "aniré",
+        "speakExample": "Dissabte al matí aniré al mercat del Ninot."
+      },
+      {
+        "term": "tindré",
+        "pron": "[tin-dré]",
+        "translation": "tendré (futuro de tenir)",
+        "pos": "verb",
+        "example": "Divendres a la tarda tindré una estona lliure.",
+        "exampleEs": "El viernes por la tarde tendré un rato libre.",
+        "speak": "tindré",
+        "speakExample": "Divendres a la tarda tindré una estona lliure."
+      },
+      {
+        "term": "vindré",
+        "pron": "[bin-dré]",
+        "translation": "vendré (futuro de venir)",
+        "pos": "verb",
+        "example": "Vindré amb el tren de les sis i mitja.",
+        "exampleEs": "Vendré con el tren de las seis y media.",
+        "speak": "vindré",
+        "speakExample": "Vindré amb el tren de les sis i mitja."
+      },
+      {
+        "term": "voldré",
+        "pron": "[bul-dré]",
+        "translation": "querré (futuro de voler)",
+        "pos": "verb",
+        "example": "Segur que en acabar voldré fer una migdiada.",
+        "exampleEs": "Seguro que al terminar querré echar una siesta.",
+        "speak": "voldré",
+        "speakExample": "Segur que en acabar voldré fer una migdiada."
+      },
+      {
+        "term": "estona",
+        "pron": "[əs-tó-nə]",
+        "translation": "rato / momento",
+        "pos": "nom f.",
+        "example": "D'aquí a una estona baixarem a fer un cafè.",
+        "exampleEs": "Dentro de un rato bajaremos a tomar un café.",
+        "speak": "estona",
+        "speakExample": "D'aquí a una estona baixarem a fer un cafè."
+      },
+      {
+        "term": "quedar",
+        "pron": "[kə-ðá]",
+        "translation": "quedar / verse con alguien",
+        "pos": "verb",
+        "example": "Quan quedarem per celebrar el teu aniversari?",
+        "exampleEs": "¿Cuándo quedaremos para celebrar tu cumpleaños?",
+        "speak": "quedar",
+        "speakExample": "Quan quedarem per celebrar el teu aniversari?"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Plans per al pont de maig a la Garrotxa",
+    "context": "Organizando una escapada desde Barcelona",
+    "paragraphs": [
+      {
+        "ca": "La setmana que ve tindrem quatre dies seguits de festa i ja hem decidit què farem: anirem a la Garrotxa amb la Laia i en Ferran. Sortirem de Barcelona dijous al matí ben d'hora per evitar el trànsit i arribarem a Olot abans de dinar.",
+        "es": "La semana que viene tendremos cuatro días seguidos de fiesta y ya hemos decidido qué haremos: iremos a la Garrotxa con Laia y Ferran. Saldremos de Barcelona el jueves por la mañana bien temprano para evitar el tráfico y llegaremos a Olot antes de comer.",
+        "speak": "La setmana que ve tindrem quatre dies seguits de festa i ja hem decidit què farem: anirem a la Garrotxa amb la Laia i en Ferran. Sortirem de Barcelona dijous al matí ben d'hora per evitar el trànsit i arribarem a Olot abans de dinar."
+      },
+      {
+        "ca": "Segons la previsió del temps, dijous i divendres farà molt bon dia, així que podrem caminar per la Fageda d'en Jordà i visitar el volcà de Santa Margarida. En Ferran portarà una càmera bona i farà fotos del paisatge, i al vespre soparem cuina volcànica en una masia que ja hem reservat.",
+        "es": "Según la previsión del tiempo, el jueves y el viernes hará muy buen día, así que podremos caminar por la Fageda d'en Jordà y visitar el volcán de Santa Margarida. Ferran llevará una cámara buena y hará fotos del paisaje, y por la noche cenaremos cocina volcánica en una masía que ya hemos reservado.",
+        "speak": "Segons la previsió del temps, dijous i divendres farà molt bon dia, així que podrem caminar per la Fageda d'en Jordà i visitar el volcà de Santa Margarida. En Ferran portarà una càmera bona i farà fotos del paisatge, i al vespre soparem cuina volcànica en una masia que ja hem reservat."
+      },
+      {
+        "ca": "Dissabte a la tarda potser plourà una mica, però no passa res: passejarem per Besalú, prendrem un cafè calent i comprarem formatges artesans per portar a casa. Diumenge tornarem sense pressa, perquè dilluns al matí ja haurem de tornar a l'oficina.",
+        "es": "El sábado por la tarde quizá lloverá un poco, pero no pasa nada: pasearemos por Besalú, tomaremos un café caliente y compraremos quesos artesanos para llevar a casa. El domingo volveremos sin prisa, porque el lunes por la mañana ya tendremos que volver a la oficina.",
+        "speak": "Dissabte a la tarda potser plourà una mica, però no passa res: passejarem per Besalú, prendrem un cafè calent i comprarem formatges artesans per portar a casa. Diumenge tornarem sense pressa, perquè dilluns al matí ja haurem de tornar a l'oficina."
+      }
+    ],
+    "glossary": [
+      { "word": "La setmana que ve", "meaning": "la semana que viene", "note": "Marcador habitual que pide futuro simple." },
+      { "word": "tindrem", "meaning": "tendremos (futuro de tenir)", "note": "Siempre con 'i' y sin tilde en -em." },
+      { "word": "anirem", "meaning": "iremos (futuro de anar)", "note": "Cambia la 'a' por 'i': nunca '*anarem'." },
+      { "word": "masia", "meaning": "casa rural tradicional catalana", "note": "Muy común en escapadas rurales por Cataluña." },
+      { "word": "potser", "meaning": "quizá / tal vez", "note": "Se escribe junto en una sola palabra y admite indicativo o futuro." },
+      { "word": "haurem de", "meaning": "tendremos que (futuro de haver de)", "note": "Expresa obligación en el futuro sin usar '*tindrem que'." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u04-q1",
+        "question": "Per què sortiran de Barcelona dijous al matí ben d'hora?",
+        "options": ["Perquè plourà a la tarda", "Per evitar el trànsit i arribar a Olot abans de dinar", "Per comprar formatges a Besalú"],
+        "correctIndex": 1,
+        "explanation": "En el primer párrafo: 'Sortirem de Barcelona dijous al matí ben d'hora per evitar el trànsit i arribarem a Olot abans de dinar'."
+      },
+      {
+        "id": "a2-u04-q2",
+        "question": "On soparan després de visitar el volcà de Santa Margarida?",
+        "options": ["En una masia que ja han reservat", "En un bar de Barcelona", "A casa d'en Ferran"],
+        "correctIndex": 0,
+        "explanation": "El segundo párrafo indica: 'al vespre soparem cuina volcànica en una masia que ja hem reservat'."
+      },
+      {
+        "id": "a2-u04-q3",
+        "question": "Quin pla tenen per a dissabte a la tarda si plou una mica?",
+        "options": ["Tornar de seguida a Barcelona", "Quedar-se a dormir tot el dia", "Passejar per Besalú, prendre un cafè calent i comprar formatges"],
+        "correctIndex": 2,
+        "explanation": "El tercer párrafo dice: 'passejarem per Besalú, prendrem un cafè calent i comprarem formatges artesans'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u04-mp1",
+        "instruction": "Distingue entre 'vindré' (de venir) y 'vendré' (de vendre)",
+        "pair": [
+          { "text": "vindré demà", "pron": "[bin-dré ðə-má]", "meaning": "vendré mañana (de venir)", "speak": "Vindré demà al matí" },
+          { "text": "vendré el cotxe", "pron": "[bən-dré əl kó-tʃə]", "meaning": "venderé el coche (de vendre)", "speak": "Vendré el cotxe vell" }
+        ],
+        "targetIndex": 0,
+        "explanation": "En Barcelona, 'vendré' suena con vocal neutra inicial [bən-dré] (de vendre), mientras 'vindré' suena con [i] clara [bin-dré] (de venir)."
+      },
+      {
+        "id": "a2-u04-mp2",
+        "instruction": "Escucha el cambio de vocal cerrada [é] a vocal abierta [ɛ́] entre singular y plural",
+        "pair": [
+          { "text": "faré", "pron": "[fə-ré]", "meaning": "haré (e cerrada, con tilde)", "speak": "Demà faré l'informe" },
+          { "text": "farem", "pron": "[fə-rɛ́m]", "meaning": "haremos (e abierta, sin tilde)", "speak": "Demà farem l'informe" }
+        ],
+        "targetIndex": 1,
+        "explanation": "La primera persona singular lleva -é cerrada con acento gráfico; la primera plural lleva -em abierta sin tilde."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u04-c1",
+        "context": "Dos amigos organizan un encuentro para el próximo fin de semana.",
+        "lines": [
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "Què ___ aquest cap de setmana, Albert?",
+            "answer": "faràs",
+            "accepted": ["faràs"],
+            "hint": "Futuro irregular de 'fer' para 'tu' (con tilde grave)"
+          },
+          {
+            "speaker": "Albert",
+            "gender": "m",
+            "text": "Dissabte al matí ___ a veure una exposició al CCCB. Vols venir?",
+            "answer": "aniré",
+            "accepted": ["aniré"],
+            "hint": "Futuro irregular de 'anar' para 'jo' (con i)"
+          },
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "I tant! Però només ___ quedar fins a les dues perquè després dino amb els pares.",
+            "answer": "podré",
+            "accepted": ["podré"],
+            "hint": "Futuro irregular de 'poder' para 'jo'"
+          },
+          {
+            "speaker": "Albert",
+            "gender": "m",
+            "text": "Cap problema! Així ___ temps de sobra per veure-la i prendre alguna cosa.",
+            "answer": "tindrem",
+            "accepted": ["tindrem"],
+            "hint": "Futuro irregular de 'tenir' para 'nosaltres' (con i y sin tilde)"
+          }
+        ]
+      },
+      {
+        "id": "a2-u04-c2",
+        "context": "Planificando la entrega de un proyecto en la oficina.",
+        "lines": [
+          {
+            "speaker": "Mireia",
+            "gender": "f",
+            "text": "Quan ___ els resultats definitius de la prova?",
+            "answer": "sabrem",
+            "accepted": ["sabrem"],
+            "hint": "Futuro irregular de 'saber' para 'nosaltres'"
+          },
+          {
+            "speaker": "Joan",
+            "gender": "m",
+            "text": "Els clients ens ___ un correu demà al matí.",
+            "answer": "enviaran",
+            "accepted": ["enviaran", "escriuran"],
+            "hint": "Futuro regular de 'enviar' (o 'escriure') para 'ells'"
+          },
+          {
+            "speaker": "Mireia",
+            "gender": "f",
+            "text": "Perfecte! I el director ___ a la reunió de les onze?",
+            "answer": "vindrà",
+            "accepted": ["vindrà"],
+            "hint": "Futuro irregular de 'venir' para 'ell' (con tilde grave)"
+          },
+          {
+            "speaker": "Joan",
+            "gender": "m",
+            "text": "Sí, però com que arriba de Girona, ___ d'esperar cinc minuts.",
+            "answer": "haurem",
+            "accepted": ["haurem"],
+            "hint": "Futuro irregular de 'haver' para 'nosaltres'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u04-wt1",
+        "prompt": "La semana que viene iremos a Girona.",
+        "tiles": ["anirem", "que ve", "a Girona.", "La setmana"],
+        "answer": "La setmana que ve anirem a Girona.",
+        "speak": "La setmana que ve anirem a Girona."
+      },
+      {
+        "id": "a2-u04-wt2",
+        "prompt": "Mañana no podré venir porque tendré una reunión.",
+        "tiles": ["una reunió.", "no podré venir", "Demà", "perquè tindré"],
+        "answer": "Demà no podré venir perquè tindré una reunió.",
+        "speak": "Demà no podré venir perquè tindré una reunió."
+      },
+      {
+        "id": "a2-u04-wt3",
+        "prompt": "Dentro de una hora te enviaré el correo.",
+        "tiles": ["el correu.", "a una hora", "t'enviaré", "D'aquí"],
+        "answer": "D'aquí a una hora t'enviaré el correu.",
+        "speak": "D'aquí a una hora t'enviaré el correu."
+      },
+      {
+        "id": "a2-u04-wt4",
+        "prompt": "Pasado mañana sabremos el resultado del examen.",
+        "tiles": ["de l'examen.", "sabrem", "Demà passat", "el resultat"],
+        "answer": "Demà passat sabrem el resultat de l'examen.",
+        "speak": "Demà passat sabrem el resultat de l'examen."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u04-es1",
+        "sentence": "L'any que ve vaig a estudiar el nivell Elemental.",
+        "wrongSegment": "vaig a estudiar",
+        "correction": "estudiaré",
+        "accepted": ["estudiaré"],
+        "explanation": "Para planes futuros sin desplazamiento físico inmediato, en catalán no se calca 'voy a + inf.': usa el futuro simple ('estudiaré')."
+      },
+      {
+        "id": "a2-u04-es2",
+        "sentence": "Aquest estiu anarem uns dies a la Costa Brava.",
+        "wrongSegment": "anarem",
+        "correction": "anirem",
+        "accepted": ["anirem"],
+        "explanation": "El futuro de 'anar' cambia a 'i': aniré, aniràs, anirà, anirem, anireu, aniran."
+      },
+      {
+        "id": "a2-u04-es3",
+        "sentence": "No et preocupis, demà vendré a ajudar-te amb la mudança.",
+        "wrongSegment": "vendré",
+        "correction": "vindré",
+        "accepted": ["vindré"],
+        "explanation": "'vendré' significa 'venderé' (de vendre). Para 'vendré' (de venir) se usa siempre 'vindré'."
+      },
+      {
+        "id": "a2-u04-es4",
+        "sentence": "Demà al matí parlarém amb el propietari del pis.",
+        "wrongSegment": "parlarém",
+        "correction": "parlarem",
+        "accepted": ["parlarem"],
+        "explanation": "La desinencia -em del futuro ('nosaltres') es aguda acabada en -m y no lleva nunca tilde."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u04-tr1",
+        "instruction": "Reescribe eliminando el castellanismo 'vaig a' y usando el futuro simple",
+        "source": "Demà vaig a comprar el pa i vaig a fer un cafè amb la Marta.",
+        "target": "Demà compraré el pa i faré un cafè amb la Marta.",
+        "accepted": [
+          "Demà compraré el pa i faré un cafè amb la Marta.",
+          "Demà compraré el pa i faré un cafè amb la Marta"
+        ],
+        "hint": "compraré ... i faré",
+        "speak": "Demà compraré el pa i faré un cafè amb la Marta."
+      },
+      {
+        "id": "a2-u04-tr2",
+        "instruction": "Pasa la frase del pasado perifrástico al futuro cambiando 'Ahir' por 'Demà'",
+        "source": "Ahir vam anar a Sitges i vam prendre un gelat.",
+        "target": "Demà anirem a Sitges i prendrem un gelat.",
+        "accepted": [
+          "Demà anirem a Sitges i prendrem un gelat.",
+          "Demà anirem a Sitges i prendrem un gelat"
+        ],
+        "hint": "anirem (con i) ... i prendrem (sin tilde)",
+        "speak": "Demà anirem a Sitges i prendrem un gelat."
+      },
+      {
+        "id": "a2-u04-tr3",
+        "instruction": "Pasa estos verbos irregulares del presente al futuro añadiendo 'La setmana que ve'",
+        "source": "Tinc una reunió i no puc venir al sopar.",
+        "target": "La setmana que ve tindré una reunió i no podré venir al sopar.",
+        "accepted": [
+          "La setmana que ve tindré una reunió i no podré venir al sopar.",
+          "La setmana que ve tindré una reunió i no podré venir al sopar"
+        ],
+        "hint": "tenir -> tindré; poder -> podré",
+        "speak": "La setmana que ve tindré una reunió i no podré venir al sopar."
+      },
+      {
+        "id": "a2-u04-tr4",
+        "instruction": "Cambia el sujeto de 'jo' a 'nosaltres' en futuro simple",
+        "source": "Demà passat sabré la resposta i t'escriuré un missatge.",
+        "target": "Demà passat sabrem la resposta i t'escriurem un missatge.",
+        "accepted": [
+          "Demà passat sabrem la resposta i t'escriurem un missatge.",
+          "Demà passat sabrem la resposta i t'escriurem un missatge"
+        ],
+        "hint": "sabrem ... i t'escriurem (ambos sin tilde)",
+        "speak": "Demà passat sabrem la resposta i t'escriurem un missatge."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u04-d1",
+        "audioText": "Demà farà sol i anirem a la platja.",
+        "accepted": ["Demà farà sol i anirem a la platja.", "Demà farà sol i anirem a la platja"],
+        "hint": "Tilde grave en 'demà' y 'farà'; 'anirem' sin tilde.",
+        "es": "Mañana hará sol e iremos a la playa."
+      },
+      {
+        "id": "a2-u04-d2",
+        "audioText": "Aquest divendres no podré venir perquè tindré feina.",
+        "accepted": [
+          "Aquest divendres no podré venir perquè tindré feina.",
+          "Aquest divendres no podré venir perquè tindré feina"
+        ],
+        "hint": "'podré' y 'tindré' llevan tilde aguda.",
+        "es": "Este viernes no podré venir porque tendré trabajo."
+      },
+      {
+        "id": "a2-u04-d3",
+        "audioText": "D'aquí a deu minuts sortirà el tren.",
+        "accepted": ["D'aquí a deu minuts sortirà el tren.", "D'aquí a deu minuts sortirà el tren"],
+        "hint": "'d'aquí a' = dentro de.",
+        "es": "Dentro de diez minutos saldrá el tren."
+      },
+      {
+        "id": "a2-u04-d4",
+        "audioText": "Demà passat sabrem la data definitiva.",
+        "accepted": ["Demà passat sabrem la data definitiva.", "Demà passat sabrem la data definitiva"],
+        "hint": "'sabrem' no lleva tilde.",
+        "es": "Pasado mañana sabremos la fecha definitiva."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u04-rt1",
+        "es": "Mañana voy a estudiar catalán por la tarde.",
+        "accepted": [
+          "Demà estudiaré català a la tarda.",
+          "Demà a la tarda estudiaré català.",
+          "Demà estudiaré català a la tarda"
+        ],
+        "hint": "Usa futuro simple ('estudiaré'), no 'vaig a estudiar'.",
+        "speak": "Demà estudiaré català a la tarda."
+      },
+      {
+        "id": "a2-u04-rt2",
+        "es": "¿Vendrás a la cena del sábado?",
+        "accepted": [
+          "Vindràs al sopar de dissabte?",
+          "Vindràs al sopar del dissabte?",
+          "Vindràs al sopar de dissabte"
+        ],
+        "hint": "venir -> vindràs (con i y tilde grave)",
+        "speak": "Vindràs al sopar de dissabte?"
+      },
+      {
+        "id": "a2-u04-rt3",
+        "es": "El mes que viene iremos a pasar el fin de semana a Girona.",
+        "accepted": [
+          "El mes vinent anirem a passar el cap de setmana a Girona.",
+          "El mes que ve anirem a passar el cap de setmana a Girona.",
+          "El mes vinent anirem a passar el cap de setmana a Girona"
+        ],
+        "hint": "anirem (nunca *anarem)",
+        "speak": "El mes vinent anirem a passar el cap de setmana a Girona."
+      },
+      {
+        "id": "a2-u04-rt4",
+        "es": "Dentro de una hora tendremos el informe listo.",
+        "accepted": [
+          "D'aquí a una hora tindrem l'informe llest.",
+          "D'aquí a una hora tindrem l'informe a punt.",
+          "D'aquí a una hora tindrem l'informe llest"
+        ],
+        "hint": "D'aquí a una hora + tindrem",
+        "speak": "D'aquí a una hora tindrem l'informe llest."
+      },
+      {
+        "id": "a2-u04-rt5",
+        "es": "Si hace buen tiempo, comeremos en la terraza.",
+        "accepted": [
+          "Si fa bon temps, dinarem a la terrassa.",
+          "Si fa bon temps dinarem a la terrassa.",
+          "Si fa bon temps, dinarem a la terrassa"
+        ],
+        "hint": "Si fa bon temps, dinarem...",
+        "speak": "Si fa bon temps, dinarem a la terrassa."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Què farem aquest divendres al vespre? Ja fa setmanes que no sopem junts!",
+        "es": "¿Qué haremos este viernes por la noche? ¡Ya hace semanas que no cenamos juntos!",
+        "pron": "[kɛ́ fə-rɛ́m ə-kɛ́t di-βɛ́n-drəs əl βɛ́s-prə? ʒá fá səm-má-nəs kə nó su-pɛ́m ʒúns!]"
+      },
+      {
+        "speaker": "Biel",
+        "gender": "m",
+        "text": "Tens tota la raó! Jo plegaré a les sis i a les set ja seré lliure.",
+        "es": "¡Tienes toda la razón! Yo saldré del trabajo a las seis y a las siete ya estaré libre.",
+        "pron": "[tɛ́ns tó-tə lə rə-ó! ʒɔ́ plə-ɣə-ré ə ləs sís i ə ləs sɛ́t ʒá sə-ré ʎíw-rə]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Genial! Podem quedar a Gràcia. Hi vindrà la Marina també?",
+        "es": "¡Genial! Podemos quedar en Gràcia. ¿Vendrá Marina también?",
+        "pron": "[ʒə-njál! pu-ðɛ́m kə-ðá ə ɣrá-sjə. ji βin-drá lə mə-rí-nə təm-bé?]"
+      },
+      {
+        "speaker": "Biel",
+        "gender": "m",
+        "text": "Ara li escriuré un missatge i d'aquí a una estona sabrem si podrà venir.",
+        "es": "Ahora le escribiré un mensaje y dentro de un rato sabremos si podrá venir.",
+        "pron": "[á-rə li əs-kriw-ré um mi-sád-ʒə i ðə-kí ə u-nə əs-tó-nə sə-βrɛ́m si pu-ðrá βə-ní]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Molt bé! Si veniu tots dos, reservaré taula a la plaça del Diamant perquè farà bona temperatura.",
+        "es": "¡Muy bien! Si venís los dos, reservaré mesa en la plaça del Diamant porque hará buena temperatura.",
+        "pron": "[mól bé! si βə-níw tódz ðós rə-zər-βə-ré táw-lə ə lə plá-sə ðəl di-ə-mán pər-kɛ́ fə-rá βɔ́-nə təm-pə-rə-tú-rə]"
+      },
+      {
+        "speaker": "Biel",
+        "gender": "m",
+        "text": "Perfecte! I dissabte al matí què faràs? Tindràs temps d'anar al mercat?",
+        "es": "¡Perfecto! ¿Y el sábado por la mañana qué harás? ¿Tendrás tiempo de ir al mercado?",
+        "pron": "[pər-fɛ́k-tə! i ði-sáp-tə əl mə-tí kɛ́ fə-rás? tin-drás tɛ́mz ðə-ná əl mər-kát?]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "No, dissabte aniré a visitar els meus pares a Terrassa i no tornaré fins diumenge.",
+        "es": "No, el sábado iré a visitar a mis padres a Terrassa y no volveré hasta el domingo.",
+        "pron": "[nó di-sáp-tə ə-ni-ré ə βi-zi-tá əlz mɛ́ws pá-rəs ə tə-rá-sə i nó tur-nə-ré fínz diw-mén-ʒə]"
+      },
+      {
+        "speaker": "Biel",
+        "gender": "m",
+        "text": "Doncs divendres ho aprofitarem bé! Ara vaig a la cuina a fer-me un cafè i t'aviso de seguida.",
+        "es": "¡Pues el viernes lo aprovecharemos bien! Ahora voy a la cocina a hacerme un café y te aviso enseguida.",
+        "pron": "[dóŋz ði-βɛ́n-drəs u ə-pru-fi-tə-rɛ́m bé! á-rə βádʒ ə lə kúj-nə ə fɛ́r-mə uŋ kə-fɛ́ i tə-βí-zu ðə sə-ɣí-ðə]"
+      }
+    ],
+    "shadowingTips": "Fíjate en el golpe final agudo de todos los futuros ('faré', 'plegaré', 'escriuré', 'reservaré', 'aniré') y contrasta el sonido cerrado de -é con el abierto de -em ('farem', 'sabrem', 'aprofitarem'). Observa también el último turno: 'Ara vaig a la cuina' sí lleva 'vaig a' porque indica movimiento literal ahora mismo.",
+    "ai_prompts": {
+      "roleplay": "Actúa como un amigo en Barcelona organizando los planes del próximo fin de semana y un puente festivo. Hazme preguntas sobre qué haré, dónde iremos, a qué hora vendré y qué tiempo hará. Interrúmpeme suavemente cada vez que diga '*vaig a + infinitiu' para un plan futuro y hazme reformularlo con futur simple.",
+      "bilingual_quiz": "Hazme un quiz interactivo de 8 futuros irregulares del catalán (fer, tenir, venir, poder, saber, voler, haver, anar). Dime una frase corta en español con 'voy a...' o futuro simple y pídemela en catalán natural, corrigiendo especialmente '*anarem', '*tendré' y '*vendré' por venir.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario de futuro: demà, demà passat, la setmana que ve, el mes vinent, d'aquí a, aviat, aniré, tindré, vindré, voldré, estona, quedar. Dame una palabra cada vez para que improvise un plan real en Barcelona."
+    }
+  }
+}

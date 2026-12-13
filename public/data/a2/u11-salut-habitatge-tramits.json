@@ -1,0 +1,768 @@
+{
+  "id": "a2-u11",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B3)",
+  "unitNumber": 11,
+  "title": "Vida Práctica: el CAP, Vivienda y Trámites",
+  "subtitle": "Pedir hora médica, explicar síntomas, alquiler de piso y gestiones cotidianas",
+  "estimatedMinutes": 35,
+  "objective": "Desenvolverse con autonomía y léxico genuino de Cataluña en el CAP (pedir hora, describir síntomas, recoger recetas), al buscar o gestionar un piso de alquiler y al tramitar el empadronamiento con cita previa.",
+  "theory": {
+    "summary": "Vivir en Cataluña implica dominar vocabulario muy propio que rara vez coincide palabra por palabra con el español. En el centro de salud (el CAP) no decimos '*demanar cita' sino 'demanar hora', presentamos la 'targeta sanitària' y expresamos el dolor con 'em fa mal...' o 'tinc mal de...' (nunca '*em dol' en el habla cotidiana). Al buscar vivienda hablarás de 'lloguer', 'fiança', 'despeses de comunitat', 'calefacció' y 'lampista', y en el Ayuntamiento gestionarás l''empadronament' con 'cita prèvia' y una 'sol·licitud'.",
+    "phoneticFocus": {
+      "title": "Pronunciación real del léxico de salud, vivienda y trámites",
+      "rule": "Atención a la 'tg' africada sonora [dʒ] de 'metge', a la 'll' palatal [ʎ] de 'lloguer' y 'coll' frente a la ela geminada 'l·l' [l-l] de 'al·lèrgia' y 'sol·licitud', y a la '-r' muda de 'lloguer'.",
+      "examples": [
+        {
+          "ca": "metge / metgessa",
+          "pron": "[mɛ́-dʒə] / [mə-dʒɛ́-sə]",
+          "es": "médico / médica",
+          "note": "El dígrafo 'tg' suena [dʒ] (como la 'g' inglesa de 'bridge'), nunca como 't + j'.",
+          "speak": "Vull demanar hora amb la meva metgessa de capçalera."
+        },
+        {
+          "ca": "lloguer",
+          "pron": "[ʎu-ɣé]",
+          "es": "alquiler",
+          "note": "La 'o' átona suena [u], la 'gu' antes de e es [ɣ] suave y la '-r' final es muda.",
+          "speak": "El contracte de lloguer inclou les despeses de comunitat."
+        },
+        {
+          "ca": "calefacció",
+          "pron": "[kə-lə-fək-sjó]",
+          "es": "calefacción",
+          "note": "Las tres primeras vocales átonas se reducen a [ə] y 'cc' suena [ks].",
+          "speak": "La calefacció del pis funciona molt bé."
+        },
+        {
+          "ca": "al·lèrgia / sol·licitud",
+          "pron": "[ə-lɛ́r-ʒi-ə] / [su-li-si-tút]",
+          "es": "alergia / solicitud",
+          "note": "La 'l·l' con punt volat suena como una 'l' alargada, nunca como 'll' [ʎ]; la '-d' final suena [t].",
+          "speak": "No tinc cap al·lèrgia i ja he presentat la sol·licitud."
+        },
+        {
+          "ca": "fiança / adreça",
+          "pron": "[fi-án-sə] / [ə-ðrɛ́-sə]",
+          "es": "fianza / dirección",
+          "note": "La 'ç' siempre es [s] sorda y la '-a' final se relaja en vocal neutra [ə].",
+          "speak": "Ja hem pagat la fiança i tenim la nova adreça."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u11-t1",
+        "title": "Al CAP (Centre d'Atenció Primària) i a la farmàcia",
+        "headers": ["Expresión catalana", "Significado", "Ejemplo práctico"],
+        "rows": [
+          {
+            "cells": ["demanar hora", "pedir cita médica", "Vull demanar hora amb el metge de capçalera."],
+            "pron": "[də-mə-ná ɔ́-rə]",
+            "es": "También se gestiona por la app 'La Meva Salut'",
+            "speak": "Vull demanar hora amb el metge de capçalera."
+          },
+          {
+            "cells": ["targeta sanitària (TSI)", "tarjeta sanitaria", "Has de portar la targeta sanitària i el NIE."],
+            "pron": "[tər-ʒɛ́-tə sə-ni-tá-ri-ə]",
+            "es": "Imprescindible en el CAP y en la farmacia",
+            "speak": "Has de portar la targeta sanitària al CAP."
+          },
+          {
+            "cells": ["em fa mal... / tinc mal de...", "me duele... / tengo dolor de...", "Em fa mal el coll i tinc mal de cap des d'ahir."],
+            "pron": "[əm fá mál əl kɔ́ʎ]",
+            "es": "Fórmula cotidiana para describir cualquier dolor",
+            "speak": "Em fa mal el coll i tinc mal de cap."
+          },
+          {
+            "cells": ["recepta electrònica", "receta electrónica", "La metgessa m'ha carregat la recepta a la targeta."],
+            "pron": "[rə-sɛ́p-tə ə-lək-trɔ́-ni-kə]",
+            "es": "Se recoge directamente en cualquier farmacia",
+            "speak": "Ja tinc la recepta electrònica a la targeta sanitària."
+          }
+        ]
+      },
+      {
+        "id": "a2-u11-t2",
+        "title": "Habitatge i pis de lloguer",
+        "headers": ["Término", "Traducción", "Uso en contexto real"],
+        "rows": [
+          {
+            "cells": ["pis de lloguer / contracte", "piso de alquiler / contrato", "Hem signat el contracte de lloguer per cinc anys."],
+            "pron": "[píz də ʎu-ɣé]",
+            "es": "Llogater (inquilino) / Propietari (casero)",
+            "speak": "Hem signat el contracte de lloguer aquesta setmana."
+          },
+          {
+            "cells": ["fiança", "fianza", "Ens han demanat un mes de fiança."],
+            "pron": "[fi-án-sə]",
+            "es": "En Cataluña se deposita en l'Incasòl",
+            "speak": "Ens han demanat un mes de fiança."
+          },
+          {
+            "cells": ["despeses de comunitat", "gastos de comunidad", "El preu inclou les despeses de comunitat?"],
+            "pron": "[dəs-pɛ́-zəz də ku-mu-ni-tát]",
+            "es": "También 'subministraments' (aigua, llum, gas)",
+            "speak": "El preu inclou les despeses de comunitat?"
+          },
+          {
+            "cells": ["calefacció / lampista", "calefacción / fontanero-electricista", "S'ha espatllat la calefacció i hem de trucar al lampista."],
+            "pron": "[kə-lə-fək-sjó / ləm-pís-tə]",
+            "es": "'lampista' cubre fontanería y electricidad doméstica",
+            "speak": "S'ha espatllat la calefacció i hem de trucar al lampista."
+          }
+        ]
+      },
+      {
+        "id": "a2-u11-t3",
+        "title": "Tràmits a l'Ajuntament (OAC)",
+        "headers": ["Término", "Traducción", "Uso en contexto real"],
+        "rows": [
+          {
+            "cells": ["empadronament / empadronar-se", "empadronamiento / empadronarse", "Necessito el volant d'empadronament per al CAP."],
+            "pron": "[əm-pə-ðru-nə-mén]",
+            "es": "Primer trámite obligatorio al llegar a un municipio",
+            "speak": "Necessito el volant d'empadronament per demanar la targeta sanitària."
+          },
+          {
+            "cells": ["cita prèvia", "cita previa", "He demanat cita prèvia a l'OAC del meu districte."],
+            "pron": "[sí-tə prɛ́-βi-ə]",
+            "es": "OAC = Oficina d'Atenció Ciutadana",
+            "speak": "He demanat cita prèvia a l'Oficina d'Atenció Ciutadana."
+          },
+          {
+            "cells": ["sol·licitud / omplir un formulari", "solicitud / rellenar un formulario", "He d'omplir el formulari i presentar la sol·licitud."],
+            "pron": "[su-li-si-tút]",
+            "es": "Con ela geminada 'l·l' y verbo 'omplir' (nunca '*rellenar')",
+            "speak": "He d'omplir el formulari i presentar la sol·licitud."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Bon dia, voldria demanar hora amb el meu metge de capçalera per a aquesta setmana.",
+        "es": "Buenos días, querría pedir cita con mi médico de cabecera para esta semana.",
+        "pron": "[bɔ́n dí-ə βul-drí-ə ðə-mə-ná ɔ́-rə əmb əl mɛ́w mɛ́-dʒə ðə kəp-sə-lé-rə]",
+        "context": "CAP",
+        "note": "'demanar hora' es la expresión habitual en toda Cataluña para pedir cita médica.",
+        "speak": "Bon dia, voldria demanar hora amb el meu metge de capçalera per a aquesta setmana."
+      },
+      {
+        "ca": "Des d'ahir em fa molt mal el coll, tinc mal de cap i una mica de febre.",
+        "es": "Desde ayer me duele mucho la garganta, tengo dolor de cabeza y un poco de fiebre.",
+        "pron": "[dɛ́z də-í əm fá mól mál əl kɔ́ʎ tíŋ mál də káp i u-nə mí-kə ðə fɛ́-βrə]",
+        "context": "Consulta médica",
+        "note": "En catalán, 'coll' se usa tanto para cuello como para garganta ('mal de coll').",
+        "speak": "Des d'ahir em fa molt mal el coll, tinc mal de cap i una mica de febre."
+      },
+      {
+        "ca": "Aquí té la targeta sanitària; la recepta ja està activa a la farmàcia?",
+        "es": "Aquí tiene la tarjeta sanitaria; ¿la receta ya está activa en la farmacia?",
+        "pron": "[ə-kí té lə tər-ʒɛ́-tə sə-ni-tá-ri-ə lə rə-sɛ́p-tə ʒá əs-tá ək-tí-βə ə lə fər-má-sjə]",
+        "context": "CAP / Farmàcia",
+        "note": "Trato de cortesía ('té') habitual en consultas y mostradores.",
+        "speak": "Aquí té la targeta sanitària; la recepta ja està activa a la farmàcia?"
+      },
+      {
+        "ca": "No tinc cap al·lèrgia a medicaments, però a la primavera tinc al·lèrgia al pol·len.",
+        "es": "No tengo ninguna alergia a medicamentos, pero en primavera tengo alergia al polen.",
+        "pron": "[nó tíŋ káp ə-lɛ́r-ʒi-ə ə mə-ði-kə-méns pə-rɔ́ ə lə pri-mə-βɛ́-rə tíŋ ə-lɛ́r-ʒi-ə əl pɔ́l-lən]",
+        "context": "Salud",
+        "note": "Dos palabras clave con ela geminada: 'al·lèrgia' y 'pol·len'.",
+        "speak": "No tinc cap al·lèrgia a medicaments, però a la primavera tinc al·lèrgia al pol·len."
+      },
+      {
+        "ca": "El pis té dues habitacions, calefacció de gas, ascensor i un balcó petit.",
+        "es": "El piso tiene dos habitaciones, calefacción de gas, ascensor y un balcón pequeño.",
+        "pron": "[əl pís té ðú-əz ə-βi-tə-sjóns kə-lə-fək-sjó ðə ɣás əs-sən-só i um bəl-kó pə-tít]",
+        "context": "Visita de piso",
+        "note": "Fíjate en la pronunciación de 'ascensor' [əs-sən-só] con -r muda.",
+        "speak": "El pis té dues habitacions, calefacció de gas, ascensor i un balcó petit."
+      },
+      {
+        "ca": "El lloguer és de mil cent euros al mes amb les despeses de comunitat incloses.",
+        "es": "El alquiler es de mil cien euros al mes con los gastos de comunidad incluidos.",
+        "pron": "[əl ʎu-ɣé éz də míl sɛ́n ɛ́w-ruz əl més əmb ləz ðəs-pɛ́-zəz də ku-mu-ni-tát iŋ-klɔ́-zəs]",
+        "context": "Alquiler",
+        "note": "'despeses' es femenino plural → 'incloses'.",
+        "speak": "El lloguer és de mil cent euros al mes amb les despeses de comunitat incloses."
+      },
+      {
+        "ca": "Abans de signar el contracte, hem de pagar un mes de fiança per transferència.",
+        "es": "Antes de firmar el contrato, tenemos que pagar un mes de fianza por transferencia.",
+        "pron": "[ə-βánz də siŋ-ná əl kun-trák-tə ɛ́m də pə-ɣá um méz də fi-án-sə pər trəns-fə-rɛ́n-sjə]",
+        "context": "Agencia / Propietario",
+        "note": "'signar' (firmar): la 'gn' suena como [ŋ-n] o [ɲ] en catalán central.",
+        "speak": "Abans de signar el contracte, hem de pagar un mes de fiança per transferència."
+      },
+      {
+        "ca": "S'ha espatllat l'escalfador d'aigua; puc avisar el lampista aquest matí?",
+        "es": "Se ha estropeado el calentador de agua; ¿puedo avisar al fontanero esta mañana?",
+        "pron": "[sá əs-pə-ʎát ləs-kəl-fə-ðó ðáj-ɣwə púk ə-βi-zá əl ləm-pís-tə ə-kɛ́t mə-tí]",
+        "context": "Incidencia en casa",
+        "note": "'espatllar-se' (estropearse) y 'lampista' (fontanero/electricista) son vocabulario 100% real.",
+        "speak": "S'ha espatllat l'escalfador d'aigua; puc avisar el lampista aquest matí?"
+      },
+      {
+        "ca": "He demanat cita prèvia a l'Ajuntament per fer l'empadronament al pis nou.",
+        "es": "He pedido cita previa en el Ayuntamiento para hacer el empadronamiento en el piso nuevo.",
+        "pron": "[é ðə-mə-nát sí-tə prɛ́-βi-ə ə lə-ʒun-tə-mén pər fé ləm-pə-ðru-nə-mén əl píz nɔ́w]",
+        "context": "OAC / Trámites",
+        "note": "Para trámites municipales sí se usa 'cita prèvia'.",
+        "speak": "He demanat cita prèvia a l'Ajuntament per fer l'empadronament al pis nou."
+      },
+      {
+        "ca": "Has d'omplir aquesta sol·licitud i adjuntar una còpia del contracte de lloguer.",
+        "es": "Tienes que rellenar esta solicitud y adjuntar una copia del contrato de alquiler.",
+        "pron": "[áz ðum-plí ə-kɛ́s-tə su-li-si-tút i əd-ʒun-tá u-nə kɔ́-pi-ə ðəl kun-trák-tə ðə ʎu-ɣé]",
+        "context": "Trámites",
+        "note": "En catalán 'rellenar un formulario' es siempre 'omplir un formulari / una sol·licitud'.",
+        "speak": "Has d'omplir aquesta sol·licitud i adjuntar una còpia del contracte de lloguer."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Doctora, em dol molt el cap i la garganta.",
+        "correct": "Doctora, em fa molt mal el cap i el coll.",
+        "explanation": "En el catalán cotidiano de Cataluña el dolor físico se expresa con 'fer mal' ('em fa mal el cap') o 'tenir mal de' ('tinc mal de coll'). Además, para dolor de garganta se dice 'coll'.",
+        "speak": "Doctora, em fa molt mal el cap i el coll."
+      },
+      {
+        "wrong": "Vull demanar cita per al metge de capçalera.",
+        "correct": "Vull demanar hora per al metge de capçalera.",
+        "explanation": "Para el médico, la peluquería o el dentista, el catalán usa siempre 'demanar hora'. Reserva 'cita prèvia' para oficinas públicas y trámites administrativos.",
+        "speak": "Vull demanar hora per al metge de capçalera."
+      },
+      {
+        "wrong": "He de rellenar aquesta solicitud i firmar el contracte.",
+        "correct": "He d'omplir aquesta sol·licitud i signar el contracte.",
+        "explanation": "Tres palabras clave de trámites: 'omplir' (rellenar), 'sol·licitud' (con ela geminada l·l y -d final) y 'signar' (firmar).",
+        "speak": "He d'omplir aquesta sol·licitud i signar el contracte."
+      },
+      {
+        "wrong": "El piso de alquiler no té calefacción ni fianza baixa.",
+        "correct": "El pis de lloguer no té calefacció ni una fiança baixa.",
+        "explanation": "Cuidado con los calcos: 'pis', 'lloguer', 'calefacció' (con -cc-) y 'fiança' (con ç).",
+        "speak": "El pis de lloguer no té calefacció."
+      },
+      {
+        "wrong": "S'ha estropeat l'aixeta i hem de trucar al fontanero.",
+        "correct": "S'ha espatllat l'aixeta i hem de trucar al lampista.",
+        "explanation": "'estropearse' = 'espatllar-se', 'grifo' = 'aixeta', y en Cataluña el técnico de agua y luz es el 'lampista'.",
+        "speak": "S'ha espatllat l'aixeta i hem de trucar al lampista."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "demanar hora",
+        "pron": "[də-mə-ná ɔ́-rə]",
+        "translation": "pedir cita (médico, dentista)",
+        "pos": "expr.",
+        "example": "He de demanar hora al CAP per fer-me una analítica.",
+        "exampleEs": "Tengo que pedir cita en el CAP para hacerme una analítica.",
+        "speak": "demanar hora",
+        "speakExample": "He de demanar hora al CAP per fer-me una analítica."
+      },
+      {
+        "term": "targeta sanitària",
+        "pron": "[tər-ʒɛ́-tə sə-ni-tá-ri-ə]",
+        "translation": "tarjeta sanitaria",
+        "pos": "nom f.",
+        "example": "Sense la targeta sanitària no puc recollir el medicament amb descompte.",
+        "exampleEs": "Sin la tarjeta sanitaria no puedo recoger el medicamento con descuento.",
+        "speak": "targeta sanitària",
+        "speakExample": "Sense la targeta sanitària no puc recollir el medicament amb descompte."
+      },
+      {
+        "term": "metge / metgessa de capçalera",
+        "pron": "[mɛ́-dʒə ðə kəp-sə-lé-rə]",
+        "translation": "médico/a de cabecera",
+        "pos": "nom m./f.",
+        "example": "La meva metgessa de capçalera visita al CAP del barri.",
+        "exampleEs": "Mi médica de cabecera pasa consulta en el CAP del barrio.",
+        "speak": "metgessa de capçalera",
+        "speakExample": "La meva metgessa de capçalera visita al CAP del barri."
+      },
+      {
+        "term": "mal de cap",
+        "pron": "[mál də káp]",
+        "translation": "dolor de cabeza",
+        "pos": "nom m.",
+        "example": "Avui tinc molt mal de cap i m'he pres un paracetamol.",
+        "exampleEs": "Hoy tengo mucho dolor de cabeza y me he tomado un paracetamol.",
+        "speak": "mal de cap",
+        "speakExample": "Avui tinc molt mal de cap i m'he pres un paracetamol."
+      },
+      {
+        "term": "recepta",
+        "pron": "[rə-sɛ́p-tə]",
+        "translation": "receta (médica o de cocina)",
+        "pos": "nom f.",
+        "example": "Aquest antibiòtic només es ven amb recepta mèdica.",
+        "exampleEs": "Este antibiótico solo se vende con receta médica.",
+        "speak": "recepta",
+        "speakExample": "Aquest antibiòtic només es ven amb recepta mèdica."
+      },
+      {
+        "term": "lloguer",
+        "pron": "[ʎu-ɣé]",
+        "translation": "alquiler",
+        "pos": "nom m.",
+        "example": "El lloguer a Barcelona ha pujat força aquests últims anys.",
+        "exampleEs": "El alquiler en Barcelona ha subido bastante estos últimos años.",
+        "speak": "lloguer",
+        "speakExample": "El lloguer a Barcelona ha pujat força aquests últims anys."
+      },
+      {
+        "term": "fiança",
+        "pron": "[fi-án-sə]",
+        "translation": "fianza",
+        "pos": "nom f.",
+        "example": "Quan marxes del pis, el propietari t'ha de tornar la fiança.",
+        "exampleEs": "Cuando te vas del piso, el propietario te tiene que devolver la fianza.",
+        "speak": "fiança",
+        "speakExample": "Quan marxes del pis, el propietari t'ha de tornar la fiança."
+      },
+      {
+        "term": "comunitat",
+        "pron": "[ku-mu-ni-tát]",
+        "translation": "comunidad (de vecinos / gastos)",
+        "pos": "nom f.",
+        "example": "Les despeses de comunitat van a càrrec del propietari.",
+        "exampleEs": "Los gastos de comunidad corren a cargo del propietario.",
+        "speak": "comunitat",
+        "speakExample": "Les despeses de comunitat van a càrrec del propietari."
+      },
+      {
+        "term": "calefacció",
+        "pron": "[kə-lə-fək-sjó]",
+        "translation": "calefacción",
+        "pos": "nom f.",
+        "example": "Al gener encenem la calefacció només al vespre.",
+        "exampleEs": "En enero encendemos la calefacción solo por la tarde-noche.",
+        "speak": "calefacció",
+        "speakExample": "Al gener encenem la calefacció només al vespre."
+      },
+      {
+        "term": "empadronament",
+        "pron": "[əm-pə-ðru-nə-mén]",
+        "translation": "empadronamiento",
+        "pos": "nom m.",
+        "example": "Per fer l'empadronament necessites el contracte i el passaport.",
+        "exampleEs": "Para hacer el empadronamiento necesitas el contrato y el pasaporte.",
+        "speak": "empadronament",
+        "speakExample": "Per fer l'empadronament necessites el contracte i el passaport."
+      },
+      {
+        "term": "cita prèvia",
+        "pron": "[sí-tə prɛ́-βi-ə]",
+        "translation": "cita previa (trámites)",
+        "pos": "nom f.",
+        "example": "Sense cita prèvia no t'atenen a l'Oficina d'Atenció Ciutadana.",
+        "exampleEs": "Sin cita previa no te atienden en la Oficina de Atención Ciudadana.",
+        "speak": "cita prèvia",
+        "speakExample": "Sense cita prèvia no t'atenen a l'Oficina d'Atenció Ciutadana."
+      },
+      {
+        "term": "sol·licitud",
+        "pron": "[su-li-si-tút]",
+        "translation": "solicitud",
+        "pos": "nom f.",
+        "example": "Ja hem enviat la sol·licitud en línia i ens han donat un comprovant.",
+        "exampleEs": "Ya hemos enviado la solicitud en línea y nos han dado un comprobante.",
+        "speak": "sol·licitud",
+        "speakExample": "Ja hem enviat la sol·licitud en línia i ens han donat un comprovant."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Primera setmana al pis nou: tràmits i visita al CAP",
+    "context": "Eixample · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Dilluns passat vam signar el contracte de lloguer del nostre pis nou a l'Eixample. Abans de rebre les claus vam transferir un mes de fiança i vam comprovar que les despeses de comunitat estaven incloses en el preu mensual. El pis és lluminós i còmode, però el primer vespre vam notar que la calefacció del saló no escalfava prou i vam haver d'avisar la propietària perquè hi enviés un lampista.",
+        "es": "El lunes pasado firmamos el contrato de alquiler de nuestro piso nuevo en el Eixample. Antes de recibir las llaves transferimos un mes de fianza y comprobamos que los gastos de comunidad estaban incluidos en el precio mensual. El piso es luminoso y cómodo, pero la primera tarde-noche notamos que la calefacción del salón no calentaba suficiente y tuvimos que avisar a la propietaria para que enviara un fontanero.",
+        "speak": "Dilluns passat vam signar el contracte de lloguer del nostre pis nou a l'Eixample. Abans de rebre les claus vam transferir un mes de fiança i vam comprovar que les despeses de comunitat estaven incloses en el preu mensual. El pis és lluminós i còmode, però el primer vespre vam notar que la calefacció del saló no escalfava prou i vam haver d'avisar la propietària perquè hi enviés un lampista."
+      },
+      {
+        "ca": "Dimarts al matí vaig anar amb cita prèvia a l'Oficina d'Atenció Ciutadana per fer l'empadronament. Només vaig haver d'omplir una sol·licitud breu i mostrar el contracte de lloguer i el meu document d'identitat. El tràmit va durar deu minuts i em van lliurar el volant d'empadronament al moment, cosa indispensable per actualitzar l'adreça al centre de salut.",
+        "es": "El martes por la mañana fui con cita previa a la Oficina de Atención Ciudadana para hacer el empadronamiento. Solo tuve que rellenar una solicitud breve y mostrar el contrato de alquiler y mi documento de identidad. El trámite duró diez minutos y me entregaron el volante de empadronamiento al momento, algo indispensable para actualizar la dirección en el centro de salud.",
+        "speak": "Dimarts al matí vaig anar amb cita prèvia a l'Oficina d'Atenció Ciutadana per fer l'empadronament. Només vaig haver d'omplir una sol·licitud breu i mostrar el contracte de lloguer i el meu document d'identitat. El tràmit va durar deu minuts i em van lliurar el volant d'empadronament al moment, cosa indispensable per actualitzar l'adreça al centre de salut."
+      },
+      {
+        "ca": "Per acabar la setmana, dijous em vaig llevar amb mal de coll, tos i una mica de febre, segurament pel canvi de temps. Vaig demanar hora al CAP del barri amb la meva targeta sanitària i em va atendre la metgessa de capçalera. Em va dir que era un refredat fort, em va fer una recepta electrònica i em va recomanar descansar dos dies a casa i beure molta aigua.",
+        "es": "Para acabar la semana, el jueves me levanté con dolor de garganta, tos y un poco de fiebre, seguramente por el cambio de tiempo. Pedí cita en el CAP del barrio con mi tarjeta sanitaria y me atendió la médica de cabecera. Me dijo que era un resfriado fuerte, me hizo una receta electrónica y me recomendó descansar dos días en casa y beber mucha agua.",
+        "speak": "Per acabar la setmana, dijous em vaig llevar amb mal de coll, tos i una mica de febre, segurament pel canvi de temps. Vaig demanar hora al CAP del barri amb la meva targeta sanitària i em va atendre la metgessa de capçalera. Em va dir que era un refredat fort, em va fer una recepta electrònica i em va recomanar descansar dos dies a casa i beure molta aigua."
+      }
+    ],
+    "glossary": [
+      { "word": "fiança", "meaning": "fianza", "note": "Depósito legal que se entrega al firmar un contrato de alquiler." },
+      { "word": "calefacció", "meaning": "calefacción", "note": "Con doble c ('cc') pronunciada [ks] y ó cerrada." },
+      { "word": "cita prèvia", "meaning": "cita previa", "note": "Turno reservado en oficinas administrativas como la OAC." },
+      { "word": "empadronament", "meaning": "empadronamiento", "note": "Registro municipal de domicilio, necesario para trámites y sanidad." },
+      { "word": "demanar hora", "meaning": "pedir cita médica", "note": "Expresión natural en Cataluña para consultas del CAP." },
+      { "word": "recepta", "meaning": "receta médica", "note": "Se carga electrónicamente en la 'targeta sanitària'." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u11-q1",
+        "question": "Quin problema van trobar el primer vespre al pis nou?",
+        "options": ["Que faltava una còpia de les claus", "Que la calefacció del saló no escalfava prou", "Que les despeses de comunitat no estaven incloses"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo explica: 'vam notar que la calefacció del saló no escalfava prou i vam haver d'avisar la propietària'."
+      },
+      {
+        "id": "a2-u11-q2",
+        "question": "Què li van lliurar al moment després de fer l'empadronament?",
+        "options": ["La targeta sanitària nova", "El volant d'empadronament", "Una còpia del contracte de lloguer"],
+        "correctIndex": 1,
+        "explanation": "En el segundo párrafo: 'em van lliurar el volant d'empadronament al moment'."
+      },
+      {
+        "id": "a2-u11-q3",
+        "question": "Què li va recomanar la metgessa de capçalera al CAP?",
+        "options": ["Anar a urgències de l'hospital", "Descansar dos dies a casa i beure molta aigua", "Tornar la setmana següent per fer una analítica"],
+        "correctIndex": 1,
+        "explanation": "El tercer párrafo dice: 'em va fer una recepta electrònica i em va recomanar descansar dos dies a casa i beure molta aigua'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u11-mp1",
+        "instruction": "Distingue la 'll' palatal [ʎ] de 'lloguer' frente a la ela geminada 'l·l' [l-l] de 'sol·licitud'",
+        "pair": [
+          { "text": "lloguer", "pron": "[ʎu-ɣé]", "meaning": "alquiler ('ll' palatal)", "speak": "contracte de lloguer" },
+          { "text": "sol·licitud", "pron": "[su-li-si-tút]", "meaning": "solicitud ('l·l' geminada, NO palatal)", "speak": "omplir la sol·licitud" }
+        ],
+        "targetIndex": 1,
+        "explanation": "La 'l·l' con punt volat nunca suena como 'll' [ʎ], sino como una 'l' clara y sostenida."
+      },
+      {
+        "id": "a2-u11-mp2",
+        "instruction": "Distingue la 'll' palatal final de 'coll' (garganta/cuello) frente a la 'l' simple de 'col'",
+        "pair": [
+          { "text": "coll", "pron": "[kɔ́ʎ]", "meaning": "cuello / garganta", "speak": "Tinc mal de coll." },
+          { "text": "col", "pron": "[kɔ́l]", "meaning": "col / repollo", "speak": "Sopa de col." }
+        ],
+        "targetIndex": 0,
+        "explanation": "'coll' termina en [ʎ] palatal (como en 'ull' o 'fill') y es indispensable en el CAP ('mal de coll')."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u11-c1",
+        "context": "En la recepción del CAP pidiendo visita médica.",
+        "lines": [
+          {
+            "speaker": "Sergi",
+            "gender": "m",
+            "text": "Bon dia! Voldria demanar ___ amb la meva metgessa de capçalera.",
+            "answer": "hora",
+            "accepted": ["hora"],
+            "hint": "En el CAP decimos 'demanar ___'"
+          },
+          {
+            "speaker": "Recepcionista",
+            "gender": "f",
+            "text": "I tant! Em pot deixar la ___ sanitària, si us plau?",
+            "answer": "targeta",
+            "accepted": ["targeta"],
+            "hint": "Documento sanitario (con 'g', no 'j')"
+          },
+          {
+            "speaker": "Sergi",
+            "gender": "m",
+            "text": "Aquí la té. Des d'ahir em fa molt ___ el cap i tinc febre.",
+            "answer": "mal",
+            "accepted": ["mal"],
+            "hint": "Expresión 'fer ___' para dolor físico"
+          },
+          {
+            "speaker": "Recepcionista",
+            "gender": "f",
+            "text": "D'acord, la doctora el visitarà avui a les dotze i li farà la ___ si cal medicació.",
+            "answer": "recepta",
+            "accepted": ["recepta"],
+            "hint": "Receta médica en catalán"
+          }
+        ]
+      },
+      {
+        "id": "a2-u11-c2",
+        "context": "Hablando con la propietaria antes de entrar en un piso de alquiler.",
+        "lines": [
+          {
+            "speaker": "Mireia",
+            "gender": "f",
+            "text": "El preu del ___ inclou les despeses de comunitat?",
+            "answer": "lloguer",
+            "accepted": ["lloguer"],
+            "hint": "Alquiler en catalán"
+          },
+          {
+            "speaker": "Propietari",
+            "gender": "m",
+            "text": "Sí, la ___ està inclosa, i només cal pagar un mes de fiança.",
+            "answer": "comunitat",
+            "accepted": ["comunitat"],
+            "hint": "Comunidad de vecinos"
+          },
+          {
+            "speaker": "Mireia",
+            "gender": "f",
+            "text": "Perfecte! I funciona bé la ___ per a l'hivern?",
+            "answer": "calefacció",
+            "accepted": ["calefacció"],
+            "hint": "Calefacción (con doble c y acento agudo)"
+          },
+          {
+            "speaker": "Propietari",
+            "gender": "m",
+            "text": "Sí, és nova! I amb el contracte ja podrà fer l'___ a l'Ajuntament.",
+            "answer": "empadronament",
+            "accepted": ["empadronament"],
+            "hint": "Trámite municipal de registro de domicilio"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u11-wt1",
+        "prompt": "Querría pedir cita con mi médica de cabecera.",
+        "tiles": ["amb la meva", "Voldria", "de capçalera.", "demanar hora", "metgessa"],
+        "answer": "Voldria demanar hora amb la meva metgessa de capçalera.",
+        "speak": "Voldria demanar hora amb la meva metgessa de capçalera."
+      },
+      {
+        "id": "a2-u11-wt2",
+        "prompt": "Hoy me duele mucho la cabeza y la garganta.",
+        "tiles": ["el cap", "em fa molt mal", "i el coll.", "Avui"],
+        "answer": "Avui em fa molt mal el cap i el coll.",
+        "speak": "Avui em fa molt mal el cap i el coll."
+      },
+      {
+        "id": "a2-u11-wt3",
+        "prompt": "El alquiler incluye los gastos de comunidad.",
+        "tiles": ["inclou", "El lloguer", "de comunitat.", "les despeses"],
+        "answer": "El lloguer inclou les despeses de comunitat.",
+        "speak": "El lloguer inclou les despeses de comunitat."
+      },
+      {
+        "id": "a2-u11-wt4",
+        "prompt": "He pedido cita previa para el empadronamiento.",
+        "tiles": ["per a", "cita prèvia", "He demanat", "l'empadronament."],
+        "answer": "He demanat cita prèvia per a l'empadronament.",
+        "speak": "He demanat cita prèvia per a l'empadronament."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u11-es1",
+        "sentence": "Des d'ahir em dol molt el cap i tinc una mica de febre.",
+        "wrongSegment": "em dol molt",
+        "correction": "em fa molt mal",
+        "accepted": ["em fa molt mal"],
+        "explanation": "En el catalán natural de Cataluña el dolor físico se expresa con 'fer mal' ('em fa molt mal el cap')."
+      },
+      {
+        "id": "a2-u11-es2",
+        "sentence": "He de demanar cita al CAP perquè estic força refredat.",
+        "wrongSegment": "demanar cita",
+        "correction": "demanar hora",
+        "accepted": ["demanar hora"],
+        "explanation": "Para visitas médicas en el CAP se dice siempre 'demanar hora'."
+      },
+      {
+        "id": "a2-u11-es3",
+        "sentence": "Abans d'entrar al pis hem de pagar un mes de fianza.",
+        "wrongSegment": "fianza",
+        "correction": "fiança",
+        "accepted": ["fiança"],
+        "explanation": "En catalán se escribe con cedilla 'ç': 'fiança'."
+      },
+      {
+        "id": "a2-u11-es4",
+        "sentence": "Has d'omplir aquesta solicitud abans d'anar a l'Ajuntament.",
+        "wrongSegment": "solicitud",
+        "correction": "sol·licitud",
+        "accepted": ["sol·licitud"],
+        "explanation": "'sol·licitud' se escribe siempre con ela geminada (l·l con punt volat)."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u11-tr1",
+        "instruction": "Reescribe el síntoma usando 'em fa mal...' en lugar de 'tinc mal de...'",
+        "source": "Avui tinc mal de cap i mal d'esquena.",
+        "target": "Avui em fa mal el cap i l'esquena.",
+        "accepted": ["Avui em fa mal el cap i l'esquena.", "Avui em fa mal el cap i l'esquena", "Avui em fan mal el cap i l'esquena."],
+        "hint": "Recuerda añadir el artículo definido: 'el cap i l'esquena'.",
+        "speak": "Avui em fa mal el cap i l'esquena."
+      },
+      {
+        "id": "a2-u11-tr2",
+        "instruction": "Cambia el trato de 'tu' a cortesía 'vostè' para un mostrador del CAP",
+        "source": "Pots ensenyar-me la teva targeta sanitària?",
+        "target": "Pot ensenyar-me la seva targeta sanitària?",
+        "accepted": ["Pot ensenyar-me la seva targeta sanitària?", "Pot ensenyar-me la seva targeta sanitària"],
+        "hint": "pots → pot; la teva → la seva.",
+        "speak": "Pot ensenyar-me la seva targeta sanitària?"
+      },
+      {
+        "id": "a2-u11-tr3",
+        "instruction": "Sustituye los castellanismos por las palabras catalanas de vivienda ('alquiler' → 'lloguer', 'calefacción' → 'calefacció')",
+        "source": "El pis d'alquiler té calefacción de gas.",
+        "target": "El pis de lloguer té calefacció de gas.",
+        "accepted": ["El pis de lloguer té calefacció de gas.", "El pis de lloguer té calefacció de gas"],
+        "hint": "de lloguer / calefacció (doble c y ó cerrada).",
+        "speak": "El pis de lloguer té calefacció de gas."
+      },
+      {
+        "id": "a2-u11-tr4",
+        "instruction": "Pasa la oración a pasado perifrástico ('ahir')",
+        "source": "Avui demano cita prèvia per a l'empadronament.",
+        "target": "Ahir vaig demanar cita prèvia per a l'empadronament.",
+        "accepted": ["Ahir vaig demanar cita prèvia per a l'empadronament.", "Ahir vaig demanar cita prèvia per a l'empadronament"],
+        "hint": "vaig + infinitiu: 'Ahir vaig demanar...'",
+        "speak": "Ahir vaig demanar cita prèvia per a l'empadronament."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u11-d1",
+        "audioText": "Voldria demanar hora amb el metge de capçalera.",
+        "accepted": ["Voldria demanar hora amb el metge de capçalera.", "Voldria demanar hora amb el metge de capçalera"],
+        "hint": "metge (tg) / capçalera (ç).",
+        "es": "Querría pedir cita con el médico de cabecera."
+      },
+      {
+        "id": "a2-u11-d2",
+        "audioText": "Tinc mal de cap i em fa molt mal el coll.",
+        "accepted": ["Tinc mal de cap i em fa molt mal el coll.", "Tinc mal de cap i em fa molt mal el coll"],
+        "hint": "Dos estructuras: tinc mal de... / em fa mal el...",
+        "es": "Tengo dolor de cabeza y me duele mucho la garganta."
+      },
+      {
+        "id": "a2-u11-d3",
+        "audioText": "El lloguer inclou la comunitat i la calefacció.",
+        "accepted": ["El lloguer inclou la comunitat i la calefacció.", "El lloguer inclou la comunitat i la calefacció"],
+        "hint": "lloguer / calefacció (cc + ó).",
+        "es": "El alquiler incluye la comunidad y la calefacción."
+      },
+      {
+        "id": "a2-u11-d4",
+        "audioText": "He demanat cita prèvia per fer l'empadronament.",
+        "accepted": ["He demanat cita prèvia per fer l'empadronament.", "He demanat cita prèvia per fer l'empadronament"],
+        "hint": "cita prèvia (è abierta) / l'empadronament.",
+        "es": "He pedido cita previa para hacer el empadronamiento."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u11-rt1",
+        "es": "Tengo que pedir cita en el CAP porque tengo dolor de cabeza.",
+        "accepted": ["He de demanar hora al CAP perquè tinc mal de cap.", "He de demanar hora al CAP perquè tinc mal de cap", "He de demanar hora al CAP perquè em fa mal el cap."],
+        "hint": "He de demanar hora al CAP perquè...",
+        "speak": "He de demanar hora al CAP perquè tinc mal de cap."
+      },
+      {
+        "id": "a2-u11-rt2",
+        "es": "¿Necesito la tarjeta sanitaria para recoger la receta?",
+        "accepted": ["Necessito la targeta sanitària per recollir la recepta?", "Necessito la targeta sanitària per recollir la recepta", "Necessito la targeta sanitària per agafar la recepta?"],
+        "hint": "targeta sanitària / per recollir la recepta",
+        "speak": "Necessito la targeta sanitària per recollir la recepta?"
+      },
+      {
+        "id": "a2-u11-rt3",
+        "es": "Nos han pedido un mes de fianza antes de firmar el contrato de alquiler.",
+        "accepted": ["Ens han demanat un mes de fiança abans de signar el contracte de lloguer.", "Ens han demanat un mes de fiança abans de signar el contracte de lloguer"],
+        "hint": "fiança / signar el contracte de lloguer",
+        "speak": "Ens han demanat un mes de fiança abans de signar el contracte de lloguer."
+      },
+      {
+        "id": "a2-u11-rt4",
+        "es": "Se ha estropeado la calefacción y tenemos que llamar al fontanero.",
+        "accepted": ["S'ha espatllat la calefacció i hem de trucar al lampista.", "S'ha espatllat la calefacció i hem de trucar al lampista"],
+        "hint": "espatllat / calefacció / trucar al lampista",
+        "speak": "S'ha espatllat la calefacció i hem de trucar al lampista."
+      },
+      {
+        "id": "a2-u11-rt5",
+        "es": "He rellenado la solicitud para el empadronamiento.",
+        "accepted": ["He omplert la sol·licitud per a l'empadronament.", "He omplert la sol·licitud per a l'empadronament"],
+        "hint": "Participio de 'omplir' = 'omplert'; sol·licitud con l·l.",
+        "speak": "He omplert la sol·licitud per a l'empadronament."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Dra. Rovira",
+        "gender": "f",
+        "text": "Bon dia, Sergi! Passa i seu. Què et porta avui pel CAP?",
+        "es": "¡Buenos días, Sergi! Pasa y siéntate. ¿Qué te trae hoy por el CAP?",
+        "pron": "[bɔ́n dí-ə sɛ́r-ʒi! pá-sə i sɛ́w. kɛ́ ət pɔ́r-tə ə-βúj pəl káp?]"
+      },
+      {
+        "speaker": "Sergi",
+        "gender": "m",
+        "text": "Bon dia, doctora! Des d'ahir tinc molt mal de cap, em fa mal el coll i estic força cansat.",
+        "es": "¡Buenos días, doctora! Desde ayer tengo mucho dolor de cabeza, me duele la garganta y estoy bastante cansado.",
+        "pron": "[bɔ́n dí-ə ðuk-tó-rə! dɛ́z də-í tíŋ mól mál də káp əm fá mál əl kɔ́ʎ i əs-tík fɔ́r-sə kən-sát]"
+      },
+      {
+        "speaker": "Dra. Rovira",
+        "gender": "f",
+        "text": "Has tingut febre o tos? Tens alguna al·lèrgia a medicaments?",
+        "es": "¿Has tenido fiebre o tos? ¿Tienes alguna alergia a medicamentos?",
+        "pron": "[ás tiŋ-gút fɛ́-βrə u tós? tɛ́nz əl-ɣú-nə ə-lɛ́r-ʒi-ə ə mə-ði-kə-méns?]"
+      },
+      {
+        "speaker": "Sergi",
+        "gender": "m",
+        "text": "Una mica de febre ahir a la nit, però no tinc cap al·lèrgia. A casa s'ha espatllat la calefacció i hem passat fred.",
+        "es": "Un poco de fiebre ayer por la noche, pero no tengo ninguna alergia. En casa se ha estropeado la calefacción y hemos pasado frío.",
+        "pron": "[u-nə mí-kə ðə fɛ́-βrə ə-í ə lə nít pə-rɔ́ nó tíŋ káp ə-lɛ́r-ʒi-ə. ə ká-zə sá əs-pə-ʎát lə kə-lə-fək-sjó]"
+      },
+      {
+        "speaker": "Dra. Rovira",
+        "gender": "f",
+        "text": "Obre la boca, si us plau... Tens el coll força vermell, però els pulmons sonen bé. És un refredat víric.",
+        "es": "Abre la boca, por favor... Tienes la garganta bastante roja, pero los pulmones suenan bien. Es un resfriado vírico.",
+        "pron": "[ɔ́-βrə lə βó-kə siws pláw... tɛ́nz əl kɔ́ʎ fɔ́r-sə βər-mɛ́ʎ pə-rɔ́ əls pul-móns sɔ́-nəm bé]"
+      },
+      {
+        "speaker": "Sergi",
+        "gender": "m",
+        "text": "Em farà una recepta? Aquí tinc la targeta sanitària.",
+        "es": "¿Me hará una receta? Aquí tengo la tarjeta sanitaria.",
+        "pron": "[əm fə-rá u-nə rə-sɛ́p-tə? ə-kí tíŋ lə tər-ʒɛ́-tə sə-ni-tá-ri-ə]"
+      },
+      {
+        "speaker": "Dra. Rovira",
+        "gender": "f",
+        "text": "Sí, ja t'ho carrego a la targeta electrònica. Pren-te un paracetamol cada vuit hores i descansa un parell de dies.",
+        "es": "Sí, ya te lo cargo en la tarjeta electrónica. Tómate un paracetamol cada ocho horas y descansa un par de días.",
+        "pron": "[sí ʒá tu kə-rɛ́-ɣu ə lə tər-ʒɛ́-tə ə-lək-trɔ́-ni-kə. prɛ́n-tə um pə-rə-sə-tə-mɔ́l ká-ðə βújt ɔ́-rəs]"
+      },
+      {
+        "speaker": "Sergi",
+        "gender": "m",
+        "text": "Moltes gràcies, doctora! Ara passo per la farmàcia i truco al lampista quan arribi a casa.",
+        "es": "¡Muchas gracias, doctora! Ahora paso por la farmacia y llamo al fontanero cuando llegue a casa.",
+        "pron": "[mól-təz ɣrá-sjəs duk-tó-rə! á-rə pá-su pər lə fər-má-sjə i trú-ku əl ləm-pís-tə kwán ə-rí-βi ə ká-zə]"
+      }
+    ],
+    "shadowingTips": "Entrena la pronunciación clara de 'metgessa' [mə-dʒɛ́-sə], 'al·lèrgia' [ə-lɛ́r-ʒi-ə], 'calefacció' [kə-lə-fək-sjó] y 'coll' [kɔ́ʎ]. Al repetir en voz alta el diálogo del CAP, mantén un tono calmado y natural de consulta real.",
+    "ai_prompts": {
+      "roleplay": "Actúa primero como recepcionista del CAP y luego como médica de cabecera en Barcelona. Practiquemos pedir hora, explicar síntomas (mal de cap, coll, febre), confirmar alergias y recoger una recepta electrònica. Al final, cambia de rol a propietaria de un piso para hablar brevemente de una avería en la calefacció y del contrato para el empadronament.",
+      "bilingual_quiz": "Hazme un quiz práctico de 8 situaciones cotidianas en Cataluña (el CAP, farmacia, alquiler de piso y trámites en la OAC). Dame una frase o situación en español cada vez y evalúa si uso el léxico catalán genuino (demanar hora, fer mal, lloguer, fiança, lampista, empadronament, omplir).",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario esencial: demanar hora, targeta sanitària, metge de capçalera, mal de cap, recepta, lloguer, fiança, comunitat, calefacció, empadronament, cita prèvia, sol·licitud. Dime un término en español y pídeme una frase práctica en catalán."
+    }
+  }
+}

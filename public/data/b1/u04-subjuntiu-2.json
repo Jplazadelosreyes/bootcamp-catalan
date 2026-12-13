@@ -1,0 +1,808 @@
+{
+  "id": "b1-u04",
+  "level": "B1",
+  "cpnlEquivalence": "CPNL · Certificat Elemental (E1–E3)",
+  "unitNumber": 4,
+  "title": "Subjuntivo Presente II: Dudas, Valoraciones y Futuro",
+  "subtitle": "No crec que, és important que, quan arribis y condicionales temporales",
+  "estimatedMinutes": 40,
+  "objective": "Dominar el uso del presente de subjuntivo para expresar dudas, valoraciones emocionales, finalidad (perquè) y acciones temporales de futuro (quan, així que, abans que), evitando las grandes trampas de contraste entre español y catalán.",
+  "theory": {
+    "summary": "Además de deseos y obligaciones, el subjuntivo presente en catalán se activa en cuatro situaciones cotidianas esenciales: 1) dudas y opiniones negadas (no crec que, dubto que, pot ser que); 2) valoraciones y emociones (és important que, m'alegro que, em sap greu que); 3) finalidad con 'perquè + subjuntiu' (el catalán nunca usa '*per a que'); y 4) oraciones temporales orientadas al futuro (quan arribis, així que puguis, abans que tanquin). Atención a tres reglas de oro frente al español: 'potser' (quizás) va SIEMPRE con indicativo, 'perquè' cumple doble función (causa con indicativo / finalidad con subjuntivo) y la preposición 'de' cae siempre delante de 'que' (m'alegro que, abans que).",
+    "phoneticFocus": {
+      "title": "Contraste sonoro entre indicativo y subjuntivo en dudas y temporales",
+      "rule": "1) Distingue de oído 'potser' [put-sé] (adverbio junto, + indicativo) de 'pot ser que' [pɔ́t sɛ́ kə] (verbo + que, + subjuntivo). 2) En temporales, la vocal final decide si hablas de un hábito ('quan arribes' [ə-rí-βəs]) o de un plan futuro ('quan arribis' [ə-rí-βis]). 3) En 'perquè' [pər-kɛ́] la è es abierta; el modo del verbo siguiente revela si es causa ('perquè entens') o finalidad ('perquè entenguis'). 4) En 'em sap greu' [əm sáp ɣrɛ́w], la e de 'greu' es abierta [ɛ́].",
+      "examples": [
+        {
+          "ca": "Potser arriba tard / Pot ser que arribi tard.",
+          "pron": "[put-sé ə-rí-βə tárt] / [pɔ́t sɛ́ kə ə-rí-βi tárt]",
+          "es": "Quizás llega tarde / Puede ser que llegue tarde.",
+          "note": "'potser' (junto) pide indicativo [ə-rí-βə]; 'pot ser que' (separado) pide subjuntivo [ə-rí-βi].",
+          "speak": "Potser arriba tard. Pot ser que arribi tard."
+        },
+        {
+          "ca": "Quan arribis a Sants, avisa'm.",
+          "pron": "[kwán ə-rí-βiz ə sáns ə-βí-zəm]",
+          "es": "Cuando llegues a Sants, avísame.",
+          "note": "Acción futura tras 'quan': termina en [is] de subjuntivo, nunca en [əs].",
+          "speak": "Quan arribis a Sants, avisa'm."
+        },
+        {
+          "ca": "T'ho explico perquè ho entenguis bé.",
+          "pron": "[tu əks-plí-ku pər-kɛ́ u ən-téŋ-giz βé]",
+          "es": "Te lo explico para que lo entiendas bien.",
+          "note": "'perquè' + subjuntivo ('entenguis') expresa finalidad ('para que').",
+          "speak": "T'ho explico perquè ho entenguis bé."
+        },
+        {
+          "ca": "M'alegro molt que hagis trobat pis!",
+          "pron": "[mə-lɛ́-ɣru mól kə á-ʒis tru-βát pís!]",
+          "es": "¡Me alegro mucho de que hayas encontrado piso!",
+          "note": "Sin 'de' ante 'que'; 'alegro' lleva è abierta [ɛ́] en catalán central.",
+          "speak": "M'alegro molt que hagis trobat pis!"
+        },
+        {
+          "ca": "Em sap greu que no puguis venir.",
+          "pron": "[əm sáp ɣrɛ́w kə nó pú-ɣiz βə-ní]",
+          "es": "Siento que no puedas venir.",
+          "note": "Expresión muy natural para lamentar algo; siempre seguida de subjuntivo.",
+          "speak": "Em sap greu que no puguis venir."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "b1-u04-t1",
+        "title": "Dudas, opiniones y valoraciones: Indicativo vs. Subjuntivo",
+        "headers": ["Categoría", "Estructura", "Modo exigido", "Ejemplo"],
+        "rows": [
+          {
+            "cells": ["Opinión afirmativa", "Crec que / Penso que / Estic segur que", "Indicatiu", "Crec que el metro ja funciona."],
+            "pron": "[krɛ́k kə əl mɛ́-tru ʒá fun-sjó-nə]",
+            "es": "Creo que el metro ya funciona.",
+            "speak": "Crec que el metro ja funciona."
+          },
+          {
+            "cells": ["Opinión negada / Duda", "No crec que / Dubto que / No penso que", "Subjuntiu", "No crec que el metro funcioni encara."],
+            "pron": "[nó krɛ́k kə əl mɛ́-tru fun-sjó-ni əŋ-ká-rə]",
+            "es": "No creo que el metro funcione todavía.",
+            "speak": "No crec que el metro funcioni encara."
+          },
+          {
+            "cells": ["Posibilidad (trampa)", "Potser (junto) vs. Pot ser que / És possible que", "Indicatiu vs. Subjuntiu", "Potser plou / Pot ser que plogui."],
+            "pron": "[put-sé plɔ́w] / [pɔ́t sɛ́ kə plɔ́-ɣi]",
+            "es": "Quizás llueve / Puede ser que llueva.",
+            "speak": "Potser plou avui, o pot ser que plogui demà."
+          },
+          {
+            "cells": ["Valoración", "És important que / És millor que / Està bé que", "Subjuntiu", "És important que descansis bé."],
+            "pron": "[éz im-pur-táŋ kə ðəs-kán-siz βé]",
+            "es": "Es importante que descanses bien.",
+            "speak": "És important que descansis bé."
+          },
+          {
+            "cells": ["Emoción", "M'alegro que / Em sap greu que / Em sorprèn que", "Subjuntiu", "M'alegro que et vagi tan bé."],
+            "pron": "[mə-lɛ́-ɣru kə ət bá-ʒi tám bé]",
+            "es": "Me alegro de que te vaya tan bien.",
+            "speak": "M'alegro que et vagi tan bé."
+          }
+        ]
+      },
+      {
+        "id": "b1-u04-t2",
+        "title": "Finalidad y temporales orientadas al futuro",
+        "headers": ["Conector", "Equivalente ES", "Ejemplo en catalán", "Clave gramatical"],
+        "rows": [
+          {
+            "cells": ["perquè + subj.", "para que", "T'envio el mapa perquè trobis el bar.", "Nunca '*per a que'; el modo distingue causa y fin"],
+            "pron": "[təm-bí-u əl má-pə pər-kɛ́ trɔ́-βiz əl bár]",
+            "es": "Te envío el mapa para que encuentres el bar.",
+            "speak": "T'envio el mapa perquè trobis el bar."
+          },
+          {
+            "cells": ["quan + subj.", "cuando (futuro)", "Quan acabis la reunió, truca'm.", "En hábitos o pasado usa indicativo ('quan acabo')"],
+            "pron": "[kwán ə-ká-βiz lə rə-u-njó trú-kəm]",
+            "es": "Cuando termines la reunión, llámame.",
+            "speak": "Quan acabis la reunió, truca'm."
+          },
+          {
+            "cells": ["així que / tan aviat com", "en cuanto / tan pronto como", "Així que puguis, envia'm l'enllaç.", "'Així que' en catalán es temporal, no consecutivo"],
+            "pron": "[ə-ʃí kə pú-ɣiz əm-bí-əm ləɲ-ʎás]",
+            "es": "En cuanto puedas, envíame el enlace.",
+            "speak": "Així que puguis, envia'm l'enllaç."
+          },
+          {
+            "cells": ["abans que + subj.", "antes de que", "Anem al forn abans que tanquin.", "Cae la preposición 'de' delante de 'que'"],
+            "pron": "[ə-nɛ́m əl fórn ə-βáns kə táŋ-kin]",
+            "es": "Vamos a la panadería antes de que cierren.",
+            "speak": "Anem al forn abans que tanquin."
+          },
+          {
+            "cells": ["fins que + subj.", "hasta que", "No signis res fins que llegeixis tot el text.", "Acción límite futura -> subjuntivo"],
+            "pron": "[nó síŋ-niz rɛ́s fíns kə ʎə-ʒɛ́-ʃis tót əl tɛ́kst]",
+            "es": "No firmes nada hasta que leas todo el texto.",
+            "speak": "No signis res fins que llegeixis tot el text."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "No crec que tinguem temps d'anar al mercat abans de la reunió.",
+        "es": "No creo que tengamos tiempo de ir al mercado antes de la reunión.",
+        "pron": "[nó krɛ́k kə tiŋ-gɛ́m témz də-ná əl mər-kát ə-βánz də lə rə-u-njó]",
+        "context": "Oficina / Agenda",
+        "note": "'No crec que' activa el subjuntivo ('tinguem'), frente a 'Crec que tenim'.",
+        "speak": "No crec que tinguem temps d'anar al mercat abans de la reunió."
+      },
+      {
+        "ca": "Dubto molt que trobin aparcament al centre un dissabte a la tarda.",
+        "es": "Dudo mucho que encuentren aparcamiento en el centro un sábado por la tarde.",
+        "pron": "[dúp-tu mól kə trɔ́-βin ə-pər-kə-mén əl sén-trə un di-sáp-tə ə lə tár-ðə]",
+        "context": "Barcelona / Tráfico",
+        "note": "'Dubto que' siempre rige subjuntivo ('trobin').",
+        "speak": "Dubto molt que trobin aparcament al centre un dissabte a la tarda."
+      },
+      {
+        "ca": "És important que revisis bé el contracte abans que el signem.",
+        "es": "Es importante que revises bien el contrato antes de que lo firmemos.",
+        "pron": "[éz im-pur-táŋ kə rə-βí-ziz βé əl kun-trák-tə ə-βáns kə əl siŋ-nɛ́m]",
+        "context": "Vivienda / Trabajo",
+        "note": "Doble subjuntivo: valoración ('és important que revisis') + temporal ('abans que el signem', sin 'de').",
+        "speak": "És important que revisis bé el contracte abans que el signem."
+      },
+      {
+        "ca": "M'alegro molt que el projecte funcioni tan bé al vostre equip!",
+        "es": "¡Me alegro mucho de que el proyecto funcione tan bien en vuestro equipo!",
+        "pron": "[mə-lɛ́-ɣru mól kə əl pru-ʒɛ́k-tə fun-sjó-ni tám bé əl βɔ́s-trə ə-kíp!]",
+        "context": "Trabajo",
+        "note": "Sin 'de' ante 'que': 'm'alegro que funcioni'.",
+        "speak": "M'alegro molt que el projecte funcioni tan bé al vostre equip!"
+      },
+      {
+        "ca": "Em sap greu que no puguis venir a la calçotada de diumenge.",
+        "es": "Siento que no puedas venir a la calçotada del domingo.",
+        "pron": "[əm sáp ɣrɛ́w kə nó pú-ɣiz βə-ní ə lə kəl-su-tá-ðə ðə ði-w-mén-ʒə]",
+        "context": "Amigos / Tradiciones",
+        "note": "'Em sap greu que + subjuntiu' es la manera más catalana de expresar lástima o disculpa.",
+        "speak": "Em sap greu que no puguis venir a la calçotada de diumenge."
+      },
+      {
+        "ca": "T'he deixat les claus a la bústia perquè puguis entrar sense esperar-me.",
+        "es": "Te he dejado las llaves en el buzón para que puedas entrar sin esperarme.",
+        "pron": "[tɛ ðə-ʃát ləs kláwz ə lə βús-tjə pər-kɛ́ pú-ɣiz ən-trá sén-sə əs-pə-rár-mə]",
+        "context": "Piso",
+        "note": "Finalidad con 'perquè + subjuntiu' ('perquè puguis'), nunca '*per a que'.",
+        "speak": "T'he deixat les claus a la bústia perquè puguis entrar sense esperar-me."
+      },
+      {
+        "ca": "Quan arribis a l'aeroport del Prat, envia'm un missatge i baixo a buscar-te.",
+        "es": "Cuando llegues al aeropuerto del Prat, envíame un mensaje y bajo a buscarte.",
+        "pron": "[kwán ə-rí-βiz ə lə-ə-ru-pɔ́rt dəl prát əm-bí-əm um mi-sá-dʒə i βá-ʃu ə βus-kár-tə]",
+        "context": "Aeropuerto / Viajes",
+        "note": "'Quan + subjuntiu' proyecta una acción futura todavía no ocurrida.",
+        "speak": "Quan arribis a l'aeroport del Prat, envia'm un missatge i baixo a buscar-te."
+      },
+      {
+        "ca": "Així que tinguis els resultats del CAP, digues-me alguna cosa.",
+        "es": "En cuanto tengas los resultados del CAP, dime algo.",
+        "pron": "[ə-ʃí kə tíŋ-giz əlz rə-zul-táts dəl káp dí-ɣəz-mə əl-ɣú-nə kɔ́-zə]",
+        "context": "CAP / Salud",
+        "note": "'Així que' equivale a 'en cuanto / tan pronto como' y exige subjuntivo en futuro.",
+        "speak": "Així que tinguis els resultats del CAP, digues-me alguna cosa."
+      },
+      {
+        "ca": "Potser vindrà la Marta més tard, però pot ser que estigui massa cansada.",
+        "es": "Quizás vendrá Marta más tarde, pero puede ser que esté demasiado cansada.",
+        "pron": "[put-sé βin-drá lə már-tə més tárt pə-rɔ́ pɔ́t sɛ́ kə əs-tí-ɣi má-sə kən-sá-ðə]",
+        "context": "Planes",
+        "note": "Contraste directo en la misma frase: 'potser + indicatiu' vs 'pot ser que + subjuntiu'.",
+        "speak": "Potser vindrà la Marta més tard, però pot ser que estigui massa cansada."
+      },
+      {
+        "ca": "Baixem a comprar el pa abans que tanquin el forn a les dues.",
+        "es": "Bajamos a comprar el pan antes de que cierren la panadería a las dos.",
+        "pron": "[bə-ʃɛ́m ə kum-prá əl pá ə-βáns kə táŋ-kin əl fórn ə ləz dú-əs]",
+        "context": "Forn de pa",
+        "note": "'abans que' (sin 'de') + subjuntivo con ajuste c → qu ('tanquin').",
+        "speak": "Baixem a comprar el pa abans que tanquin el forn a les dues."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*Potser vingui demà a la reunió.",
+        "correct": "Potser vindrà demà a la reunió. / Pot ser que vingui demà.",
+        "explanation": "A diferencia del español 'quizás + subjuntivo', en catalán normativo 'potser' (escrito junto) se construye con INDICATIVO ('potser vindrà', 'potser ve'). Si quieres usar subjuntivo, usa 'pot ser que' (separado).",
+        "speak": "Potser vindrà demà a la reunió."
+      },
+      {
+        "wrong": "T'envio el resum *per a que el llegeixis abans de classe.",
+        "correct": "T'envio el resum perquè el llegeixis abans de classe.",
+        "explanation": "En catalán '*per a que' es incorrecto. Para expresar finalidad ('para que') se escribe siempre 'perquè' + subjuntivo (o 'per tal que' en estilo formal).",
+        "speak": "T'envio el resum perquè el llegeixis abans de classe."
+      },
+      {
+        "wrong": "M'alegro molt *de que hagis aprovat l'examen!",
+        "correct": "M'alegro molt que hagis aprovat l'examen!",
+        "explanation": "Por caída preposicional, 'de' desaparece siempre delante de 'que' en verbos pronominales y expresiones de emoción ('m'alegro que', 'tinc por que', 'estic content que').",
+        "speak": "M'alegro molt que hagis aprovat l'examen!"
+      },
+      {
+        "wrong": "Sortim ara *abans de que comenci a ploure.",
+        "correct": "Sortim ara abans que comenci a ploure.",
+        "explanation": "Se usa 'abans de' + infinitivo o sustantivo ('abans de sortir'), pero sin 'de' cuando sigue 'que + subjuntiu' ('abans que comenci').",
+        "speak": "Sortim ara abans que comenci a ploure."
+      },
+      {
+        "wrong": "No hem trobat taula, *així que anem a un altre bar.",
+        "correct": "No hem trobat taula, o sigui que anem a un altre bar.",
+        "explanation": "Falso amigo conector: en catalán 'així que' es TEMPORAL ('en cuanto': 'Així que arribis, truca'm'). Para el consecutivo español 'así que' usa 'o sigui que', 'doncs' o 'per tant'.",
+        "speak": "No hem trobat taula, o sigui que anem a un altre bar."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "potser",
+        "pron": "[put-sé]",
+        "translation": "quizás / tal vez (va con indicativo)",
+        "pos": "adv.",
+        "example": "Potser ens veiem aquesta tarda a la plaça del Sol.",
+        "exampleEs": "Quizás nos vemos esta tarde en la plaza del Sol.",
+        "speak": "potser",
+        "speakExample": "Potser ens veiem aquesta tarda a la plaça del Sol."
+      },
+      {
+        "term": "pot ser que",
+        "pron": "[pɔ́t sɛ́ kə]",
+        "translation": "puede ser que (va con subjuntivo)",
+        "pos": "expr.",
+        "example": "Pot ser que el tren porti cinc minuts de retard.",
+        "exampleEs": "Puede ser que el tren lleve cinco minutos de retraso.",
+        "speak": "pot ser que",
+        "speakExample": "Pot ser que el tren porti cinc minuts de retard."
+      },
+      {
+        "term": "dubtar",
+        "pron": "[dup-tá]",
+        "translation": "dudar",
+        "pos": "verb",
+        "example": "Dubto que obrin el diumenge al matí.",
+        "exampleEs": "Dudo que abran el domingo por la mañana.",
+        "speak": "dubtar",
+        "speakExample": "Dubto que obrin el diumenge al matí."
+      },
+      {
+        "term": "alegrar-se",
+        "pron": "[ə-lə-ɣrár-sə]",
+        "translation": "alegrarse",
+        "pos": "verb pron.",
+        "example": "M'alegro que us hagi agradat el restaurant.",
+        "exampleEs": "Me alegro de que os haya gustado el restaurante.",
+        "speak": "alegrar-se",
+        "speakExample": "M'alegro que us hagi agradat el restaurant."
+      },
+      {
+        "term": "saber greu",
+        "pron": "[sə-βɛ́ ɣrɛ́w]",
+        "translation": "dar pena / sentirlo",
+        "pos": "expr.",
+        "example": "Em sap molt greu que estiguis refredat.",
+        "exampleEs": "Siento mucho que estés resfriado.",
+        "speak": "saber greu",
+        "speakExample": "Em sap molt greu que estiguis refredat."
+      },
+      {
+        "term": "així que",
+        "pron": "[ə-ʃí kə]",
+        "translation": "en cuanto / tan pronto como",
+        "pos": "loc. conj.",
+        "example": "Així que acabis el cafè, marxem cap a l'estació.",
+        "exampleEs": "En cuanto termines el café, nos vamos hacia la estación.",
+        "speak": "així que",
+        "speakExample": "Així que acabis el cafè, marxem cap a l'estació."
+      },
+      {
+        "term": "tan aviat com",
+        "pron": "[tán ə-βját kɔ́m]",
+        "translation": "tan pronto como",
+        "pos": "loc. conj.",
+        "example": "Et trucaré tan aviat com surti de la visita.",
+        "exampleEs": "Te llamaré tan pronto como salga de la consulta.",
+        "speak": "tan aviat com",
+        "speakExample": "Et trucaré tan aviat com surti de la visita."
+      },
+      {
+        "term": "abans que",
+        "pron": "[ə-βáns kə]",
+        "translation": "antes de que",
+        "pos": "loc. conj.",
+        "example": "Tanca les finestres abans que comenci la tempesta.",
+        "exampleEs": "Cierra las ventanas antes de que empiece la tormenta.",
+        "speak": "abans que",
+        "speakExample": "Tanca les finestres abans que comenci la tempesta."
+      },
+      {
+        "term": "per tal que",
+        "pron": "[pər tál kə]",
+        "translation": "a fin de que / para que (formal)",
+        "pos": "loc. conj.",
+        "example": "Adjunto la factura per tal que pugueu fer la transferència.",
+        "exampleEs": "Adjunto la factura para que podáis hacer la transferencia.",
+        "speak": "per tal que",
+        "speakExample": "Adjunto la factura per tal que pugueu fer la transferència."
+      },
+      {
+        "term": "estranyar",
+        "pron": "[əs-trə-ɲá]",
+        "translation": "extrañar / sorprender",
+        "pos": "verb",
+        "example": "M'estranya que encara no hagin respost el correu.",
+        "exampleEs": "Me extraña que todavía no hayan respondido al correo.",
+        "speak": "estranyar",
+        "speakExample": "M'estranya que encara no hagin respost el correu."
+      },
+      {
+        "term": "calçotada",
+        "pron": "[kəl-su-tá-ðə]",
+        "translation": "comida tradicional catalana de calçots a la brasa",
+        "pos": "nom f.",
+        "example": "Espero que faci bon dia per a la calçotada de febrer.",
+        "exampleEs": "Espero que haga buen día para la calçotada de febrero.",
+        "speak": "calçotada",
+        "speakExample": "Espero que faci bon dia per a la calçotada de febrer."
+      },
+      {
+        "term": "enllaç",
+        "pron": "[əɲ-ʎás]",
+        "translation": "enlace (web o de transporte)",
+        "pos": "nom m.",
+        "example": "T'envio l'enllaç perquè et connectis a la videotrucada.",
+        "exampleEs": "Te envío el enlace para que te conectes a la videollamada.",
+        "speak": "enllaç",
+        "speakExample": "T'envio l'enllaç perquè et connectis a la videotrucada."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Organitzant una escapada a la Garrotxa",
+    "context": "Plan de fin de semana desde Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Aquest cap de setmana volem fer una escapada amb uns amics a la Garrotxa, però la previsió del temps no és gaire clara. No crec que plogui dissabte al matí, però pot ser que a la tarda apareguin núvols espessos. La Mireia diu que potser farà una mica de fred a la muntanya, per tant és important que portem tots un bon impermeable.",
+        "es": "Este fin de semana queremos hacer una escapada con unos amigos a la Garrotxa, pero la previsión del tiempo no es muy clara. No creo que llueva el sábado por la mañana, pero puede ser que por la tarde aparezcan nubes espesas. Mireia dice que quizás hará un poco de frío en la montaña, por lo tanto es importante que llevemos todos un buen impermeable.",
+        "speak": "Aquest cap de setmana volem fer una escapada amb uns amics a la Garrotxa, però la previsió del temps no és gaire clara. No crec que plogui dissabte al matí, però pot ser que a la tarda apareguin núvols espessos. La Mireia diu que potser farà una mica de fred a la muntanya, per tant és important que portem tots un bon impermeable."
+      },
+      {
+        "ca": "Ens fa molta il·lusió aquest viatge i m'alegro que finalment hàgim pogut coincidir tots cinc. Només em sap greu que l'Àlex hagi de marxar diumenge al migdia per un compromís familiar. Per aprofitar el temps al màxim, hem preparat la ruta amb detall perquè ningú no es perdi ni s'hagi d'esperar gaire estona.",
+        "es": "Nos hace mucha ilusión este viaje y me alegro de que finalmente hayamos podido coincidir los cinco. Solo siento que Àlex tenga que marcharse el domingo al mediodía por un compromiso familiar. Para aprovechar el tiempo al máximo, hemos preparado la ruta con detalle para que nadie se pierda ni tenga que esperar mucho rato.",
+        "speak": "Ens fa molta il·lusió aquest viatge i m'alegro que finalment hàgim pogut coincidir tots cinc. Només em sap greu que l'Àlex hagi de marxar diumenge al migdia per un compromís familiar. Per aprofitar el temps al màxim, hem preparat la ruta amb detall perquè ningú no es perdi ni s'hagi d'esperar gaire estona."
+      },
+      {
+        "ca": "Divendres al vespre farem la compra a Barcelona abans que tanquin els supermercats del barri. Quan arribem a la casa rural, encendrem la llar de foc i prepararem el sopar sense presses. Tan aviat com tinguem les fotos del bosc de la Fageda, les compartirem al grup perquè tothom les pugui descarregar.",
+        "es": "El viernes al anochecer haremos la compra en Barcelona antes de que cierren los supermercados del barrio. Cuando lleguemos a la casa rural, encenderemos la chimenea y prepararemos la cena sin prisas. Tan pronto como tengamos las fotos del bosque de la Fageda, las compartiremos en el grupo para que todo el mundo las pueda descargar.",
+        "speak": "Divendres al vespre farem la compra a Barcelona abans que tanquin els supermercats del barri. Quan arribem a la casa rural, encendrem la llar de foc i prepararem el sopar sense presses. Tan aviat com tinguem les fotos del bosc de la Fageda, les compartirem al grup perquè tothom les pugui descarregar."
+      }
+    ],
+    "glossary": [
+      { "word": "pot ser que", "meaning": "puede ser que", "note": "Separado y con 'que', siempre exige subjuntivo ('apareguin')." },
+      { "word": "potser", "meaning": "quizás / tal vez", "note": "Escrito junto, va seguido de indicativo ('farà')." },
+      { "word": "m'alegro que", "meaning": "me alegro de que", "note": "Sin preposición 'de' ante 'que' y con subjuntivo." },
+      { "word": "em sap greu", "meaning": "lo siento / me da pena", "note": "Fórmula muy natural de valoración emocional + subjuntivo." },
+      { "word": "abans que", "meaning": "antes de que", "note": "Conjunción temporal sin 'de' + subjuntivo ('tanquin')." },
+      { "word": "tan aviat com", "meaning": "tan pronto como", "note": "Temporal de futuro seguida de subjuntivo ('tinguem')." }
+    ],
+    "comprehension": [
+      {
+        "id": "b1-u04-q1",
+        "question": "Per què és important que portin un bon impermeable?",
+        "options": [
+          "Perquè segur que plourà tot el dissabte al matí",
+          "Perquè pot ser que apareguin núvols a la tarda i faci fred a la muntanya",
+          "Perquè dormiran en tendes de campanya"
+        ],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo dice que no creen que llueva por la mañana, pero 'pot ser que a la tarda apareguin núvols' y 'potser farà una mica de fred'."
+      },
+      {
+        "id": "b1-u04-q2",
+        "question": "Què li sap greu al narrador de l'escapada?",
+        "options": [
+          "Que la Mireia no pugui venir al viatge",
+          "Que l'Àlex hagi de marxar diumenge al migdia",
+          "Que els supermercats estiguin tancats divendres"
+        ],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo dice: 'Només em sap greu que l'Àlex hagi de marxar diumenge al migdia per un compromís familiar'."
+      },
+      {
+        "id": "b1-u04-q3",
+        "question": "Quan compartiran les fotos del bosc de la Fageda?",
+        "options": [
+          "Abans de sortir de Barcelona",
+          "Tan aviat com tinguin les fotos",
+          "Quan tornin a la feina dilluns"
+        ],
+        "correctIndex": 1,
+        "explanation": "En el tercer párrafo: 'Tan aviat com tinguem les fotos del bosc de la Fageda, les compartirem al grup'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "b1-u04-mp1",
+        "instruction": "Distingue la expresión con indicativo ('potser') de la expresión con subjuntivo ('pot ser que')",
+        "pair": [
+          { "text": "Potser ve", "pron": "[put-sé βɛ́]", "meaning": "Quizás viene (indicativo)", "speak": "Potser ve demà a sopar." },
+          { "text": "Pot ser que vingui", "pron": "[pɔ́t sɛ́ kə βíŋ-gi]", "meaning": "Puede ser que venga (subjuntivo)", "speak": "Pot ser que vingui demà a sopar." }
+        ],
+        "targetIndex": 1,
+        "explanation": "Con 'potser' el verbo queda en indicativo ('ve'); con 'pot ser que' el verbo pasa al subjuntivo ('vingui')."
+      },
+      {
+        "id": "b1-u04-mp2",
+        "instruction": "Escucha si 'perquè' introduce una causa (indicativo) o una finalidad (subjuntivo)",
+        "pair": [
+          { "text": "perquè entens", "pron": "[pər-kɛ́ ən-téns]", "meaning": "porque entiendes (causa)", "speak": "Ho dic en català perquè entens molt bé." },
+          { "text": "perquè entenguis", "pron": "[pər-kɛ́ ən-téŋ-gis]", "meaning": "para que entiendas (finalidad)", "speak": "Ho repeteixo perquè entenguis molt bé." }
+        ],
+        "targetIndex": 1,
+        "explanation": "La misma palabra 'perquè' significa 'para que' en cuanto el verbo siguiente va en subjuntivo ('entenguis')."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "b1-u04-c1",
+        "context": "Dos amigos quedan para ir a un concierto en el Palau de la Música.",
+        "lines": [
+          {
+            "speaker": "Laura",
+            "gender": "f",
+            "text": "No crec que ___ gaire cua a l'entrada, però millor sortir d'hora.",
+            "answer": "hi hagi",
+            "accepted": ["hi hagi", "trobin", "trobem"],
+            "hint": "Subjuntivo de 'haver-hi' tras 'No crec que'"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "D'acord! Quan ___ a la parada d'Urquinaona, envia'm un missatge.",
+            "answer": "arribis",
+            "accepted": ["arribis"],
+            "hint": "Temporal futura: subjuntivo de 'arribar' (tu)"
+          },
+          {
+            "speaker": "Laura",
+            "gender": "f",
+            "text": "Fet! T'he passat l'entrada al mòbil ___ no hagis d'imprimir res.",
+            "answer": "perquè",
+            "accepted": ["perquè"],
+            "hint": "Conjunción de finalidad ('para que'), nunca '*per a que'"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "M'___ molt que haguem aconseguit entrades a última hora!",
+            "answer": "alegro",
+            "accepted": ["alegro"],
+            "hint": "Verbo pronominal de emoción ('alegrar-se', jo)"
+          }
+        ]
+      },
+      {
+        "id": "b1-u04-c2",
+        "context": "Hablando en la oficina sobre un informe pendiente y el tiempo que hace fuera.",
+        "lines": [
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "Així que ___ revisar el document, avisa'm i l'enviem al client.",
+            "answer": "puguis",
+            "accepted": ["puguis"],
+            "hint": "Temporal futura ('en cuanto puedas'): subjuntivo de 'poder' (tu)"
+          },
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "Cap problema, però dubto que el client ens ___ avui mateix.",
+            "answer": "respongui",
+            "accepted": ["respongui", "contesti"],
+            "hint": "Subjuntivo de 'respondre' (3ª singular) tras 'dubto que'"
+          },
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "És possible que ho ___ dilluns al matí. Mentrestant, sortim abans que plogui!",
+            "answer": "faci",
+            "accepted": ["faci", "miri", "llegeixi", "revisi"],
+            "hint": "Subjuntivo de 'fer' (3ª singular)"
+          },
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "Sí, mira els núvols: ___ començarà a ploure d'aquí a deu minuts.",
+            "answer": "potser",
+            "accepted": ["potser"],
+            "hint": "Adverbio de duda seguido de indicativo ('començarà')"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "b1-u04-wt1",
+        "prompt": "No creo que tengan tiempo antes de que cierren.",
+        "tiles": ["que tinguin", "abans que", "No crec", "tanquin.", "temps"],
+        "answer": "No crec que tinguin temps abans que tanquin.",
+        "speak": "No crec que tinguin temps abans que tanquin."
+      },
+      {
+        "id": "b1-u04-wt2",
+        "prompt": "Cuando llegues a casa, envíame un mensaje.",
+        "tiles": ["a casa,", "Quan", "un missatge.", "arribis", "envia'm"],
+        "answer": "Quan arribis a casa, envia'm un missatge.",
+        "speak": "Quan arribis a casa, envia'm un missatge."
+      },
+      {
+        "id": "b1-u04-wt3",
+        "prompt": "Te lo explico despacio para que lo entiendas bien.",
+        "tiles": ["a poc a poc", "T'ho explico", "ho entenguis", "perquè", "bé."],
+        "answer": "T'ho explico a poc a poc perquè ho entenguis bé.",
+        "speak": "T'ho explico a poc a poc perquè ho entenguis bé."
+      },
+      {
+        "id": "b1-u04-wt4",
+        "prompt": "En cuanto puedas, pásame el enlace de la reunión.",
+        "tiles": ["de la reunió.", "passa'm", "Així que", "l'enllaç", "puguis,"],
+        "answer": "Així que puguis, passa'm l'enllaç de la reunió.",
+        "speak": "Així que puguis, passa'm l'enllaç de la reunió."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "b1-u04-es1",
+        "sentence": "Potser plogui aquesta tarda a Barcelona, agafa el paraigua.",
+        "wrongSegment": "plogui",
+        "correction": "plourà",
+        "accepted": ["plourà", "plou"],
+        "explanation": "'potser' (escrito junto) se construye en catalán con INDICATIVO ('potser plou' / 'potser plourà'), nunca con subjuntivo."
+      },
+      {
+        "id": "b1-u04-es2",
+        "sentence": "T'he deixat les claus per a que puguis entrar sense problema.",
+        "wrongSegment": "per a que",
+        "correction": "perquè",
+        "accepted": ["perquè"],
+        "explanation": "La locución '*per a que' es incorrecta en catalán; la finalidad se expresa con 'perquè + subjuntiu'."
+      },
+      {
+        "id": "b1-u04-es3",
+        "sentence": "M'alegro molt de que hagis trobat una feina tan interessant.",
+        "wrongSegment": "de que",
+        "correction": "que",
+        "accepted": ["que"],
+        "explanation": "La preposición 'de' cae obligatoriamente ante 'que': 'M'alegro molt que hagis trobat...'."
+      },
+      {
+        "id": "b1-u04-es4",
+        "sentence": "Baixem al forn abans de que tanquin a les dues del migdia.",
+        "wrongSegment": "abans de que",
+        "correction": "abans que",
+        "accepted": ["abans que"],
+        "explanation": "Delante de 'que + subjuntiu' se elimina 'de': 'abans que tanquin' (pero 'abans de tancar' ante infinitivo)."
+      }
+    ],
+    "transform": [
+      {
+        "id": "b1-u04-tr1",
+        "instruction": "Pasa la opinión afirmativa a negativa ('No crec que') ajustando el verbo al subjuntivo",
+        "source": "Crec que el tren arriba puntual avui.",
+        "target": "No crec que el tren arribi puntual avui.",
+        "accepted": [
+          "No crec que el tren arribi puntual avui.",
+          "No crec que el tren arribi puntual avui"
+        ],
+        "hint": "arriba (indicatiu) -> arribi (subjuntiu).",
+        "speak": "No crec que el tren arribi puntual avui."
+      },
+      {
+        "id": "b1-u04-tr2",
+        "instruction": "Reescribe cambiando 'Potser + indicatiu' por 'Pot ser que + subjuntiu'",
+        "source": "Potser vindran els meus pares aquest diumenge.",
+        "target": "Pot ser que vinguin els meus pares aquest diumenge.",
+        "accepted": [
+          "Pot ser que vinguin els meus pares aquest diumenge.",
+          "Pot ser que els meus pares vinguin aquest diumenge."
+        ],
+        "hint": "vindran -> vinguin (subjuntivo de venir).",
+        "speak": "Pot ser que vinguin els meus pares aquest diumenge."
+      },
+      {
+        "id": "b1-u04-tr3",
+        "instruction": "Transforma el hábito presente en una instrucción para el futuro con 'quan + subjuntiu'",
+        "source": "Quan arribes a l'oficina, encens l'ordinador.",
+        "target": "Quan arribis a l'oficina, encén l'ordinador.",
+        "accepted": [
+          "Quan arribis a l'oficina, encén l'ordinador.",
+          "Quan arribis a l'oficina, encendràs l'ordinador."
+        ],
+        "hint": "arribes -> arribis; encens -> encén (imperativo).",
+        "speak": "Quan arribis a l'oficina, encén l'ordinador."
+      },
+      {
+        "id": "b1-u04-tr4",
+        "instruction": "Sustituye 'abans de + infinitiu' por 'abans que + subjuntiu' (con sujeto 'ells')",
+        "source": "Truca al restaurant abans de tancar la cuina.",
+        "target": "Truca al restaurant abans que tanquin la cuina.",
+        "accepted": [
+          "Truca al restaurant abans que tanquin la cuina.",
+          "Truca al restaurant abans que ells tanquin la cuina."
+        ],
+        "hint": "abans que (sin 'de') + tanquin.",
+        "speak": "Truca al restaurant abans que tanquin la cuina."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "b1-u04-d1",
+        "audioText": "No crec que plogui, però pot ser que faci vent.",
+        "accepted": [
+          "No crec que plogui, però pot ser que faci vent.",
+          "No crec que plogui, però pot ser que faci vent"
+        ],
+        "hint": "'pot ser que' separado; 'plogui' y 'faci' en subjuntivo.",
+        "es": "No creo que llueva, pero puede ser que haga viento."
+      },
+      {
+        "id": "b1-u04-d2",
+        "audioText": "És important que arribis abans que comenci la reunió.",
+        "accepted": [
+          "És important que arribis abans que comenci la reunió.",
+          "És important que arribis abans que comenci la reunió"
+        ],
+        "hint": "'abans que' sin 'de'; 'comenci' cambia ç por c ante i.",
+        "es": "Es importante que llegues antes de que empiece la reunión."
+      },
+      {
+        "id": "b1-u04-d3",
+        "audioText": "M'alegro molt que el curs us vagi tan bé!",
+        "accepted": [
+          "M'alegro molt que el curs us vagi tan bé!",
+          "M'alegro molt que el curs us vagi tan bé"
+        ],
+        "hint": "Sin 'de' ante 'que'; 'bé' lleva acento diacrítico.",
+        "es": "¡Me alegro mucho de que el curso os vaya tan bien!"
+      },
+      {
+        "id": "b1-u04-d4",
+        "audioText": "Així que puguis, envia'm l'enllaç perquè em connecti.",
+        "accepted": [
+          "Així que puguis, envia'm l'enllaç perquè em connecti.",
+          "Així que puguis, envia'm l'enllaç perquè em connecti"
+        ],
+        "hint": "'perquè' junto y con acento grave (`) para finalidad.",
+        "es": "En cuanto puedas, envíame el enlace para que me conecte."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "b1-u04-rt1",
+        "es": "No creo que podamos terminar hoy todo el informe.",
+        "accepted": [
+          "No crec que puguem acabar avui tot l'informe.",
+          "No crec que avui puguem acabar tot l'informe.",
+          "No crec que puguem acabar tot l'informe avui."
+        ],
+        "hint": "No crec que puguem acabar...",
+        "speak": "No crec que puguem acabar avui tot l'informe."
+      },
+      {
+        "id": "b1-u04-rt2",
+        "es": "Cuando llegues a Barcelona, llámame y quedamos para cenar.",
+        "accepted": [
+          "Quan arribis a Barcelona, truca'm i quedem per sopar.",
+          "Quan arribis a Barcelona, truca'm i quedem per a sopar."
+        ],
+        "hint": "Quan arribis... truca'm...",
+        "speak": "Quan arribis a Barcelona, truca'm i quedem per sopar."
+      },
+      {
+        "id": "b1-u04-rt3",
+        "es": "Te envío el documento para que lo revises antes de que cierre la oficina.",
+        "accepted": [
+          "T'envio el document perquè el revisis abans que tanqui l'oficina.",
+          "T'envio el document perquè el revisis abans que l'oficina tanqui."
+        ],
+        "hint": "perquè el revisis abans que tanqui...",
+        "speak": "T'envio el document perquè el revisis abans que tanqui l'oficina."
+      },
+      {
+        "id": "b1-u04-rt4",
+        "es": "Siento mucho que no puedas venir este domingo.",
+        "accepted": [
+          "Em sap molt greu que no puguis venir aquest diumenge.",
+          "Em sap greu que no puguis venir aquest diumenge."
+        ],
+        "hint": "Em sap molt greu que no puguis...",
+        "speak": "Em sap molt greu que no puguis venir aquest diumenge."
+      },
+      {
+        "id": "b1-u04-rt5",
+        "es": "Quizás lloverá mañana, así que en cuanto salgas coge el paraguas.",
+        "accepted": [
+          "Potser plourà demà, o sigui que així que surtis agafa el paraigua.",
+          "Potser demà plourà, doncs així que surtis agafa el paraigua.",
+          "Potser plourà demà, per tant així que surtis agafa el paraigua."
+        ],
+        "hint": "Potser + indicatiu; 'así que' consecutivo = o sigui que / per tant; 'en cuanto' = així que + subj.",
+        "speak": "Potser plourà demà, o sigui que així que surtis agafa el paraigua."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Mireia",
+        "gender": "f",
+        "text": "Hola, Quim! Ja tens les entrades per al teatre d'aquest vespre?",
+        "es": "¡Hola, Quim! ¿Ya tienes las entradas para el teatro de esta noche?",
+        "pron": "[ɔ́-lə kím! ʒá ténz ləz ən-trá-ðəs pər əl tə-á-trə ðə-kɛ́t bɛ́s-prə?]"
+      },
+      {
+        "speaker": "Quim",
+        "gender": "m",
+        "text": "Sí, ara mateix te les envio al mòbil perquè les tinguis a mà.",
+        "es": "Sí, ahora mismo te las envío al móvil para que las tengas a mano.",
+        "pron": "[sí á-rə mə-tɛ́ʃ tə ləz əm-bí-u əl mɔ́-βil pər-kɛ́ ləs tíŋ-giz ə má]"
+      },
+      {
+        "speaker": "Mireia",
+        "gender": "f",
+        "text": "Gràcies! Dubto que pugui sortir de la feina abans de les set, però hi arribaré justa.",
+        "es": "¡Gracias! Dudo que pueda salir del trabajo antes de las siete, pero llegaré justa.",
+        "pron": "[ɣrá-sjəs! dúp-tu kə pú-ɣi sur-tí ðə lə fɛ́j-nə ə-βánz də lə sɛ́t pə-rɔ́ i ə-ri-βə-ré ʒús-tə]"
+      },
+      {
+        "speaker": "Quim",
+        "gender": "m",
+        "text": "Cap problema! Quan surtis del metro a Liceu, escriu-me i t'espero fora.",
+        "es": "¡Ningún problema! Cuando salgas del metro en Liceu, escríbeme y te espero fuera.",
+        "pron": "[káp pru-βlɛ́-mə! kwán súr-tiz dəl mɛ́-tru ə li-sɛ́w əs-kríw-mə i təs-pɛ́-ru fɔ́-rə]"
+      },
+      {
+        "speaker": "Mireia",
+        "gender": "f",
+        "text": "És important que entrem abans que tanquin les portes, perquè són molt estrictes!",
+        "es": "¡Es importante que entremos antes de que cierren las puertas, porque son muy estrictos!",
+        "pron": "[éz im-pur-táŋ kə ən-trɛ́m ə-βáns kə táŋ-kin ləs pɔ́r-təs pər-kɛ́ sóm mól əs-trík-təs!]"
+      },
+      {
+        "speaker": "Quim",
+        "gender": "m",
+        "text": "Tens raó. Potser farà una mica de fresca quan sortim, o pot ser que plogui i tot.",
+        "es": "Tienes razón. Quizás hará un poco de fresco cuando salgamos, o puede ser que incluso llueva.",
+        "pron": "[ténz rə-ó. put-sé fə-rá u-nə mí-kə ðə frɛ́s-kə kwán sur-tím u pɔ́t sɛ́ kə plɔ́-ɣi i tót]"
+      },
+      {
+        "speaker": "Mireia",
+        "gender": "f",
+        "text": "M'alegro molt que m'ho diguis, ara agafo una jaqueta fina abans de marxar.",
+        "es": "Me alegro mucho de que me lo digas, ahora cojo una chaqueta fina antes de marcharme.",
+        "pron": "[mə-lɛ́-ɣru mól kə mu ðí-ɣis á-rə ə-ɣá-fu u-nə ʒə-kɛ́-tə fí-nə ə-βánz də mər-ʃá]"
+      },
+      {
+        "speaker": "Quim",
+        "gender": "m",
+        "text": "Genial! Així que arribis a la Rambla, fem un cafè ràpid i entrem.",
+        "es": "¡Genial! En cuanto llegues a la Rambla, tomamos un café rápido y entramos.",
+        "pron": "[ʒə-njál! ə-ʃí kə ə-rí-βiz ə lə rám-blə fɛ́m uŋ kə-fɛ́ rá-pit i ən-trɛ́m]"
+      }
+    ],
+    "shadowingTips": "Fíjate especialmente en el contraste sonoro del turno 6 ('potser farà' con indicativo frente a 'pot ser que plogui' con subjuntivo) y en el turno 5, donde 'perquè' introduce una causa con indicativo ('perquè són'), a diferencia del turno 2 donde 'perquè' introduce finalidad ('perquè les tinguis').",
+    "ai_prompts": {
+      "roleplay": "Eres un amigo en Barcelona y estamos planeando una excursión de fin de semana a la Costa Brava o a la Garrotxa con tiempo incierto. Practiquemos 6 turnos en catalán central donde yo use dudas (no crec que, dubto que, potser vs pot ser que), valoraciones (m'alegro que, em sap greu que, és important que), finalidad (perquè + subj.) y temporales futuras (quan, així que, abans que). Corrige en español cualquier '*per a que', '*de que' o '*potser + subjuntiu'.",
+      "bilingual_quiz": "Hazme un quiz interactivo de 6 frases trampa ES→CA sobre el subjuntivo II (potser vs pot ser que, perquè finalidad vs causa, abans que, m'alegro que, quan futuro vs hábito). Dame la frase en español, espera mi respuesta en catalán y explica brevemente por qué lleva indicativo o subjuntivo.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario de B1: potser, pot ser que, dubtar, alegrar-se, saber greu, així que, tan aviat com, abans que, per tal que, estranyar, calçotada, enllaç. Pídeme una frase oral en contexto barcelonés con cada expresión."
+    }
+  }
+}

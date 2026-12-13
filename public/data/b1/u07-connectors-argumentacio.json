@@ -1,0 +1,835 @@
+{
+  "id": "b1-u07",
+  "level": "B1",
+  "cpnlEquivalence": "CPNL · Certificat Elemental (B1)",
+  "unitNumber": 7,
+  "title": "Conectores Lógicos y Argumentación",
+  "subtitle": "Doncs, per tant, tot i que, malgrat, mentre que, sinó y cohesión de opiniones",
+  "estimatedMinutes": 35,
+  "objective": "Construir argumentos coherentes y matizados en catalán usando correctamente conectores consecutivos (doncs, per tant, així doncs), concesivos (tot i que, malgrat), contrastivos (en canvi, mentre que, tanmateix) y adversativos (sinó), evitando el falso uso causal de 'doncs'.",
+  "theory": {
+    "summary": "En el nivel B1 necesitas defender opiniones y enlazar ideas sin depender solo de 'i', 'però' o 'perquè'. La trampa número uno para hispanohablantes es usar 'doncs' como equivalente del español 'pues' causal: en catalán, 'doncs' es estrictamente consecutivo ('por lo tanto / así que'), nunca causal. También conviene dominar el contraste entre 'malgrat + sustantivo/infinitivo' y 'tot i que + verbo conjugado', así como la oposición entre 'sinó' y 'si no'.",
+    "phoneticFocus": {
+      "title": "Ritmo, enlaces y vocales tónicas en los conectores",
+      "rule": "'doncs' lleva ò abierta [dɔ́ŋs]; en 'per tant', la -t final tras -n es muda en catalán central [pər-tán]; en 'tanmateix', el grupo -nm- se asimila a [mm] y -eix suena [éʃ] ([təm-mə-téʃ]); en 'a més', la é es cerrada [ə més]; y 'tot i que' se enlaza sin cortes [tót i kə].",
+      "examples": [
+        {
+          "ca": "així doncs",
+          "pron": "[ə-ʃí ðɔ́ŋs]",
+          "es": "así pues / por consiguiente",
+          "note": "La 'ix' suena [ʃ] y 'doncs' mantiene su ò abierta [ɔ́].",
+          "speak": "Així doncs, començarem demà."
+        },
+        {
+          "ca": "per tant",
+          "pron": "[pər-tán]",
+          "es": "por lo tanto",
+          "note": "La 't' final tras 'n' no se pronuncia en Barcelona.",
+          "speak": "No hi ha entrades; per tant, anirem a un altre cine."
+        },
+        {
+          "ca": "tot i que",
+          "pron": "[tót i kə]",
+          "es": "aunque",
+          "note": "Se enlaza en un bloque rítmico continuo con 'que' átono [kə].",
+          "speak": "Tot i que plou, sortirem a caminar."
+        },
+        {
+          "ca": "tanmateix",
+          "pron": "[təm-mə-téʃ]",
+          "es": "sin embargo / no obstante",
+          "note": "La 'n' antes de 'm' suena [m], y el final '-eix' lleva é cerrada [éʃ].",
+          "speak": "És un pis petit; tanmateix, està molt ben situat."
+        },
+        {
+          "ca": "a més",
+          "pron": "[ə més]",
+          "es": "además",
+          "note": "Vocal neutra [ə] inicial y é cerrada [é] con acento agudo.",
+          "speak": "A més, el metro passa cada tres minuts."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "b1-u07-t1",
+        "title": "Causa frente a consecuencia (la regla de oro de 'doncs')",
+        "headers": ["Relación lógica", "Conectores catalanes", "Uso correcto", "Equivalente ES"],
+        "rows": [
+          {
+            "cells": ["Causa (en medio o al final)", "perquè / ja que", "No hi vaig anar perquè estava malalt.", "porque / ya que"],
+            "pron": "[pər-kɛ́] / [ʒá kə]",
+            "es": "No fui porque estaba enfermo.",
+            "speak": "No hi vaig anar perquè estava malalt."
+          },
+          {
+            "cells": ["Causa (solo al principio)", "com que", "Com que plovia, vam agafar el metro.", "como / puesto que"],
+            "pron": "[kɔ́m kə]",
+            "es": "Como llovía, cogimos el metro.",
+            "speak": "Com que plovia, vam agafar el metro."
+          },
+          {
+            "cells": ["Consecuencia (nunca causa)", "doncs / així doncs", "Plou molt; doncs agafarem el metro.", "así que / por tanto"],
+            "pron": "[dɔ́ŋs] / [ə-ʃí ðɔ́ŋs]",
+            "es": "Llueve mucho; así que cogeremos el metro.",
+            "speak": "Plou molt; doncs agafarem el metro."
+          },
+          {
+            "cells": ["Consecuencia argumentativa", "per tant / en conseqüència", "Hem acabat la feina; per tant, podem marxar.", "por lo tanto"],
+            "pron": "[pər-tán]",
+            "es": "Hemos acabado el trabajo; por lo tanto, podemos irnos.",
+            "speak": "Hem acabat la feina; per tant, podem marxar."
+          }
+        ]
+      },
+      {
+        "id": "b1-u07-t2",
+        "title": "Concesión y contraste",
+        "headers": ["Conector", "Estructura gramatical", "Ejemplo real", "Equivalente ES"],
+        "rows": [
+          {
+            "cells": ["tot i que", "+ verbo conjugado (ind. o subj.)", "Tot i que fa fred, la terrassa és plena.", "aunque"],
+            "pron": "[tót i kə]",
+            "es": "Aunque hace frío, la terraza está llena.",
+            "speak": "Tot i que fa fred, la terrassa és plena."
+          },
+          {
+            "cells": ["malgrat / tot i", "+ sustantivo o infinitivo", "Malgrat el trànsit, hem arribat a l'hora.", "a pesar de"],
+            "pron": "[məl-ɣrát] / [tót i]",
+            "es": "A pesar del tráfico, hemos llegado a la hora.",
+            "speak": "Malgrat el trànsit, hem arribat a l'hora."
+          },
+          {
+            "cells": ["en canvi", "Entre comas o tras punto y coma", "A mi m'agrada el mar; a ell, en canvi, la muntanya.", "en cambio"],
+            "pron": "[əŋ kám-bi]",
+            "es": "A mí me gusta el mar; a él, en cambio, la montaña.",
+            "speak": "A mi m'agrada el mar; a ell, en canvi, la muntanya."
+          },
+          {
+            "cells": ["mentre que", "Contrasta dos hechos simultáneos", "Jo teletreballo, mentre que ella va cada dia al despatx.", "mientras que"],
+            "pron": "[mén-trə kə]",
+            "es": "Yo teletrabajo, mientras que ella va cada día al despacho.",
+            "speak": "Jo teletreballo, mentre que ella va cada dia al despatx."
+          },
+          {
+            "cells": ["tanmateix / no obstant això", "Oposición matizada (registro B1)", "El pis és car; tanmateix, té molta llum.", "sin embargo / no obstante"],
+            "pron": "[təm-mə-téʃ]",
+            "es": "El piso es caro; sin embargo, tiene mucha luz.",
+            "speak": "El pis és car; tanmateix, té molta llum."
+          }
+        ]
+      },
+      {
+        "id": "b1-u07-t3",
+        "title": "Adición y corrección ('sinó' vs 'si no')",
+        "headers": ["Forma", "Valor", "Ejemplo", "Clave rápida"],
+        "rows": [
+          {
+            "cells": ["a més / a més a més", "Sumar un argumento", "És ràpid i, a més, és gratuït.", "Equivale a 'además'"],
+            "pron": "[ə més]",
+            "es": "Es rápido y, además, es gratuito.",
+            "speak": "És ràpid i, a més, és gratuït."
+          },
+          {
+            "cells": ["sinó", "Corrección tras negación", "No viu a Gràcia, sinó a Sants.", "Junto y con tilde en la ó"],
+            "pron": "[si-nó]",
+            "es": "No vive en Gràcia, sino en Sants.",
+            "speak": "No viu a Gràcia, sinó a Sants."
+          },
+          {
+            "cells": ["no només... sinó també", "Ampliación enfática", "No només entén el català, sinó que també el parla.", "Con verbo conjugado añade 'que'"],
+            "pron": "[nó nu-més... si-nó təm-bé]",
+            "es": "No solo entiende el catalán, sino que también lo habla.",
+            "speak": "No només entén el català, sinó que també el parla."
+          },
+          {
+            "cells": ["si no", "Condición negativa", "Si no surts ara, perdràs el tren.", "Separado y sin tilde"],
+            "pron": "[si nó]",
+            "es": "Si no sales ahora, perderás el tren.",
+            "speak": "Si no surts ara, perdràs el tren."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "El metro funciona fins a mitjanit; per tant, podem sopar tranquils.",
+        "es": "El metro funciona hasta medianoche; por lo tanto, podemos cenar tranquilos.",
+        "pron": "[əl mɛ́-tru fun-sjó-nə finz ə midʒ-ə-nít pər-tán pu-ðɛ́m su-pá trəŋ-kíls]",
+        "context": "Ocio en Barcelona",
+        "note": "'per tant' introduce la consecuencia lógica de la primera afirmación.",
+        "speak": "El metro funciona fins a mitjanit; per tant, podem sopar tranquils."
+      },
+      {
+        "ca": "Has estudiat molt tot el trimestre; així doncs, aprovaràs l'examen segur.",
+        "es": "Has estudiado mucho todo el trimestre; así pues, aprobarás el examen seguro.",
+        "pron": "[áz əs-tu-ði-át mól tót əl tri-mɛ́s-trə ə-ʃí ðɔ́ŋs ə-pru-βə-ráz ləg-zá-mən sə-ɣú]",
+        "context": "CPNL",
+        "note": "'així doncs' es un conector consecutivo muy natural para cerrar una deducción.",
+        "speak": "Has estudiat molt tot el trimestre; així doncs, aprovaràs l'examen segur."
+      },
+      {
+        "ca": "No tinc cotxe, doncs sempre em moc en transport públic o en bicicleta.",
+        "es": "No tengo coche, así que siempre me muevo en transporte público o en bicicleta.",
+        "pron": "[nó tíŋ kó-tʃə dɔ́ŋs sɛ́m-prə əm mɔ́k ən trəns-pɔ́rt pú-βlik u əm bi-si-klɛ́-tə]",
+        "context": "Movilidad",
+        "note": "Aquí 'doncs' es correcto porque introduce la consecuencia (moverse en metro/bici), no la causa.",
+        "speak": "No tinc cotxe, doncs sempre em moc en transport públic o en bicicleta."
+      },
+      {
+        "ca": "Tot i que el lloguer ha pujat força, volem quedar-nos en aquest barri.",
+        "es": "Aunque el alquiler ha subido bastante, queremos quedarnos en este barrio.",
+        "pron": "[tót i kə əl ʎu-ɣɛ́ á pu-ʒát fɔ́r-sə bu-lɛ́m kə-ðár-nuz ən ə-kɛ́t bá-ri]",
+        "context": "Vivienda",
+        "note": "'tot i que' va seguido de indicativo porque expresa un hecho real ya comprobado.",
+        "speak": "Tot i que el lloguer ha pujat força, volem quedar-nos en aquest barri."
+      },
+      {
+        "ca": "Malgrat la pluja intensa, molta gent ha anat a la festa major.",
+        "es": "A pesar de la lluvia intensa, mucha gente ha ido a la fiesta mayor.",
+        "pron": "[məl-ɣrát lə plú-ʒə in-tɛ́n-sə mól-tə ʒén á ə-nát ə lə fɛ́s-tə mə-ʒó]",
+        "context": "Cultura",
+        "note": "'malgrat' sin 'que' se construye con un sustantivo ('la pluja') o un infinitivo ('malgrat ploure').",
+        "speak": "Malgrat la pluja intensa, molta gent ha anat a la festa major."
+      },
+      {
+        "ca": "A l'estiu anem molt a la platja; a l'hivern, en canvi, preferim la muntanya.",
+        "es": "En verano vamos mucho a la playa; en invierno, en cambio, preferimos la montaña.",
+        "pron": "[ə ləs-tíw ə-nɛ́m mól ə lə plá-dʒə ə li-βɛ́rn əŋ kám-bi prə-fə-rím lə mun-tá-ɲə]",
+        "context": "Tiempo libre",
+        "note": "'en canvi' suele ir intercalado entre comas para resaltar el contraste.",
+        "speak": "A l'estiu anem molt a la platja; a l'hivern, en canvi, preferim la muntanya."
+      },
+      {
+        "ca": "El departament de vendes treballa a l'oficina, mentre que l'equip tècnic fa teletreball.",
+        "es": "El departamento de ventas trabaja en la oficina, mientras que el equipo técnico hace teletrabajo.",
+        "pron": "[əl də-pər-tə-mén də βɛ́n-dəs trə-βá-ʎə ə lu-fi-sí-nə mén-trə kə lə-kíp tɛ́g-nik fá tə-lə-trə-βáʎ]",
+        "context": "Trabajo",
+        "note": "'mentre que' marca contraste entre dos realidades; no lo confundas con el temporal 'mentre'.",
+        "speak": "El departament de vendes treballa a l'oficina, mentre que l'equip tècnic fa teletreball."
+      },
+      {
+        "ca": "La reunió no és dimarts, sinó dimecres a les deu del matí.",
+        "es": "La reunión no es el martes, sino el miércoles a las diez de la mañana.",
+        "pron": "[lə rə-w-njó nó éz ði-márs si-nó ði-mɛ́-krəz ə ləz ðɛ́w ðəl mə-tí]",
+        "context": "Agenda",
+        "note": "'sinó' corrige el elemento negado anteriormente y siempre lleva tilde aguda.",
+        "speak": "La reunió no és dimarts, sinó dimecres a les deu del matí."
+      },
+      {
+        "ca": "Aquest forn fa un pa boníssim i, a més, obre els diumenges al matí.",
+        "es": "Esta panadería hace un pan buenísimo y, además, abre los domingos por la mañana.",
+        "pron": "[ə-kɛ́t fórn fá um pá βu-ní-sim i ə més ɔ́-βrə əlz ðiw-mɛ́n-ʒəz əl mə-tí]",
+        "context": "Barrio",
+        "note": "'a més' (o 'a més a més') añade un argumento a favor en la misma dirección.",
+        "speak": "Aquest forn fa un pa boníssim i, a més, obre els diumenges al matí."
+      },
+      {
+        "ca": "La proposta té alguns punts dèbils; tanmateix, crec que l'hem d'aprovar.",
+        "es": "La propuesta tiene algunos puntos débiles; sin embargo, creo que debemos aprobarla.",
+        "pron": "[lə pru-pɔ́s-tə té əl-ɣúns púns dɛ́-βils təm-mə-téʃ krɛ́k kə lɛ́m də-pru-βá]",
+        "context": "Reunión",
+        "note": "'tanmateix' equivale a 'sin embargo / aun así' y eleva inmediatamente la calidad del discurso.",
+        "speak": "La proposta té alguns punts dèbils; tanmateix, crec que l'hem d'aprovar."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*No vaig poder trucar-te doncs no tenia bateria.",
+        "correct": "No vaig poder trucar-te perquè no tenia bateria.",
+        "explanation": "Error clásico de interferencia con el 'pues' español: 'doncs' NUNCA expresa causa. Para dar una razón usa 'perquè', 'ja que' o 'com que'.",
+        "speak": "No vaig poder trucar-te perquè no tenia bateria."
+      },
+      {
+        "wrong": "*Malgrat feia molta calor, vam pujar a Montjuïc caminant.",
+        "correct": "Tot i que feia molta calor, vam pujar a Montjuïc caminant. / Malgrat la calor, vam pujar a Montjuïc caminant.",
+        "explanation": "'malgrat' por sí solo es una preposición y no puede ir delante de un verbo conjugado. Añade 'que' ('malgrat que'), usa 'tot i que' o pon un sustantivo/infinitivo.",
+        "speak": "Tot i que feia molta calor, vam pujar a Montjuïc caminant."
+      },
+      {
+        "wrong": "*No busco un curs d'anglès, si no de català.",
+        "correct": "No busco un curs d'anglès, sinó de català.",
+        "explanation": "Confundir 'sinó' (adversativo, junto y con tilde) con 'si no' (condicional negativo, separado y sin tilde) cambia el sentido y penaliza mucho en los exámenes del CPNL.",
+        "speak": "No busco un curs d'anglès, sinó de català."
+      },
+      {
+        "wrong": "*Vam arribar tard al concert com que hi havia una avaria al metro.",
+        "correct": "Com que hi havia una avaria al metro, vam arribar tard al concert.",
+        "explanation": "'com que' siempre debe ir al principio de la oración para introducir una causa conocida. Si la causa va en segundo lugar, usa 'perquè' o 'ja que'.",
+        "speak": "Com que hi havia una avaria al metro, vam arribar tard al concert."
+      },
+      {
+        "wrong": "*No només treballa a Barcelona, sinó també estudia a la UAB.",
+        "correct": "No només treballa a Barcelona, sinó que també estudia a la UAB.",
+        "explanation": "Cuando tras 'sinó' aparece un segundo verbo conjugado ('estudia'), es obligatorio insertar 'que' ('sinó que també...').",
+        "speak": "No només treballa a Barcelona, sinó que també estudia a la UAB."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "doncs",
+        "pron": "[dɔ́ŋs]",
+        "translation": "entonces / así que / por tanto",
+        "pos": "conj.",
+        "example": "Estàs cansat; doncs deixem-ho per demà.",
+        "exampleEs": "Estás cansado; así que dejémoslo para mañana.",
+        "speak": "doncs",
+        "speakExample": "Estàs cansat; doncs deixem-ho per demà."
+      },
+      {
+        "term": "per tant",
+        "pron": "[pər-tán]",
+        "translation": "por lo tanto",
+        "pos": "loc. conj.",
+        "example": "Avui és festiu; per tant, el CAP està tancat.",
+        "exampleEs": "Hoy es festivo; por lo tanto, el CAP está cerrado.",
+        "speak": "per tant",
+        "speakExample": "Avui és festiu; per tant, el CAP està tancat."
+      },
+      {
+        "term": "així doncs",
+        "pron": "[ə-ʃí ðɔ́ŋs]",
+        "translation": "así pues / por consiguiente",
+        "pos": "loc. conj.",
+        "example": "Tothom hi està d'acord; així doncs, tanquem el tema.",
+        "exampleEs": "Todo el mundo está de acuerdo; así pues, cerramos el tema.",
+        "speak": "així doncs",
+        "speakExample": "Tothom hi està d'acord; així doncs, tanquem el tema."
+      },
+      {
+        "term": "tot i que",
+        "pron": "[tót i kə]",
+        "translation": "aunque / a pesar de que",
+        "pos": "loc. conj.",
+        "example": "Tot i que visc lluny, arribo en vint minuts.",
+        "exampleEs": "Aunque vivo lejos, llego en veinte minutos.",
+        "speak": "tot i que",
+        "speakExample": "Tot i que visc lluny, arribo en vint minuts."
+      },
+      {
+        "term": "malgrat",
+        "pron": "[məl-ɣrát]",
+        "translation": "a pesar de",
+        "pos": "prep.",
+        "example": "Malgrat el cansament, vaig anar a classe de català.",
+        "exampleEs": "A pesar del cansancio, fui a clase de catalán.",
+        "speak": "malgrat",
+        "speakExample": "Malgrat el cansament, vaig anar a classe de català."
+      },
+      {
+        "term": "en canvi",
+        "pron": "[əŋ kám-bi]",
+        "translation": "en cambio",
+        "pos": "loc. adv.",
+        "example": "Ahir feia sol; avui, en canvi, està tot ennuvolat.",
+        "exampleEs": "Ayer hacía sol; hoy, en cambio, está todo nublado.",
+        "speak": "en canvi",
+        "speakExample": "Ahir feia sol; avui, en canvi, està tot ennuvolat."
+      },
+      {
+        "term": "mentre que",
+        "pron": "[mén-trə kə]",
+        "translation": "mientras que",
+        "pos": "loc. conj.",
+        "example": "El tren triga una hora, mentre que l'autobús en triga dues.",
+        "exampleEs": "El tren tarda una hora, mientras que el autobús tarda dos.",
+        "speak": "mentre que",
+        "speakExample": "El tren triga una hora, mentre que l'autobús en triga dues."
+      },
+      {
+        "term": "sinó",
+        "pron": "[si-nó]",
+        "translation": "sino",
+        "pos": "conj.",
+        "example": "No ho dic per criticar, sinó per ajudar.",
+        "exampleEs": "No lo digo por criticar, sino por ayudar.",
+        "speak": "sinó",
+        "speakExample": "No ho dic per criticar, sinó per ajudar."
+      },
+      {
+        "term": "a més",
+        "pron": "[ə més]",
+        "translation": "además",
+        "pos": "loc. adv.",
+        "example": "Aquest bar és barat i, a més, serveixen molt ràpid.",
+        "exampleEs": "Este bar es barato y, además, sirven muy rápido.",
+        "speak": "a més",
+        "speakExample": "Aquest bar és barat i, a més, serveixen molt ràpid."
+      },
+      {
+        "term": "tanmateix",
+        "pron": "[təm-mə-téʃ]",
+        "translation": "sin embargo / no obstante",
+        "pos": "adv.",
+        "example": "L'horari és exigent; tanmateix, el projecte val la pena.",
+        "exampleEs": "El horario es exigente; sin embargo, el proyecto vale la pena.",
+        "speak": "tanmateix",
+        "speakExample": "L'horari és exigent; tanmateix, el projecte val la pena."
+      },
+      {
+        "term": "com que",
+        "pron": "[kɔ́m kə]",
+        "translation": "como / dado que (al inicio)",
+        "pos": "loc. conj.",
+        "example": "Com que demà tinc metge, entraré més tard a la feina.",
+        "exampleEs": "Como mañana tengo médico, entraré más tarde al trabajo.",
+        "speak": "com que",
+        "speakExample": "Com que demà tinc metge, entraré més tard a la feina."
+      },
+      {
+        "term": "punt de vista",
+        "pron": "[pún də βís-tə]",
+        "translation": "punto de vista",
+        "pos": "nom m.",
+        "example": "Des del meu punt de vista, el model híbrid és el millor.",
+        "exampleEs": "Desde mi punto de vista, el modelo híbrido es el mejor.",
+        "speak": "punt de vista",
+        "speakExample": "Des del meu punt de vista, el model híbrid és el millor."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Teletreball o oficina? El debat a Barcelona",
+    "context": "Artículo de opinión · Vida laboral en Cataluña",
+    "paragraphs": [
+      {
+        "ca": "Des de fa uns anys, el debat sobre el teletreball és present a gairebé totes les empreses de Barcelona. Molts treballadors defensen que treballar des de casa estalvia temps de desplaçament i, a més, facilita la conciliació familiar. D'altres, en canvi, troben a faltar el contacte directe amb l'equip i les converses informals davant la màquina de cafè.",
+        "es": "Desde hace unos años, el debate sobre el teletrabajo está presente en casi todas las empresas de Barcelona. Muchos trabajadores defienden que trabajar desde casa ahorra tiempo de desplazamiento y, además, facilita la conciliación familiar. Otros, en cambio, echan de menos el contacto directo con el equipo y las conversaciones informales delante de la máquina de café.",
+        "speak": "Des de fa uns anys, el debat sobre el teletreball és present a gairebé totes les empreses de Barcelona. Molts treballadors defensen que treballar des de casa estalvia temps de desplaçament i, a més, facilita la conciliació familiar. D'altres, en canvi, troben a faltar el contacte directe amb l'equip i les converses informals davant la màquina de cafè."
+      },
+      {
+        "ca": "Tot i que la majoria de les tasques digitals es poden fer a distància, algunes empreses continuen apostant per la presencialitat. Malgrat les crítiques d'una part de la plantilla, aquestes direccions argumenten que la creativitat creix quan la gent comparteix espai, mentre que les videotrucades constants acaben esgotant tothom.",
+        "es": "Aunque la mayoría de las tareas digitales se pueden hacer a distancia, algunas empresas siguen apostando por la presencialidad. A pesar de las críticas de una parte de la plantilla, estas direcciones argumentan que la creatividad crece cuando la gente comparte espacio, mientras que las videollamadas constantes acaban agotando a todo el mundo.",
+        "speak": "Tot i que la majoria de les tasques digitals es poden fer a distància, algunes empreses continuen apostant per la presencialitat. Malgrat les crítiques d'una part de la plantilla, aquestes direccions argumenten que la creativitat creix quan la gent comparteix espai, mentre que les videotrucades constants acaben esgotant tothom."
+      },
+      {
+        "ca": "Tanmateix, la solució no ha de ser blanca o negra, sinó equilibrada. Un model híbrid de dos o tres dies a l'oficina permet coordinar els projectes en persona sense perdre la flexibilitat setmanal. Així doncs, cada vegada més organitzacions combinen tots dos formats; per tant, el futur laboral a la ciutat sembla clarament mixt.",
+        "es": "Sin embargo, la solución no tiene que ser blanca o negra, sino equilibrada. Un modelo híbrido de dos o tres días en la oficina permite coordinar los proyectos en persona sin perder la flexibilidad semanal. Así pues, cada vez más organizaciones combinan ambos formatos; por lo tanto, el futuro laboral en la ciudad parece claramente mixto.",
+        "speak": "Tanmateix, la solució no ha de ser blanca o negra, sinó equilibrada. Un model híbrid de dos o tres dies a l'oficina permet coordinar els projectes en persona sense perdre la flexibilitat setmanal. Així doncs, cada vegada més organitzacions combinen tots dos formats; per tant, el futur laboral a la ciutat sembla clarament mixt."
+      }
+    ],
+    "glossary": [
+      { "word": "estalvia", "meaning": "ahorra", "note": "Del verbo 'estalviar', muy usado para tiempo y dinero." },
+      { "word": "en canvi", "meaning": "en cambio", "note": "Conector de contraste intercalado entre comas." },
+      { "word": "Malgrat", "meaning": "A pesar de", "note": "Seguido del sustantivo 'les crítiques' (sin 'que')." },
+      { "word": "mentre que", "meaning": "mientras que", "note": "Opone las reuniones presenciales a las videollamadas." },
+      { "word": "Tanmateix", "meaning": "Sin embargo / No obstante", "note": "Introduce un giro argumentativo hacia una postura intermedia." },
+      { "word": "Així doncs", "meaning": "Así pues / Por consiguiente", "note": "Conector consecutivo que introduce la conclusión final." }
+    ],
+    "comprehension": [
+      {
+        "id": "b1-u07-q1",
+        "question": "Quins dos avantatges del teletreball esmenten els treballadors al primer paràgraf?",
+        "options": [
+          "Augmenta el sou i redueix les hores de feina",
+          "Estalvia temps de desplaçament i facilita la conciliació familiar",
+          "Evita fer videotrucades i millora la connexió a internet"
+        ],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo señala que 'estalvia temps de desplaçament i, a més, facilita la conciliació familiar'."
+      },
+      {
+        "id": "b1-u07-q2",
+        "question": "Quin argument fan servir les empreses que defensen la presencialitat?",
+        "options": [
+          "Que la creativitat creix en compartir espai i les videotrucades esgoten",
+          "Que els treballadors no tenen ordinador a casa",
+          "Que el transport públic de Barcelona és gratuït"
+        ],
+        "correctIndex": 0,
+        "explanation": "En el segundo párrafo dicen que 'la creativitat creix quan la gent comparteix espai, mentre que les videotrucades constants acaben esgotant tothom'."
+      },
+      {
+        "id": "b1-u07-q3",
+        "question": "Quina conclusió proposa el text al final?",
+        "options": [
+          "Eliminar completament el teletreball",
+          "Treballar sempre des de casa sense anar mai a l'oficina",
+          "Apostar per un model híbrid equilibrat de dos o tres dies presencials"
+        ],
+        "correctIndex": 2,
+        "explanation": "El tercer párrafo defiende una solución equilibrada con un modelo híbrido de dos o tres días en la oficina."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "b1-u07-mp1",
+        "instruction": "Escucha el contraste entre 'sinó' (adversativo) y 'si no' (condicional negativo)",
+        "pair": [
+          { "text": "No és dimarts, sinó dimecres.", "pron": "[nó éz ði-márs si-nó ði-mɛ́-krəs]", "meaning": "No es martes, sino miércoles (corrección)", "speak": "No és dimarts, sinó dimecres." },
+          { "text": "Si no vens dimecres, avisa'm.", "pron": "[si nó βɛ́nz ði-mɛ́-krəz ə-βí-zəm]", "meaning": "Si no vienes el miércoles, avísame (condición)", "speak": "Si no vens dimecres, avisa'm." }
+        ],
+        "targetIndex": 0,
+        "explanation": "'sinó' corrige una negación previa; 'si no' introduce una condición negativa y separa ambos elementos."
+      },
+      {
+        "id": "b1-u07-mp2",
+        "instruction": "Distingue la ò abierta de 'doncs' (consecutivo) frente a la ó cerrada de 'dos'",
+        "pair": [
+          { "text": "doncs", "pron": "[dɔ́ŋs]", "meaning": "así que / por tanto (ò abierta)", "speak": "Doncs marxem ara." },
+          { "text": "dos", "pron": "[dós]", "meaning": "número dos (ó cerrada)", "speak": "Dos cafès, si us plau." }
+        ],
+        "targetIndex": 0,
+        "explanation": "'doncs' siempre se pronuncia con o abierta [ɔ] y nasal velar [ŋ]; recuerda que nunca equivale a 'porque'."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "b1-u07-c1",
+        "context": "Dos compañeros comparan cómo ir a la oficina en Barcelona.",
+        "lines": [
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "___ visc a l'Eixample, puc arribar a l'oficina en quinze minuts amb bici.",
+            "answer": "Com que",
+            "accepted": ["Com que"],
+            "hint": "Conector causal obligatorio al principio de la frase"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Quina sort! Jo, en ___, visc a Badalona i he d'agafar el tren cada dia.",
+            "answer": "canvi",
+            "accepted": ["canvi"],
+            "hint": "Expresión 'en ___' para marcar contraste"
+          },
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "___ que el tren de vegades va ple, almenys pots llegir durant el trajecte.",
+            "answer": "Tot i",
+            "accepted": ["Tot i", "Malgrat"],
+            "hint": "Conector concesivo + 'que' (equivale a 'aunque')"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Això sí, i a ___ no he de buscar aparcament al centre.",
+            "answer": "més",
+            "accepted": ["més"],
+            "hint": "Conector de adición 'a ___' (con tilde aguda)"
+          }
+        ]
+      },
+      {
+        "id": "b1-u07-c2",
+        "context": "Planificando una excursión de fin de semana al Montseny.",
+        "lines": [
+          {
+            "speaker": "Laura",
+            "gender": "f",
+            "text": "Han anunciat pluja per dissabte; per ___, val més anar-hi diumenge.",
+            "answer": "tant",
+            "accepted": ["tant"],
+            "hint": "Conector consecutivo 'per ___'"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "D'acord! No cal sortir a les sis, ___ a les vuit, així dormim una mica més.",
+            "answer": "sinó",
+            "accepted": ["sinó"],
+            "hint": "Conjunción adversativa tras negación (junta y con tilde)"
+          },
+          {
+            "speaker": "Laura",
+            "gender": "f",
+            "text": "Perfecte. ___ el fred que farà dalt de la muntanya, el paisatge serà espectacular.",
+            "answer": "Malgrat",
+            "accepted": ["Malgrat", "Tot i"],
+            "hint": "Preposición concesiva delante de sustantivo ('el fred')"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "Així ___, porto un termos de cafè calent i uns entrepans per a tots.",
+            "answer": "doncs",
+            "accepted": ["doncs"],
+            "hint": "Conector consecutivo ('així ___')"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "b1-u07-wt1",
+        "prompt": "Aunque llueve mucho, saldremos a cenar.",
+        "tiles": ["a sopar.", "molt,", "Tot i que", "sortirem", "plou"],
+        "answer": "Tot i que plou molt, sortirem a sopar.",
+        "speak": "Tot i que plou molt, sortirem a sopar."
+      },
+      {
+        "id": "b1-u07-wt2",
+        "prompt": "No es un problema de dinero, sino de tiempo.",
+        "tiles": ["sinó de temps.", "de diners,", "un problema", "No és"],
+        "answer": "No és un problema de diners, sinó de temps.",
+        "speak": "No és un problema de diners, sinó de temps."
+      },
+      {
+        "id": "b1-u07-wt3",
+        "prompt": "Hoy hay huelga de trenes; por lo tanto, trabajaré desde casa.",
+        "tiles": ["des de casa.", "de trens;", "treballaré", "per tant,", "Avui hi ha vaga"],
+        "answer": "Avui hi ha vaga de trens; per tant, treballaré des de casa.",
+        "speak": "Avui hi ha vaga de trens; per tant, treballaré des de casa."
+      },
+      {
+        "id": "b1-u07-wt4",
+        "prompt": "A pesar del ruido, hemos dormido muy bien.",
+        "tiles": ["molt bé.", "hem dormit", "el soroll,", "Malgrat"],
+        "answer": "Malgrat el soroll, hem dormit molt bé.",
+        "speak": "Malgrat el soroll, hem dormit molt bé."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "b1-u07-es1",
+        "sentence": "No he pogut acabar l'informe doncs ha fallat internet.",
+        "wrongSegment": "doncs",
+        "correction": "perquè",
+        "accepted": ["perquè", "ja que"],
+        "explanation": "'doncs' nunca puede introducir una causa. Usa 'perquè' o 'ja que'."
+      },
+      {
+        "id": "b1-u07-es2",
+        "sentence": "Malgrat tenim molta feina, trobarem una estona per dinar.",
+        "wrongSegment": "Malgrat",
+        "correction": "Tot i que",
+        "accepted": ["Tot i que", "Malgrat que"],
+        "explanation": "'Malgrat' sin 'que' no puede ir delante de un verbo conjugado ('tenim'). Usa 'Tot i que' o 'Malgrat que'."
+      },
+      {
+        "id": "b1-u07-es3",
+        "sentence": "No volem marxar de Barcelona, si no canviar de barri.",
+        "wrongSegment": "si no",
+        "correction": "sinó",
+        "accepted": ["sinó"],
+        "explanation": "Al corregir un elemento negado anterior, se escribe 'sinó' junto y con acento agudo."
+      },
+      {
+        "id": "b1-u07-es4",
+        "sentence": "Hem agafat un taxi com que feia molt tard.",
+        "wrongSegment": "com que",
+        "correction": "perquè",
+        "accepted": ["perquè", "ja que"],
+        "explanation": "'com que' solo se utiliza al principio de la frase; en posición interior usa 'perquè' o 'ja que'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "b1-u07-tr1",
+        "instruction": "Reescribe la frase usando 'per tant' (pasa de causa a consecuencia)",
+        "source": "Hem tancat la finestra perquè fa molt vent.",
+        "target": "Fa molt vent; per tant, hem tancat la finestra.",
+        "accepted": [
+          "Fa molt vent; per tant, hem tancat la finestra.",
+          "Fa molt vent, per tant hem tancat la finestra.",
+          "Fa molt vent; per tant hem tancat la finestra."
+        ],
+        "hint": "Pon primero la causa ('Fa molt vent') y luego '; per tant,' + consecuencia.",
+        "speak": "Fa molt vent; per tant, hem tancat la finestra."
+      },
+      {
+        "id": "b1-u07-tr2",
+        "instruction": "Sustituye 'Tot i que plovia molt' por 'Malgrat' + sustantivo",
+        "source": "Tot i que plovia molt, vam anar al concert.",
+        "target": "Malgrat la pluja, vam anar al concert.",
+        "accepted": [
+          "Malgrat la pluja, vam anar al concert.",
+          "Malgrat la molta pluja, vam anar al concert.",
+          "Malgrat la pluja intensa, vam anar al concert."
+        ],
+        "hint": "'Malgrat la pluja, ...'",
+        "speak": "Malgrat la pluja, vam anar al concert."
+      },
+      {
+        "id": "b1-u07-tr3",
+        "instruction": "Corrige el uso incorrecto de 'doncs' causal empezando con 'Com que'",
+        "source": "Estic cansat doncs he treballat deu hores.",
+        "target": "Com que he treballat deu hores, estic cansat.",
+        "accepted": [
+          "Com que he treballat deu hores, estic cansat."
+        ],
+        "hint": "Coloca 'Com que' al principio seguido de la causa.",
+        "speak": "Com que he treballat deu hores, estic cansat."
+      },
+      {
+        "id": "b1-u07-tr4",
+        "instruction": "Une las dos ideas con 'no només... sinó que també'",
+        "source": "El nou pis és ampli. També té una terrassa gran.",
+        "target": "El nou pis no només és ampli, sinó que també té una terrassa gran.",
+        "accepted": [
+          "El nou pis no només és ampli, sinó que també té una terrassa gran."
+        ],
+        "hint": "Recuerda añadir 'que' entre 'sinó' y 'també' porque hay un verbo conjugado ('té').",
+        "speak": "El nou pis no només és ampli, sinó que també té una terrassa gran."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "b1-u07-d1",
+        "audioText": "Tot i que fa fred, avui fa un sol radiant.",
+        "accepted": [
+          "Tot i que fa fred, avui fa un sol radiant",
+          "Tot i que fa fred, avui fa un sol radiant."
+        ],
+        "hint": "Atento a la expresión concesiva inicial 'Tot i que'.",
+        "es": "Aunque hace frío, hoy hace un sol radiante."
+      },
+      {
+        "id": "b1-u07-d2",
+        "audioText": "El projecte és complex; tanmateix, el tindrem llest divendres.",
+        "accepted": [
+          "El projecte és complex; tanmateix, el tindrem llest divendres",
+          "El projecte és complex; tanmateix, el tindrem llest divendres.",
+          "El projecte és complex, tanmateix el tindrem llest divendres."
+        ],
+        "hint": "'tanmateix' se escribe con n antes de m (n-m).",
+        "es": "El proyecto es complejo; sin embargo, lo tendremos listo el viernes."
+      },
+      {
+        "id": "b1-u07-d3",
+        "audioText": "No parlo francès, sinó italià i català.",
+        "accepted": [
+          "No parlo francès, sinó italià i català",
+          "No parlo francès, sinó italià i català."
+        ],
+        "hint": "'sinó' adversativo lleva tilde aguda.",
+        "es": "No hablo francés, sino italiano y catalán."
+      },
+      {
+        "id": "b1-u07-d4",
+        "audioText": "Com que no hi ha entrades, anirem a sopar al Raval.",
+        "accepted": [
+          "Com que no hi ha entrades, anirem a sopar al Raval",
+          "Com que no hi ha entrades, anirem a sopar al Raval."
+        ],
+        "hint": "Empieza por 'Com que' + 'no hi ha'.",
+        "es": "Como no hay entradas, iremos a cenar al Raval."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "b1-u07-rt1",
+        "es": "No fui a la cena porque estaba resfriado.",
+        "accepted": [
+          "No vaig anar al sopar perquè estava constipat.",
+          "No vaig anar al sopar perquè estava refredat.",
+          "No vaig anar a sopar perquè estava constipat.",
+          "No vaig anar a sopar perquè estava refredat."
+        ],
+        "hint": "Usa 'perquè' (nunca 'doncs') y 'constipat' o 'refredat'.",
+        "speak": "No vaig anar al sopar perquè estava constipat."
+      },
+      {
+        "id": "b1-u07-rt2",
+        "es": "A pesar del retraso del tren, llegamos a tiempo a la reunión.",
+        "accepted": [
+          "Malgrat el retard del tren, vam arribar a temps a la reunió.",
+          "Tot i el retard del tren, vam arribar a temps a la reunió."
+        ],
+        "hint": "'Malgrat el retard' + pasado perifrástico 'vam arribar'.",
+        "speak": "Malgrat el retard del tren, vam arribar a temps a la reunió."
+      },
+      {
+        "id": "b1-u07-rt3",
+        "es": "A mí me gusta trabajar por la mañana; a ella, en cambio, por la noche.",
+        "accepted": [
+          "A mi m'agrada treballar al matí; a ella, en canvi, a la nit.",
+          "A mi m'agrada treballar al matí, a ella en canvi a la nit.",
+          "A mi m'agrada treballar de matí; a ella, en canvi, de nit."
+        ],
+        "hint": "Usa 'en canvi' entre comas.",
+        "speak": "A mi m'agrada treballar al matí; a ella, en canvi, a la nit."
+      },
+      {
+        "id": "b1-u07-rt4",
+        "es": "Es una buena idea; sin embargo, necesitamos más presupuesto.",
+        "accepted": [
+          "És una bona idea; tanmateix, necessitem més pressupost.",
+          "És una bona idea; no obstant això, necessitem més pressupost.",
+          "És una bona idea, tanmateix necessitem més pressupost."
+        ],
+        "hint": "Usa 'tanmateix' o 'no obstant això' + 'pressupost'.",
+        "speak": "És una bona idea; tanmateix, necessitem més pressupost."
+      },
+      {
+        "id": "b1-u07-rt5",
+        "es": "No necesito un portátil nuevo, sino una batería nueva.",
+        "accepted": [
+          "No necessito un portàtil nou, sinó una bateria nova."
+        ],
+        "hint": "Recuerda 'sinó' (junto y con acento en la ó).",
+        "speak": "No necessito un portàtil nou, sinó una bateria nova."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Carla",
+        "gender": "f",
+        "text": "Pau, al final us quedeu a l'Eixample o marxeu cap a Sant Cugat?",
+        "es": "Pau, ¿al final os quedáis en el Eixample o os vais hacia Sant Cugat?",
+        "pron": "[páw əl fi-nál us kə-ðɛ́w ə lə-ʃám-plə u mər-ʃɛ́w káp ə sán ku-ɣát?]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Encara dubtem. Tot i que m'encanta el barri, el soroll comença a cansar-nos.",
+        "es": "Todavía dudamos. Aunque me encanta el barrio, el ruido empieza a cansarnos.",
+        "pron": "[əŋ-ká-rə ðup-tɛ́m. tót i kə məŋ-kán-tə əl bá-ri əl su-róʎ ku-mɛ́n-sə ə kən-sár-nus]"
+      },
+      {
+        "speaker": "Carla",
+        "gender": "f",
+        "text": "Ho entenc. A Sant Cugat hi ha més verd i, a més, els pisos són més grans.",
+        "es": "Lo entiendo. En Sant Cugat hay más verde y, además, los pisos son más grandes.",
+        "pron": "[u ən-tɛ́ŋ. ə sán ku-ɣát já méz βɛ́rt i ə més əls pí-zus sóm méz ɣráns]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Exacte! Jo teletreballo quatre dies, mentre que la Clara ha de baixar a Barcelona cada matí.",
+        "es": "¡Exacto! Yo teletrabajo cuatro días, mientras que Clara tiene que bajar a Barcelona cada mañana.",
+        "pron": "[əg-zák-tə! ʒɔ́ tə-lə-trə-βá-ʎu kwá-trə ðí-əs mén-trə kə lə klá-rə á ðə βə-ʃá ə bər-sə-ló-nə ká-ðə mə-tí]"
+      },
+      {
+        "speaker": "Carla",
+        "gender": "f",
+        "text": "Malgrat la distància, els Ferrocarrils funcionen molt bé i passen cada cinc minuts.",
+        "es": "A pesar de la distancia, los Ferrocarriles funcionan muy bien y pasan cada cinco minutos.",
+        "pron": "[məl-ɣrát lə ðis-tán-sjə əls fə-ru-kə-ríls fun-sjó-nəm mól bé i pá-səŋ ká-ðə síŋ mi-núts]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Sí, és veritat; tanmateix, perdre una hora al dia en transport no li fa gaire gràcia.",
+        "es": "Sí, es verdad; sin embargo, perder una hora al día en transporte no le hace mucha gracia.",
+        "pron": "[sí éz βə-ri-tát təm-mə-téʃ pɛ́r-ðrə u-nə ɔ́-rə əl dí-ə ən trəns-pɔ́rt nó li fá ɣáj-rə ɣrá-sjə]"
+      },
+      {
+        "speaker": "Carla",
+        "gender": "f",
+        "text": "Doncs mireu algun pis prop d'una estació dels FGC; així guanyareu qualitat de vida sense allunyar-vos tant.",
+        "es": "Pues mirad algún piso cerca de una estación de los FGC; así ganaréis calidad de vida sin alejaros tanto.",
+        "pron": "[dɔ́ŋs mi-rɛ́w əl-ɣúm pís prɔ́p du-nə əs-tə-sjó ðəls ɛ-fə-ʒé-sé ə-ʃí ɣwə-ɲə-rɛ́w kwə-li-tát də βí-ðə sɛ́n-sə ə-ʎu-ɲár-βus tán]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Tens raó! Com que el contracte no acaba fins al setembre, tenim marge; per tant, ho mirarem amb calma.",
+        "es": "¡Tienes razón! Como el contrato no acaba hasta septiembre, tenemos margen; por lo tanto, lo miraremos con calma.",
+        "pron": "[tɛ́nz rə-ó! kɔ́m kə əl kun-trák-tə nó ə-ká-βə finz əl sə-tɛ́m-brə tə-ním már-ʒə pər-tán u mi-rə-rɛ́m əm kál-mə]"
+      }
+    ],
+    "shadowingTips": "Los conectores son las señales de tráfico del ritmo oral: haz una micro-pausa nítida después de 'tanmateix,', 'en canvi,' y 'per tant,', pero enlaza sin pausa 'tot i que', 'com que' y 'mentre que' con el resto de la frase. Vigila la ò abierta de 'doncs' [dɔ́ŋs] y no pronuncies la -t final de 'per tant' [pər-tán].",
+    "ai_prompts": {
+      "roleplay": "Debatamos en catalán de Barcelona (nivel B1) sobre un tema cotidiano: vivir en el centro de Barcelona vs vivir en un pueblo bien conectado con FGC/Rodalies. Defiende tu postura y fuérzame a responder usando al menos 6 conectores distintos (tot i que, malgrat, en canvi, mentre que, tanmateix, per tant, així doncs, sinó). Si uso 'doncs' como causal o 'malgrat' con verbo conjugado, corrígeme brevemente en español.",
+      "bilingual_quiz": "Hazme un quiz de 8 frases donde tenga que elegir o corregir el conector catalán adecuado (doncs vs perquè, malgrat vs tot i que, sinó vs si no, com que, tanmateix, mentre que). Plantea una pregunta cada vez, espera mi respuesta y explica el matiz lógico.",
+      "spoken_glossary": "Practiquemos en voz alta estos conectores argumentativos: doncs, per tant, així doncs, tot i que, malgrat, en canvi, mentre que, sinó, a més, tanmateix, com que, punt de vista. Dame una situación breve en español (trabajo, piso, ocio) y pídeme que responda en catalán incorporando el conector indicado."
+    }
+  }
+}

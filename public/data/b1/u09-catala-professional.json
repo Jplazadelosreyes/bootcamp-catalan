@@ -1,0 +1,825 @@
+{
+  "id": "b1-u09",
+  "level": "B1",
+  "cpnlEquivalence": "CPNL · Certificat Elemental (B1)",
+  "unitNumber": 9,
+  "title": "Catalán Profesional: Correos, Reuniones y Registros",
+  "subtitle": "Trato de vostè vs tu, saludos/despedidas formales y participación en equipo",
+  "estimatedMinutes": 35,
+  "objective": "Redactar correos profesionales impecables en catalán, mantener la coherencia entre el trato de tu y de vostè, gestionar plazos y reuniones con vocabulario genuino y ofrecer feedback constructivo en equipo.",
+  "theory": {
+    "summary": "En el entorno laboral de Cataluña conviven el trato cercano de 'tu' (entre compañeros de equipo) y el formal de 'vostè' (con clientes externos, proveedores o cargos directivos), que conjuga los verbos y pronombres en 3ª persona ('li adjunto', 'podria revisar', 'la seva'). En los correos formales recuerda tres convenciones propias del catalán: el saludo profesional es 'Benvolgut / Benvolguda' (nunca 'Estimat' para desconocidos), tras el saludo se escribe coma (,) y no dos puntos (:), y para 'plazo' se usa 'termini' (nunca '*plaç').",
+    "phoneticFocus": {
+      "title": "Pronunciación cuidada en el registro profesional",
+      "rule": "En contextos formales conviene cuidar la ela geminada [lː] en palabras clave ('col·laboració', 'sol·licitud'), la è abierta de 'vostè' [bus-tɛ́] y el ritmo nítido de fórmulas como 'Atentament' [ə-tən-tə-mén] (sin pronunciar la -t final tras -n) y 'Benvolgut' [bəm-bul-ɣút].",
+      "examples": [
+        {
+          "ca": "vostè",
+          "pron": "[bus-tɛ́]",
+          "es": "usted",
+          "note": "La o átona se cierra a [u] y la è tónica es claramente abierta [ɛ́].",
+          "speak": "Com ho veu vostè?"
+        },
+        {
+          "ca": "Benvolgut / Benvolguda",
+          "pron": "[bəm-bul-ɣút] / [bəm-bul-ɣú-ðə]",
+          "es": "Estimado / Estimada (formal)",
+          "note": "La secuencia 'nv' suena [mb] y la o átona suena [u].",
+          "speak": "Benvolguda senyora Puig,"
+        },
+        {
+          "ca": "col·laboració",
+          "pron": "[kul-lə-βu-rə-sjó]",
+          "es": "colaboración",
+          "note": "La ela geminada (l·l) alarga ligeramente el sonido [l] y nunca suena como 'll' [ʎ].",
+          "speak": "Moltes gràcies per la seva col·laboració."
+        },
+        {
+          "ca": "sol·licitud",
+          "pron": "[sul-li-si-tút]",
+          "es": "solicitud",
+          "note": "Combina o átona [u], ela geminada [lː] y ensordecimiento de la -d final en [t].",
+          "speak": "Hem rebut la vostra sol·licitud."
+        },
+        {
+          "ca": "Atentament",
+          "pron": "[ə-tən-tə-mén]",
+          "es": "Atentamente",
+          "note": "La -t final tras -n no se pronuncia en catalán central; tres vocales neutras [ə].",
+          "speak": "Atentament, Marta Soler."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "b1-u09-t1",
+        "title": "Coherencia de registro: 'tu', 'vostè' y 'vós'",
+        "headers": ["Trato", "Verbos y pronombres", "Ejemplo laboral", "Cuándo se usa"],
+        "rows": [
+          {
+            "cells": ["tu", "2ª pers. sing. (et, pots, teu)", "Et passo l'arxiu; si tens dubtes, digues-m'ho.", "Compañeros y equipos internos"],
+            "pron": "[ət pá-su lər-ʃíw]",
+            "es": "Te paso el archivo; si tienes dudas, dímelo.",
+            "speak": "Et passo l'arxiu; si tens dubtes, digues-m'ho."
+          },
+          {
+            "cells": ["vostè / vostès", "3ª pers. sing./pl. (li/els, podria, seu)", "Li adjunto l'informe; si té dubtes, avisi'm.", "Clientes, proveedores, dirección externa"],
+            "pron": "[li əd-ʒún-tu lim-fɔ́r-mə]",
+            "es": "Le adjunto el informe; si tiene dudas, avíseme.",
+            "speak": "Li adjunto l'informe; si té dubtes, avisi'm."
+          },
+          {
+            "cells": ["vós (institucional)", "2ª pers. pl. (us, podeu, vostre)", "Us informem que la sol·licitud ha estat aprovada.", "Administración pública, Generalitat, bancos"],
+            "pron": "[uz im-fur-mɛ́m]",
+            "es": "Le/les informamos de que la solicitud ha sido aprobada.",
+            "speak": "Us informem que la sol·licitud ha estat aprovada."
+          }
+        ]
+      },
+      {
+        "id": "b1-u09-t2",
+        "title": "Estructura de un correo electrónico en catalán",
+        "headers": ["Parte del correo", "Registro formal (vostè)", "Registro cercano (tu / equipo)"],
+        "rows": [
+          {
+            "cells": ["Saludo (siempre con coma)", "Benvolgut senyor Serra, / Benvolguda senyora Mas,", "Bon dia, Joan, / Hola, equip,"],
+            "pron": "[bəm-bul-ɣút sə-ɲó sɛ́-rə]",
+            "es": "Estimado señor Serra, / Buenos días, Joan,",
+            "speak": "Benvolgut senyor Serra, li escric en relació amb la reunió."
+          },
+          {
+            "cells": ["Motivo del mensaje", "En relació amb la seva consulta, li confirmo que...", "T'escric per confirmar-te que..."],
+            "pron": "[ən rə-lə-sjó əm lə sɛ́-βə kun-súl-tə]",
+            "es": "En relación con su consulta, le confirmo que...",
+            "speak": "En relació amb la seva consulta, li confirmo que el termini s'ha ampliat."
+          },
+          {
+            "cells": ["Cierre de cortesía", "Resto a la seva disposició per a qualsevol aclariment.", "Qualsevol cosa, m'ho dius. Gràcies per endavant!"],
+            "pron": "[rɛ́s-tu ə lə sɛ́-βə ðis-pu-zi-sjó]",
+            "es": "Quedo a su disposición para cualquier aclaración.",
+            "speak": "Resto a la seva disposició per a qualsevol aclariment."
+          },
+          {
+            "cells": ["Despedida (siempre con coma)", "Atentament, / Salutacions cordials, / Cordialment,", "Una abraçada, / Salutacions, / Fins demà,"],
+            "pron": "[sə-lu-tə-sjóns kur-ði-áls]",
+            "es": "Atentamente, / Saludos cordiales,",
+            "speak": "Salutacions cordials, Helena Vidal."
+          }
+        ]
+      },
+      {
+        "id": "b1-u09-t3",
+        "title": "Reuniones, plazos y feedback constructivo",
+        "headers": ["Expresión catalana", "Significado", "Ejemplo en reunión"],
+        "rows": [
+          {
+            "cells": ["l'ordre del dia", "el orden del día", "El primer punt de l'ordre del dia és el calendari."],
+            "pron": "[lɔ́r-ðrə ðəl dí-ə]",
+            "es": "El primer punto del orden del día es el calendario.",
+            "speak": "El primer punt de l'ordre del dia és el calendari."
+          },
+          {
+            "cells": ["el termini / lliurar", "el plazo / entregar", "El termini per lliurar la proposta acaba dijous."],
+            "pron": "[əl tər-mí-ni] / [ʎiw-rá]",
+            "es": "El plazo para entregar la propuesta acaba el jueves.",
+            "speak": "El termini per lliurar la proposta acaba dijous."
+          },
+          {
+            "cells": ["ajornar / avançar", "aplazar / adelantar", "Podríem ajornar la trucada fins demà al matí?"],
+            "pron": "[ə-ʒur-ná] / [ə-βən-sá]",
+            "es": "¿Podríamos aplazar la llamada hasta mañana por la mañana?",
+            "speak": "Podríem ajornar la trucada fins demà al matí?"
+          },
+          {
+            "cells": ["donar el vistiplau", "dar el visto bueno", "Només ens falta que direcció ens doni el vistiplau."],
+            "pron": "[du-ná əl βis-ti-pláw]",
+            "es": "Solo nos falta que dirección nos dé el visto bueno.",
+            "speak": "Només ens falta que direcció ens doni el vistiplau."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Benvolguda senyora Ferrer, li adjunto el pressupost actualitzat que ens va demanar.",
+        "es": "Estimada señora Ferrer, le adjunto el presupuesto actualizado que nos pidió.",
+        "pron": "[bəm-bul-ɣú-ðə sə-ɲó-rə fə-ré li əd-ʒún-tu əl prə-su-pɔ́st ək-twə-li-dzát kə ənz βá ðə-mə-ná]",
+        "context": "Correo a cliente",
+        "note": "Saludo formal con coma y pronombres coherentes de 3ª persona ('li', 'va demanar').",
+        "speak": "Benvolguda senyora Ferrer, li adjunto el pressupost actualitzat que ens va demanar."
+      },
+      {
+        "ca": "En relació amb la seva sol·licitud, li informem que el termini s'amplia fins dilluns.",
+        "es": "En relación con su solicitud, le informamos de que el plazo se amplía hasta el lunes.",
+        "pron": "[ən rə-lə-sjó əm lə sɛ́-βə sul-li-si-tút li im-fur-mɛ́m kə əl tər-mí-ni səm-plí-ə finz ði-ʎúns]",
+        "context": "Administración / Cliente",
+        "note": "Recuerda: 'en relació amb' (nunca '*en relació a'), 'sol·licitud' con l·l y 'termini' para plazo.",
+        "speak": "En relació amb la seva sol·licitud, li informem que el termini s'amplia fins dilluns."
+      },
+      {
+        "ca": "Resto a la seva disposició per a qualsevol aclariment. Atentament, Jordi Martí.",
+        "es": "Quedo a su disposición para cualquier aclaración. Atentamente, Jordi Martí.",
+        "pron": "[rɛ́s-tu ə lə sɛ́-βə ðis-pu-zi-sjó pə-rə kwál-sə-βɔ́l ə-klə-ri-mén. ə-tən-tə-mén ʒɔ́r-ði mər-tí]",
+        "context": "Cierre de correo",
+        "note": "'Resto a la seva disposició' (o 'Quedo a la seva disposició') + 'Atentament,' es el cierre estándar perfecto.",
+        "speak": "Resto a la seva disposició per a qualsevol aclariment. Atentament, Jordi Martí."
+      },
+      {
+        "ca": "Podria confirmar-nos si li va bé fer la videoconferència dimarts a les onze?",
+        "es": "¿Podría confirmarnos si le va bien hacer la videoconferencia el martes a las once?",
+        "pron": "[pu-ðrí-ə kum-fir-már-nus si li βá βé fé lə βi-ðə-u-kum-fə-rɛ́n-sjə ði-márs ə ləz ón-zə?]",
+        "context": "Concertar cita",
+        "note": "El condicional 'podria' combinado con 'vostè' transmite máxima cortesía profesional.",
+        "speak": "Podria confirmar-nos si li va bé fer la videoconferència dimarts a les onze?"
+      },
+      {
+        "ca": "Bon dia, equip, us envio l'ordre del dia de la reunió d'aquesta tarda.",
+        "es": "Buenos días, equipo, os envío el orden del día de la reunión de esta tarde.",
+        "pron": "[bɔ́n dí-ə ə-kíp uz əm-bí-u lɔ́r-ðrə ðəl dí-ə ðə lə rə-w-njó ðə-kɛ́s-tə tár-ðə]",
+        "context": "Correo interno",
+        "note": "En comunicaciones internas en Barcelona es muy habitual saludar con 'Bon dia, equip,' seguido de coma.",
+        "speak": "Bon dia, equip, us envio l'ordre del dia de la reunió d'aquesta tarda."
+      },
+      {
+        "ca": "Com que falten algunes dades, proposo ajornar el lliurament fins dimecres.",
+        "es": "Como faltan algunos datos, propongo aplazar la entrega hasta el miércoles.",
+        "pron": "[kɔ́m kə fál-tən əl-ɣú-nəz ðá-ðəs pru-pɔ́-zu ə-ʒur-ná əl ʎiw-rə-mén finz ði-mɛ́-krəs]",
+        "context": "Gestión de plazos",
+        "note": "'ajornar' (aplazar) y 'lliurament' (entrega) son términos esenciales en gestión de proyectos.",
+        "speak": "Com que falten algunes dades, proposo ajornar el lliurament fins dimecres."
+      },
+      {
+        "ca": "Valoro molt la feina que has fet; només ajustaria els gràfics del final perquè es vegin més clars.",
+        "es": "Valoro mucho el trabajo que has hecho; solo ajustaría los gráficos del final para que se vean más claros.",
+        "pron": "[bə-ló-ru mól lə fɛ́j-nə kə áz fét nu-més ə-ʒus-tə-rí-ə əlz ɣrá-figz ðəl fi-nál pər-kɛ́ əz βɛ́-ʒim més klárs]",
+        "context": "Feedback en equipo",
+        "note": "El condicional ('ajustaria') suaviza el feedback y lo vuelve constructivo y colaborativo.",
+        "speak": "Valoro molt la feina que has fet; només ajustaria els gràfics del final perquè es vegin més clars."
+      },
+      {
+        "ca": "Un cop tinguem el vistiplau del client, publicarem la nova versió del web.",
+        "es": "Una vez tengamos el visto bueno del cliente, publicaremos la nueva versión de la web.",
+        "pron": "[uŋ kɔ́p tiŋ-ɡɛ́m əl βis-ti-pláw ðəl kli-ɛ́n pu-βli-kə-rɛ́m lə nɔ́-βə βər-sjó ðəl wɛ́p]",
+        "context": "Tecnología / Producto",
+        "note": "'el vistiplau' se escribe en una sola palabra en catalán.",
+        "speak": "Un cop tinguem el vistiplau del client, publicarem la nova versió del web."
+      },
+      {
+        "ca": "Agraeixo molt la vostra col·laboració per treure endavant aquest projecte.",
+        "es": "Agradezco mucho vuestra colaboración para sacar adelante este proyecto.",
+        "pron": "[ə-ɣrə-ɛ́-ʃu mól lə βɔ́s-trə kul-lə-βu-rə-sjó pər trɛ́w-rə ən-də-βán ə-kɛ́t pru-ʒɛ́k-tə]",
+        "context": "Agradecimiento",
+        "note": "'agrair' es incoativo ('agraeixo'); 'treure endavant' significa 'sacar adelante'.",
+        "speak": "Agraeixo molt la vostra col·laboració per treure endavant aquest projecte."
+      },
+      {
+        "ca": "Disculpi les molèsties; farem el seguiment de la incidència avui mateix. Salutacions cordials,",
+        "es": "Disculpe las molestias; haremos el seguimiento de la incidencia hoy mismo. Saludos cordiales,",
+        "pron": "[dis-kúl-pi ləz mu-lɛ́s-tjəs fə-rɛ́m əl sə-ɣi-mén də lə in-si-ðɛ́n-sjə ə-βúj mə-téʃ. sə-lu-tə-sjóns kur-ði-áls]",
+        "context": "Atención al cliente",
+        "note": "'Disculpi' es imperativo formal de 'vostè' (3ª persona del subjuntivo).",
+        "speak": "Disculpi les molèsties; farem el seguiment de la incidència avui mateix. Salutacions cordials."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*Estimat senyor Puig:",
+        "correct": "Benvolgut senyor Puig,",
+        "explanation": "Dos reglas de oro en correos catalanes: 'Estimat' se reserva para familia o amigos (en lo profesional se usa 'Benvolgut / Benvolguda'), y tras el saludo va COMA (,), nunca dos puntos (:).",
+        "speak": "Benvolgut senyor Puig,"
+      },
+      {
+        "wrong": "*El plaç per presentar la sol·licitud acaba divendres.",
+        "correct": "El termini per presentar la sol·licitud acaba divendres.",
+        "explanation": "'*plaç' es un castellanismo incorrecto. En catalán estándar, 'plazo' es siempre 'termini'.",
+        "speak": "El termini per presentar la sol·licitud acaba divendres."
+      },
+      {
+        "wrong": "*Li adjunto el contracte. Si tens algun dubte, truca'm.",
+        "correct": "Li adjunto el contracte. Si té algun dubte, truqui'm.",
+        "explanation": "Nunca mezcles 'vostè' ('Li') con 'tu' ('tens', 'truca'm') en el mismo correo. Mantén todo en 3ª persona ('té', 'truqui'm') o todo en 2ª ('t'adjunto', 'tens', 'truca'm').",
+        "speak": "Li adjunto el contracte. Si té algun dubte, truqui'm."
+      },
+      {
+        "wrong": "*En relació a la seva consulta, li confirmem la cita.",
+        "correct": "En relació amb la seva consulta, li confirmem la cita.",
+        "explanation": "La locución normativa en catalán es siempre 'en relació amb' (o 'amb relació a'), nunca '*en relació a'.",
+        "speak": "En relació amb la seva consulta, li confirmem la cita."
+      },
+      {
+        "wrong": "*Gràcies per la seva colaboració i per aplazar la reunió.",
+        "correct": "Gràcies per la seva col·laboració i per ajornar la reunió.",
+        "explanation": "'col·laboració' lleva ela geminada (l·l) y 'aplazar' en catalán es 'ajornar'.",
+        "speak": "Gràcies per la seva col·laboració i per ajornar la reunió."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "benvolgut / benvolguda",
+        "pron": "[bəm-bul-ɣút] / [bəm-bul-ɣú-ðə]",
+        "translation": "estimado / estimada (formal)",
+        "pos": "adj.",
+        "example": "Benvolguda senyora Rovira, li agraeixo la resposta tan ràpida.",
+        "exampleEs": "Estimada señora Rovira, le agradezco la respuesta tan rápida.",
+        "speak": "benvolgut, benvolguda",
+        "speakExample": "Benvolguda senyora Rovira, li agraeixo la resposta tan ràpida."
+      },
+      {
+        "term": "atentament",
+        "pron": "[ə-tən-tə-mén]",
+        "translation": "atentamente",
+        "pos": "adv.",
+        "example": "Quedo a l'espera de la seva confirmació. Atentament,",
+        "exampleEs": "Quedo a la espera de su confirmación. Atentamente,",
+        "speak": "atentament",
+        "speakExample": "Quedo a l'espera de la seva confirmació. Atentament."
+      },
+      {
+        "term": "salutacions cordials",
+        "pron": "[sə-lu-tə-sjóns kur-ði-áls]",
+        "translation": "saludos cordiales",
+        "pos": "expr.",
+        "example": "Moltes gràcies per la seva atenció. Salutacions cordials,",
+        "exampleEs": "Muchas gracias por su atención. Saludos cordiales,",
+        "speak": "salutacions cordials",
+        "speakExample": "Moltes gràcies per la seva atenció. Salutacions cordials."
+      },
+      {
+        "term": "vostè",
+        "pron": "[bus-tɛ́]",
+        "translation": "usted",
+        "pos": "pron.",
+        "example": "Quan li aniria bé a vostè fer una trucada breu?",
+        "exampleEs": "¿Cuándo le vendría bien a usted hacer una llamada breve?",
+        "speak": "vostè",
+        "speakExample": "Quan li aniria bé a vostè fer una trucada breu?"
+      },
+      {
+        "term": "termini",
+        "pron": "[tər-mí-ni]",
+        "translation": "plazo",
+        "pos": "nom m.",
+        "example": "Hem de complir el termini pactat amb el proveïdor.",
+        "exampleEs": "Debemos cumplir el plazo pactado con el proveedor.",
+        "speak": "termini",
+        "speakExample": "Hem de complir el termini pactat amb el proveïdor."
+      },
+      {
+        "term": "ordre del dia",
+        "pron": "[ɔ́r-ðrə ðəl dí-ə]",
+        "translation": "orden del día",
+        "pos": "nom m.",
+        "example": "Puc afegir un punt a l'ordre del dia de demà?",
+        "exampleEs": "¿Puedo añadir un punto al orden del día de mañana?",
+        "speak": "ordre del dia",
+        "speakExample": "Puc afegir un punt a l'ordre del dia de demà?"
+      },
+      {
+        "term": "ajornar",
+        "pron": "[ə-ʒur-ná]",
+        "translation": "aplazar / posponer",
+        "pos": "verb",
+        "example": "Hem decidit ajornar la presentació fins a la setmana vinent.",
+        "exampleEs": "Hemos decidido aplazar la presentación hasta la semana que viene.",
+        "speak": "ajornar",
+        "speakExample": "Hem decidit ajornar la presentació fins a la setmana vinent."
+      },
+      {
+        "term": "adjuntar",
+        "pron": "[əd-ʒun-tá]",
+        "translation": "adjuntar",
+        "pos": "verb",
+        "example": "Li adjunto la factura en format PDF.",
+        "exampleEs": "Le adjunto la factura en formato PDF.",
+        "speak": "adjuntar",
+        "speakExample": "Li adjunto la factura en format PDF."
+      },
+      {
+        "term": "lliurar",
+        "pron": "[ʎiw-rá]",
+        "translation": "entregar",
+        "pos": "verb",
+        "example": "Cal lliurar la memòria del projecte abans de les tres.",
+        "exampleEs": "Hay que entregar la memoria del proyecto antes de las tres.",
+        "speak": "lliurar",
+        "speakExample": "Cal lliurar la memòria del projecte abans de les tres."
+      },
+      {
+        "term": "col·laboració",
+        "pron": "[kul-lə-βu-rə-sjó]",
+        "translation": "colaboración",
+        "pos": "nom f.",
+        "example": "Gràcies per endavant per la vostra col·laboració.",
+        "exampleEs": "Gracias de antemano por vuestra colaboración.",
+        "speak": "col·laboració",
+        "speakExample": "Gràcies per endavant per la vostra col·laboració."
+      },
+      {
+        "term": "sol·licitud",
+        "pron": "[sul-li-si-tút]",
+        "translation": "solicitud",
+        "pos": "nom f.",
+        "example": "Ja hem tramitat la seva sol·licitud de canvi d'horari.",
+        "exampleEs": "Ya hemos tramitado su solicitud de cambio de horario.",
+        "speak": "sol·licitud",
+        "speakExample": "Ja hem tramitat la seva sol·licitud de canvi d'horari."
+      },
+      {
+        "term": "vistiplau",
+        "pron": "[bis-ti-pláw]",
+        "translation": "visto bueno",
+        "pos": "nom m.",
+        "example": "Quan tingui el seu vistiplau, enviarem la comanda.",
+        "exampleEs": "Cuando tenga su visto bueno, enviaremos el pedido.",
+        "speak": "vistiplau",
+        "speakExample": "Quan tingui el seu vistiplau, enviarem la comanda."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Dos correus i una reunió de dilluns",
+    "context": "Comunicación interna y externa · Empresa tecnológica en el 22@ (Barcelona)",
+    "paragraphs": [
+      {
+        "ca": "Dilluns a primera hora, l'Helena obre la safata d'entrada i respon primer a una clienta externa: «Benvolguda senyora Casals, en relació amb la seva sol·licitud de divendres, li adjunto la proposta revisada i el nou calendari. Si hi dona el vistiplau abans de dimecres, podrem mantenir el termini previst per a finals de mes. Resto a la seva disposició per a qualsevol aclariment. Atentament, Helena Vidal».",
+        "es": "El lunes a primera hora, Helena abre la bandeja de entrada y responde primero a una clienta externa: «Estimada señora Casals, en relación con su solicitud del viernes, le adjunto la propuesta revisada y el nuevo calendario. Si da el visto bueno antes del miércoles, podremos mantener el plazo previsto para finales de mes. Quedo a su disposición para cualquier aclaración. Atentamente, Helena Vidal».",
+        "speak": "Dilluns a primera hora, l'Helena obre la safata d'entrada i respon primer a una clienta externa: Benvolguda senyora Casals, en relació amb la seva sol·licitud de divendres, li adjunto la proposta revisada i el nou calendari. Si hi dona el vistiplau abans de dimecres, podrem mantenir el termini previst per a finals de mes. Resto a la seva disposició per a qualsevol aclariment. Atentament, Helena Vidal."
+      },
+      {
+        "ca": "Tot seguit, envia un segon missatge, aquest cop amb un to més proper, al seu equip del districte 22@: «Bon dia, equip, us passo l'ordre del dia de la reunió de les deu. Haurem d'ajornar la migració del servidor fins dijous, però la resta de tasques es poden lliurar segons el pla. Gràcies per endavant per la vostra col·laboració. Fins ara, Helena».",
+        "es": "A continuación, envía un segundo mensaje, esta vez con un tono más cercano, a su equipo del distrito 22@: «Buenos días, equipo, os paso el orden del día de la reunión de las diez. Tendremos que aplazar la migración del servidor hasta el jueves, pero el resto de tareas se pueden entregar según el plan. Gracias de antemano por vuestra colaboración. Hasta ahora, Helena».",
+        "speak": "Tot seguit, envia un segon missatge, aquest cop amb un to més proper, al seu equip del districte 22@: Bon dia, equip, us passo l'ordre del dia de la reunió de les deu. Haurem d'ajornar la migració del servidor fins dijous, però la resta de tasques es poden lliurar segons el pla. Gràcies per endavant per la vostra col·laboració. Fins ara, Helena."
+      },
+      {
+        "ca": "Durant la reunió, el Xavier presenta el prototip i rep comentaris constructius de tota la taula. Ningú no critica de manera brusca: primer destaquen els punts forts del disseny i després proposen dues millores concretes amb frases en condicional, com «podríem simplificar aquest formulari». En mitja hora tanquen els acords i surten amb les prioritats de la setmana ben clares.",
+        "es": "Durante la reunión, Xavier presenta el prototipo y recibe comentarios constructivos de toda la mesa. Nadie critica de manera brusca: primero destacan los puntos fuertes del diseño y después proponen dos mejoras concretas con frases en condicional, como «podríamos simplificar este formulario». En media hora cierran los acuerdos y salen con las prioridades de la semana bien claras.",
+        "speak": "Durant la reunió, el Xavier presenta el prototip i rep comentaris constructius de tota la taula. Ningú no critica de manera brusca: primer destaquen els punts forts del disseny i després proposen dues millores concretes amb frases en condicional, com podríem simplificar aquest formulari. En mitja hora tanquen els acords i surten amb les prioritats de la setmana ben clares."
+      }
+    ],
+    "glossary": [
+      { "word": "safata d'entrada", "meaning": "bandeja de entrada", "note": "Término habitual de correo electrónico en catalán." },
+      { "word": "sol·licitud", "meaning": "solicitud", "note": "Escrita con ela geminada (l·l)." },
+      { "word": "vistiplau", "meaning": "visto bueno", "note": "En una sola palabra; con el verbo 'donar el vistiplau'." },
+      { "word": "termini", "meaning": "plazo", "note": "Evita el castellanismo '*plaç'." },
+      { "word": "ajornar", "meaning": "aplazar", "note": "Sinónimo profesional de posponer una tarea o cita." },
+      { "word": "lliurar", "meaning": "entregar", "note": "Verbo estándar en contextos laborales y académicos." }
+    ],
+    "comprehension": [
+      {
+        "id": "b1-u09-q1",
+        "question": "Quin registre fa servir l'Helena en el primer correu adreçat a la senyora Casals?",
+        "options": [
+          "Tracte de 'tu' amb un comiat molt informal",
+          "Tracte formal de 'vostè' amb 'Benvolguda' i 'Atentament'",
+          "Un missatge breu sense salutació ni signatura"
+        ],
+        "correctIndex": 1,
+        "explanation": "El primer correo usa 'Benvolguda senyora Casals,', 'la seva', 'li adjunto', 'dona' y cierra con 'Atentament,'."
+      },
+      {
+        "id": "b1-u09-q2",
+        "question": "Quin canvi de calendari comunica l'Helena al seu equip intern?",
+        "options": [
+          "Que han d'ajornar la migració del servidor fins dijous",
+          "Que s'anul·la la reunió de les deu",
+          "Que avancen el termini final a dimarts"
+        ],
+        "correctIndex": 0,
+        "explanation": "En el segundo párrafo dice: 'Haurem d'ajornar la migració del servidor fins dijous'."
+      },
+      {
+        "id": "b1-u09-q3",
+        "question": "Com dona feedback l'equip al prototip del Xavier?",
+        "options": [
+          "Assenyalant només els errors sense proposar solucions",
+          "Enviant un informe per escrit la setmana següent",
+          "Destacant primer els punts forts i proposant millores concretes en condicional"
+        ],
+        "correctIndex": 2,
+        "explanation": "El tercer párrafo explica que primero destacan los puntos fuertes y después proponen mejoras con condicional ('podríem simplificar...')."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "b1-u09-mp1",
+        "instruction": "Distingue los pronombres formales 'vostè' (è abierta) y 'vós' (ó cerrada)",
+        "pair": [
+          { "text": "vostè", "pron": "[bus-tɛ́]", "meaning": "usted (3ª pers. singular, trato formal)", "speak": "Com prefereix vostè?" },
+          { "text": "vós", "pron": "[bós]", "meaning": "vos (2ª pers. plural, trato institucional)", "speak": "Vós podeu signar aquí." }
+        ],
+        "targetIndex": 0,
+        "explanation": "'vostè' lleva è abierta y se conjuga en 3ª persona singular; 'vós' lleva ó cerrada (uno de los 15 diacríticos oficiales) y usa verbos en 2ª persona plural."
+      },
+      {
+        "id": "b1-u09-mp2",
+        "instruction": "Escucha el contraste entre la ela geminada (l·l) y el dígrafo palatal (ll)",
+        "pair": [
+          { "text": "col·laborar", "pron": "[kul-lə-βu-rá]", "meaning": "colaborar (sonido [lː] alargado)", "speak": "col·laborar" },
+          { "text": "collir", "pron": "[ku-ʎí]", "meaning": "coger / recoger (sonido palatal [ʎ])", "speak": "collir" }
+        ],
+        "targetIndex": 0,
+        "explanation": "La ela geminada 'l·l' jamás suena como 'll' [ʎ]; se articula apoyando la punta de la lengua como una doble 'l' suave."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "b1-u09-c1",
+        "context": "Intercambio formal de correo/llamada con un cliente externo usando 'vostè'.",
+        "lines": [
+          {
+            "speaker": "Helena",
+            "gender": "f",
+            "text": "___ senyor Rovira, li escric per confirmar la reunió de demà.",
+            "answer": "Benvolgut",
+            "accepted": ["Benvolgut"],
+            "hint": "Saludo formal masculino en catalán"
+          },
+          {
+            "speaker": "Senyor Rovira",
+            "gender": "m",
+            "text": "Gràcies! Podria confirmar-me quin és el ___ màxim per lliurar els documents?",
+            "answer": "termini",
+            "accepted": ["termini"],
+            "hint": "Equivalente catalán de 'plazo' (nunca '*plaç')"
+          },
+          {
+            "speaker": "Helena",
+            "gender": "f",
+            "text": "En relació ___ la seva consulta, té marge fins divendres a les dues.",
+            "answer": "amb",
+            "accepted": ["amb"],
+            "hint": "Preposición normativa tras 'en relació'"
+          },
+          {
+            "speaker": "Senyor Rovira",
+            "gender": "m",
+            "text": "Molt bé, li agraeixo la gestió. Salutacions ___.",
+            "answer": "cordials",
+            "accepted": ["cordials"],
+            "hint": "Despedida formal 'Salutacions ___'"
+          }
+        ]
+      },
+      {
+        "id": "b1-u09-c2",
+        "context": "Reunión semanal de equipo organizando entregas y dando feedback.",
+        "lines": [
+          {
+            "speaker": "Xavier",
+            "gender": "m",
+            "text": "Bon dia! Comencem pel primer punt de l'___ del dia: l'estat del llançament.",
+            "answer": "ordre",
+            "accepted": ["ordre"],
+            "hint": "Lista de temas de una reunión ('l'___ del dia')"
+          },
+          {
+            "speaker": "Laia",
+            "gender": "f",
+            "text": "Tenim un bloqueig tècnic; crec que hauríem d'___ la publicació dos dies.",
+            "answer": "ajornar",
+            "accepted": ["ajornar"],
+            "hint": "Verbo catalán para 'aplazar'"
+          },
+          {
+            "speaker": "Xavier",
+            "gender": "m",
+            "text": "D'acord. Un cop tinguem el ___ de direcció, avisarem el client.",
+            "answer": "vistiplau",
+            "accepted": ["vistiplau"],
+            "hint": "Equivalente de 'visto bueno' (en una sola palabra)"
+          },
+          {
+            "speaker": "Laia",
+            "gender": "f",
+            "text": "Perfecte! Gràcies a tots per la vostra ___, fem un molt bon equip.",
+            "answer": "col·laboració",
+            "accepted": ["col·laboració"],
+            "hint": "Recuerda la ela geminada (l·l)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "b1-u09-wt1",
+        "prompt": "Estimada señora Mas, le adjunto el informe solicitado.",
+        "tiles": ["li adjunto", "Benvolguda", "senyora Mas,", "sol·licitat.", "l'informe"],
+        "answer": "Benvolguda senyora Mas, li adjunto l'informe sol·licitat.",
+        "speak": "Benvolguda senyora Mas, li adjunto l'informe sol·licitat."
+      },
+      {
+        "id": "b1-u09-wt2",
+        "prompt": "El plazo para entregar la propuesta acaba el jueves.",
+        "tiles": ["acaba dijous.", "per lliurar", "El termini", "la proposta"],
+        "answer": "El termini per lliurar la proposta acaba dijous.",
+        "speak": "El termini per lliurar la proposta acaba dijous."
+      },
+      {
+        "id": "b1-u09-wt3",
+        "prompt": "Quedo a su disposición para cualquier aclaración.",
+        "tiles": ["disposició", "Resto a la seva", "aclariment.", "per a qualsevol"],
+        "answer": "Resto a la seva disposició per a qualsevol aclariment.",
+        "speak": "Resto a la seva disposició per a qualsevol aclariment."
+      },
+      {
+        "id": "b1-u09-wt4",
+        "prompt": "¿Podríamos aplazar la reunión hasta mañana por la mañana?",
+        "tiles": ["fins demà", "la reunió", "Podríem ajornar", "al matí?"],
+        "answer": "Podríem ajornar la reunió fins demà al matí?",
+        "speak": "Podríem ajornar la reunió fins demà al matí?"
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "b1-u09-es1",
+        "sentence": "Benvolgut senyor Serra: li envio la factura d'aquest mes.",
+        "wrongSegment": "Serra:",
+        "correction": "Serra,",
+        "accepted": ["Serra,"],
+        "explanation": "En catalán, tras el saludo de una carta o correo se escribe siempre coma (,), nunca dos puntos (:)."
+      },
+      {
+        "id": "b1-u09-es2",
+        "sentence": "Us recordem que el plaç d'inscripció tanca demà a les vuit.",
+        "wrongSegment": "plaç",
+        "correction": "termini",
+        "accepted": ["termini"],
+        "explanation": "'*plaç' es un barbarismo del español; el término normativo en catalán es 'termini'."
+      },
+      {
+        "id": "b1-u09-es3",
+        "sentence": "En relació a la seva consulta, li respondrem abans de divendres.",
+        "wrongSegment": "En relació a",
+        "correction": "En relació amb",
+        "accepted": ["En relació amb", "Amb relació a"],
+        "explanation": "La forma correcta es 'En relació amb' (o 'Amb relació a'), nunca '*En relació a'."
+      },
+      {
+        "id": "b1-u09-es4",
+        "sentence": "Li adjunto el pressupost; si tens qualsevol dubte, avisi'm.",
+        "wrongSegment": "tens",
+        "correction": "té",
+        "accepted": ["té"],
+        "explanation": "El correo está en trato de 'vostè' ('Li adjunto', 'avisi'm'); por coherencia debe usarse 3ª persona ('té') y no 'tu' ('tens')."
+      }
+    ],
+    "transform": [
+      {
+        "id": "b1-u09-tr1",
+        "instruction": "Pasa esta frase de trato informal ('tu') a formal ('vostè')",
+        "source": "Et passo el document; si pots, revisa'l abans de demà.",
+        "target": "Li passo el document; si pot, revisi'l abans de demà.",
+        "accepted": [
+          "Li passo el document; si pot, revisi'l abans de demà.",
+          "Li passo el document; si pot, el revisi abans de demà.",
+          "Li passo el document. Si pot, revisi'l abans de demà."
+        ],
+        "hint": "et -> li, pots -> pot, revisa'l -> revisi'l.",
+        "speak": "Li passo el document; si pot, revisi'l abans de demà."
+      },
+      {
+        "id": "b1-u09-tr2",
+        "instruction": "Corrige el saludo y la despedida al estándar catalán formal",
+        "source": "Estimat senyor Pons: gràcies per tot. Un cordial saludo.",
+        "target": "Benvolgut senyor Pons, gràcies per tot. Salutacions cordials,",
+        "accepted": [
+          "Benvolgut senyor Pons, gràcies per tot. Salutacions cordials,",
+          "Benvolgut senyor Pons, gràcies per tot. Salutacions cordials.",
+          "Benvolgut senyor Pons, gràcies per tot. Atentament,"
+        ],
+        "hint": "Benvolgut + coma (,) + Salutacions cordials,",
+        "speak": "Benvolgut senyor Pons, gràcies per tot. Salutacions cordials."
+      },
+      {
+        "id": "b1-u09-tr3",
+        "instruction": "Suaviza esta crítica directa usando condicional constructivo ('podríem' o 'milloraria')",
+        "source": "Aquest resum és massa llarg; talla la meitat del text.",
+        "target": "Aquest resum és una mica llarg; podríem escurçar la meitat del text.",
+        "accepted": [
+          "Aquest resum és una mica llarg; podríem escurçar la meitat del text.",
+          "Aquest resum és massa llarg; podríem escurçar la meitat del text.",
+          "Aquest resum és massa llarg; podríem retallar la meitat del text."
+        ],
+        "hint": "Sustituye el imperativo por 'podríem escurçar' o 'podríem retallar'.",
+        "speak": "Aquest resum és una mica llarg; podríem escurçar la meitat del text."
+      },
+      {
+        "id": "b1-u09-tr4",
+        "instruction": "Reescribe eliminando los dos errores profesionales ('en relació a' y 'plaç')",
+        "source": "En relació a la comanda, el plaç s'acaba demà.",
+        "target": "En relació amb la comanda, el termini s'acaba demà.",
+        "accepted": [
+          "En relació amb la comanda, el termini s'acaba demà.",
+          "Amb relació a la comanda, el termini s'acaba demà."
+        ],
+        "hint": "'En relació amb' + 'el termini'.",
+        "speak": "En relació amb la comanda, el termini s'acaba demà."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "b1-u09-d1",
+        "audioText": "Benvolguda senyora Puig, li adjunto la factura d'aquest mes.",
+        "accepted": [
+          "Benvolguda senyora Puig, li adjunto la factura d'aquest mes",
+          "Benvolguda senyora Puig, li adjunto la factura d'aquest mes."
+        ],
+        "hint": "Recuerda la coma tras el saludo y 'd'aquest' apostrofado.",
+        "es": "Estimada señora Puig, le adjunto la factura de este mes."
+      },
+      {
+        "id": "b1-u09-d2",
+        "audioText": "Moltes gràcies per la seva col·laboració. Atentament,",
+        "accepted": [
+          "Moltes gràcies per la seva col·laboració. Atentament,",
+          "Moltes gràcies per la seva col·laboració. Atentament.",
+          "Moltes gràcies per la seva col·laboració. Atentament"
+        ],
+        "hint": "Atento a la ela geminada en 'col·laboració'.",
+        "es": "Muchas gracias por su colaboración. Atentamente,"
+      },
+      {
+        "id": "b1-u09-d3",
+        "audioText": "Hem decidit ajornar la reunió fins dimarts al matí.",
+        "accepted": [
+          "Hem decidit ajornar la reunió fins dimarts al matí",
+          "Hem decidit ajornar la reunió fins dimarts al matí."
+        ],
+        "hint": "'ajornar' = aplazar.",
+        "es": "Hemos decidido aplazar la reunión hasta el martes por la mañana."
+      },
+      {
+        "id": "b1-u09-d4",
+        "audioText": "El termini per presentar la sol·licitud acaba divendres.",
+        "accepted": [
+          "El termini per presentar la sol·licitud acaba divendres",
+          "El termini per presentar la sol·licitud acaba divendres."
+        ],
+        "hint": "'termini' + 'sol·licitud' con ela geminada.",
+        "es": "El plazo para presentar la solicitud acaba el viernes."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "b1-u09-rt1",
+        "es": "Estimado señor Soler, le confirmo que hemos recibido su solicitud.",
+        "accepted": [
+          "Benvolgut senyor Soler, li confirmo que hem rebut la seva sol·licitud.",
+          "Benvolgut senyor Soler, li confirmo que hem rebut la seva sol·licitud"
+        ],
+        "hint": "Benvolgut + coma + li confirmo + sol·licitud.",
+        "speak": "Benvolgut senyor Soler, li confirmo que hem rebut la seva sol·licitud."
+      },
+      {
+        "id": "b1-u09-rt2",
+        "es": "¿Podría enviarnos el presupuesto antes del final de la semana?",
+        "accepted": [
+          "Podria enviar-nos el pressupost abans de final de setmana?",
+          "Podria enviar-nos el pressupost abans del final de la setmana?",
+          "Ens podria enviar el pressupost abans de final de setmana?"
+        ],
+        "hint": "Condicional formal 'Podria' + 'pressupost'.",
+        "speak": "Podria enviar-nos el pressupost abans de final de setmana?"
+      },
+      {
+        "id": "b1-u09-rt3",
+        "es": "Quedo a su disposición para cualquier duda. Saludos cordiales.",
+        "accepted": [
+          "Resto a la seva disposició per a qualsevol dubte. Salutacions cordials.",
+          "Quedo a la seva disposició per a qualsevol dubte. Salutacions cordials.",
+          "Resto a la seva disposició per a qualsevol dubte. Salutacions cordials,"
+        ],
+        "hint": "'Resto / Quedo a la seva disposició' + 'Salutacions cordials'.",
+        "speak": "Resto a la seva disposició per a qualsevol dubte. Salutacions cordials."
+      },
+      {
+        "id": "b1-u09-rt4",
+        "es": "Tendremos que aplazar el plazo de entrega hasta el lunes.",
+        "accepted": [
+          "Haurem d'ajornar el termini de lliurament fins dilluns.",
+          "Haurem d'ajornar el termini de lliurament fins a dilluns."
+        ],
+        "hint": "'Haurem d'ajornar' + 'el termini de lliurament'.",
+        "speak": "Haurem d'ajornar el termini de lliurament fins dilluns."
+      },
+      {
+        "id": "b1-u09-rt5",
+        "es": "En relación con el orden del día, falta el visto bueno de dirección.",
+        "accepted": [
+          "En relació amb l'ordre del dia, falta el vistiplau de direcció.",
+          "En relació amb l'ordre del dia, hi falta el vistiplau de direcció."
+        ],
+        "hint": "'En relació amb' + 'l'ordre del dia' + 'el vistiplau'.",
+        "speak": "En relació amb l'ordre del dia, falta el vistiplau de direcció."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Helena",
+        "gender": "f",
+        "text": "Bon dia, Xavier! Has pogut revisar l'esborrany del correu per a la senyora Casals?",
+        "es": "¡Buenos días, Xavier! ¿Has podido revisar el borrador del correo para la señora Casals?",
+        "pron": "[bɔ́n dí-ə ʃə-βjé! ás pu-ɣút rə-βi-zá ləz-βu-ráɲ ðəl ku-rɛ́w pə-rə lə sə-ɲó-rə kə-záls?]"
+      },
+      {
+        "speaker": "Xavier",
+        "gender": "m",
+        "text": "Sí, ara mateix l'acabo de llegir. El to formal de vostè està impecable, molt clar i polit.",
+        "es": "Sí, ahora mismo lo acabo de leer. El tono formal de usted está impecable, muy claro y pulido.",
+        "pron": "[sí á-rə mə-téʃ lə-ká-βu ðə ʎə-ʒí. əl tɔ́ fur-mál də βus-tɛ́ əs-tá im-pə-ká-βlə mól klá i pu-lít]"
+      },
+      {
+        "speaker": "Helena",
+        "gender": "f",
+        "text": "Genial! Creus que hauríem d'ajustar alguna cosa abans d'enviar-l'hi?",
+        "es": "¡Genial! ¿Crees que deberíamos ajustar alguna cosa antes de enviárselo?",
+        "pron": "[ʒə-ni-ál! krɛ́ws kə əw-rí-əm də-ʒus-tá əl-ɣú-nə kɔ́-zə ə-βánz ðəm-bi-ár-li?]"
+      },
+      {
+        "speaker": "Xavier",
+        "gender": "m",
+        "text": "Només un detall: especificaria el termini exacte perquè tingui temps de donar-nos el vistiplau.",
+        "es": "Solo un detalle: especificaría el plazo exacto para que tenga tiempo de darnos el visto bueno.",
+        "pron": "[nu-més un də-táʎ əs-pə-si-fi-kə-rí-ə əl tər-mí-ni əg-zák-tə pər-kɛ́ tíŋ-ɡi tɛ́ms də ðu-nár-nuz əl βis-ti-pláw]"
+      },
+      {
+        "speaker": "Helena",
+        "gender": "f",
+        "text": "Molt bon punt! I pel que fa a la reunió interna d'avui, mantenim l'ordre del dia?",
+        "es": "¡Muy buen punto! Y en cuanto a la reunión interna de hoy, ¿mantenemos el orden del día?",
+        "pron": "[mól bɔ́m pún! i pəl kə fá ə lə rə-w-njó in-tɛ́r-nə ðə-βúj mən-tə-ním lɔ́r-ðrə ðəl dí-ə?]"
+      },
+      {
+        "speaker": "Xavier",
+        "gender": "m",
+        "text": "Sí, però proposaria d'ajornar la revisió del servidor fins demà perquè encara falten proves.",
+        "es": "Sí, pero propondría aplazar la revisión del servidor hasta mañana porque todavía faltan pruebas.",
+        "pron": "[sí pə-rɔ́ pru-pu-zə-rí-ə ðə-ʒur-ná lə rə-βi-zjó ðəl sər-βi-ðó finz ðə-má pər-kɛ́ əŋ-ká-rə fál-təm prɔ́-βəs]"
+      },
+      {
+        "speaker": "Helena",
+        "gender": "f",
+        "text": "Cap problema, ho canvio ara i envio l'actualització a l'equip.",
+        "es": "Sin problema, lo cambio ahora y envío la actualización al equipo.",
+        "pron": "[káp pru-βlɛ́-mə u kəm-bí-u á-rə i əm-bí-u lək-twə-li-dzə-sjó ə lə-kíp]"
+      },
+      {
+        "speaker": "Xavier",
+        "gender": "m",
+        "text": "Gràcies per la rapidesa, Helena! Ens veiem a les deu a la sala de reunions.",
+        "es": "¡Gracias por la rapidez, Helena! Nos vemos a las diez en la sala de reuniones.",
+        "pron": "[ɣrá-sjəs pər lə rə-pi-ðɛ́-zə ə-lɛ́-nə! ənz βə-jɛ́m ə ləz ðɛ́w ə lə sá-lə ðə rə-w-njóns]"
+      }
+    ],
+    "shadowingTips": "En este diálogo oirás dos registros en acción: el tono cercano entre compañeros ('Has pogut', 'ho canvio') y el uso del condicional para suavizar sugerencias ('especificaria', 'proposaria'). Practica la pronunciación limpia de 'termini', 'vistiplau', 'ajornar' y 'ordre del dia' con ritmo profesional pausado.",
+    "ai_prompts": {
+      "roleplay": "Simulemos dos situaciones laborales en Barcelona en catalán de nivel B1: primero eres un cliente externo a quien debo escribir/hablar de 'vostè' para ajustar un plazo (termini) y pedir su visto bueno (vistiplau); después eres un compañero de equipo a quien doy feedback constructivo sobre una presentación usando el condicional. Corrige brevemente en español si mezclo 'tu' y 'vostè' o uso castellanismos como '*plaç' o '*en relació a'.",
+      "bilingual_quiz": "Hazme un test de 8 ítems de catalán profesional: dame frases informales para pasar a 'vostè', encabezados de correo con errores sutiles (dos puntos, 'Estimat', 'en relació a', falta de l·l) y vocabulario de reuniones. Evalúa una respuesta cada vez.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario laboral: benvolgut, atentament, salutacions cordials, vostè, termini, ordre del dia, ajornar, adjuntar, lliurar, col·laboració, sol·licitud, vistiplau. Dime el contexto en español y pídeme que responda con una frase profesional real en catalán."
+    }
+  }
+}

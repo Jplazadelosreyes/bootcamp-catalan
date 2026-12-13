@@ -1,0 +1,811 @@
+{
+  "id": "a1-u08",
+  "level": "A1",
+  "cpnlEquivalence": "CPNL · Nivell Inicial",
+  "unitNumber": 8,
+  "title": "Al Forn, al Mercat i al Restaurant",
+  "subtitle": "Pedir con cortesía, comida cotidiana, precios y cantidades",
+  "estimatedMinutes": 30,
+  "objective": "Desenvolverse con naturalidad y cortesía en panaderías (forns), mercados de barrio y restaurantes de Cataluña: pedir cantidades y platos, preguntar precios, distinguir los nombres de las comidas y evitar los falsos amigos más frecuentes.",
+  "theory": {
+    "summary": "En los comercios y restaurantes de Cataluña el trato diario es directo pero muy cortés: en lugar de 'vull' (que puede sonar brusco), se usan fórmulas como 'Voldria...' (quisiera) o 'Em posa..., si us plau?' (¿me pone...?). Además, conviene dominar tres contrastes con el español: 'el compte' es masculino, 'les postres' es femenino plural, y las comidas del día tienen verbos propios ('esmorzar' desayunar, 'dinar' comer al mediodía, 'berenar' merendar, 'sopar' cenar).",
+    "phoneticFocus": {
+      "title": "Sonidos esenciales en tiendas y restaurantes",
+      "rule": "1) En 'el compte' [əl kóm-tə], la 'p' es totalmente muda. 2) 'si us plau' se enlaza en un solo golpe de voz: [siws pláw]. 3) 'mig' (medio) ensordece la -g final a [tʃ]: 'mig quilo' [mítʃ kí-lu]; su femenino 'mitja' suena [míd-ʒə]. 4) En 'peix' [pɛ́ʃ] y 'maduixes' [mə-ðú-ʃəs], el grupo 'ix' suena [ʃ]; en 'formatge' [fur-mád-ʒə], 'o' átona suena [u] y 'tg' suena [dʒ].",
+      "examples": [
+        {
+          "ca": "el compte, si us plau",
+          "pron": "[əl kóm-tə siws pláw]",
+          "es": "la cuenta, por favor",
+          "note": "La 'p' de 'compte' no se pronuncia nunca, y 'si us plau' se funde en dos sílabas [siws pláw].",
+          "speak": "Ens pot portar el compte, si us plau?"
+        },
+        {
+          "ca": "mig quilo / mitja dotzena",
+          "pron": "[mítʃ kí-lu] / [míd-ʒə ðud-zɛ́-nə]",
+          "es": "medio kilo / media docena",
+          "note": "Contraste entre sorda final [tʃ] en masculino y sonora [dʒ] en femenino.",
+          "speak": "Em posa mig quilo de tomàquets i mitja dotzena d'ous?"
+        },
+        {
+          "ca": "formatge i maduixes",
+          "pron": "[fur-mád-ʒə i mə-ðú-ʃəs]",
+          "es": "queso y fresas",
+          "note": "O átona → [u] en 'formatge'; dígrafo 'ix' → [ʃ] en 'maduixes'.",
+          "speak": "Voldria un quart de formatge i mig quilo de maduixes."
+        },
+        {
+          "ca": "peix al forn i les postres",
+          "pron": "[pɛ́ʃ əl fórn i ləs pɔ́s-trəs]",
+          "es": "pescado al horno y el postre",
+          "note": "Fíjate en la e abierta de 'peix' [ɛ] y en la o abierta de 'postres' [ɔ].",
+          "speak": "De segon vull peix al forn, i de postres crema catalana."
+        },
+        {
+          "ca": "targeta / bossa",
+          "pron": "[tər-ʒɛ́-tə] / [bó-sə]",
+          "es": "tarjeta / bolsa",
+          "note": "'targeta' se escribe con 'g' [ʒ] y lleva e abierta [ɛ]; 'bossa' lleva doble s sorda [s].",
+          "speak": "Puc pagar amb targeta? No necessito bossa, gràcies."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a1-u08-t1",
+        "title": "Fórmulas de cortesía para pedir, preguntar precio y pagar",
+        "headers": ["Situación", "Expresión en catalán", "Equivalente en español"],
+        "rows": [
+          {
+            "cells": ["Pedir en tienda / forn", "Bon dia! Em posa una barra de quart, si us plau?", "¡Buenos días! ¿Me pone una barra de cuarto, por favor?"],
+            "pron": "[bɔ́n dí-ə! əm pɔ́-zə u-nə βá-rə ðə kwárt siws pláw?]",
+            "es": "La fórmula más natural en panaderías y paradas de mercado.",
+            "speak": "Bon dia! Em posa una barra de quart, si us plau?"
+          },
+          {
+            "cells": ["Pedir con cortesía", "Voldria un cafè amb llet i una ensaïmada.", "Quisiera un café con leche y una ensaimada."],
+            "pron": "[bul-drí-ə uŋ kə-fɛ́ əm ʎét i u-nə ən-sə-i-má-ðə]",
+            "es": "Condicional cortés válido en bares, forns y restaurantes.",
+            "speak": "Voldria un cafè amb llet i una ensaïmada."
+          },
+          {
+            "cells": ["Pedir en restaurante", "De primer vull amanida i de segon, pollastre a la brasa.", "De primero quiero ensalada y de segundo, pollo a la brasa."],
+            "pron": "[də pri-mé βúʎ ə-mə-ní-ðə i ðə sə-ɣón pu-ʎás-trə ə lə βrá-zə]",
+            "es": "Estructura clásica del menú del día.",
+            "speak": "De primer vull amanida i de segon, pollastre a la brasa."
+          },
+          {
+            "cells": ["Preguntar precio", "Quant val el quilo de pomes? / Quant és tot?", "¿Cuánto vale el kilo de manzanas? / ¿Cuánto es todo?"],
+            "pron": "[kwám bál əl kí-lu ðə pó-məs? / kwán és tót?]",
+            "es": "También se usa 'Quant costa això?' para un artículo concreto.",
+            "speak": "Quant val el quilo de pomes? I quant és tot?"
+          },
+          {
+            "cells": ["Cerrar la compra", "Això és tot, gràcies. / Res més, gràcies.", "Esto es todo, gracias. / Nada más, gracias."],
+            "pron": "[ə-ʃɔ́ és tót ɣrá-sjəs / rɛ́z més ɣrá-sjəs]",
+            "es": "Respuesta habitual a 'Alguna cosa més?'.",
+            "speak": "Res més, gràcies. Puc pagar amb targeta?"
+          },
+          {
+            "cells": ["Pedir la cuenta", "Ens pot portar el compte, si us plau?", "¿Nos puede traer la cuenta, por favor?"],
+            "pron": "[əns pɔ́t pur-tá əl kóm-tə siws pláw?]",
+            "es": "Recuerda: 'el compte' es siempre masculino.",
+            "speak": "Ens pot portar el compte, si us plau?"
+          }
+        ]
+      },
+      {
+        "id": "a1-u08-t2",
+        "title": "Cantidades en el mercado y las 4 comidas del día",
+        "headers": ["Categoría", "Catalán", "Español"],
+        "rows": [
+          {
+            "cells": ["Peso", "un quilo / mig quilo / un quart / cent grams de...", "un kilo / medio kilo / un cuarto / cien gramos de..."],
+            "pron": "[uŋ kí-lu / mítʃ kí-lu / uŋ kwárt / sɛ́ŋ ɣrámz ðə]",
+            "es": "Medidas básicas en el mercado.",
+            "speak": "Voldria mig quilo de tomàquets i dos-cents grams de pernil."
+          },
+          {
+            "cells": ["Unidades", "una dotzena d'ous / mitja dotzena / una barra de pa", "una docena de huevos / media docena / una barra de pan"],
+            "pron": "[u-nə ðud-zɛ́-nə ðɔ́ws / míd-ʒə ðud-zɛ́-nə]",
+            "es": "Atento al apóstrofe 'd'ous'.",
+            "speak": "Em posa mitja dotzena d'ous i una barra de pa?"
+          },
+          {
+            "cells": ["Envases", "una ampolla d'aigua / un got de vi / una bossa", "una botella de agua / un vaso de vino / una bolsa"],
+            "pron": "[u-nə əm-pó-ʎə ðáj-ɣwə / uŋ ɣɔ́t də βí]",
+            "es": "'ampolla' (botella), 'got' (vaso), 'copa' (copa).",
+            "speak": "Voldria una ampolla d'aigua sense gas i dos gots."
+          },
+          {
+            "cells": ["Comidas (mañana)", "esmorzar (verb i nom) / dinar (verb i nom)", "desayunar-desayuno / comer-almuerzo (mediodía)"],
+            "pron": "[əz-mur-zá / di-ná]",
+            "es": "En Cataluña 'dinar' es SIEMPRE la comida del mediodía.",
+            "speak": "Esmorzo a les vuit i dino a les dues."
+          },
+          {
+            "cells": ["Comidas (tarde/noche)", "berenar (verb i nom) / sopar (verb i nom)", "merendar-merienda / cenar-cena"],
+            "pron": "[bə-rə-ná / su-pá]",
+            "es": "El mismo vocablo sirve como verbo y como sustantivo ('el sopar').",
+            "speak": "Berenem a les sis i sopem a les nou."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Bon dia! Em posa un pa de pagès tallat i dos croissants, si us plau?",
+        "es": "¡Buenos días! ¿Me pone un pan de payés cortado y dos cruasanes, por favor?",
+        "pron": "[bɔ́n dí-ə! əm pɔ́-zə um pá ðə pə-ʒɛ́s tə-ʎát i ðós krwə-sáns siws pláw?]",
+        "context": "Forn de pa",
+        "note": "'pa de pagès' es el pan redondo tradicional catalán; 'tallat' aquí significa cortado a rebanadas.",
+        "speak": "Bon dia! Em posa un pa de pagès tallat i dos croissants, si us plau?"
+      },
+      {
+        "ca": "Voldria mig quilo de maduixes i una dotzena d'ous ecològics.",
+        "es": "Quisiera medio kilo de fresas y una docena de huevos ecológicos.",
+        "pron": "[bul-drí-ə mítʃ kí-lu ðə mə-ðú-ʃəs i u-nə ðud-zɛ́-nə ðɔ́wz ə-ku-lɔ́-ʒiks]",
+        "context": "Mercat de Sant Antoni",
+        "note": "Fíjate en la concordancia: 'mig' (masc.) + quilo; 'd'ous' apostrofado ante vocal.",
+        "speak": "Voldria mig quilo de maduixes i una dotzena d'ous ecològics."
+      },
+      {
+        "ca": "A quant van els tomàquets de penjar avui?",
+        "es": "¿A cuánto van los tomates de colgar hoy?",
+        "pron": "[ə kwám bán əls tu-má-kəts də pən-ʒá ə-βúj?]",
+        "context": "Fruiteria",
+        "note": "'tomàquets de penjar' son los tomates ideales para hacer 'pa amb tomàquet'.",
+        "speak": "A quant van els tomàquets de penjar avui?"
+      },
+      {
+        "ca": "Em pot posar cent cinquanta grams de formatge curat, ben fi?",
+        "es": "¿Me puede poner ciento cincuenta gramos de queso curado, bien fino?",
+        "pron": "[əm pɔ́t pu-zá sɛ́n siŋ-kwán-tə ɣrámz ðə fur-mád-ʒə ku-rát bɛ́m fí?]",
+        "context": "Xarcuteria",
+        "note": "'ben fi' (bien fino) es súper útil al pedir embutido o queso al corte.",
+        "speak": "Em pot posar cent cinquanta grams de formatge curat, ben fi?"
+      },
+      {
+        "ca": "Perdoni, teniu menú del dia avui o només carta?",
+        "es": "Perdone, ¿tenéis menú del día hoy o solo carta?",
+        "pron": "[pər-ðó-ni tə-níw mə-nú ðəl dí-ə ə-βúj u nu-més kár-tə?]",
+        "context": "Restaurant",
+        "note": "'Perdoni' (vostè) es la forma cortés habitual para llamar la atención del camarero.",
+        "speak": "Perdoni, teniu menú del dia avui o només carta?"
+      },
+      {
+        "ca": "De primer voldria una amanida catalana i de segon, peix al forn.",
+        "es": "De primero quisiera una ensalada catalana y de segundo, pescado al horno.",
+        "pron": "[də pri-mé βul-drí-ə u-nə ə-mə-ní-ðə kə-tə-lá-nə i ðə sə-ɣón pɛ́ʃ əl fórn]",
+        "context": "Restaurant",
+        "note": "'amanida' (ensalada) y 'peix' (pescado, con sonido final [ʃ]).",
+        "speak": "De primer voldria una amanida catalana i de segon, peix al forn."
+      },
+      {
+        "ca": "Per beure, una ampolla gran d'aigua sense gas i una copa de vi negre.",
+        "es": "Para beber, una botella grande de agua sin gas y una copa de vino tinto.",
+        "pron": "[pər βɛ́w-rə u-nə əm-pó-ʎə ɣrán dáj-ɣwə sɛ́n-sə ɣás i u-nə kó-pə ðə βí nɛ́-ɣrə]",
+        "context": "Restaurant",
+        "note": "En catalán el vino tinto se llama siempre 'vi negre' (nunca 'vi tinto').",
+        "speak": "Per beure, una ampolla gran d'aigua sense gas i una copa de vi negre."
+      },
+      {
+        "ca": "Què teniu de postres? Les postres casolanes solen ser boníssimes.",
+        "es": "¿Qué tenéis de postre? Los postres caseros suelen estar buenísimos.",
+        "pron": "[kɛ́ tə-níw ðə pɔ́s-trəs? ləs pɔ́s-trəs kə-zu-lá-nəs sɔ́-lən sé βu-ní-si-məs]",
+        "context": "Restaurant",
+        "note": "Recuerda: 'postres' es femenino plural ('les postres casolanes').",
+        "speak": "Què teniu de postres? Les postres casolanes solen ser boníssimes."
+      },
+      {
+        "ca": "Quan pugui, ens pot portar el compte, si us plau? Paguem amb targeta.",
+        "es": "Cuando pueda, ¿nos puede traer la cuenta, por favor? Pagamos con tarjeta.",
+        "pron": "[kwám pú-ɣi əns pɔ́t pur-tá əl kóm-tə siws pláw? pə-ɣɛ́m əm tər-ʒɛ́-tə]",
+        "context": "Restaurant",
+        "note": "'el compte' masculino + 'targeta' con g.",
+        "speak": "Quan pugui, ens pot portar el compte, si us plau? Paguem amb targeta."
+      },
+      {
+        "ca": "Alguna cosa més? — No, ja està, gràcies. Quant és tot?",
+        "es": "¿Alguna cosa más? — No, ya está, gracias. ¿Cuánto es todo?",
+        "pron": "[əl-ɣú-nə kɔ́-zə més? — nó ʒá əs-tá ɣrá-sjəs. kwán és tót?]",
+        "context": "Botiga",
+        "note": "'Ja està, gràcies' o 'Res més, gràcies' cierran cualquier compra con total naturalidad.",
+        "speak": "Alguna cosa més? No, ja està, gràcies. Quant és tot?"
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Em pot portar la conta, si us plau?",
+        "correct": "Em pot portar el compte, si us plau?",
+        "explanation": "'compte' es masculino en catalán y se escribe con 'm-p-t' (con la p muda: [kóm-tə]). Nunca digas 'la conta'.",
+        "speak": "Em pot portar el compte, si us plau?"
+      },
+      {
+        "wrong": "Què teniu de postre? El postre és molt bo.",
+        "correct": "Què teniu de postres? Les postres són molt bones.",
+        "explanation": "'postres' es siempre femenino plural en catalán ('les postres', 'unes postres boníssimes').",
+        "speak": "Què teniu de postres? Les postres són molt bones."
+      },
+      {
+        "wrong": "Voldria una copa de vi tinto",
+        "correct": "Voldria una copa de vi negre",
+        "explanation": "El vino tinto se llama siempre 'vi negre' en catalán (igual que 'vi blanc' y 'vi rosat').",
+        "speak": "Voldria una copa de vi negre."
+      },
+      {
+        "wrong": "A les dues anem a menjar al restaurant (para 'almorzar/comer al mediodía')",
+        "correct": "A les dues anem a dinar al restaurant",
+        "explanation": "'menjar' es el verbo general de ingerir comida; para la comida del mediodía usa siempre 'dinar' (y 'esmorzar' para el desayuno).",
+        "speak": "A les dues anem a dinar al restaurant."
+      },
+      {
+        "wrong": "Vols una bolsa? / Pago amb tarxeta",
+        "correct": "Vols una bossa? / Pago amb targeta",
+        "explanation": "Bolsa es 'bossa' (sin 'l', doble 's') y tarjeta es 'targeta' (con 'g', nunca 'j' ni 'x').",
+        "speak": "No vull bossa, gràcies, i pago amb targeta."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "el compte",
+        "pron": "[əl kóm-tə]",
+        "translation": "la cuenta",
+        "pos": "nom m.",
+        "example": "Perdoni, em pot portar el compte?",
+        "exampleEs": "Perdone, ¿me puede traer la cuenta?",
+        "speak": "el compte",
+        "speakExample": "Perdoni, em pot portar el compte?"
+      },
+      {
+        "term": "les postres",
+        "pron": "[ləs pɔ́s-trəs]",
+        "translation": "el postre / los postres",
+        "pos": "nom f. pl.",
+        "example": "De postres vull crema catalana o fruita del temps.",
+        "exampleEs": "De postre quiero crema catalana o fruta de temporada.",
+        "speak": "les postres",
+        "speakExample": "De postres vull crema catalana o fruita del temps."
+      },
+      {
+        "term": "dinar",
+        "pron": "[di-ná]",
+        "translation": "comer al mediodía / almuerzo",
+        "pos": "verb / nom m.",
+        "example": "Els diumenges dinem a casa dels avis.",
+        "exampleEs": "Los domingos comemos en casa de los abuelos.",
+        "speak": "dinar",
+        "speakExample": "Els diumenges dinem a casa dels avis."
+      },
+      {
+        "term": "esmorzar",
+        "pron": "[əz-mur-zá]",
+        "translation": "desayunar / desayuno",
+        "pos": "verb / nom m.",
+        "example": "Cada matí esmorzo pa amb tomàquet i formatge.",
+        "exampleEs": "Cada mañana desayuno pan con tomate y queso.",
+        "speak": "esmorzar",
+        "speakExample": "Cada matí esmorzo pa amb tomàquet i formatge."
+      },
+      {
+        "term": "formatge",
+        "pron": "[fur-mád-ʒə]",
+        "translation": "queso",
+        "pos": "nom m.",
+        "example": "Aquest formatge del Pirineu és boníssim.",
+        "exampleEs": "Este queso del Pirineo está buenísimo.",
+        "speak": "formatge",
+        "speakExample": "Aquest formatge del Pirineu és boníssim."
+      },
+      {
+        "term": "pernil",
+        "pron": "[pər-níl]",
+        "translation": "jamón (dolç = york, salat = curado)",
+        "pos": "nom m.",
+        "example": "Voldria un entrepà de pernil salat i formatge.",
+        "exampleEs": "Quisiera un bocadillo de jamón curado y queso.",
+        "speak": "pernil",
+        "speakExample": "Voldria un entrepà de pernil salat i formatge."
+      },
+      {
+        "term": "maduixes",
+        "pron": "[mə-ðú-ʃəs]",
+        "translation": "fresas",
+        "pos": "nom f. pl.",
+        "example": "A la primavera compro maduixes del Maresme.",
+        "exampleEs": "En primavera compro fresas del Maresme.",
+        "speak": "maduixes",
+        "speakExample": "A la primavera compro maduixes del Maresme."
+      },
+      {
+        "term": "amanida",
+        "pron": "[ə-mə-ní-ðə]",
+        "translation": "ensalada",
+        "pos": "nom f.",
+        "example": "Compartim una amanida verda al centre de la taula?",
+        "exampleEs": "¿Compartimos una ensalada verde al centro de la mesa?",
+        "speak": "amanida",
+        "speakExample": "Compartim una amanida verda al centre de la taula?"
+      },
+      {
+        "term": "ampolla",
+        "pron": "[əm-pó-ʎə]",
+        "translation": "botella",
+        "pos": "nom f.",
+        "example": "Porti una ampolla d'aigua freda, si us plau.",
+        "exampleEs": "Traiga una botella de agua fría, por favor.",
+        "speak": "ampolla",
+        "speakExample": "Porti una ampolla d'aigua freda, si us plau."
+      },
+      {
+        "term": "bossa",
+        "pron": "[bó-sə]",
+        "translation": "bolsa",
+        "pos": "nom f.",
+        "example": "No cal bossa, gràcies, porto la meva de tela.",
+        "exampleEs": "No hace falta bolsa, gracias, llevo la mía de tela.",
+        "speak": "bossa",
+        "speakExample": "No cal bossa, gràcies, porto la meva de tela."
+      },
+      {
+        "term": "targeta",
+        "pron": "[tər-ʒɛ́-tə]",
+        "translation": "tarjeta",
+        "pos": "nom f.",
+        "example": "Es pot pagar amb targeta en aquesta parada?",
+        "exampleEs": "¿Se puede pagar con tarjeta en este puesto?",
+        "speak": "targeta",
+        "speakExample": "Es pot pagar amb targeta en aquesta parada?"
+      },
+      {
+        "term": "en efectiu",
+        "pron": "[ən ə-fək-tíw]",
+        "translation": "en efectivo",
+        "pos": "expr.",
+        "example": "Perdoni, no tinc gaire efectiu, pago amb el mòbil.",
+        "exampleEs": "Perdone, no tengo mucho efectivo, pago con el móvil.",
+        "speak": "en efectiu",
+        "speakExample": "Perdoni, no tinc gaire efectiu, pago amb el mòbil."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Dissabte al matí al Mercat de la Llibertat",
+    "context": "Mercado tradicional de Gràcia · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Cada dissabte al matí baixo al Mercat de la Llibertat amb el carro de la compra. Primer passo pel forn de l'entrada i demano un pa de pagès tallat i dues coques petites per esmorzar. La fornera sempre pregunta si vull bossa, però jo porto sempre la meva bossa de tela.",
+        "es": "Cada sábado por la mañana bajo al Mercado de la Llibertat con el carro de la compra. Primero paso por la panadería de la entrada y pido un pan de payés cortado y dos cocas pequeñas para desayunar. La panadera siempre pregunta si quiero bolsa, pero yo llevo siempre mi bolsa de tela.",
+        "speak": "Cada dissabte al matí baixo al Mercat de la Llibertat amb el carro de la compra. Primer passo pel forn de l'entrada i demano un pa de pagès tallat i dues coques petites per esmorzar. La fornera sempre pregunta si vull bossa, però jo porto sempre la meva bossa de tela."
+      },
+      {
+        "ca": "Després vaig a la parada de fruita i verdura de la Rosa. Avui compro un quilo de tomàquets ben madurs, mig quilo de maduixes del Maresme i un enciam fresc. A la xarcuteria del costat demano dos-cents grams de formatge tendre, una mica de pernil salat i mitja dotzena d'ous de pagès.",
+        "es": "Después voy al puesto de fruta y verdura de Rosa. Hoy compro un kilo de tomates bien maduros, medio kilo de fresas del Maresme y una lechuga fresca. En la charcutería de al lado pido doscientos gramos de queso tierno, un poco de jamón curado y media docena de huevos de granja.",
+        "speak": "Després vaig a la parada de fruita i verdura de la Rosa. Avui compro un quilo de tomàquets ben madurs, mig quilo de maduixes del Maresme i un enciam fresc. A la xarcuteria del costat demano dos-cents grams de formatge tendre, una mica de pernil salat i mitja dotzena d'ous de pagès."
+      },
+      {
+        "ca": "Al migdia, com que ja tinc molta gana, dino amb uns amics en un bar de tapes del carrer de Verdi. Demanem pa amb tomàquet, una amanida catalana, peix a la planxa i una ampolla d'aigua sense gas. De postres compartim crema catalana i paguem el compte a mitges amb targeta.",
+        "es": "Al mediodía, como ya tengo mucha hambre, como con unos amigos en un bar de tapas de la calle Verdi. Pedimos pan con tomate, una ensalada catalana, pescado a la plancha y una botella de agua sin gas. De postre compartimos crema catalana y pagamos la cuenta a medias con tarjeta.",
+        "speak": "Al migdia, com que ja tinc molta gana, dino amb uns amics en un bar de tapes del carrer de Verdi. Demanem pa amb tomàquet, una amanida catalana, peix a la planxa i una ampolla d'aigua sense gas. De postres compartim crema catalana i paguem el compte a mitges amb targeta."
+      }
+    ],
+    "glossary": [
+      { "word": "pa de pagès", "meaning": "pan redondo tradicional de corteza crujiente", "note": "Un clásico de cualquier 'forn de pa' de Cataluña." },
+      { "word": "parada", "meaning": "puesto (del mercado)", "note": "En los mercados municipales catalanes los puestos se llaman 'parades'." },
+      { "word": "enciam", "meaning": "lechuga", "note": "Palabra muy cotidiana que no se parece al español; pronuncia [ən-si-ám]." },
+      { "word": "pernil salat", "meaning": "jamón curado / serrano", "note": "Frente a 'pernil dolç' (jamón cocido / de york)." },
+      { "word": "pa amb tomàquet", "meaning": "pan con tomate restregado, aceite y sal", "note": "Base de la cocina catalana; en habla rápida suena [pám tu-má-kət]." },
+      { "word": "a mitges", "meaning": "a medias / dividiendo el gasto", "note": "Expresión utilísima al pagar el compte con amigos." }
+    ],
+    "comprehension": [
+      {
+        "id": "a1-u08-q1",
+        "question": "Per què el protagonista no demana bossa al forn?",
+        "options": ["Perquè compra poca cosa", "Perquè porta la seva bossa de tela", "Perquè no en tenen"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo dice: 'jo porto sempre la meva bossa de tela'."
+      },
+      {
+        "id": "a1-u08-q2",
+        "question": "Què compra a la xarcuteria del costat?",
+        "options": ["Tomàquets, maduixes i un enciam", "Pa de pagès i dues coques", "Formatge tendre, pernil salat i mitja dotzena d'ous"],
+        "correctIndex": 2,
+        "explanation": "En el segundo párrafo: 'A la xarcuteria del costat demano dos-cents grams de formatge tendre, una mica de pernil salat i mitja dotzena d'ous de pagès'."
+      },
+      {
+        "id": "a1-u08-q3",
+        "question": "Com paguen el compte al bar de tapes del carrer de Verdi?",
+        "options": ["En efectiu", "A mitges amb targeta", "Convida un amic"],
+        "correctIndex": 1,
+        "explanation": "El texto acaba diciendo: 'paguem el compte a mitges amb targeta'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a1-u08-mp1",
+        "instruction": "Escucha el contraste de sonoridad entre 'mig' [tʃ] y 'mitja' [dʒ]",
+        "pair": [
+          { "text": "mig quilo", "pron": "[mítʃ kí-lu]", "meaning": "medio kilo (masculino)", "speak": "mig quilo de pomes" },
+          { "text": "mitja dotzena", "pron": "[míd-ʒə ðud-zɛ́-nə]", "meaning": "media docena (femenino)", "speak": "mitja dotzena d'ous" }
+        ],
+        "targetIndex": 0,
+        "explanation": "En posición final 'mig' suena sordo [mítʃ]; en femenino 'mitja' suena sonoro [míd-ʒə]."
+      },
+      {
+        "id": "a1-u08-mp2",
+        "instruction": "Escucha la diferencia entre 'peix' (pescado, e abierta + [ʃ]) y 'pes' (peso, e abierta + [s])",
+        "pair": [
+          { "text": "peix", "pron": "[pɛ́ʃ]", "meaning": "pescado", "speak": "peix fresc" },
+          { "text": "pes", "pron": "[pɛ́s]", "meaning": "peso", "speak": "el pes exacte" }
+        ],
+        "targetIndex": 0,
+        "explanation": "En 'peix' la terminación '-ix' produce una fricativa palatal [ʃ] (como 'sh')."
+      },
+      {
+        "id": "a1-u08-mp3",
+        "instruction": "Escucha 'bossa' (bolsa, o cerrada) frente a 'botiga' (tienda, o átona [u])",
+        "pair": [
+          { "text": "bossa", "pron": "[bó-sə]", "meaning": "bolsa", "speak": "una bossa" },
+          { "text": "botiga", "pron": "[bu-tí-ɣə]", "meaning": "tienda", "speak": "una botiga" }
+        ],
+        "targetIndex": 1,
+        "explanation": "En 'bossa' la o es tónica [ó]; en 'botiga' la o es átona y suena [u] en Barcelona."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a1-u08-c1",
+        "context": "Comprando fruta y huevos en una parada del Mercat de Sant Antoni.",
+        "lines": [
+          {
+            "speaker": "Venedora",
+            "gender": "f",
+            "text": "Bon dia! Qui va ara? Què et ___ avui?",
+            "answer": "poso",
+            "accepted": ["poso"],
+            "hint": "Verbo 'posar' en 1.ª persona singular (¿Qué te pongo?)"
+          },
+          {
+            "speaker": "Àlex",
+            "gender": "m",
+            "text": "Bon dia! ___ mig quilo de tomàquets i un enciam, si us plau.",
+            "answer": "Voldria",
+            "accepted": ["Voldria", "voldria", "Vull"],
+            "hint": "Fórmula cortés equivalente a 'Quisiera'"
+          },
+          {
+            "speaker": "Venedora",
+            "gender": "f",
+            "text": "Molt bé, aquí tens. Alguna ___ més?",
+            "answer": "cosa",
+            "accepted": ["cosa"],
+            "hint": "¿Alguna cosa más?"
+          },
+          {
+            "speaker": "Àlex",
+            "gender": "m",
+            "text": "Sí, mitja ___ d'ous. I res més, gràcies. Quant és tot?",
+            "answer": "dotzena",
+            "accepted": ["dotzena"],
+            "hint": "Docena (se escribe con tz)"
+          }
+        ]
+      },
+      {
+        "id": "a1-u08-c2",
+        "context": "Pidiendo el menú del día en un restaurante de l'Eixample.",
+        "lines": [
+          {
+            "speaker": "Cambrer",
+            "gender": "m",
+            "text": "Bona tarda! Ja sabeu què voleu per ___?",
+            "answer": "dinar",
+            "accepted": ["dinar", "menjar"],
+            "hint": "Verbo específico para 'comer al mediodía'"
+          },
+          {
+            "speaker": "Elena",
+            "gender": "f",
+            "text": "Sí! De primer vull una ___ catalana i de segon, peix al forn.",
+            "answer": "amanida",
+            "accepted": ["amanida"],
+            "hint": "Ensalada en catalán"
+          },
+          {
+            "speaker": "Cambrer",
+            "gender": "m",
+            "text": "Perfecte. I per beure, aigua o una copa de vi ___?",
+            "answer": "negre",
+            "accepted": ["negre", "blanc"],
+            "hint": "Así se llama el vino tinto en catalán"
+          },
+          {
+            "speaker": "Elena",
+            "gender": "f",
+            "text": "Una ampolla d'aigua sense gas. I després em pot portar el ___, si us plau?",
+            "answer": "compte",
+            "accepted": ["compte"],
+            "hint": "La cuenta (masculino, con p muda)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a1-u08-wt1",
+        "prompt": "¿Me pone una barra de pan, por favor?",
+        "tiles": ["de pa,", "si us plau?", "Em posa", "barra", "una"],
+        "answer": "Em posa una barra de pa, si us plau?",
+        "speak": "Em posa una barra de pa, si us plau?"
+      },
+      {
+        "id": "a1-u08-wt2",
+        "prompt": "Quisiera medio kilo de fresas y queso.",
+        "tiles": ["de maduixes", "Voldria", "i formatge.", "quilo", "mig"],
+        "answer": "Voldria mig quilo de maduixes i formatge.",
+        "speak": "Voldria mig quilo de maduixes i formatge."
+      },
+      {
+        "id": "a1-u08-wt3",
+        "prompt": "¿Nos puede traer la cuenta, por favor?",
+        "tiles": ["portar", "si us plau?", "Ens pot", "el compte,"],
+        "answer": "Ens pot portar el compte, si us plau?",
+        "speak": "Ens pot portar el compte, si us plau?"
+      },
+      {
+        "id": "a1-u08-wt4",
+        "prompt": "¿Cuánto vale todo? Pago con tarjeta.",
+        "tiles": ["Pago", "tot?", "amb targeta.", "Quant", "val"],
+        "answer": "Quant val tot? Pago amb targeta.",
+        "speak": "Quant val tot? Pago amb targeta."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a1-u08-es1",
+        "sentence": "Perdoni, em pot portar la conta, si us plau?",
+        "wrongSegment": "la conta",
+        "correction": "el compte",
+        "accepted": ["el compte"],
+        "explanation": "La cuenta de un bar o restaurante es siempre masculina y se escribe 'el compte'."
+      },
+      {
+        "id": "a1-u08-es2",
+        "sentence": "De segon vull pollastre i una copa de vi tinto.",
+        "wrongSegment": "vi tinto",
+        "correction": "vi negre",
+        "accepted": ["vi negre"],
+        "explanation": "En catalán el vino tinto es 'vi negre', nunca 'vi tinto'."
+      },
+      {
+        "id": "a1-u08-es3",
+        "sentence": "Què teniu de postre avui al menú?",
+        "wrongSegment": "postre",
+        "correction": "postres",
+        "accepted": ["postres"],
+        "explanation": "En catalán 'postres' se usa siempre en plural femenino ('de postres', 'les postres')."
+      },
+      {
+        "id": "a1-u08-es4",
+        "sentence": "No necessito bolsa, gràcies, i pago amb targeta.",
+        "wrongSegment": "bolsa",
+        "correction": "bossa",
+        "accepted": ["bossa"],
+        "explanation": "Bolsa en catalán es 'bossa' (con doble s y sin l)."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a1-u08-tr1",
+        "instruction": "Haz la petición mucho más cortés cambiando 'Vull' por 'Voldria' y añadiendo 'si us plau'",
+        "source": "Vull una barra de pa i dos croissants.",
+        "target": "Voldria una barra de pa i dos croissants, si us plau.",
+        "accepted": [
+          "Voldria una barra de pa i dos croissants, si us plau.",
+          "Voldria una barra de pa i dos croissants, si us plau"
+        ],
+        "hint": "Voldria + ... + , si us plau.",
+        "speak": "Voldria una barra de pa i dos croissants, si us plau."
+      },
+      {
+        "id": "a1-u08-tr2",
+        "instruction": "Sustituye 'mig quilo de pomes' por 'mitja dotzena d'ous' ajustando el género de 'mig'",
+        "source": "Em posa mig quilo de pomes?",
+        "target": "Em posa mitja dotzena d'ous?",
+        "accepted": ["Em posa mitja dotzena d'ous?", "Em posa mitja dotzena d'ous"],
+        "hint": "dotzena es femenino → mitja dotzena d'ous",
+        "speak": "Em posa mitja dotzena d'ous?"
+      },
+      {
+        "id": "a1-u08-tr3",
+        "instruction": "Cambia el singular 'em pot portar' a plural 'ens pot portar' (para un grupo)",
+        "source": "Perdoni, em pot portar el compte i una ampolla d'aigua?",
+        "target": "Perdoni, ens pot portar el compte i una ampolla d'aigua?",
+        "accepted": [
+          "Perdoni, ens pot portar el compte i una ampolla d'aigua?",
+          "Perdoni, ens pot portar el compte i una ampolla d'aigua"
+        ],
+        "hint": "em (a mí) → ens (a nosotros)",
+        "speak": "Perdoni, ens pot portar el compte i una ampolla d'aigua?"
+      },
+      {
+        "id": "a1-u08-tr4",
+        "instruction": "Reescribe usando los verbos catalanes exactos para desayuno y comida del mediodía",
+        "source": "A les vuit menjo el primer àpat i a les dues menjo al restaurant.",
+        "target": "A les vuit esmorzo i a les dues dino al restaurant.",
+        "accepted": [
+          "A les vuit esmorzo i a les dues dino al restaurant.",
+          "A les vuit esmorzo i a les dues dino al restaurant"
+        ],
+        "hint": "esmorzar → esmorzo; dinar → dino",
+        "speak": "A les vuit esmorzo i a les dues dino al restaurant."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a1-u08-d1",
+        "audioText": "Em posa un pa de pagès tallat, si us plau?",
+        "accepted": [
+          "Em posa un pa de pagès tallat, si us plau?",
+          "Em posa un pa de pagès tallat, si us plau",
+          "Em posa un pa de pagès tallat si us plau?"
+        ],
+        "hint": "Fíjate en la è grave de 'pagès' y en 'si us plau'.",
+        "es": "¿Me pone un pan de payés cortado, por favor?"
+      },
+      {
+        "id": "a1-u08-d2",
+        "audioText": "Voldria mig quilo de tomàquets i formatge tendre.",
+        "accepted": [
+          "Voldria mig quilo de tomàquets i formatge tendre.",
+          "Voldria mig quilo de tomàquets i formatge tendre"
+        ],
+        "hint": "'mig' con g, 'tomàquets' con à grave y 'formatge' con tg.",
+        "es": "Quisiera medio kilo de tomates y queso tierno."
+      },
+      {
+        "id": "a1-u08-d3",
+        "audioText": "Ens pot portar el compte, si us plau? Paguem amb targeta.",
+        "accepted": [
+          "Ens pot portar el compte, si us plau? Paguem amb targeta.",
+          "Ens pot portar el compte, si us plau? Paguem amb targeta"
+        ],
+        "hint": "'el compte' con p muda y 'targeta' con g.",
+        "es": "¿Nos puede traer la cuenta, por favor? Pagamos con tarjeta."
+      },
+      {
+        "id": "a1-u08-d4",
+        "audioText": "De postres vull crema catalana i un cafè curt.",
+        "accepted": [
+          "De postres vull crema catalana i un cafè curt.",
+          "De postres vull crema catalana i un cafè curt"
+        ],
+        "hint": "'postres' en plural y 'cafè' con acento grave.",
+        "es": "De postre quiero crema catalana y un café corto."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a1-u08-rt1",
+        "es": "Quisiera medio kilo de fresas y media docena de huevos, por favor.",
+        "accepted": [
+          "Voldria mig quilo de maduixes i mitja dotzena d'ous, si us plau.",
+          "Voldria mig quilo de maduixes i mitja dotzena d'ous, si us plau"
+        ],
+        "hint": "mig quilo de maduixes + mitja dotzena d'ous.",
+        "speak": "Voldria mig quilo de maduixes i mitja dotzena d'ous, si us plau."
+      },
+      {
+        "id": "a1-u08-rt2",
+        "es": "¿Cuánto cuesta el menú del día? ¿Se puede pagar con tarjeta?",
+        "accepted": [
+          "Quant costa el menú del dia? Es pot pagar amb targeta?",
+          "Quant val el menú del dia? Es pot pagar amb targeta?",
+          "Quant costa el menú del dia? Puc pagar amb targeta?"
+        ],
+        "hint": "Quant costa / val + Es pot pagar amb targeta?",
+        "speak": "Quant costa el menú del dia? Es pot pagar amb targeta?"
+      },
+      {
+        "id": "a1-u08-rt3",
+        "es": "De primero quiero una ensalada y de segundo, pescado al horno.",
+        "accepted": [
+          "De primer vull una amanida i de segon, peix al forn.",
+          "De primer vull una amanida i de segon peix al forn.",
+          "De primer voldria una amanida i de segon, peix al forn."
+        ],
+        "hint": "amanida + peix al forn.",
+        "speak": "De primer vull una amanida i de segon, peix al forn."
+      },
+      {
+        "id": "a1-u08-rt4",
+        "es": "¿Nos puede traer una botella de agua sin gas y la cuenta, por favor?",
+        "accepted": [
+          "Ens pot portar una ampolla d'aigua sense gas i el compte, si us plau?",
+          "Ens pot portar una ampolla d'aigua sense gas i el compte, si us plau"
+        ],
+        "hint": "una ampolla d'aigua sense gas + el compte.",
+        "speak": "Ens pot portar una ampolla d'aigua sense gas i el compte, si us plau?"
+      },
+      {
+        "id": "a1-u08-rt5",
+        "es": "Nada más, gracias. No necesito bolsa.",
+        "accepted": [
+          "Res més, gràcies. No necessito bossa.",
+          "Res més, gràcies. No vull bossa.",
+          "Ja està, gràcies. No necessito bossa."
+        ],
+        "hint": "Res més, gràcies + bossa.",
+        "speak": "Res més, gràcies. No necessito bossa."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Cambrera",
+        "gender": "f",
+        "text": "Bon dia! Teniu taula reservada o sou dos per dinar?",
+        "es": "¡Buenos días! ¿Tenéis mesa reservada o sois dos para comer?",
+        "pron": "[bɔ́n dí-ə! tə-níw táw-lə rə-zər-βá-ðə u sɔ́wz ðós pər ði-ná?]"
+      },
+      {
+        "speaker": "Client",
+        "gender": "m",
+        "text": "Bon dia! Som dos, sense reserva. Teniu menú del dia avui?",
+        "es": "¡Buenos días! Somos dos, sin reserva. ¿Tenéis menú del día hoy?",
+        "pron": "[bɔ́n dí-ə! sóm dós sɛ́n-sə rə-zɛ́r-βə. tə-níw mə-nú ðəl dí-ə ə-βúj?]"
+      },
+      {
+        "speaker": "Cambrera",
+        "gender": "f",
+        "text": "I tant! Val catorze euros i inclou primer, segon, beguda i postres. Què voleu?",
+        "es": "¡Por supuesto! Vale catorce euros e incluye primero, segundo, bebida y postre. ¿Qué queréis?",
+        "pron": "[i tán! bál kə-tɔ́r-zə ɛ́w-ruz i iŋ-klɔ́w pri-mé sə-ɣóm bə-ɣú-ðə i pɔ́s-trəs. kɛ́ βu-lɛ́w?]"
+      },
+      {
+        "speaker": "Client",
+        "gender": "m",
+        "text": "Jo voldria l'amanida catalana de primer i el peix al forn de segon.",
+        "es": "Yo quisiera la ensalada catalana de primero y el pescado al horno de segundo.",
+        "pron": "[ʒɔ́ βul-drí-ə lə-mə-ní-ðə kə-tə-lá-nə ðə pri-mé i əl pɛ́ʃ əl fórn də sə-ɣón]"
+      },
+      {
+        "speaker": "Cambrera",
+        "gender": "f",
+        "text": "Molt bé! I per beure, què us porto? Aigua o vi?",
+        "es": "¡Muy bien! Y para beber, ¿qué os traigo? ¿Agua o vino?",
+        "pron": "[mól bé! i pər βɛ́w-rə kɛ́ ws pɔ́r-tu? áj-ɣwə u βí?]"
+      },
+      {
+        "speaker": "Client",
+        "gender": "m",
+        "text": "Una ampolla gran d'aigua sense gas i una copa de vi negre, si us plau.",
+        "es": "Una botella grande de agua sin gas y una copa de vino tinto, por favor.",
+        "pron": "[u-nə əm-pó-ʎə ɣrán dáj-ɣwə sɛ́n-sə ɣás i u-nə kó-pə ðə βí nɛ́-ɣrə siws pláw]"
+      },
+      {
+        "speaker": "Cambrera",
+        "gender": "f",
+        "text": "Perfecte! Ara mateix us porto el pa amb tomàquet i la beguda.",
+        "es": "¡Perfecto! Ahora mismo os traigo el pan con tomate y la bebida.",
+        "pron": "[pər-fɛ́k-tə! á-rə mə-tɛ́ʃ us pɔ́r-tu əl pá əm tu-má-kət i lə βə-ɣú-ðə]"
+      },
+      {
+        "speaker": "Client",
+        "gender": "m",
+        "text": "Moltes gràcies! I de postres, ja us dic ara que vull crema catalana.",
+        "es": "¡Muchas gracias! Y de postre, ya os digo ahora que quiero crema catalana.",
+        "pron": "[mól-təz ɣrá-sjəs! i ðə pɔ́s-trəs ʒá wz ðík á-rə kə βúʎ krɛ́-mə kə-tə-lá-nə]"
+      }
+    ],
+    "shadowingTips": "Entrena el ritmo natural de restaurante enlazando las fórmulas de cortesía sin pausas artificiales: 'si us plau' como [siws pláw], 'pa amb tomàquet' casi en bloque [pám tu-má-kət], y recuerda dejar totalmente muda la -p- de 'compte' y la -r final de 'dinar', 'portar' y 'primer'.",
+    "ai_prompts": {
+      "roleplay": "Actúa primero como vendedor en una parada del Mercat de Sant Antoni (4 turnos) y luego como camarero de un restaurante de menú del día en Barcelona (4 turnos). Háblame en catalán central natural y corrige suavemente en español si uso castellanismos como 'la conta', 'vi tinto', 'bolsa' o 'el postre'.",
+      "bilingual_quiz": "Hazme un quiz práctico de 8 situaciones rápidas de compras y restaurante (pesos en el mercado, pedir pan, pedir el menú, pagar con tarjeta, las cuatro comidas del día). Dime el objetivo en español cada vez, espera a que yo formule la frase cortés en catalán y dame feedback breve.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario cotidiano: el compte, les postres, dinar, esmorzar, formatge, pernil, maduixes, amanida, ampolla, bossa, targeta, en efectiu. Lánzame una palabra en español cada vez para que yo la meta en una frase real de tienda o restaurante en catalán."
+    }
+  }
+}

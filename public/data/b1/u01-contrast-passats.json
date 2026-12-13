@@ -1,0 +1,835 @@
+{
+  "id": "b1-u01",
+  "level": "B1",
+  "cpnlEquivalence": "CPNL · Certificat Elemental (E1–E3)",
+  "unitNumber": 1,
+  "title": "Contraste Completo de Pasados y Pluscuamperfecto",
+  "subtitle": "Narrar historias complejas articulando perifrástico, perfecto, imperfecto y havia fet",
+  "estimatedMinutes": 35,
+  "objective": "Articular con precisión los cuatro tiempos del pasado en catalán (perifrástico, perfecto, imperfecto y pluscuamperfecto) para relatar anécdotas, secuencias de hechos y experiencias reales con conectores narrativos naturales.",
+  "theory": {
+    "summary": "Para narrar una historia real en catalán necesitas cuatro piezas bien diferenciadas: el imperfet dibuja el escenario de fondo (feia fred, esperava el metro), el perifràstic marca las acciones puntuales de un tiempo acabado (vaig baixar, va trucar), el perfet conecta el pasado con un tiempo todavía abierto (avui he parlat, aquesta setmana hem anat) y el plusquamperfet (havia + participi) sitúa lo que ya había ocurrido antes de otro hecho pasado. A diferencia del español, en catalán central el pluscuamperfecto nunca lleva tilde en 'havia/havies/havien' y en el habla real el perifrástico sustituye por completo al pasado simple.",
+    "phoneticFocus": {
+      "title": "Ritmo y enlaces de los cuatro pasados en Barcelona",
+      "rule": "1) En 'havia' [ə-βí-ə] y 'havien' [ə-βí-ən], no hay acento gráfico y la 'a/e' átonas suenan [ə]; solo 'havíem' y 'havíeu' llevan tilde. 2) En 'vaig + vocal' (vaig anar, vaig arribar), el dígrafo -ig sonoriza y enlaza: [bádʒ ə-ná]. 3) En 'vam + infinitiu', la -r final del infinitivo es muda: 'vam quedar' [bám kə-ðá]. 4) En los imperfectos en -ia (plovia, tenia), la 'o' átona suena [u]: [plu-βí-ə].",
+      "examples": [
+        {
+          "ca": "Ja havia sortit el tren.",
+          "pron": "[ʒá ə-βí-ə sur-tít əl trɛ́n]",
+          "es": "Ya había salido el tren.",
+          "note": "'havia' suena [ə-βí-ə] sin tilde; en 'sortit' la o átona pasa a [u].",
+          "speak": "Ja havia sortit el tren."
+        },
+        {
+          "ca": "Vaig arribar molt tard.",
+          "pron": "[bádʒ ə-ri-βá mól tárt]",
+          "es": "Llegué muy tarde.",
+          "note": "Enlace sonoro [dʒ] entre 'vaig' y 'arribar'; la -r final no se pronuncia.",
+          "speak": "Vaig arribar molt tard."
+        },
+        {
+          "ca": "Avui he parlat amb el cap.",
+          "pron": "[ə-βúj ɛ pər-lát əm əl káp]",
+          "es": "Hoy he hablado con el jefe.",
+          "note": "El auxiliar 'he' se apoya rápido en el participio con ritmo continuo.",
+          "speak": "Avui he parlat amb el cap."
+        },
+        {
+          "ca": "Mentre plovia, estàvem al bar.",
+          "pron": "[mén-trə plu-βí-ə əs-tá-βəm əl bár]",
+          "es": "Mientras llovía, estábamos en el bar.",
+          "note": "'plovia' cierra la o átona en [u]; 'estàvem' reduce la e átona a [ə].",
+          "speak": "Mentre plovia, estàvem al bar."
+        },
+        {
+          "ca": "No ens n'havíem adonat.",
+          "pron": "[nó ənz nə-βí-əm ə-ðu-nát]",
+          "es": "No nos habíamos dado cuenta.",
+          "note": "'havíem' lleva tilde en la í porque es palabra llana con hiato; suena [ə-βí-əm].",
+          "speak": "No ens n'havíem adonat."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "b1-u01-t1",
+        "title": "Mapa de los 4 pasados en la narración",
+        "headers": ["Tiempo", "Función narrativa", "Marcadores típicos", "Ejemplo"],
+        "rows": [
+          {
+            "cells": ["Perifràstic (vaig + inf.)", "Acción puntual en tiempo cerrado", "ahir, la setmana passada, el 2023, de sobte", "Ahir vaig perdre el metro."],
+            "pron": "[ə-í bádʒ pɛ́r-ðrə əl mɛ́-tru]",
+            "es": "Ayer perdí el metro.",
+            "speak": "Ahir vaig perdre el metro."
+          },
+          {
+            "cells": ["Perfet (he + part.)", "Acción en tiempo aún abierto o experiencia vital", "avui, aquest matí, aquesta setmana, mai, ja", "Aquest matí he arribat puntual."],
+            "pron": "[ə-kɛ́t mə-tí ɛ ə-ri-βát pun-tu-ál]",
+            "es": "Esta mañana he llegado puntual.",
+            "speak": "Aquest matí he arribat puntual."
+          },
+          {
+            "cells": ["Imperfet (-ava / -ia)", "Escenario, descripción, acción en curso o hábito", "mentre, abans, cada dia, feia sol, era tard", "Feia molt vent i plovia força."],
+            "pron": "[fɛ́-jə mól bén i plu-βí-ə fɔ́r-sə]",
+            "es": "Hacía mucho viento y llovía bastante.",
+            "speak": "Feia molt vent i plovia força."
+          },
+          {
+            "cells": ["Plusquamperfet (havia + part.)", "Acción anterior a otro hecho pasado", "ja havia..., abans que, encara no havia...", "Quan vaig arribar, ja havien tancat."],
+            "pron": "[kwán bádʒ ə-ri-βá ʒá ə-βí-ən təŋ-kát]",
+            "es": "Cuando llegué, ya habían cerrado.",
+            "speak": "Quan vaig arribar, ja havien tancat."
+          }
+        ]
+      },
+      {
+        "id": "b1-u01-t2",
+        "title": "Conjugación del Plusquamperfet (haver en imperfet + participi)",
+        "headers": ["Persona", "Auxiliar haver", "Ejemplo completo", "Traducción"],
+        "rows": [
+          {
+            "cells": ["jo", "havia", "havia oblidat les claus", "había olvidado las llaves"],
+            "pron": "[ə-βí-ə u-βli-ðát ləs kláws]",
+            "es": "había olvidado las llaves",
+            "speak": "Jo havia oblidat les claus a casa."
+          },
+          {
+            "cells": ["tu", "havies", "havies reservat taula", "habías reservado mesa"],
+            "pron": "[ə-βí-əs rə-zər-βát táw-lə]",
+            "es": "habías reservado mesa",
+            "speak": "Tu havies reservat taula al restaurant."
+          },
+          {
+            "cells": ["ell / ella / vostè", "havia", "havia vist el missatge", "había visto el mensaje"],
+            "pron": "[ə-βí-ə βíst əl mi-sá-dʒə]",
+            "es": "había visto el mensaje",
+            "speak": "Ella ja havia vist el missatge."
+          },
+          {
+            "cells": ["nosaltres", "havíem", "havíem quedat a Sants", "habíamos quedado en Sants"],
+            "pron": "[ə-βí-əm kə-ðát ə sáns]",
+            "es": "habíamos quedado en Sants",
+            "speak": "Nosaltres havíem quedat a l'estació de Sants."
+          },
+          {
+            "cells": ["vosaltres", "havíeu", "havíeu acabat la feina", "habíais terminado el trabajo"],
+            "pron": "[ə-βí-əw ə-kə-βát lə fɛ́j-nə]",
+            "es": "habíais terminado el trabajo",
+            "speak": "Vosaltres ja havíeu acabat la feina?"
+          },
+          {
+            "cells": ["ells / elles / vostès", "havien", "havien marxat d'hora", "se habían marchado temprano"],
+            "pron": "[ə-βí-ən mər-ʃát dɔ́-rə]",
+            "es": "se habían marchado temprano",
+            "speak": "Ells havien marxat d'hora cap a casa."
+          }
+        ]
+      },
+      {
+        "id": "b1-u01-t3",
+        "title": "Conectores clave para encadenar pasados",
+        "headers": ["Conector", "Uso en la historia", "Ejemplo"],
+        "rows": [
+          {
+            "cells": ["mentre + imperfet", "Acción simultánea de fondo", "Mentre caminava per Gràcia, va començar a ploure."],
+            "pron": "[mén-trə kə-mi-ná-βə pər ɣrá-sjə bá ku-mən-sá ə plɔ́w-rə]",
+            "es": "Mientras caminaba por Gràcia, empezó a llover.",
+            "speak": "Mentre caminava per Gràcia, va començar a ploure."
+          },
+          {
+            "cells": ["de sobte + perifràstic", "Interrupción brusca o sorpresa", "De sobte es va apagar el portàtil."],
+            "pron": "[də sóp-tə əz βá ə-pə-ɣá əl pur-tá-til]",
+            "es": "De repente se apagó el portátil.",
+            "speak": "De sobte es va apagar el portàtil."
+          },
+          {
+            "cells": ["llavors / aleshores", "Consecuencia o siguiente paso", "Llavors vaig recordar que no havia desat el fitxer."],
+            "pron": "[ʎə-βɔ́rs bádʒ rə-kur-ðá kə nó ə-βí-ə ðə-zát əl fi-tʃé]",
+            "es": "Entonces recordé que no había guardado el archivo.",
+            "speak": "Llavors vaig recordar que no havia desat el fitxer."
+          },
+          {
+            "cells": ["finalment / al final", "Desenlace de la anécdota", "Finalment vam poder recuperar tot el document."],
+            "pron": "[fi-nəl-mén bám pu-ðɛ́ rə-ku-pə-rá tót əl du-ku-mén]",
+            "es": "Finalmente pudimos recuperar todo el documento.",
+            "speak": "Finalment vam poder recuperar tot el document."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Quan vaig arribar al forn de pa, ja havien venut totes les barres integrals.",
+        "es": "Cuando llegué a la panadería, ya habían vendido todas las barras integrales.",
+        "pron": "[kwán bádʒ ə-ri-βá əl fórn də pá ʒá ə-βí-ən bə-nút tó-təz ləz βá-rəz in-tə-ɣráls]",
+        "context": "Forn de pa",
+        "note": "Perifrástico (vaig arribar) + pluscuamperfecto (havien venut) para la acción previa.",
+        "speak": "Quan vaig arribar al forn de pa, ja havien venut totes les barres integrals."
+      },
+      {
+        "ca": "Mentre esperàvem el tren de Rodalies, van anunciar un retard de vint minuts.",
+        "es": "Mientras esperábamos el tren de Cercanías, anunciaron un retraso de veinte minutos.",
+        "pron": "[mén-trə əs-pə-rá-βəm əl trɛ́n də ru-ðə-lí-əs bán ə-nun-sjá un rə-tárt də βím mi-núts]",
+        "context": "Rodalies",
+        "note": "Imperfecto de fondo (esperàvem) interrumpido por perifrástico (van anunciar).",
+        "speak": "Mentre esperàvem el tren de Rodalies, van anunciar un retard de vint minuts."
+      },
+      {
+        "ca": "Aquesta setmana he dormit poc perquè ahir vaig plegar molt tard de la feina.",
+        "es": "Esta semana he dormido poco porque ayer salí muy tarde del trabajo.",
+        "pron": "[ə-kɛ́s-tə səm-má-nə ɛ dur-mít pɔ́k pər-kɛ́ ə-í bádʒ plə-ɣá mól tárt də lə fɛ́j-nə]",
+        "context": "Feina",
+        "note": "Contraste perfecto ('aquesta setmana', tiempo abierto) vs perifrástico ('ahir', tiempo cerrado).",
+        "speak": "Aquesta setmana he dormit poc perquè ahir vaig plegar molt tard de la feina."
+      },
+      {
+        "ca": "Em vaig adonar al metro que m'havia deixat la cartera sobre la taula.",
+        "es": "Me di cuenta en el metro de que me había dejado la cartera sobre la mesa.",
+        "pron": "[əm bádʒ ə-ðu-ná əl mɛ́-tru kə mə-βí-ə ðə-ʃát lə kər-té-rə só-βrə lə táw-lə]",
+        "context": "Metro TMB",
+        "note": "En catalán cae 'de' ante 'que': 'em vaig adonar que...' (no '*de que').",
+        "speak": "Em vaig adonar al metro que m'havia deixat la cartera sobre la taula."
+      },
+      {
+        "ca": "La Laia estava cansada perquè havia estat preparant la presentació tota la nit.",
+        "es": "Laia estaba cansada porque había estado preparando la presentación toda la noche.",
+        "pron": "[lə lá-jə əs-tá-βə kən-sá-ðə pər-kɛ́ ə-βí-ə əs-tát prə-pə-rán lə prə-zən-tə-sjó tó-tə lə nít]",
+        "context": "Oficina",
+        "note": "Imperfecto para describir el estado (estava) + pluscuamperfecto para explicar la causa previa.",
+        "speak": "La Laia estava cansada perquè havia estat preparant la presentació tota la nit."
+      },
+      {
+        "ca": "Avui he anat al CAP i m'han dit que ja havien arribat els resultats.",
+        "es": "Hoy he ido al CAP y me han dicho que ya habían llegado los resultados.",
+        "pron": "[ə-βúj ɛ ə-nát əl káp i mán dít kə ʒá ə-βí-ən ə-ri-βát əlz rə-zul-táts]",
+        "context": "CAP / Salud",
+        "note": "Perfecto para lo de hoy ('he anat', 'm'han dit') y pluscuamperfecto para lo anterior a la visita.",
+        "speak": "Avui he anat al CAP i m'han dit que ja havien arribat els resultats."
+      },
+      {
+        "ca": "Quan vivíem al Poblenou, cada dissabte baixàvem a la platja abans de dinar.",
+        "es": "Cuando vivíamos en Poblenou, cada sábado bajábamos a la playa antes de comer.",
+        "pron": "[kwán bi-βí-əm əl pu-βlə-nɔ́w ká-ðə ði-sáp-tə βə-ʃá-βəm ə lə plá-dʒə ə-βánz də ði-ná]",
+        "context": "Poblenou",
+        "note": "Doble imperfecto para hábitos consolidados en una etapa anterior de la vida.",
+        "speak": "Quan vivíem al Poblenou, cada dissabte baixàvem a la platja abans de dinar."
+      },
+      {
+        "ca": "No vaig reconèixer el Marc al principi perquè s'havia tallat molt els cabells.",
+        "es": "No reconocí a Marc al principio porque se había cortado mucho el pelo.",
+        "pron": "[nó bádʒ rə-ku-nɛ́-ʃə əl márk əl prin-sí-pi pər-kɛ́ sə-βí-ə tə-ʎát mól əls kə-βɛ́ʎs]",
+        "context": "Amigos",
+        "note": "Acción pasada (vaig reconèixer) explicada por un cambio previo (s'havia tallat).",
+        "speak": "No vaig reconèixer el Marc al principi perquè s'havia tallat molt els cabells."
+      },
+      {
+        "ca": "Abans de llogar aquest pis a l'Eixample, n'havíem visitat més de deu.",
+        "es": "Antes de alquilar este piso en el Eixample, habíamos visitado más de diez.",
+        "pron": "[ə-βánz də ʎu-ɣá ə-kɛ́t pís ə lə-ʃám-plə nə-βí-əm bi-zi-tát méz də ðɛ́w]",
+        "context": "Vivienda",
+        "note": "Uso natural de 'n'havíem visitat' combinando partitivo 'en' + pluscuamperfecto.",
+        "speak": "Abans de llogar aquest pis a l'Eixample, n'havíem visitat més de deu."
+      },
+      {
+        "ca": "De sobte es va posar a ploure i no havíem agafat paraigua.",
+        "es": "De repente se puso a llover y no habíamos cogido paraguas.",
+        "pron": "[də sóp-tə əz βá pu-zá ə plɔ́w-rə i nó ə-βí-əm ə-ɣə-fát pə-ráj-ɣwə]",
+        "context": "Clima / Ciudad",
+        "note": "'de sobte' dispara el perifrástico; el hecho previo de no coger paraguas va en pluscuamperfecto.",
+        "speak": "De sobte es va posar a ploure i no havíem agafat paraigua."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Quan vaig arribar, ell ja *havía marxat.",
+        "correct": "Quan vaig arribar, ell ja havia marxat.",
+        "explanation": "En catalán el hiato -ia final de los imperfectos y pluscuamperfectos NO lleva tilde gráfica (havia, havies, havia, havien). Solo llevan acento 'havíem' y 'havíeu'.",
+        "speak": "Quan vaig arribar, ell ja havia marxat."
+      },
+      {
+        "wrong": "Avui *vaig parlar amb la meva directora sobre el projecte.",
+        "correct": "Avui he parlat amb la meva directora sobre el projecte.",
+        "explanation": "Con periodos aún abiertos (avui, aquest matí, aquesta setmana, aquest mes), el catalán exige siempre el pretèrit perfet (he parlat), nunca el perifrástico.",
+        "speak": "Avui he parlat amb la meva directora sobre el projecte."
+      },
+      {
+        "wrong": "Ahir *he anat al mercat de Sant Antoni.",
+        "correct": "Ahir vaig anar al mercat de Sant Antoni.",
+        "explanation": "Con un periodo ya cerrado (ahir, abans-d'ahir, el mes passat), el catalán exige el perifrástico (vaig anar), no el perfecto.",
+        "speak": "Ahir vaig anar al mercat de Sant Antoni."
+      },
+      {
+        "wrong": "Mentre *vaig caminar cap a casa, em va trucar el pare.",
+        "correct": "Mentre caminava cap a casa, em va trucar el pare.",
+        "explanation": "La acción de fondo que está en curso cuando ocurre una interrupción va siempre en imperfet (caminava), y la interrupción en perifràstic (va trucar).",
+        "speak": "Mentre caminava cap a casa, em va trucar el pare."
+      },
+      {
+        "wrong": "*De repent va sonar el telèfon i *entonces vaig sortir corrents.",
+        "correct": "De sobte va sonar el telèfon i llavors vaig sortir corrents.",
+        "explanation": "Evita los castellanismos 'de repent' y 'entonces': en narración catalana natural se usa 'de sobte' y 'llavors' (o 'aleshores' en registro algo más formal).",
+        "speak": "De sobte va sonar el telèfon i llavors vaig sortir corrents."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "de sobte",
+        "pron": "[də sóp-tə]",
+        "translation": "de repente",
+        "pos": "loc. adv.",
+        "example": "De sobte es va aturar el metro entre dues estacions.",
+        "exampleEs": "De repente se detuvo el metro entre dos estaciones.",
+        "speak": "de sobte",
+        "speakExample": "De sobte es va aturar el metro entre dues estacions."
+      },
+      {
+        "term": "llavors",
+        "pron": "[ʎə-βɔ́rs]",
+        "translation": "entonces",
+        "pos": "adv.",
+        "example": "Llavors vam decidir agafar el bus nocturn.",
+        "exampleEs": "Entonces decidimos coger el autobús nocturno.",
+        "speak": "llavors",
+        "speakExample": "Llavors vam decidir agafar el bus nocturn."
+      },
+      {
+        "term": "aleshores",
+        "pron": "[ə-lə-zɔ́-rəs]",
+        "translation": "entonces / en aquel momento",
+        "pos": "adv.",
+        "example": "Aleshores encara no coneixia ningú a Barcelona.",
+        "exampleEs": "Entonces todavía no conocía a nadie en Barcelona.",
+        "speak": "aleshores",
+        "speakExample": "Aleshores encara no coneixia ningú a Barcelona."
+      },
+      {
+        "term": "mentre",
+        "pron": "[mén-trə]",
+        "translation": "mientras",
+        "pos": "conj.",
+        "example": "Mentre feia el cafè, vaig revisar els correus.",
+        "exampleEs": "Mientras hacía el café, revisé los correos.",
+        "speak": "mentre",
+        "speakExample": "Mentre feia el cafè, vaig revisar els correus."
+      },
+      {
+        "term": "adonar-se",
+        "pron": "[ə-ðu-nár-sə]",
+        "translation": "darse cuenta",
+        "pos": "verb pron.",
+        "example": "No m'havia adonat que ja eren les nou.",
+        "exampleEs": "No me había dado cuenta de que ya eran las nueve.",
+        "speak": "adonar-se",
+        "speakExample": "No m'havia adonat que ja eren les nou."
+      },
+      {
+        "term": "plegar",
+        "pron": "[plə-ɣá]",
+        "translation": "salir del trabajo / terminar la jornada",
+        "pos": "verb",
+        "example": "Divendres vaig plegar a les tres i vaig anar a dinar amb amics.",
+        "exampleEs": "El viernes salí del trabajo a las tres y fui a comer con amigos.",
+        "speak": "plegar",
+        "speakExample": "Divendres vaig plegar a les tres i vaig anar a dinar amb amics."
+      },
+      {
+        "term": "imprevist",
+        "pron": "[im-prə-βíst]",
+        "translation": "imprevisto",
+        "pos": "nom m.",
+        "example": "Vam tenir un petit imprevist abans de sortir.",
+        "exampleEs": "Tuvimos un pequeño imprevisto antes de salir.",
+        "speak": "imprevist",
+        "speakExample": "Vam tenir un petit imprevist abans de sortir."
+      },
+      {
+        "term": "retard",
+        "pron": "[rə-tárt]",
+        "translation": "retraso",
+        "pos": "nom m.",
+        "example": "El tren portava quinze minuts de retard.",
+        "exampleEs": "El tren llevaba quince minutos de retraso.",
+        "speak": "retard",
+        "speakExample": "El tren portava quinze minuts de retard."
+      },
+      {
+        "term": "quedar-se sense",
+        "pron": "[kə-ðár-sə sén-sə]",
+        "translation": "quedarse sin",
+        "pos": "expr.",
+        "example": "Em vaig quedar sense bateria al mòbil a mig camí.",
+        "exampleEs": "Me quedé sin batería en el móvil a mitad de camino.",
+        "speak": "quedar-se sense",
+        "speakExample": "Em vaig quedar sense bateria al mòbil a mig camí."
+      },
+      {
+        "term": "encara no",
+        "pron": "[əŋ-ká-rə nó]",
+        "translation": "todavía no",
+        "pos": "adv.",
+        "example": "Quan vaig trucar, encara no havien sopat.",
+        "exampleEs": "Cuando llamé, todavía no habían cenado.",
+        "speak": "encara no",
+        "speakExample": "Quan vaig trucar, encara no havien sopat."
+      },
+      {
+        "term": "afortunadament",
+        "pron": "[ə-fur-tu-nə-ðə-mén]",
+        "translation": "afortunadamente / por suerte",
+        "pos": "adv.",
+        "example": "Afortunadament, la veïna tenia una còpia de les claus.",
+        "exampleEs": "Afortunadamente, la vecina tenía una copia de las llaves.",
+        "speak": "afortunadament",
+        "speakExample": "Afortunadament, la veïna tenia una còpia de les claus."
+      },
+      {
+        "term": "desar",
+        "pron": "[də-zá]",
+        "translation": "guardar (un archivo o un objeto)",
+        "pos": "verb",
+        "example": "Per sort, ja havia desat tots els canvis al núvol.",
+        "exampleEs": "Por suerte, ya había guardado todos los cambios en la nube.",
+        "speak": "desar",
+        "speakExample": "Per sort, ja havia desat tots els canvis al núvol."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Un divendres d'imprevistos a Sants",
+    "context": "Estación de Sants · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Divendres passat vaig viure un matí ple d'imprevistos. Feia un sol magnífic a Barcelona i jo sortia de casa ben tranquil perquè havia preparat la motxilla la nit abans. Com que tenia una reunió important a Girona, havia comprat el bitllet d'anada i tornada amb molta antelació.",
+        "es": "El viernes pasado viví una mañana llena de imprevistos. Hacía un sol magnífico en Barcelona y yo salía de casa bien tranquilo porque había preparado la mochila la noche anterior. Como tenía una reunión importante en Girona, había comprado el billete de ida y vuelta con mucha antelación.",
+        "speak": "Divendres passat vaig viure un matí ple d'imprevistos. Feia un sol magnífic a Barcelona i jo sortia de casa ben tranquil perquè havia preparat la motxilla la nit abans. Com que tenia una reunió important a Girona, havia comprat el bitllet d'anada i tornada amb molta antelació."
+      },
+      {
+        "ca": "Mentre baixava les escales del metro a l'estació de Sants, de sobte vaig sentir una vibració estranya a la butxaca: el mòbil tenia només un quatre per cent de bateria. Llavors vaig obrir la motxilla i em vaig adonar que m'havia oblidat el carregador sobre l'escriptori. Quan vaig mirar el rellotge, ja no em quedava temps per tornar enrere.",
+        "es": "Mientras bajaba las escaleras del metro en la estación de Sants, de repente sentí una vibración extraña en el bolsillo: el móvil tenía solo un cuatro por ciento de batería. Entonces abrí la mochila y me di cuenta de que me había olvidado el cargador sobre el escritorio. Cuando miré el reloj, ya no me quedaba tiempo para volver atrás.",
+        "speak": "Mentre baixava les escales del metro a l'estació de Sants, de sobte vaig sentir una vibració estranya a la butxaca: el mòbil tenia només un quatre per cent de bateria. Llavors vaig obrir la motxilla i em vaig adonar que m'havia oblidat el carregador sobre l'escriptori. Quan vaig mirar el rellotge, ja no em quedava temps per tornar enrere."
+      },
+      {
+        "ca": "Afortunadament, a l'andana em vaig trobar la Núria, una antiga companya de feina que també viatjava a Girona i portava una bateria externa. Gràcies a ella vaig poder fer la reunió sense problemes. Avui encara no he anat a comprar un carregador de recanvi, però ja he après la lliçó per al pròxim viatge.",
+        "es": "Afortunadamente, en el andén me encontré a Núria, una antigua compañera de trabajo que también viajaba a Girona y llevaba una batería externa. Gracias a ella pude hacer la reunión sin problemas. Hoy todavía no he ido a comprar un cargador de repuesto, pero ya he aprendido la lección para el próximo viaje.",
+        "speak": "Afortunadament, a l'andana em vaig trobar la Núria, una antiga companya de feina que també viatjava a Girona i portava una bateria externa. Gràcies a ella vaig poder fer la reunió sense problemes. Avui encara no he anat a comprar un carregador de recanvi, però ja he après la lliçó per al pròxim viatge."
+      }
+    ],
+    "glossary": [
+      { "word": "imprevistos", "meaning": "imprevistos / contratiempos", "note": "Plural masculino de 'imprevist'." },
+      { "word": "de sobte", "meaning": "de repente", "note": "Conector narrativo que introduce una acción puntual en perifrástico." },
+      { "word": "llavors", "meaning": "entonces", "note": "Marca el paso siguiente dentro de una secuencia temporal." },
+      { "word": "adonar", "meaning": "darse cuenta (adonar-se)", "note": "Va seguido directamente de 'que' (sin 'de')." },
+      { "word": "afortunadament", "meaning": "afortunadamente", "note": "Adverbio en -ment formado sobre el femenino 'afortunada'." },
+      { "word": "encara no", "meaning": "todavía no", "note": "Suele combinarse con pretèrit perfet ('encara no he anat')." }
+    ],
+    "comprehension": [
+      {
+        "id": "b1-u01-q1",
+        "question": "Per què sortia tranquil de casa el protagonista divendres passat?",
+        "options": [
+          "Perquè la reunió era a prop de casa seva",
+          "Perquè havia preparat la motxilla i comprat el bitllet amb antelació",
+          "Perquè la Núria l'anava a buscar amb cotxe"
+        ],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo explica en pluscuamperfecto: 'havia preparat la motxilla la nit abans' y 'havia comprat el bitllet... amb molta antelació'."
+      },
+      {
+        "id": "b1-u01-q2",
+        "question": "De què es va adonar quan va obrir la motxilla a Sants?",
+        "options": [
+          "Que havia perdut el bitllet del tren",
+          "Que havia deixat el portàtil a l'oficina",
+          "Que s'havia oblidat el carregador sobre l'escriptori"
+        ],
+        "correctIndex": 2,
+        "explanation": "En el segundo párrafo dice: 'em vaig adonar que m'havia oblidat el carregador sobre l'escriptori'."
+      },
+      {
+        "id": "b1-u01-q3",
+        "question": "Per què el tercer paràgraf canvia al pretèrit perfet ('he anat', 'he après')?",
+        "options": [
+          "Perquè parla d'una acció connectada amb avui (temps encara obert)",
+          "Perquè descriu un hàbit del passat",
+          "Perquè és una acció anterior a divendres passat"
+        ],
+        "correctIndex": 0,
+        "explanation": "'Avui encara no he anat...' y 'ja he après' expresan hechos vinculados al presente abierto, por eso usan el perfet."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "b1-u01-mp1",
+        "instruction": "Distingue entre acción anterior en el pasado (plusquamperfet) y acción de hoy (perfet)",
+        "pair": [
+          { "text": "havia fet", "pron": "[ə-βí-ə fét]", "meaning": "había hecho (anterior a otro pasado)", "speak": "Ja havia fet els deures." },
+          { "text": "he fet", "pron": "[ɛ fét]", "meaning": "he hecho (hoy / tiempo abierto)", "speak": "Avui he fet els deures." }
+        ],
+        "targetIndex": 0,
+        "explanation": "En 'havia fet' se oye claramente la sílaba tónica [βí] del imperfecto de haver; en 'he fet' el auxiliar es breve."
+      },
+      {
+        "id": "b1-u01-mp2",
+        "instruction": "Escucha el contraste entre acción puntual (perifràstic) y acción en curso o hábito (imperfet)",
+        "pair": [
+          { "text": "vaig trucar", "pron": "[bádʒ tru-ká]", "meaning": "llamé (puntual)", "speak": "Ahir vaig trucar al metge." },
+          { "text": "trucava", "pron": "[tru-ká-βə]", "meaning": "llamaba (en curso / hábito)", "speak": "Abans trucava cada setmana." }
+        ],
+        "targetIndex": 1,
+        "explanation": "'vaig trucar' sitúa un hecho puntual cerrado; 'trucava' [tru-ká-βə] expresa continuidad o costumbre pasada."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "b1-u01-c1",
+        "context": "Dos compañeros de trabajo hablan el lunes por la mañana sobre un contratiempo del fin de semana.",
+        "lines": [
+          {
+            "speaker": "Clara",
+            "gender": "f",
+            "text": "Què tal el cap de setmana? Al final ___ anar a Montserrat diumenge?",
+            "answer": "vas",
+            "accepted": ["vas", "vàreu", "vau"],
+            "hint": "Auxiliar perifrástico en 2ª persona singular (tu)"
+          },
+          {
+            "speaker": "Pau",
+            "gender": "m",
+            "text": "Sí, però quan vam arribar a l'estació, el tren ja ___ sortit feia cinc minuts.",
+            "answer": "havia",
+            "accepted": ["havia"],
+            "hint": "Pluscuamperfecto 3ª persona singular (sin tilde)"
+          },
+          {
+            "speaker": "Clara",
+            "gender": "f",
+            "text": "Quina llàstima! I què fèieu mentre ___ el següent?",
+            "answer": "esperàveu",
+            "accepted": ["esperàveu", "esperaves"],
+            "hint": "Imperfecto de 'esperar' (vosaltres o tu)"
+          },
+          {
+            "speaker": "Pau",
+            "gender": "m",
+            "text": "Vam prendre un cafè al bar. Aquest matí encara ___ notat les cames cansades de caminar tant!",
+            "answer": "he",
+            "accepted": ["he"],
+            "hint": "Pretérito perfecto con 'aquest matí' (jo)"
+          }
+        ]
+      },
+      {
+        "id": "b1-u01-c2",
+        "context": "Explicando cómo encontraron piso de alquiler en Gràcia.",
+        "lines": [
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "Quan vam signar el contracte, ja ___ visitat vuit pisos aquell mateix mes.",
+            "answer": "havíem",
+            "accepted": ["havíem"],
+            "hint": "Pluscuamperfecto de 'nosaltres' (lleva tilde en la í)"
+          },
+          {
+            "speaker": "Berta",
+            "gender": "f",
+            "text": "I us va agradar de seguida? Perquè aleshores els preus ___ pujant molt.",
+            "answer": "estaven",
+            "accepted": ["estaven", "anaven"],
+            "hint": "Imperfecto 3ª persona plural para escenario de fondo"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "Sí! De ___ ens va trucar la propietària i ens va dir que el pis era nostre.",
+            "answer": "sobte",
+            "accepted": ["sobte"],
+            "hint": "Expresión equivalente a 'de repente'"
+          },
+          {
+            "speaker": "Berta",
+            "gender": "f",
+            "text": "Quina sort! Aquesta setmana ja ___ portat tots els mobles?",
+            "answer": "heu",
+            "accepted": ["heu"],
+            "hint": "Auxiliar de perfecto (vosaltres) con tiempo abierto"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "b1-u01-wt1",
+        "prompt": "Cuando llegué al horno, ya habían cerrado.",
+        "tiles": ["al forn,", "Quan", "tancat.", "vaig arribar", "ja havien"],
+        "answer": "Quan vaig arribar al forn, ja havien tancat.",
+        "speak": "Quan vaig arribar al forn, ja havien tancat."
+      },
+      {
+        "id": "b1-u01-wt2",
+        "prompt": "Mientras esperaba el metro, me di cuenta del error.",
+        "tiles": ["em vaig adonar", "el metro,", "Mentre", "de l'error.", "esperava"],
+        "answer": "Mentre esperava el metro, em vaig adonar de l'error.",
+        "speak": "Mentre esperava el metro, em vaig adonar de l'error."
+      },
+      {
+        "id": "b1-u01-wt3",
+        "prompt": "Esta mañana he hablado con ella, pero ayer no pude.",
+        "tiles": ["però ahir", "he parlat", "amb ella,", "Aquest matí", "no vaig poder."],
+        "answer": "Aquest matí he parlat amb ella, però ahir no vaig poder.",
+        "speak": "Aquest matí he parlat amb ella, però ahir no vaig poder."
+      },
+      {
+        "id": "b1-u01-wt4",
+        "prompt": "De repente empezó a llover y no habíamos cogido paraguas.",
+        "tiles": ["va començar", "i no havíem", "De sobte", "a ploure", "agafat paraigua."],
+        "answer": "De sobte va començar a ploure i no havíem agafat paraigua.",
+        "speak": "De sobte va començar a ploure i no havíem agafat paraigua."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "b1-u01-es1",
+        "sentence": "Quan vam entrar a la sala, la reunió ja havía començat.",
+        "wrongSegment": "havía",
+        "correction": "havia",
+        "accepted": ["havia"],
+        "explanation": "En catalán 'havia' (1ª y 3ª persona singular) nunca lleva tilde gráfica, a diferencia del español 'había'."
+      },
+      {
+        "id": "b1-u01-es2",
+        "sentence": "Avui al matí vaig rebre un correu molt urgent del client.",
+        "wrongSegment": "vaig rebre",
+        "correction": "he rebut",
+        "accepted": ["he rebut"],
+        "explanation": "Con 'avui al matí' (periodo de tiempo no terminado), el catalán exige el pretèrit perfet ('he rebut')."
+      },
+      {
+        "id": "b1-u01-es3",
+        "sentence": "Mentre vaig sopar amb els amics, va sonar l'alarma del cotxe.",
+        "wrongSegment": "vaig sopar",
+        "correction": "sopava",
+        "accepted": ["sopava"],
+        "explanation": "Tras 'mentre' para una acción de fondo interrumpida por otra, se usa el imperfet ('sopava'), no el perifrástico."
+      },
+      {
+        "id": "b1-u01-es4",
+        "sentence": "Em vaig adonar de que m'havia deixat les claus a l'oficina.",
+        "wrongSegment": "de que",
+        "correction": "que",
+        "accepted": ["que"],
+        "explanation": "Por la caída preposicional en catalán, 'de' desaparece delante de la conjunción 'que': 'em vaig adonar que...'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "b1-u01-tr1",
+        "instruction": "Pasa la acción anterior al pluscuamperfecto para indicar que ocurrió antes de llegar",
+        "source": "Quan vaig arribar a casa, el meu germà va preparar el sopar.",
+        "target": "Quan vaig arribar a casa, el meu germà ja havia preparat el sopar.",
+        "accepted": [
+          "Quan vaig arribar a casa, el meu germà ja havia preparat el sopar.",
+          "Quan vaig arribar a casa, el meu germà havia preparat el sopar."
+        ],
+        "hint": "Sustituye 'va preparar' por '(ja) havia preparat'.",
+        "speak": "Quan vaig arribar a casa, el meu germà ja havia preparat el sopar."
+      },
+      {
+        "id": "b1-u01-tr2",
+        "instruction": "Cambia el marcador 'ahir' por 'avui' y ajusta el tiempo verbal al pretèrit perfet",
+        "source": "Ahir vam parlar amb el propietari del pis.",
+        "target": "Avui hem parlat amb el propietari del pis.",
+        "accepted": ["Avui hem parlat amb el propietari del pis.", "Avui hem parlat amb el propietari del pis"],
+        "hint": "Con 'avui', 'vam parlar' cambia a 'hem parlat'.",
+        "speak": "Avui hem parlat amb el propietari del pis."
+      },
+      {
+        "id": "b1-u01-tr3",
+        "instruction": "Une las dos frases usando 'mentre + imperfet' para el fondo y perifrástico para la interrupción",
+        "source": "Jo llegia al metro. De sobte em vaig passar la parada.",
+        "target": "Mentre llegia al metro, de sobte em vaig passar la parada.",
+        "accepted": [
+          "Mentre llegia al metro, de sobte em vaig passar la parada.",
+          "Mentre llegia al metro, em vaig passar la parada."
+        ],
+        "hint": "Mentre llegia al metro, de sobte...",
+        "speak": "Mentre llegia al metro, de sobte em vaig passar la parada."
+      },
+      {
+        "id": "b1-u01-tr4",
+        "instruction": "Cambia el sujeto de 'jo' a 'nosaltres' cuidando la tilde del pluscuamperfecto",
+        "source": "Jo no havia vist mai aquella pel·lícula.",
+        "target": "Nosaltres no havíem vist mai aquella pel·lícula.",
+        "accepted": [
+          "Nosaltres no havíem vist mai aquella pel·lícula.",
+          "No havíem vist mai aquella pel·lícula."
+        ],
+        "hint": "'havíem' lleva acento agudo en la í.",
+        "speak": "Nosaltres no havíem vist mai aquella pel·lícula."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "b1-u01-d1",
+        "audioText": "Quan vaig arribar a l'estació, el tren ja havia sortit.",
+        "accepted": [
+          "Quan vaig arribar a l'estació, el tren ja havia sortit.",
+          "Quan vaig arribar a l'estació, el tren ja havia sortit"
+        ],
+        "hint": "Atento: 'havia' no lleva tilde gráfica en catalán.",
+        "es": "Cuando llegué a la estación, el tren ya había salido."
+      },
+      {
+        "id": "b1-u01-d2",
+        "audioText": "Mentre esperàvem el bus, de sobte va començar a ploure.",
+        "accepted": [
+          "Mentre esperàvem el bus, de sobte va començar a ploure.",
+          "Mentre esperàvem el bus, de sobte va començar a ploure"
+        ],
+        "hint": "'esperàvem' lleva tilde grave en la à; 'de sobte' con b.",
+        "es": "Mientras esperábamos el autobús, de repente empezó a llover."
+      },
+      {
+        "id": "b1-u01-d3",
+        "audioText": "Aquest matí he anat al CAP, però ahir vaig treballar des de casa.",
+        "accepted": [
+          "Aquest matí he anat al CAP, però ahir vaig treballar des de casa.",
+          "Aquest matí he anat al CAP, però ahir vaig treballar des de casa"
+        ],
+        "hint": "Contraste perfecto ('he anat') y perifrástico ('vaig treballar').",
+        "es": "Esta mañana he ido al CAP, pero ayer trabajé desde casa."
+      },
+      {
+        "id": "b1-u01-d4",
+        "audioText": "Afortunadament, ja havíem desat tots els documents al portàtil.",
+        "accepted": [
+          "Afortunadament, ja havíem desat tots els documents al portàtil.",
+          "Afortunadament, ja havíem desat tots els documents al portàtil"
+        ],
+        "hint": "'havíem' lleva tilde en la í; 'desat' = guardado.",
+        "es": "Afortunadamente, ya habíamos guardado todos los documentos en el portátil."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "b1-u01-rt1",
+        "es": "Cuando llegamos al restaurante, ya habían cerrado la cocina.",
+        "accepted": [
+          "Quan vam arribar al restaurant, ja havien tancat la cuina.",
+          "Quan vàrem arribar al restaurant, ja havien tancat la cuina."
+        ],
+        "hint": "vam arribar + ja havien tancat",
+        "speak": "Quan vam arribar al restaurant, ja havien tancat la cuina."
+      },
+      {
+        "id": "b1-u01-rt2",
+        "es": "Mientras caminaba hacia el trabajo, me encontré a una antigua compañera.",
+        "accepted": [
+          "Mentre caminava cap a la feina, em vaig trobar una antiga companya.",
+          "Mentre caminava cap a la feina, vaig trobar una antiga companya."
+        ],
+        "hint": "Mentre caminava cap a la feina, em vaig trobar...",
+        "speak": "Mentre caminava cap a la feina, em vaig trobar una antiga companya."
+      },
+      {
+        "id": "b1-u01-rt3",
+        "es": "Esta semana he trabajado mucho porque el lunes tuvimos un imprevisto.",
+        "accepted": [
+          "Aquesta setmana he treballat molt perquè dilluns vam tenir un imprevist.",
+          "Aquesta setmana he treballat molt perquè el dilluns vam tenir un imprevist."
+        ],
+        "hint": "aquesta setmana (he treballat) + dilluns (vam tenir)",
+        "speak": "Aquesta setmana he treballat molt perquè dilluns vam tenir un imprevist."
+      },
+      {
+        "id": "b1-u01-rt4",
+        "es": "Me di cuenta en el metro de que me había olvidado las llaves.",
+        "accepted": [
+          "Em vaig adonar al metro que m'havia oblidat les claus.",
+          "Al metro em vaig adonar que m'havia oblidat les claus."
+        ],
+        "hint": "Sin 'de' ante 'que': em vaig adonar que m'havia oblidat...",
+        "speak": "Em vaig adonar al metro que m'havia oblidat les claus."
+      },
+      {
+        "id": "b1-u01-rt5",
+        "es": "Antes de vivir en Barcelona, nunca habíamos oído hablar catalán cada día.",
+        "accepted": [
+          "Abans de viure a Barcelona, no havíem sentit mai parlar català cada dia.",
+          "Abans de viure a Barcelona, mai havíem sentit parlar català cada dia.",
+          "Abans de viure a Barcelona, no havíem escoltat mai parlar català cada dia."
+        ],
+        "hint": "Abans de viure... no havíem sentit mai...",
+        "speak": "Abans de viure a Barcelona, no havíem sentit mai parlar català cada dia."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "Bon dia, Jordi! Com va anar el sopar de dissabte a Gràcia?",
+        "es": "¡Buenos días, Jordi! ¿Cómo fue la cena del sábado en Gràcia?",
+        "pron": "[bɔ́n dí-ə ʒɔ́r-ði! kɔ́m bá ə-ná əl su-pá ðə ði-sáp-tə ə ɣrá-sjə?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Uf, ni t'ho imagines! Vam tenir un imprevist just abans d'entrar.",
+        "es": "¡Uf, ni te lo imaginas! Tuvimos un imprevisto justo antes de entrar.",
+        "pron": "[úf ni tu i-mə-ʒí-nəs! bám tə-ní un im-prə-βíst ʒúst ə-βánz dən-trá]"
+      },
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "Què va passar? No havíeu reservat taula amb temps?",
+        "es": "¿Qué pasó? ¿No habíais reservado mesa con tiempo?",
+        "pron": "[kɛ́ βá pə-sá? nó ə-βí-əw rə-zər-βát táw-lə əm téms?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Sí, jo havia trucat dijous, però m'havia equivocat de restaurant!",
+        "es": "¡Sí, yo había llamado el jueves, pero me había equivocado de restaurante!",
+        "pron": "[sí ʒɔ́ ə-βí-ə tru-kát di-ʒɔ́ws pə-rɔ́ mə-βí-ə ə-ki-βu-kát də rəs-təw-rán!]"
+      },
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "No pot ser! I mentre buscàveu un altre lloc, feia molt fred, oi?",
+        "es": "¡No puede ser! Y mientras buscabais otro sitio, hacía mucho frío, ¿verdad?",
+        "pron": "[nó pɔ́t sɛ́! i mén-trə βus-ká-βəw un ál-trə ʎɔ́k fɛ́-jə mól frɛ́t ɔ́j?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "I tant! Però de sobte vam veure una tasca petita al carrer de Verdi que tenia una taula lliure.",
+        "es": "¡Y tanto! Pero de repente vimos una tasca pequeña en la calle de Verdi que tenía una mesa libre.",
+        "pron": "[i tán! pə-rɔ́ ðə sóp-tə βám bɛ́w-rə u-nə tás-kə pə-tí-tə əl kə-ré ðə βɛ́r-ði kə tə-ní-ə u-nə táw-lə ʎíw-rə]"
+      },
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "Afortunadament ho vau salvar! I avui ja has recuperat la son?",
+        "es": "¡Afortunadamente lo salvasteis! ¿Y hoy ya has recuperado el sueño?",
+        "pron": "[ə-fur-tu-nə-ðə-mén u βáw səl-βá! i ə-βúj ʒá ás rə-ku-pə-rát lə sɔ́n?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Avui he dormit molt millor, i fins i tot he guardat el telèfon bo del restaurant!",
+        "es": "¡Hoy he dormido mucho mejor, e incluso he guardado el teléfono bueno del restaurante!",
+        "pron": "[ə-βúj ɛ dur-mít mól mi-ʎó i fínz i tót ɛ ɣwər-ðát əl tə-lɛ́-fum bɔ́ ðəl rəs-təw-rán!]"
+      }
+    ],
+    "shadowingTips": "Practica el diálogo fijándote en el cambio de ritmo entre los cuatro tiempos: alarga suavemente la vocal tónica del imperfecto y pluscuamperfecto ('havíeu', 'buscàveu', 'havia') y haz ágil y enlazado el perifrástico ('va anar', 'vam tenir', 'vam veure').",
+    "ai_prompts": {
+      "roleplay": "Eres un amigo barcelonés en una cafetería de Sant Antoni y me preguntas por un viaje o un fin de semana reciente lleno de pequeños imprevistos. Guíame durante 6 turnos en catalán central para que yo alterne perifràstic, imperfet, plusquamperfet y perfet. Si mezclo 'ahir + he anat' o uso 'mentre + perifràstic', corrígeme suavemente en español al final de tu turno.",
+      "bilingual_quiz": "Hazme un quiz de 6 frases rápidas sobre contraste de pasados en catalán (perifràstic vs perfet vs imperfet vs plusquamperfet). Dame una frase en español con pistas temporales (ahir, avui, mentre, quan... ja havia) y espera mi traducción al catalán antes de darme feedback.",
+      "spoken_glossary": "Practiquemos en voz alta estos conectores y verbos narrativos de B1: de sobte, llavors, aleshores, mentre, adonar-se, plegar, imprevist, retard, quedar-se sense, encara no, afortunadament, desar. Dime uno cada vez y pídemelo dentro de una frase en pasado."
+    }
+  }
+}

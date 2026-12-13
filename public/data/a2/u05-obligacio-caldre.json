@@ -1,0 +1,820 @@
+{
+  "id": "a2-u05",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B2)",
+  "unitNumber": 5,
+  "title": "Obligación y Necesidad (Haver de, Caldre)",
+  "subtitle": "Erradicar el castellanismo 'tenir que' y dominar cal / no cal / he de",
+  "estimatedMinutes": 30,
+  "objective": "Expresar obligación personal con 'haver de', necesidad impersonal con 'caldre', posibilidad con 'poder' y probabilidad con 'deure', erradicando los calcos '*tenir que', '*hi ha que' y el uso erróneo de 'deure' para obligaciones.",
+  "theory": {
+    "summary": "En catalán, la fórmula '*tenir que' no existe y es uno de los castellanismos más penalizados en el CPNL. Para expresar obligación personal ('tengo que...') se usa siempre 'haver de + infinitiu' ('he d'estudiar', 'hem de marxar'). Para la obligación o necesidad impersonal ('hay que...' / 'no hace falta...') existe un verbo extraordinariamente práctico y natural: 'caldre' ('cal reservar', 'no cal portar res'). Por último, recuerda que 'deure + infinitiu' (sin 'de') solo sirve para probabilidad o suposición ('Deuen ser les deu'), nunca para obligación.",
+    "phoneticFocus": {
+      "title": "El apóstrofe 'd'' en 'he d'anar' y la 'l' velar catalana de 'cal'",
+      "rule": "Ante vocal o hache muda, 'de' se apostrofa y se enlaza sin pausa al infinitivo: 'he d'anar' [é ðə-ná], 'has d'esperar' [áz ðəs-pə-rá]. En el verbo 'caldre', la 'l' de 'cal' [kál] y 'caldrà' [kəl-drá] es velar (oscura, con el dorso de la lengua atrás) y la 'a' átona de 'calia' [kə-lí-ə] y 'caldrà' [kəl-drá] suena como vocal neutra [ə]. Además, en 'deu' (verbo deure) la 'e' es cerrada [déw], distinta del número 10 'deu' [dɛ́w].",
+      "examples": [
+        {
+          "ca": "he d'anar",
+          "pron": "[é ðə-ná]",
+          "es": "tengo que ir",
+          "note": "La preposición 'de' pierde la 'e' ante vocal y se une al sonido de 'anar'.",
+          "speak": "Demà he d'anar al CAP molt d'hora."
+        },
+        {
+          "ca": "hem de fer",
+          "pron": "[ɛ́m də fé]",
+          "es": "tenemos que hacer",
+          "note": "Ante consonante se mantiene 'de' con vocal neutra [də].",
+          "speak": "Hem de fer la compra abans de les vuit."
+        },
+        {
+          "ca": "no cal",
+          "pron": "[nó kál]",
+          "es": "no hace falta",
+          "note": "Una de las expresiones más frecuentes en la vida cotidiana de Cataluña.",
+          "speak": "No cal portar res per sopar!"
+        },
+        {
+          "ca": "caldrà / calia",
+          "pron": "[kəl-drá] / [kə-lí-ə]",
+          "es": "hará falta / hacía falta",
+          "note": "La 'a' inicial átona se neutraliza a [ə] en ambos tiempos.",
+          "speak": "Demà caldrà sortir abans pel trànsit."
+        },
+        {
+          "ca": "deuen ser",
+          "pron": "[dé-wən sé]",
+          "es": "deben de ser (probabilidad)",
+          "note": "E cerrada [é] en 'deu/deuen' y sin preposición 'de' antes del infinitivo.",
+          "speak": "Deuen ser les nou del vespre."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u05-t1",
+        "title": "Obligación personal: 'haver de + infinitiu' (NUNCA '*tenir que')",
+        "headers": ["Tiempo / Persona", "Forma catalana", "Ejemplo real", "Equivalente español"],
+        "rows": [
+          {
+            "cells": ["Present (jo / tu / ell)", "he de / has de / ha de", "He d'estudiar / Has de trucar", "tengo que / tienes que / tiene que"],
+            "pron": "[é ðəs-tu-ðjá] / [áz ðə tru-ká]",
+            "es": "Tengo que estudiar / Tienes que llamar",
+            "speak": "Avui he d'estudiar i tu has de trucar al metge."
+          },
+          {
+            "cells": ["Present (nos. / vos. / ells)", "hem de / heu de / han de", "Hem d'agafar el metro", "tenemos que / tenéis que / tienen que"],
+            "pron": "[ɛ́m də-ɣə-fá əl mɛ́-tru]",
+            "es": "Tenemos que coger el metro",
+            "speak": "Hem d'agafar el metro a l'estació de Sants."
+          },
+          {
+            "cells": ["Imperfet", "havia de / havíem de", "Havia de plegar a les sis", "tenía que / teníamos que"],
+            "pron": "[ə-βí-ə ðə plə-ɣá]",
+            "es": "Tenía que salir del trabajo a las seis",
+            "speak": "Ahir havia de plegar a les sis, però em vaig quedar més estona."
+          },
+          {
+            "cells": ["Passat perifràstic", "vaig haver de / vam haver de", "Vam haver d'esperar mitja hora", "tuve que / tuvimos que"],
+            "pron": "[bám ə-βɛ́ ðəs-pə-rá]",
+            "es": "Tuvimos que esperar media hora",
+            "speak": "Diumenge vam haver d'esperar mitja hora a l'estació."
+          },
+          {
+            "cells": ["Futur simple", "hauré de / haurem de", "Demà hauré de renovar la targeta", "tendré que / tendremos que"],
+            "pron": "[əw-ré ðə rə-nu-βá]",
+            "es": "Mañana tendré que renovar la tarjeta",
+            "speak": "Demà hauré de renovar la targeta del metro."
+          }
+        ]
+      },
+      {
+        "id": "a2-u05-t2",
+        "title": "Necesidad impersonal y personal con 'caldre' (NUNCA '*hi ha que')",
+        "headers": ["Forma", "Significado", "Ejemplo cotidiano"],
+        "rows": [
+          {
+            "cells": ["cal + infinitiu / nom sg.", "hace falta / hay que", "Cal demanar cita prèvia al CAP."],
+            "pron": "[kál də-mə-ná sí-tə prɛ́-βjə]",
+            "es": "Hay que pedir cita previa en el ambulatorio.",
+            "speak": "Cal demanar cita prèvia al CAP."
+          },
+          {
+            "cells": ["calen + nom plural", "hacen falta", "Calen dues signatures per al contracte."],
+            "pron": "[ká-lən dú-əs siŋ-nə-tú-rəs]",
+            "es": "Hacen falta dos firmas para el contrato.",
+            "speak": "Calen dues signatures per al contracte."
+          },
+          {
+            "cells": ["no cal (+ infinitiu)", "no hace falta / no es necesario", "No cal portar res, ja tenim el sopar fet."],
+            "pron": "[nó kál pur-tá rɛ́s]",
+            "es": "No hace falta traer nada, ya tenemos la cena hecha.",
+            "speak": "No cal portar res, ja tenim el sopar fet."
+          },
+          {
+            "cells": ["calia / caldrà / ha calgut", "hacía falta / hará falta / ha hecho falta", "Demà caldrà portar paraigua."],
+            "pron": "[də-má kəl-drá pur-tá pə-ráj-ɣwə]",
+            "es": "Mañana hará falta llevar paraguas.",
+            "speak": "Demà caldrà portar paraigua."
+          },
+          {
+            "cells": ["em cal / no et cal / ens cal", "me hace falta / no te hace falta", "No et cal agafar el cotxe, el metro et deixa davant."],
+            "pron": "[nó t kál ə-ɣə-fá əl kó-tʃə]",
+            "es": "No te hace falta coger el coche, el metro te deja delante.",
+            "speak": "No et cal agafar el cotxe, el metro et deixa davant."
+          }
+        ]
+      },
+      {
+        "id": "a2-u05-t3",
+        "title": "Cuatro verbos modales que no debes confundir",
+        "headers": ["Verbo", "Función real en catalán", "Ejemplo correcto"],
+        "rows": [
+          {
+            "cells": ["haver de + inf.", "Obligación personal", "He de pagar el lloguer abans del dia cinc."],
+            "pron": "[é ðə pə-ɣá əl ʎu-ɣé]",
+            "es": "Tengo que / Debo pagar el alquiler antes del día cinco.",
+            "speak": "He de pagar el lloguer abans del dia cinc."
+          },
+          {
+            "cells": ["caldre (cal / s'ha de)", "Necesidad / regla impersonal", "Cal validar el bitllet abans de pujar al tren."],
+            "pron": "[kál bə-li-ðá əl βi-ʎɛ́t]",
+            "es": "Hay que validar el billete antes de subir al tren.",
+            "speak": "Cal validar el bitllet abans de pujar al tren."
+          },
+          {
+            "cells": ["poder + inf.", "Capacidad / permiso / posibilidad", "Puc obrir una mica la finestra?"],
+            "pron": "[púk u-βrí u-nə mí-kə lə fi-nɛ́s-trə?]",
+            "es": "¿Puedo abrir un poco la ventana?",
+            "speak": "Puc obrir una mica la finestra?"
+          },
+          {
+            "cells": ["deure + inf. (sin 'de')", "Probabilidad / suposición (NO obligación)", "La Marta no respon; deu estar en una reunió."],
+            "pron": "[déw əs-tá ən u-nə rə-w-njó]",
+            "es": "Marta no responde; debe de estar en una reunión.",
+            "speak": "La Marta no respon; deu estar en una reunió."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Demà m'he de llevar molt d'hora perquè tinc hora al CAP a les vuit.",
+        "es": "Mañana me tengo que levantar muy temprano porque tengo cita en el ambulatorio a las ocho.",
+        "pron": "[də-má mɛ ðə ʎə-βá mól dɔ́-rə pər-kɛ́ tíŋ ɔ́-rə əl káp ə ləz βújt]",
+        "context": "Salud / CAP",
+        "note": "Con verbo reflexivo, 'em' se apostrofa delante de 'he': 'm'he de llevar'.",
+        "speak": "Demà m'he de llevar molt d'hora perquè tinc hora al CAP a les vuit."
+      },
+      {
+        "ca": "No cal portar res al sopar, ja ho tenim tot a punt!",
+        "es": "No hace falta traer nada a la cena, ¡ya lo tenemos todo listo!",
+        "pron": "[nó kál pur-tá rɛ́z əl su-pá ʒá u tə-ním tót ə pún]",
+        "context": "Invitación entre amigos",
+        "note": "'No cal + infinitiu' es la estructura más ágil y frecuente en nivel A2 (también oirás 'No cal que portis res' con subjuntivo en B1).",
+        "speak": "No cal portar res al sopar, ja ho tenim tot a punt!"
+      },
+      {
+        "ca": "Per empadronar-te a Barcelona has de demanar cita prèvia per internet.",
+        "es": "Para empadronarte en Barcelona tienes que pedir cita previa por internet.",
+        "pron": "[pər əm-pə-ðru-nár-tə ə βər-sə-ló-nə áz ðə ðə-mə-ná sí-tə prɛ́-βjə]",
+        "context": "Trámites municipales",
+        "note": "Siempre 'has de demanar', nunca '*tens que demanar'.",
+        "speak": "Per empadronar-te a Barcelona has de demanar cita prèvia per internet."
+      },
+      {
+        "ca": "Cal comprar una T-usual nova perquè la meva caduca demà.",
+        "es": "Hay que comprar una T-usual nueva porque la mía caduca mañana.",
+        "pron": "[kál kum-prá u-nə té u-zu-ál nɔ́-βə pər-kɛ́ lə mɛ́-βə kə-ðú-kə ðə-má]",
+        "context": "Metro / TMB",
+        "note": "'Cal' traduce directamente 'hay que' / 'hace falta'.",
+        "speak": "Cal comprar una T-usual nova perquè la meva caduca demà."
+      },
+      {
+        "ca": "Quina hora és? Deuen ser quarts de deu, ja és força fosc.",
+        "es": "¿Qué hora es? Deben de ser las nueve y pico, ya está bastante oscuro.",
+        "pron": "[kí-nə ɔ́-rə és? dé-wən sé kwárz ðə ðɛ́w ʒá és fɔ́r-sə fósk]",
+        "context": "Suposición horaria",
+        "note": "Uso normativo exacto de 'deure + infinitiu' (sin 'de') para probabilidad.",
+        "speak": "Quina hora és? Deuen ser quarts de deu, ja és força fosc."
+      },
+      {
+        "ca": "Ahir vaig haver de tornar a casa a buscar el carregador del portàtil.",
+        "es": "Ayer tuve que volver a casa a buscar el cargador del portátil.",
+        "pron": "[ə-í bátʃ ə-βɛ́ ðə tur-ná ə ká-zə ə βus-ká əl kə-rə-ɣə-ðó]",
+        "context": "Despiste laboral",
+        "note": "El pasado puntual de obligación es 'vaig haver de', nunca '*vaig tenir que'.",
+        "speak": "Ahir vaig haver de tornar a casa a buscar el carregador del portàtil."
+      },
+      {
+        "ca": "Aquest cap de setmana caldrà reservar taula amb temps si volem dinar al Born.",
+        "es": "Este fin de semana hará falta reservar mesa con tiempo si queremos comer en el Born.",
+        "pron": "[ə-kɛ́t káp də səm-má-nə kəl-drá rə-zər-βá táw-lə əm tɛ́ms]",
+        "context": "Restaurante",
+        "note": "'caldrà' es el futuro de 'caldre'.",
+        "speak": "Aquest cap de setmana caldrà reservar taula amb temps si volem dinar al Born."
+      },
+      {
+        "ca": "En Joan no ha vingut avui a l'oficina; deu estar malalt o de vacances.",
+        "es": "Joan no ha venido hoy a la oficina; debe de estar enfermo o de vacaciones.",
+        "pron": "[əɲ ʒu-án nó á βiŋ-gút ə-βúj ə lu-fi-sí-nə; déw əs-tá mə-lál u ðə βə-kán-səs]",
+        "context": "Oficina",
+        "note": "'deu estar' expresa una hipótesis razonable, nunca una orden.",
+        "speak": "En Joan no ha vingut avui a l'oficina; deu estar malalt o de vacances."
+      },
+      {
+        "ca": "No ens calia gastar tants diners: amb un menú del dia n'hi havia prou.",
+        "es": "No nos hacía falta gastar tanto dinero: con un menú del día bastaba.",
+        "pron": "[nó əns kə-lí-ə ɣəs-tá tánz ði-nés]",
+        "context": "Economía diaria",
+        "note": "En catalán 'diners' se usa normalmente en plural ('tants diners').",
+        "speak": "No ens calia gastar tants diners: amb un menú del dia n'hi havia prou."
+      },
+      {
+        "ca": "Si vols aprovar el Certificat Bàsic, has de practicar una estona cada dia.",
+        "es": "Si quieres aprobar el Certificat Bàsic, tienes que practicar un rato cada día.",
+        "pron": "[si βɔ́lz ə-pru-βá əl sər-ti-fi-kát bá-zik áz ðə prək-ti-ká u-nə əs-tó-nə ká-ðə ðí-ə]",
+        "context": "Consejo CPNL",
+        "note": "También se puede expresar impersonalmente: 'cal practicar una estona cada dia'.",
+        "speak": "Si vols aprovar el Certificat Bàsic, has de practicar una estona cada dia."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Demà tinc que anar a l'ajuntament i després tinc que comprar pa.",
+        "correct": "Demà he d'anar a l'ajuntament i després he de comprar pa.",
+        "explanation": "'*tenir que' es un castellanismo incorrecto en todos los tiempos. Sustitúyelo siempre por 'haver de' (he de, havia de, vaig haver de, hauré de).",
+        "speak": "Demà he d'anar a l'ajuntament i després he de comprar pa."
+      },
+      {
+        "wrong": "Hi ha que arribar deu minuts abans de la prova oral.",
+        "correct": "Cal arribar deu minuts abans de la prova oral.",
+        "explanation": "'*hi ha que' es un calco directo de 'hay que'. En catalán se dice siempre 'cal + infinitiu' o 's'ha de + infinitiu'.",
+        "speak": "Cal arribar deu minuts abans de la prova oral."
+      },
+      {
+        "wrong": "Per millorar el català dec escoltar més podcasts.",
+        "correct": "Per millorar el català he d'escoltar més podcasts.",
+        "explanation": "Según la normativa IEC/CPNL, 'deure + infinitiu' NO expresa obligación (solo probabilidad). Para obligación personal usa 'haver de'.",
+        "speak": "Per millorar el català he d'escoltar més podcasts."
+      },
+      {
+        "wrong": "Deu de ser molt tard perquè ja han tancat les botigues.",
+        "correct": "Deu ser molt tard perquè ja han tancat les botigues.",
+        "explanation": "En catalán, la perífrasis de probabilidad 'deure + infinitiu' va SIN la preposición 'de'.",
+        "speak": "Deu ser molt tard perquè ja han tancat les botigues."
+      },
+      {
+        "wrong": "Hem de esperar l'autobús perquè no hem de arribar tard.",
+        "correct": "Hem d'esperar l'autobús perquè no hem d'arribar tard.",
+        "explanation": "La preposición 'de' siempre se apostrofa ('d'') delante de un infinitivo que empieza por vocal o hache muda.",
+        "speak": "Hem d'esperar l'autobús perquè no hem d'arribar tard."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "haver de",
+        "pron": "[ə-βɛ́ ðə]",
+        "translation": "tener que / deber (obligación)",
+        "pos": "períf.",
+        "example": "Hem d'enviar el document abans de divendres.",
+        "exampleEs": "Tenemos que enviar el documento antes del viernes.",
+        "speak": "haver de",
+        "speakExample": "Hem d'enviar el document abans de divendres."
+      },
+      {
+        "term": "cal",
+        "pron": "[kál]",
+        "translation": "hay que / hace falta",
+        "pos": "verb",
+        "example": "Per entrar al museu cal comprar entrada anticipada.",
+        "exampleEs": "Para entrar al museo hay que comprar entrada anticipada.",
+        "speak": "cal",
+        "speakExample": "Per entrar al museu cal comprar entrada anticipada."
+      },
+      {
+        "term": "no cal",
+        "pron": "[nó kál]",
+        "translation": "no hace falta / no es necesario",
+        "pos": "expr.",
+        "example": "No cal imprimir el bitllet, el pots portar al mòbil.",
+        "exampleEs": "No hace falta imprimir el billete, lo puedes llevar en el móvil.",
+        "speak": "no cal",
+        "speakExample": "No cal imprimir el bitllet, el pots portar al mòbil."
+      },
+      {
+        "term": "caldrà",
+        "pron": "[kəl-drá]",
+        "translation": "hará falta / habrá que",
+        "pos": "verb",
+        "example": "A l'hivern caldrà revisar la calefacció.",
+        "exampleEs": "En invierno hará falta revisar la calefacción.",
+        "speak": "caldrà",
+        "speakExample": "A l'hivern caldrà revisar la calefacció."
+      },
+      {
+        "term": "calia",
+        "pron": "[kə-lí-ə]",
+        "translation": "hacía falta / había que",
+        "pos": "verb",
+        "example": "No calia córrer tant, el tren anava amb retard.",
+        "exampleEs": "No hacía falta correr tanto, el tren iba con retraso.",
+        "speak": "calia",
+        "speakExample": "No calia córrer tant, el tren anava amb retard."
+      },
+      {
+        "term": "deure",
+        "pron": "[dɛ́w-rə]",
+        "translation": "deber de (probabilidad) / deber dinero",
+        "pos": "verb",
+        "example": "Deuen ser les vuit i mitja, ja tinc gana.",
+        "exampleEs": "Deben de ser las ocho y media, ya tengo hambre.",
+        "speak": "deure",
+        "speakExample": "Deuen ser les vuit i mitja, ja tinc gana."
+      },
+      {
+        "term": "s'ha de",
+        "pron": "[sá ðə]",
+        "translation": "hay que / se debe (impersonal)",
+        "pos": "períf.",
+        "example": "A la biblioteca s'ha de parlar en veu baixa.",
+        "exampleEs": "En la biblioteca hay que hablar en voz baja.",
+        "speak": "s'ha de",
+        "speakExample": "A la biblioteca s'ha de parlar en veu baixa."
+      },
+      {
+        "term": "empadronar-se",
+        "pron": "[əm-pə-ðru-nár-sə]",
+        "translation": "empadronarse",
+        "pos": "verb",
+        "example": "Quan et mudes de pis t'has d'empadronar a l'ajuntament.",
+        "exampleEs": "Cuando te mudas de piso te tienes que empadronar en el ayuntamiento.",
+        "speak": "empadronar-se",
+        "speakExample": "Quan et mudes de pis t'has d'empadronar a l'ajuntament."
+      },
+      {
+        "term": "cita prèvia",
+        "pron": "[sí-tə prɛ́-βjə]",
+        "translation": "cita previa",
+        "pos": "nom f.",
+        "example": "Cal demanar cita prèvia per fer qualsevol tràmit.",
+        "exampleEs": "Hay que pedir cita previa para hacer cualquier trámite.",
+        "speak": "cita prèvia",
+        "speakExample": "Cal demanar cita prèvia per fer qualsevol tràmit."
+      },
+      {
+        "term": "renovar",
+        "pron": "[rə-nu-βá]",
+        "translation": "renovar",
+        "pos": "verb",
+        "example": "Aquest mes he de renovar el carnet de la biblioteca.",
+        "exampleEs": "Este mes tengo que renovar el carné de la biblioteca.",
+        "speak": "renovar",
+        "speakExample": "Aquest mes he de renovar el carnet de la biblioteca."
+      },
+      {
+        "term": "targeta",
+        "pron": "[tər-ʒɛ́-tə]",
+        "translation": "tarjeta",
+        "pos": "nom f.",
+        "example": "Cal portar la targeta sanitària per anar al CAP.",
+        "exampleEs": "Hay que llevar la tarjeta sanitaria para ir al ambulatorio.",
+        "speak": "targeta",
+        "speakExample": "Cal portar la targeta sanitària per anar al CAP."
+      },
+      {
+        "term": "tràmit",
+        "pron": "[trá-mit]",
+        "translation": "trámite / gestión",
+        "pos": "nom m.",
+        "example": "Avui he d'acabar dos tràmits administratius.",
+        "exampleEs": "Hoy tengo que terminar dos trámites administrativos.",
+        "speak": "tràmit",
+        "speakExample": "Avui he d'acabar dos tràmits administratius."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Un dilluns de tràmits a Barcelona",
+    "context": "Organizando gestiones diarias y una cena con amigos",
+    "paragraphs": [
+      {
+        "ca": "Aquest dilluns tinc el matí ple de gestions. Primer he d'anar a l'Oficina d'Atenció Ciutadana per empadronar-me al pis nou, i per fer aquest tràmit cal portar el contracte de lloguer i el document d'identitat. Sortosament, la setmana passada ja vaig demanar cita prèvia per internet i no hauré d'esperar gaire estona.",
+        "es": "Este lunes tengo la mañana llena de gestiones. Primero tengo que ir a la Oficina de Atención Ciudadana para empadronarme en el piso nuevo, y para hacer este trámite hace falta llevar el contrato de alquiler y el documento de identidad. Por suerte, la semana pasada ya pedí cita previa por internet y no tendré que esperar mucho rato.",
+        "speak": "Aquest dilluns tinc el matí ple de gestions. Primer he d'anar a l'Oficina d'Atenció Ciutadana per empadronar-me al pis nou, i per fer aquest tràmit cal portar el contracte de lloguer i el document d'identitat. Sortosament, la setmana passada ja vaig demanar cita prèvia per internet i no hauré d'esperar gaire estona."
+      },
+      {
+        "ca": "Després he de passar per l'estació de metro a renovar la meva targeta T-usual, perquè avui caduca. També m'hauria anat bé passar pel CAP, però la doctora m'ha dit que no cal anar-hi presencialment per a una recepta senzilla: només cal consultar l'aplicació de La Meva Salut des del mòbil.",
+        "es": "Después tengo que pasar por la estación de metro a renovar mi tarjeta T-usual, porque hoy caduca. También me habría venido bien pasar por el CAP, pero la doctora me ha dicho que no hace falta ir presencialmente para una receta sencilla: solo hay que consultar la aplicación de La Meva Salut desde el móvil.",
+        "speak": "Després he de passar per l'estació de metro a renovar la meva targeta T-usual, perquè avui caduca. També m'hauria anat bé passar pel CAP, però la doctora m'ha dit que no cal anar-hi presencialment per a una recepta senzilla: només cal consultar l'aplicació de La Meva Salut des del mòbil."
+      },
+      {
+        "ca": "Al vespre soparem a casa de la Marina i en David. Els he preguntat si calia portar vi o unes postres, però m'han respost de seguida que no cal portar res. Ara deu ser gairebé la una del migdia, així que he d'afanyar-me si vull arribar puntual a la reunió de la tarda.",
+        "es": "Por la noche cenaremos en casa de Marina y David. Les he preguntado si hacía falta llevar vino o un postre, pero me han respondido enseguida que no hace falta traer nada. Ahora debe de ser casi la una del mediodía, así que tengo que darme prisa si quiero llegar puntual a la reunión de la tarde.",
+        "speak": "Al vespre soparem a casa de la Marina i en David. Els he preguntat si calia portar vi o unes postres, però m'han respost de seguida que no cal portar res. Ara deu ser gairebé la una del migdia, així que he d'afanyar-me si vull arribar puntual a la reunió de la tarda."
+      }
+    ],
+    "glossary": [
+      { "word": "empadronar-me", "meaning": "empadronarme", "note": "Trámite básico al instalarse en un domicilio en Barcelona." },
+      { "word": "tràmit", "meaning": "trámite / gestión administrativa", "note": "Palabra llana acabada en -t, lleva acento grave en la à." },
+      { "word": "cita prèvia", "meaning": "cita previa", "note": "Imprescindible en la mayoría de oficinas públicas catalanas." },
+      { "word": "no cal", "meaning": "no hace falta", "note": "Forma negativa impersonal de 'caldre'." },
+      { "word": "deu ser", "meaning": "debe de ser (suposición)", "note": "Expresa cálculo o probabilidad aproximada, nunca obligación." },
+      { "word": "afanyar-me", "meaning": "darme prisa", "note": "Verbo genuino muy usado en Cataluña ('Afanya't!' = ¡Date prisa!)." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u05-q1",
+        "question": "Quins documents cal portar per fer el tràmit de l'empadronament?",
+        "options": ["La targeta T-usual i una foto", "El contracte de lloguer i el document d'identitat", "Una recepta del CAP"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo señala: 'per fer aquest tràmit cal portar el contracte de lloguer i el document d'identitat'."
+      },
+      {
+        "id": "a2-u05-q2",
+        "question": "Per què no cal anar presencialment al CAP?",
+        "options": ["Perquè el CAP està tancat els dilluns", "Perquè només cal consultar l'aplicació de La Meva Salut", "Perquè no té cita prèvia"],
+        "correctIndex": 1,
+        "explanation": "En el segundo párrafo: 'no cal anar-hi presencialment per a una recepta senzilla: només cal consultar l'aplicació de La Meva Salut'."
+      },
+      {
+        "id": "a2-u05-q3",
+        "question": "Què li han dit la Marina i en David sobre el sopar?",
+        "options": ["Que cal portar vi negre", "Que ha de portar unes postres del forn", "Que no cal portar res"],
+        "correctIndex": 2,
+        "explanation": "El tercer párrafo dice: 'm'han respost de seguida que no cal portar res'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u05-mp1",
+        "instruction": "Distingue la 'e' cerrada de 'deu' (verbo deure) de la 'e' abierta de 'deu' (número 10)",
+        "pair": [
+          { "text": "deu ser tard", "pron": "[déw sé tárt]", "meaning": "debe de ser tarde (verbo deure, e cerrada)", "speak": "Deu ser molt tard" },
+          { "text": "deu minuts", "pron": "[dɛ́w mi-núts]", "meaning": "diez minutos (número 10, e abierta)", "speak": "Falten deu minuts" }
+        ],
+        "targetIndex": 0,
+        "explanation": "El verbo 'deure' (deu = debe de) tiene e cerrada [é]; el número 10 ('deu') tiene e abierta [ɛ́]."
+      },
+      {
+        "id": "a2-u05-mp2",
+        "instruction": "Escucha el contraste final entre 'cal' (l velar) y 'car' (r vibrante final)",
+        "pair": [
+          { "text": "no cal", "pron": "[nó kál]", "meaning": "no hace falta", "speak": "No cal comprar-ho" },
+          { "text": "molt car", "pron": "[mól kár]", "meaning": "muy caro", "speak": "És molt car" }
+        ],
+        "targetIndex": 0,
+        "explanation": "En monosílabos como 'car', la -r final sí suena; en 'cal', termina en la característica 'l' velarizada catalana."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u05-c1",
+        "context": "Organizando una cena en casa de unos amigos en Gràcia.",
+        "lines": [
+          {
+            "speaker": "Sílvia",
+            "gender": "f",
+            "text": "Escolta, per al sopar de dissabte ___ portar alguna cosa? Vi o postres?",
+            "answer": "cal",
+            "accepted": ["cal"],
+            "hint": "Verbo impersonal 'hace falta / hay que'"
+          },
+          {
+            "speaker": "Ramon",
+            "gender": "m",
+            "text": "No ___ portar res! Ja hem comprat tot el menjar al mercat.",
+            "answer": "cal",
+            "accepted": ["cal"],
+            "hint": "Expresión 'no hace falta'"
+          },
+          {
+            "speaker": "Sílvia",
+            "gender": "f",
+            "text": "Que amables! Però jo ___ plegar una mica tard i arribaré a les nou.",
+            "answer": "he de",
+            "accepted": ["he de"],
+            "hint": "Obligación personal 'tengo que' para 'jo'"
+          },
+          {
+            "speaker": "Ramon",
+            "gender": "m",
+            "text": "Cap problema! Els altres també ___ arribar cap a les nou.",
+            "answer": "deuen",
+            "accepted": ["deuen", "han d'"],
+            "hint": "Probabilidad con 'deure' para 'ells' (sin preposición 'de')"
+          }
+        ]
+      },
+      {
+        "id": "a2-u05-c2",
+        "context": "En la recepción del CAP preguntando por un trámite médico.",
+        "lines": [
+          {
+            "speaker": "Pacient",
+            "gender": "m",
+            "text": "Bon dia! Per demanar hora amb el metge de capçalera ___ portar la targeta sanitària?",
+            "answer": "he de",
+            "accepted": ["he de", "cal"],
+            "hint": "Obligación personal 'tengo que' (o impersonal 'cal')"
+          },
+          {
+            "speaker": "Recepcionista",
+            "gender": "f",
+            "text": "Sí, sempre ___ portar la targeta, però per demanar cita també podeu fer servir l'app.",
+            "answer": "cal",
+            "accepted": ["cal", "s'ha de", "heu de"],
+            "hint": "Impersonal 'hay que' ('cal')"
+          },
+          {
+            "speaker": "Pacient",
+            "gender": "m",
+            "text": "Ah, perfecte! I si vull renovar una recepta, ___ venir presencialment?",
+            "answer": "hauré de",
+            "accepted": ["hauré de", "he de", "caldrà"],
+            "hint": "Obligación en futuro ('tendré que') para 'jo'"
+          },
+          {
+            "speaker": "Recepcionista",
+            "gender": "f",
+            "text": "No, no ___! La doctora la posa directament al sistema i la reculls a la farmàcia.",
+            "answer": "cal",
+            "accepted": ["cal"],
+            "hint": "'No hace falta'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u05-wt1",
+        "prompt": "Mañana tengo que ir al CAP muy temprano.",
+        "tiles": ["al CAP", "he d'anar", "molt d'hora.", "Demà"],
+        "answer": "Demà he d'anar al CAP molt d'hora.",
+        "speak": "Demà he d'anar al CAP molt d'hora."
+      },
+      {
+        "id": "a2-u05-wt2",
+        "prompt": "No hace falta llevar nada a la cena.",
+        "tiles": ["portar res", "al sopar.", "No cal"],
+        "answer": "No cal portar res al sopar.",
+        "speak": "No cal portar res al sopar."
+      },
+      {
+        "id": "a2-u05-wt3",
+        "prompt": "Para entrar al museo hay que reservar entrada.",
+        "tiles": ["entrada.", "al museu", "cal reservar", "Per entrar"],
+        "answer": "Per entrar al museu cal reservar entrada.",
+        "speak": "Per entrar al museu cal reservar entrada."
+      },
+      {
+        "id": "a2-u05-wt4",
+        "prompt": "Marta no contesta; debe de estar en el metro.",
+        "tiles": ["no contesta;", "al metro.", "deu estar", "La Marta"],
+        "answer": "La Marta no contesta; deu estar al metro.",
+        "speak": "La Marta no contesta; deu estar al metro."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u05-es1",
+        "sentence": "Demà tinc que renovar la targeta del metro abans d'anar a l'oficina.",
+        "wrongSegment": "tinc que renovar",
+        "correction": "he de renovar",
+        "accepted": ["he de renovar"],
+        "explanation": "'*tenir que' es un castellanismo incorrecto; la obligación personal se expresa siempre con 'haver de'."
+      },
+      {
+        "id": "a2-u05-es2",
+        "sentence": "Per empadronar-se a Barcelona hi ha que demanar cita prèvia.",
+        "wrongSegment": "hi ha que",
+        "correction": "cal",
+        "accepted": ["cal", "s'ha de"],
+        "explanation": "'*hi ha que' no existe en catalán: usa 'cal' (o 's'ha de') para necesidad impersonal."
+      },
+      {
+        "id": "a2-u05-es3",
+        "sentence": "Ara deu de ser molt tard perquè els carrers estan buits.",
+        "wrongSegment": "deu de ser",
+        "correction": "deu ser",
+        "accepted": ["deu ser"],
+        "explanation": "La perífrasis de probabilidad 'deure + infinitiu' nunca lleva la preposición 'de' en catalán."
+      },
+      {
+        "id": "a2-u05-es4",
+        "sentence": "Nosaltres hem de estudiar més per aprovar el Certificat Bàsic.",
+        "wrongSegment": "hem de estudiar",
+        "correction": "hem d'estudiar",
+        "accepted": ["hem d'estudiar"],
+        "explanation": "La preposición 'de' se apostrofa obligatoriamente ante vocal o hache muda: 'hem d'estudiar'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u05-tr1",
+        "instruction": "Reescribe cambiando la obligación personal ('he de') a necesidad impersonal ('cal')",
+        "source": "Hem de validar el bitllet abans d'entrar al metro.",
+        "target": "Cal validar el bitllet abans d'entrar al metro.",
+        "accepted": [
+          "Cal validar el bitllet abans d'entrar al metro.",
+          "Cal validar el bitllet abans d'entrar al metro"
+        ],
+        "hint": "Sustituye 'Hem de' por 'Cal'.",
+        "speak": "Cal validar el bitllet abans d'entrar al metro."
+      },
+      {
+        "id": "a2-u05-tr2",
+        "instruction": "Pasa esta obligación del presente al pasado perifrástico cambiando 'Avui' por 'Ahir'",
+        "source": "Avui he d'esperar mitja hora a l'oficina.",
+        "target": "Ahir vaig haver d'esperar mitja hora a l'oficina.",
+        "accepted": [
+          "Ahir vaig haver d'esperar mitja hora a l'oficina.",
+          "Ahir vaig haver d'esperar mitja hora a l'oficina"
+        ],
+        "hint": "vaig haver d'esperar (con apóstrofe d')",
+        "speak": "Ahir vaig haver d'esperar mitja hora a l'oficina."
+      },
+      {
+        "id": "a2-u05-tr3",
+        "instruction": "Pasa esta frase de obligación al futuro sustituyendo 'avui' por 'demà'",
+        "source": "Avui hem de sortir d'hora i cal portar abric.",
+        "target": "Demà haurem de sortir d'hora i caldrà portar abric.",
+        "accepted": [
+          "Demà haurem de sortir d'hora i caldrà portar abric.",
+          "Demà haurem de sortir d'hora i caldrà portar abric"
+        ],
+        "hint": "haurem de ... i caldrà",
+        "speak": "Demà haurem de sortir d'hora i caldrà portar abric."
+      },
+      {
+        "id": "a2-u05-tr4",
+        "instruction": "Convierte esta afirmación segura en una suposición probable usando 'deure'",
+        "source": "Són les deu de la nit i els veïns ja dormen.",
+        "target": "Deuen ser les deu de la nit i els veïns ja deuen dormir.",
+        "accepted": [
+          "Deuen ser les deu de la nit i els veïns ja deuen dormir.",
+          "Deuen ser les deu de la nit i els veïns ja deuen dormir"
+        ],
+        "hint": "Deuen ser ... i ... ja deuen dormir (sin 'de').",
+        "speak": "Deuen ser les deu de la nit i els veïns ja deuen dormir."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u05-d1",
+        "audioText": "Demà he d'anar al metge molt d'hora.",
+        "accepted": ["Demà he d'anar al metge molt d'hora.", "Demà he d'anar al metge molt d'hora"],
+        "hint": "Apóstrofe en 'd'anar' y 'd'hora'.",
+        "es": "Mañana tengo que ir al médico muy temprano."
+      },
+      {
+        "id": "a2-u05-d2",
+        "audioText": "No cal portar res per sopar.",
+        "accepted": ["No cal portar res per sopar.", "No cal portar res per sopar"],
+        "hint": "'No cal' + infinitivo.",
+        "es": "No hace falta traer nada para cenar."
+      },
+      {
+        "id": "a2-u05-d3",
+        "audioText": "Cal demanar cita prèvia per internet.",
+        "accepted": ["Cal demanar cita prèvia per internet.", "Cal demanar cita prèvia per internet"],
+        "hint": "Acento grave en 'prèvia'.",
+        "es": "Hay que pedir cita previa por internet."
+      },
+      {
+        "id": "a2-u05-d4",
+        "audioText": "En Marc no respon; deu estar en una reunió.",
+        "accepted": [
+          "En Marc no respon; deu estar en una reunió.",
+          "En Marc no respon, deu estar en una reunió.",
+          "En Marc no respon; deu estar en una reunió"
+        ],
+        "hint": "'deu estar' sin la preposición 'de'.",
+        "es": "Marc no responde; debe de estar en una reunión."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u05-rt1",
+        "es": "Tenemos que pagar el alquiler antes del viernes.",
+        "accepted": [
+          "Hem de pagar el lloguer abans de divendres.",
+          "Hem de pagar el lloguer abans del divendres.",
+          "Hem de pagar el lloguer abans de divendres"
+        ],
+        "hint": "Hem de pagar el lloguer...",
+        "speak": "Hem de pagar el lloguer abans de divendres."
+      },
+      {
+        "id": "a2-u05-rt2",
+        "es": "No hace falta imprimir el billete.",
+        "accepted": [
+          "No cal imprimir el bitllet.",
+          "No cal imprimir el bitllet"
+        ],
+        "hint": "No cal + infinitiu",
+        "speak": "No cal imprimir el bitllet."
+      },
+      {
+        "id": "a2-u05-rt3",
+        "es": "Ayer tuve que volver a casa a buscar las llaves.",
+        "accepted": [
+          "Ahir vaig haver de tornar a casa a buscar les claus.",
+          "Ahir vaig haver de tornar a casa a buscar les claus"
+        ],
+        "hint": "vaig haver de tornar (nunca *vaig tenir que)",
+        "speak": "Ahir vaig haver de tornar a casa a buscar les claus."
+      },
+      {
+        "id": "a2-u05-rt4",
+        "es": "Deben de ser las ocho de la tarde.",
+        "accepted": [
+          "Deuen ser les vuit del vespre.",
+          "Deuen ser les vuit de la tarda.",
+          "Deuen ser les vuit del vespre"
+        ],
+        "hint": "Deuen ser (sin 'de')",
+        "speak": "Deuen ser les vuit del vespre."
+      },
+      {
+        "id": "a2-u05-rt5",
+        "es": "Mañana hará falta llevar paraguas porque lloverá.",
+        "accepted": [
+          "Demà caldrà portar paraigua perquè plourà.",
+          "Demà caldrà portar un paraigua perquè plourà.",
+          "Demà caldrà portar paraigua perquè plourà"
+        ],
+        "hint": "caldrà portar paraigua",
+        "speak": "Demà caldrà portar paraigua perquè plourà."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "Ei, Ferran! Què hem de comprar per al sopar de demà?",
+        "es": "¡Ey, Ferran! ¿Qué tenemos que comprar para la cena de mañana?",
+        "pron": "[éj fə-rán! kɛ́ ɛ́m də kum-prá pər əl su-pá ðə ðə-má?]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "Doncs cal comprar pa de pagès, tomàquets de penjar i una mica de formatge.",
+        "es": "Pues hace falta comprar pan de payés, tomates de colgar y un poco de queso.",
+        "pron": "[dóŋs kál kum-prá pá ðə pə-ʒɛ́s tu-má-kəts də pən-ʒá i u-nə mí-kə ðə fur-mád-ʒə]"
+      },
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "I begudes? Caldrà baixar al supermercat o ja en tenim prou?",
+        "es": "¿Y bebidas? ¿Hará falta bajar al supermercado o ya tenemos suficientes?",
+        "pron": "[i βə-ɣú-ðəs? kəl-drá βə-ʃá əl su-pər-mər-kát u ʒá ən tə-ním prɔ́w?]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "No cal! La Carla m'ha escrit i diu que portarà dues ampolles de vi i aigua amb gas.",
+        "es": "¡No hace falta! Carla me ha escrito y dice que traerá dos botellas de vino y agua con gas.",
+        "pron": "[nó kál! lə kár-lə má əs-krít i ðíw kə pur-tə-rá ðú-əs əm-pó-ʎəs də βí i áj-ɣwə əm gás]"
+      },
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "Genial! I a quina hora arribaran els altres? En Pol encara no ha contestat.",
+        "es": "¡Genial! ¿Y a qué hora llegarán los demás? Pol todavía no ha contestado.",
+        "pron": "[ʒə-njál! i ə kí-nə ɔ́-rə ə-ri-βə-rán əlz ál-trəs? əm pɔ́l əŋ-ká-rə nó á kun-təs-tát]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "Deu estar treballant fins tard avui, però demà segur que pot venir cap a les nou.",
+        "es": "Debe de estar trabajando hasta tarde hoy, pero mañana seguro que puede venir hacia las nueve.",
+        "pron": "[déw əs-tá trə-βə-ʎán fíns tárt ə-βúj pə-rɔ́ ðə-má sə-ɣú kə pɔ́t bə-ní káp ə ləz nɔ́w]"
+      },
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "Perfecte. Demà al matí jo he d'anar a l'oficina, així que passaré pel forn a la tarda.",
+        "es": "Perfecto. Mañana por la mañana yo tengo que ir a la oficina, así que pasaré por la panadería por la tarde.",
+        "pron": "[pər-fɛ́k-tə. də-má əl mə-tí ʒɔ́ é ðə-ná ə lu-fi-sí-nə ə-ʃí kə pə-sə-ré pəl fórn ə lə tár-ðə]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "D'acord! No et preocupis pel formatge, ja el compraré jo al mercat i així no has de carregar tant pes.",
+        "es": "¡De acuerdo! No te preocupes por el queso, ya lo compraré yo en el mercado y así no tienes que cargar tanto peso.",
+        "pron": "[də-kɔ́rt! nó t prə-u-kú-pis pəl fur-mád-ʒə ʒá əl kum-prə-ré ʒɔ́ əl mər-kát i ə-ʃí nó áz ðə kə-rə-ɣá tám pɛ́s]"
+      }
+    ],
+    "shadowingTips": "Entrena el enlace fluido de 'he d'anar' [é ðə-ná], 'hem de comprar' [ɛ́m də kum-prá] y la respuesta corta y contundente 'No cal!' [nó kál] con la 'l' oscura catalana. Fíjate también en cómo suena 'Deu estar' [déw əs-tá] sin ninguna pausa ni preposición.",
+    "ai_prompts": {
+      "roleplay": "Actúa como un funcionario o amigo en Barcelona que me ayuda a organizar los trámites de mi mudanza (empadronamiento, CAP, T-usual) y una cena de inauguración en mi piso. Pregúntame qué tengo que hacer, qué hace falta llevar y qué no hace falta. Corrígeme al instante si uso '*tenir que', '*hi ha que', '*deu de' o 'deure' para obligación.",
+      "bilingual_quiz": "Hazme un quiz de 8 frases en español mezclando obligación personal ('tengo que', 'tuve que', 'debo'), necesidad impersonal ('hay que', 'no hace falta') y probabilidad ('deben de ser las nueve'). Dime una frase cada vez y exige que elija entre haver de, caldre y deure.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario: haver de, cal, no cal, caldrà, calia, deure, s'ha de, empadronar-se, cita prèvia, renovar, targeta, tràmit. Dime un término en español cada vez y pídemelo en una frase cotidiana."
+    }
+  }
+}

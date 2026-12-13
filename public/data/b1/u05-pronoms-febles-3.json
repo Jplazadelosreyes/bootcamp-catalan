@@ -1,0 +1,847 @@
+{
+  "id": "b1-u05",
+  "level": "B1",
+  "cpnlEquivalence": "CPNL · Certificat Elemental (E1–E3)",
+  "unitNumber": 5,
+  "title": "Pronoms Febles III: Indirecto y Combinaciones Reales",
+  "subtitle": "Li / els y combinaciones de uso diario: m'ho, te'n, li ho, els ho, n'hi, se'n",
+  "estimatedMinutes": 45,
+  "objective": "Usar con soltura los pronombres de complemento indirecto (li / els, evitando el coloquial '*els hi') y las diez combinaciones binarias más frecuentes del catalán real (m'ho, t'ho, te'n, me'n, se'n, me'l, te la, li ho, els ho, n'hi) respetando el orden y el apóstrofe normativo IEC.",
+  "theory": {
+    "summary": "En el catalán diario es rarísimo hablar sin combinar dos pronombres débiles: m'ho dius, te'n recordes, se'n va, n'hi ha, li ho envio. El orden es siempre fijo: primero el pronombre reflexivo o de complemento indirecto (CI: em, et, es, li, ens, us, els) y después el complemento directo (el, la, ho) o adverbial (en, hi), colocando el apóstrofe lo más a la derecha posible (me'l, te'n, se'n, m'ho). La regla de oro del nivel B1 frente al habla informal de Barcelona es desterrar el coloquial '*els hi': usa 'els' para el CI plural solo ('Els vaig regalar un llibre') y 'els ho' cuando además sustituyes un neutro ('Els ho vaig explicar ahir').",
+    "phoneticFocus": {
+      "title": "Fusión rápida de combinaciones binarias en Barcelona",
+      "rule": "1) 'm'ho' y 't'ho' se pronuncian con 'o' cerrada a [u]: [mu], [tu] ('M'ho pots dir?' = [mu pɔ́dz ðí?]). 2) 'li ho' se enlaza en un diptongo rapidísimo [lju] ('Li ho dic' = [lju ðík]). 3) En 'els ho', la -s de 'els' sonoriza ante 'ho' y suena [əl-zu] ('Els ho envio' = [əl-zu əm-bí-u]). 4) En 'te'n', 'me'n', 'se'n' y 'me'l', la vocal de apoyo es neutra [ə]: [tən], [mən], [sən], [məl]. 5) 'n'hi' suena siempre [ni] ('N'hi ha molts' = [ni á móls]).",
+      "examples": [
+        {
+          "ca": "M'ho pots repetir, si us plau?",
+          "pron": "[mu pɔ́ts rə-pə-tí siws pláw?]",
+          "es": "¿Me lo puedes repetir, por favor?",
+          "note": "'m'ho' suena [mu] en una sola sílaba átona apoyada en el verbo.",
+          "speak": "M'ho pots repetir, si us plau?"
+        },
+        {
+          "ca": "Li ho vaig explicar ahir.",
+          "pron": "[lju βádʒ əks-pli-ká ə-í]",
+          "es": "Se lo expliqué ayer (a él/ella).",
+          "note": "'li ho' se funde en [lju] en el catalán central fluido; nunca se escribe '*li'l' ni '*se ho'.",
+          "speak": "Li ho vaig explicar ahir."
+        },
+        {
+          "ca": "Els ho hem enviat aquest matí.",
+          "pron": "[əl-zu ɛ́m əm-bját ə-kɛ́t mə-tí]",
+          "es": "Se lo hemos enviado esta mañana (a ellos/ellas).",
+          "note": "Enlace sonoro [əl-zu] frente al coloquial no normativo '*els hi hem enviat'.",
+          "speak": "Els ho hem enviat aquest matí."
+        },
+        {
+          "ca": "Te'n recordes, d'aquell bar de Gràcia?",
+          "pron": "[tən rə-kɔ́r-ðəs də-kɛ́ʎ bár də ɣrá-sjə?]",
+          "es": "¿Te acuerdas de aquel bar de Gràcia?",
+          "note": "'te'n' suena [tən] y el apóstrofe va a la derecha ('te'n', nunca '*t'en').",
+          "speak": "Te'n recordes, d'aquell bar de Gràcia?"
+        },
+        {
+          "ca": "N'hi queden encara al forn?",
+          "pron": "[ni kɛ́-ðən əŋ-ká-rə əl fórn?]",
+          "es": "¿Quedan todavía (de esos) en la panadería?",
+          "note": "'n'hi' [ni] combina el partitivo 'en' + el locativo 'hi'.",
+          "speak": "N'hi queden encara al forn?"
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "b1-u05-t1",
+        "title": "Pronombres de Complemento Indirecto (CI) y la regla contra '*els hi'",
+        "headers": ["Persona", "Delante del verbo", "Detrás del verbo", "Ejemplo normativo (IEC)"],
+        "rows": [
+          {
+            "cells": ["1ª sg. (a mi)", "em / m'", "-me / 'm", "Em vas enviar el correu? / Envia'm el correu."],
+            "pron": "[əm báz əm-bjá əl ku-rɛ́w?]",
+            "es": "¿Me enviaste el correo? / Envíame el correo.",
+            "speak": "Em vas enviar el correu?"
+          },
+          {
+            "cells": ["2ª sg. (a tu)", "et / t'", "-te / 't", "Et compraré un cafè. / Vull explicar-te això."],
+            "pron": "[ət kum-prə-ré uŋ kə-fɛ́]",
+            "es": "Te compraré un café. / Quiero explicarte esto.",
+            "speak": "Et compraré un cafè al bar."
+          },
+          {
+            "cells": ["3ª sg. (a ell/ella/vostè)", "li (invariable, sin apóstrofe)", "-li", "Li he escrit un missatge. / Digues-li la veritat."],
+            "pron": "[li ɛ əs-krít um mi-sá-dʒə]",
+            "es": "Le he escrito un mensaje. / Dile la verdad.",
+            "speak": "Li he escrit un missatge aquest matí."
+          },
+          {
+            "cells": ["1ª pl. (a nosaltres)", "ens", "-nos / 'ns", "Ens han donat les claus. / Dona'ns un minut."],
+            "pron": "[ənz án du-nát ləs kláws]",
+            "es": "Nos han dado las llaves. / Danos un minuto.",
+            "speak": "Ens han donat les claus del pis."
+          },
+          {
+            "cells": ["2ª pl. (a vosaltres)", "us", "-vos", "Us envio l'adreça. / Puc ajudar-vos?"],
+            "pron": "[uz əm-bí-u lə-ðrɛ́-sə]",
+            "es": "Os envío la dirección. / ¿Puedo ayudaros?",
+            "speak": "Us envio l'adreça pel grup."
+          },
+          {
+            "cells": ["3ª pl. (a ells/elles/vostès)", "els (NUNCA '*els hi')", "-los / 'ls", "Els vaig portar flors. / Digues-los que vinguin."],
+            "pron": "[əlz βádʒ pur-tá flɔ́rs]",
+            "es": "Les llevé flores. / Diles que vengan.",
+            "speak": "Els vaig portar flors pel seu aniversari."
+          }
+        ]
+      },
+      {
+        "id": "b1-u05-t2",
+        "title": "Las 10 combinaciones binarias imprescindibles del día a día",
+        "headers": ["Combinación", "Origen", "Delante del verbo", "Detrás del verbo"],
+        "rows": [
+          {
+            "cells": ["m'ho", "em + ho (neutro)", "M'ho pots explicar?", "Explica-m'ho ara."],
+            "pron": "[mu pɔ́ts əks-pli-ká?]",
+            "es": "¿Me lo puedes explicar? / Explícamelo ahora.",
+            "speak": "M'ho pots explicar? Explica-m'ho ara."
+          },
+          {
+            "cells": ["t'ho", "et + ho (neutro)", "T'ho agraeixo molt.", "Vull dir-t'ho en persona."],
+            "pron": "[tu ə-ɣrə-ɛ́-ʃu mól]",
+            "es": "Te lo agradezco mucho. / Quiero decírtelo en persona.",
+            "speak": "T'ho agraeixo molt, vull dir-t'ho en persona."
+          },
+          {
+            "cells": ["li ho", "li (sg.) + ho (neutro)", "Li ho diré demà.", "Dona-li-ho quan arribi."],
+            "pron": "[lju ði-ré ðə-má]",
+            "es": "Se lo diré mañana (a él/ella).",
+            "speak": "Li ho diré demà quan arribi a l'oficina."
+          },
+          {
+            "cells": ["els ho", "els (pl.) + ho (neutro)", "Els ho hem explicat bé.", "Explica'ls-ho / Dir-los-ho."],
+            "pron": "[əl-zu ɛ́m əks-pli-kát βé]",
+            "es": "Se lo hemos explicado bien (a ellos/ellas).",
+            "speak": "Els ho hem explicat bé a tots els veïns."
+          },
+          {
+            "cells": ["te'n", "et + en (partitivo/de)", "Te'n recordes? / Te'n dono un.", "Has de recordar-te'n."],
+            "pron": "[tən rə-kɔ́r-ðəs?]",
+            "es": "¿Te acuerdas? / Te doy uno.",
+            "speak": "Te'n recordes? Te'n dono un tros."
+          },
+          {
+            "cells": ["me'n", "em + en (partitivo/de)", "Me'n vaig a casa. / Me'n porto dos.", "Vull anar-me'n d'hora."],
+            "pron": "[mən bádʒ ə ká-zə]",
+            "es": "Me voy a casa. / Me llevo dos.",
+            "speak": "Me'n vaig a casa, me'n porto dos."
+          },
+          {
+            "cells": ["se'n", "es + en (reflexivo + en)", "Se'n va de viatge. / No se'n recorda.", "Acaba d'anar-se'n."],
+            "pron": "[sən bá ðə βjá-dʒə]",
+            "es": "Se va de viaje. / No se acuerda.",
+            "speak": "Se'n va de viatge i ja no se'n recorda."
+          },
+          {
+            "cells": ["me'l", "em + el (CD masc. sg.)", "Aquest llibre me'l quedo.", "Passa-me'l, si us plau."],
+            "pron": "[ə-kɛ́t ʎí-βrə məl kɛ́-ðu]",
+            "es": "Este libro me lo quedo. / Pásamelo, por favor.",
+            "speak": "Aquest llibre me'l quedo, passa-me'l."
+          },
+          {
+            "cells": ["te la / te l'", "et + la (CD fem. sg.)", "La jaqueta te la deixo. / Te l'envio.", "Puc deixar-te-la demà."],
+            "pron": "[lə ʒə-kɛ́-tə tə lə ðɛ́-ʃu]",
+            "es": "La chaqueta te la dejo. / Te la envío.",
+            "speak": "La jaqueta te la deixo demà sense problema."
+          },
+          {
+            "cells": ["n'hi", "en + hi (haver-hi / lugar)", "N'hi ha molts. / No n'hi queda cap.", "Posa-n'hi una mica més."],
+            "pron": "[ni á móls]",
+            "es": "Hay muchos. / No queda ninguno. / Pon un poco más.",
+            "speak": "N'hi ha molts, posa-n'hi una mica més."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Els meus pares venen a sopar i els he preparat una fideuà boníssima.",
+        "es": "Mis padres vienen a cenar y les he preparado una fideuà buenísima.",
+        "pron": "[əlz mɛ́ws pá-rəz βɛ́-nən ə su-pá i əlz ɛ prə-pə-rát u-nə fi-ðə-wá βu-ní-si-mə]",
+        "context": "Casa / Comida",
+        "note": "CI plural solo ('a ells') + CD explícito ('una fideuà') → 'els', nunca '*els hi'.",
+        "speak": "Els meus pares venen a sopar i els he preparat una fideuà boníssima."
+      },
+      {
+        "ca": "Ja has comentat el canvi d'horari als companys? Sí, els ho vaig dir ahir.",
+        "es": "¿Ya has comentado el cambio de horario a los compañeros? Sí, se lo dije ayer.",
+        "pron": "[ʒá ás ku-mən-tát əl kám-bi ðu-rá-ri əls kum-páɲs? sí əl-zu βádʒ ðí ə-í]",
+        "context": "Oficina",
+        "note": "CI plural ('als companys') + CD neutro ('el canvi / això') → 'els ho', nunca '*els hi'.",
+        "speak": "Ja has comentat el canvi d'horari als companys? Sí, els ho vaig dir ahir."
+      },
+      {
+        "ca": "La directora encara no sap la notícia; li ho explicaré després de la reunió.",
+        "es": "La directora todavía no sabe la noticia; se lo explicaré después de la reunión.",
+        "pron": "[lə ði-rək-tó-rə əŋ-ká-rə nó sáp lə nu-tí-sjə lju əks-pli-kə-ré ðəs-prɛ́z də lə rə-u-njó]",
+        "context": "Feina",
+        "note": "CI singular ('a ella') + CD neutro ('això') → 'li ho' [lju], nunca '*se ho'.",
+        "speak": "La directora encara no sap la notícia; li ho explicaré després de la reunió."
+      },
+      {
+        "ca": "M'ho he passat d'allò més bé a la festa major de Gràcia!",
+        "es": "¡Me lo he pasado estupendamente en la fiesta mayor de Gràcia!",
+        "pron": "[mu ɛ pə-sát də-ʎɔ́ méz βé ə lə fɛ́s-tə mə-ʒó ðə ɣrá-sjə!]",
+        "context": "Gràcia / Ocio",
+        "note": "'passar-s'ho bé' usa el neutro 'ho': 'm'ho he passat bé', 'ens ho passem molt bé'.",
+        "speak": "M'ho he passat d'allò més bé a la festa major de Gràcia!"
+      },
+      {
+        "ca": "Moltes gràcies per ajudar-me amb la mudança, t'ho agraeixo de tot cor.",
+        "es": "Muchas gracias por ayudarme con la mudanza, te lo agradezco de todo corazón.",
+        "pron": "[mól-təz ɣrá-sjəs pər ə-ʒu-ðár-mə əm lə mu-ðán-sə tu ə-ɣrə-ɛ́-ʃu ðə tót kɔ́r]",
+        "context": "Amigos / Vivienda",
+        "note": "'t'ho' combina CI 'et' + CD neutro 'ho' ('això d'ajudar-me').",
+        "speak": "Moltes gràcies per ajudar-me amb la mudança, t'ho agraeixo de tot cor."
+      },
+      {
+        "ca": "Vols un tros de coca de Sant Joan? Sí, te'n demano un tros petit!",
+        "es": "¿Quieres un trozo de coca de San Juan? ¡Sí, te pido un trozo pequeño!",
+        "pron": "[bɔ́lz un trɔ́z də kɔ́-kə ðə sán ʒu-án? sí tən də-má-nu un trɔ́s pə-tít!]",
+        "context": "Forn / Tradiciones",
+        "note": "'te'n' = 'et' (a ti) + 'en' (de coca). Recuerda el apóstrofe a la derecha.",
+        "speak": "Vols un tros de coca de Sant Joan? Sí, te'n demano un tros petit!"
+      },
+      {
+        "ca": "Són gairebé les nou, me'n vaig cap a casa abans que passi l'últim bus.",
+        "es": "Son casi las nueve, me voy para casa antes de que pase el último autobús.",
+        "pron": "[sóŋ gəj-rə-βé ləz nɔ́w mən bádʒ káp ə ká-zə ə-βáns kə pá-si lúl-tim bús]",
+        "context": "Transporte",
+        "note": "El verbo 'anar-se'n' (marcharse) siempre lleva 'en': 'me'n vaig', 'te'n vas', 'se'n va'.",
+        "speak": "Són gairebé les nou, me'n vaig cap a casa abans que passi l'últim bus."
+      },
+      {
+        "ca": "En Pau té el carregador sobre la taula, però se'n va de viatge i mai no se'n recorda.",
+        "es": "Pau tiene el cargador sobre la mesa, pero se va de viaje y nunca se acuerda de él.",
+        "pron": "[əm páw té əl kə-rə-ɣə-ðó só-βrə lə táw-lə pə-rɔ́ sən bá ðə βjá-dʒə i máj nó sən rə-kɔ́r-ðə]",
+        "context": "Viajes",
+        "note": "Doble uso cotidiano de 'se'n': con 'anar-se'n' y con 'recordar-se'n' sustituyendo 'del carregador'.",
+        "speak": "En Pau té el carregador sobre la taula, però se'n va de viatge i mai no se'n recorda."
+      },
+      {
+        "ca": "Aquest jersei et queda genial! Sí, me'l quedo, i aquesta bossa te la deixo a tu.",
+        "es": "¡Este jersey te queda genial! Sí, me lo quedo, y esta bolsa te la dejo a ti.",
+        "pron": "[ə-kɛ́t ʒər-sɛ́j ət kɛ́-ðə ʒə-njál! sí məl kɛ́-ðu i ə-kɛ́s-tə βɔ́-sə tə lə ðɛ́-ʃu ə tú]",
+        "context": "Compras",
+        "note": "'me'l' (masc. sg. con apóstrofe) frente a 'te la' (fem. sg. sin apóstrofe ante consonante).",
+        "speak": "Aquest jersei et queda genial! Sí, me'l quedo, i aquesta bossa te la deixo a tu."
+      },
+      {
+        "ca": "Queden croissants de mantega al forn? No, ja no n'hi queda cap!",
+        "es": "¿Quedan cruasanes de mantequilla en la panadería? ¡No, ya no queda ninguno!",
+        "pron": "[kɛ́-ðəŋ krwə-sánz də mən-tɛ́-ɣə əl fórn? nó ʒá nó ni kɛ́-ðə káp!]",
+        "context": "Forn de pa",
+        "note": "'n'hi' sustituye a la vez 'de croissants' ('en') y 'al forn' ('hi').",
+        "speak": "Queden croissants de mantega al forn? No, ja no n'hi queda cap!"
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*Els hi vaig regalar un llibre als meus nebots.",
+        "correct": "Els vaig regalar un llibre als meus nebots.",
+        "explanation": "Aunque '*els hi' se oye muchísimo en el habla coloquial de Barcelona, NO es normativo para un CI plural solo. Cuando ya aparece el objeto directo ('un llibre'), usa únicamente 'els'.",
+        "speak": "Els vaig regalar un llibre als meus nebots."
+      },
+      {
+        "wrong": "Els veïns ja saben l'horari? Sí, *els hi vaig dir ahir.",
+        "correct": "Els veïns ja saben l'horari? Sí, els ho vaig dir ahir.",
+        "explanation": "Para CI plural ('els') + CD neutro ('ho' = eso), la forma normativa IEC/CPNL es siempre 'els ho', nunca '*els hi'. ('els hi' solo es correcto si hay un 'hi' de lugar: 'Els nens són al parc? Els hi porto ara'.)",
+        "speak": "Els veïns ja saben l'horari? Sí, els ho vaig dir ahir."
+      },
+      {
+        "wrong": "A la Marta encara no *se ho he explicat.",
+        "correct": "A la Marta encara no li ho he explicat.",
+        "explanation": "En español 'le lo' cambia a 'se lo', pero en catalán el pronombre 'li' NUNCA cambia a 'se'. Para 'se lo' (singular + neutro) usa siempre 'li ho'.",
+        "speak": "A la Marta encara no li ho he explicat."
+      },
+      {
+        "wrong": "*T'en recordes, d'ella? / *M'el quedo avui.",
+        "correct": "Te'n recordes, d'ella? / Me'l quedo avui.",
+        "explanation": "Regla del apóstrofe a la derecha: al combinar pronombres, el apóstrofe va siempre lo más a la derecha posible (me'l, me'n, te'n, se'n; nunca *m'el, *t'en, *s'en).",
+        "speak": "Te'n recordes, d'ella? Me'l quedo avui."
+      },
+      {
+        "wrong": "*L'he escrit un missatge a la doctora del CAP.",
+        "correct": "Li he escrit un missatge a la doctora del CAP.",
+        "explanation": "El pronombre de CI singular 'li' NUNCA se apostrofa delante de vocal o h ('li he escrit', 'li envio', 'li agrada'). 'l'' es solo para CD ('l'he vist').",
+        "speak": "Li he escrit un missatge a la doctora del CAP."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "anar-se'n",
+        "pron": "[ə-nár-sən]",
+        "translation": "irse / marcharse",
+        "pos": "verb pron.",
+        "example": "Ja és molt tard, ens n'anem cap a casa.",
+        "exampleEs": "Ya es muy tarde, nos vamos para casa.",
+        "speak": "anar-se'n",
+        "speakExample": "Ja és molt tard, ens n'anem cap a casa."
+      },
+      {
+        "term": "recordar-se'n",
+        "pron": "[rə-kur-ðár-sən]",
+        "translation": "acordarse (de ello)",
+        "pos": "verb pron.",
+        "example": "Has portat el carregador? Ostres, no me'n recordava!",
+        "exampleEs": "¿Has traído el cargador? ¡Ostras, no me acordaba!",
+        "speak": "recordar-se'n",
+        "speakExample": "Has portat el carregador? Ostres, no me'n recordava!"
+      },
+      {
+        "term": "passar-s'ho bé",
+        "pron": "[pə-sár-su βé]",
+        "translation": "pasárselo bien",
+        "pos": "expr.",
+        "example": "Ens ho vam passar molt bé al concert de dissabte.",
+        "exampleEs": "Nos lo pasamos muy bien en el concierto del sábado.",
+        "speak": "passar-s'ho bé",
+        "speakExample": "Ens ho vam passar molt bé al concert de dissabte."
+      },
+      {
+        "term": "quedar-se",
+        "pron": "[kə-ðár-sə]",
+        "translation": "quedarse (algo o en un sitio)",
+        "pos": "verb pron.",
+        "example": "Aquest abric és perfecte, me'l quedo segur.",
+        "exampleEs": "Este abrigo es perfecto, me lo quedo seguro.",
+        "speak": "quedar-se",
+        "speakExample": "Aquest abric és perfecte, me'l quedo segur."
+      },
+      {
+        "term": "emportar-se",
+        "pron": "[əm-pur-tár-sə]",
+        "translation": "llevarse (algo de un lugar)",
+        "pos": "verb pron.",
+        "example": "Si sobra pastís, emporta-te'n un tros per demà.",
+        "exampleEs": "Si sobra tarta, llévate un trozo para mañana.",
+        "speak": "emportar-se",
+        "speakExample": "Si sobra pastís, emporta-te'n un tros per demà."
+      },
+      {
+        "term": "creure's",
+        "pron": "[krɛ́w-rəs]",
+        "translation": "creerse",
+        "pos": "verb pron.",
+        "example": "No m'ho puc creure, hem guanyat el premi!",
+        "exampleEs": "¡No me lo puedo creer, hemos ganado el premio!",
+        "speak": "creure's",
+        "speakExample": "No m'ho puc creure, hem guanyat el premi!"
+      },
+      {
+        "term": "pensar-s'ho",
+        "pron": "[pən-sár-su]",
+        "translation": "pensárselo",
+        "pos": "expr.",
+        "example": "És una decisió important, pensa-t'ho bé abans de respondre.",
+        "exampleEs": "Es una decisión importante, piénsatelo bien antes de responder.",
+        "speak": "pensar-s'ho",
+        "speakExample": "És una decisió important, pensa-t'ho bé abans de respondre."
+      },
+      {
+        "term": "fideuà",
+        "pron": "[fi-ðə-wá]",
+        "translation": "fideuà (plato tradicional de fideos con marisco)",
+        "pos": "nom f.",
+        "example": "Si t'agrada la fideuà, te'n poso un altre plat.",
+        "exampleEs": "Si te gusta la fideuà, te pongo otro plato.",
+        "speak": "fideuà",
+        "speakExample": "Si t'agrada la fideuà, te'n poso un altre plat."
+      },
+      {
+        "term": "festa major",
+        "pron": "[fɛ́s-tə mə-ʒó]",
+        "translation": "fiesta mayor (fiestas de barrio o pueblo)",
+        "pos": "nom f.",
+        "example": "A la festa major de Sants els carrers estan decorats.",
+        "exampleEs": "En la fiesta mayor de Sants las calles están decoradas.",
+        "speak": "festa major",
+        "speakExample": "A la festa major de Sants els carrers estan decorats."
+      },
+      {
+        "term": "nebot / neboda",
+        "pron": "[nə-βót] / [nə-βɔ́-ðə]",
+        "translation": "sobrino / sobrina",
+        "pos": "nom",
+        "example": "Els meus nebots venen diumenge i els he comprat un joc.",
+        "exampleEs": "Mis sobrinos vienen el domingo y les he comprado un juego.",
+        "speak": "nebot",
+        "speakExample": "Els meus nebots venen diumenge i els he comprat un joc."
+      },
+      {
+        "term": "d'allò més bé",
+        "pron": "[də-ʎɔ́ méz βé]",
+        "translation": "estupendamente / de maravilla",
+        "pos": "loc. adv.",
+        "example": "A l'excursió ens ho vam passar d'allò més bé.",
+        "exampleEs": "En la excursión nos lo pasamos de maravilla.",
+        "speak": "d'allò més bé",
+        "speakExample": "A l'excursió ens ho vam passar d'allò més bé."
+      },
+      {
+        "term": "deixar",
+        "pron": "[də-ʃá]",
+        "translation": "prestar / dejar",
+        "pos": "verb",
+        "example": "Si necessites la bici, te la deixo tot el cap de setmana.",
+        "exampleEs": "Si necesitas la bici, te la presto todo el fin de semana.",
+        "speak": "deixar",
+        "speakExample": "Si necessites la bici, te la deixo tot el cap de setmana."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Un dinar de diumenge al Poblenou",
+    "context": "Comida familiar en casa de unos amigos · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Diumenge passat ens vam retrobar tota la colla a casa de la Marina per menjar una fideuà que feia mesos que ens prometia. Quan vam arribar, els seus pares ja eren a la cuina preparant l'aperitiu. Nosaltres els havíem portat una ampolla de cava i unes postres del forn, i la Marina ens ho va agrair moltíssim.",
+        "es": "El domingo pasado nos reencontramos toda la pandilla en casa de Marina para comer una fideuà que hacía meses que nos prometía. Cuando llegamos, sus padres ya estaban en la cocina preparando el aperitivo. Nosotros les habíamos llevado una botella de cava y unos postres de la panadería, y Marina nos lo agradeció muchísimo.",
+        "speak": "Diumenge passat ens vam retrobar tota la colla a casa de la Marina per menjar una fideuà que feia mesos que ens prometia. Quan vam arribar, els seus pares ja eren a la cuina preparant l'aperitiu. Nosaltres els havíem portat una ampolla de cava i unes postres del forn, i la Marina ens ho va agrair moltíssim."
+      },
+      {
+        "ca": "La fideuà estava tan bona que tothom va repetir. «En voleu una mica més? Encara n'hi queda força a la cassola!», deia la Marina. En Marc li va respondre rient: «Si te'n sobra una ració, me'n porto una mica per dinar demà a l'oficina!». Durant el cafè, la Marina ens va explicar que a l'estiu se'n va tres setmanes a Escòcia, però que als seus pares encara no els ho havia dit del tot segur.",
+        "es": "La fideuà estaba tan buena que todo el mundo repitió. «¿Queréis un poco más? ¡Todavía queda bastante en la cazuela!», decía Marina. Marc le respondió riendo: «¡Si te sobra una ración, me llevo un poco para comer mañana en la oficina!». Durante el café, Marina nos explicó que en verano se va tres semanas a Escocia, pero que a sus padres todavía no se lo había dicho del todo seguro.",
+        "speak": "La fideuà estava tan bona que tothom va repetir. En voleu una mica més? Encara n'hi queda força a la cassola!, deia la Marina. En Marc li va respondre rient: Si te'n sobra una ració, me'n porto una mica per dinar demà a l'oficina!. Durant el cafè, la Marina ens va explicar que a l'estiu se'n va tres setmanes a Escòcia, però que als seus pares encara no els ho havia dit del tot segur."
+      },
+      {
+        "ca": "A mitja tarda vaig recordar que havia deixat la meva jaqueta gruixuda al rebedor de casa seva la setmana anterior. «Te la vaig guardar a l'armari perquè no te n'oblidessis», em va dir ella. Ens ho vam passar d'allò més bé i, quan me'n vaig anar cap al metro, ja havíem decidit repetir el dinar per la festa major del barri.",
+        "es": "A media tarde recordé que había dejado mi chaqueta gruesa en el recibidor de su casa la semana anterior. «Te la guardé en el armario para que no te olvidaras», me dijo ella. Nos lo pasamos estupendamente y, cuando me marché hacia el metro, ya habíamos decidido repetir la comida por la fiesta mayor del barrio.",
+        "speak": "A mitja tarda vaig recordar que havia deixat la meva jaqueta gruixuda al rebedor de casa seva la setmana anterior. Te la vaig guardar a l'armari perquè no te n'oblidessis, em va dir ella. Ens ho vam passar d'allò més bé i, quan me'n vaig anar cap al metro, ja havíem decidit repetir el dinar per la festa major del barri."
+      }
+    ],
+    "glossary": [
+      { "word": "fideuà", "meaning": "plato tradicional de fideos con marisco", "note": "Lleva acento grave en la à final: [fi-ðə-wá]." },
+      { "word": "n'hi", "meaning": "combinación 'en + hi'", "note": "En 'n'hi queda', 'en' = de fideuà y 'hi' = a la cassola." },
+      { "word": "se'n va", "meaning": "se va / se marcha", "note": "Presente de 'anar-se'n' con el apóstrofe a la derecha." },
+      { "word": "els ho", "meaning": "se lo (a ellos/ellas + neutro)", "note": "Forma normativa IEC frente al coloquial '*els hi'." },
+      { "word": "te la", "meaning": "te la (CI 'et' + CD fem. 'la')", "note": "Sin apóstrofe ante consonante ('te la vaig guardar')." },
+      { "word": "d'allò més bé", "meaning": "estupendamente / de maravilla", "note": "Expresión idiomática muy común con 'passar-s'ho'." }
+    ],
+    "comprehension": [
+      {
+        "id": "b1-u05-q1",
+        "question": "Què havien portat els amics als pares de la Marina?",
+        "options": [
+          "Ingredients per fer la fideuà",
+          "Una ampolla de cava i unes postres del forn",
+          "Una jaqueta gruixuda d'hivern"
+        ],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo dice: 'Nosaltres els havíem portat una ampolla de cava i unes postres del forn'."
+      },
+      {
+        "id": "b1-u05-q2",
+        "question": "Què encara no els havia dit del tot segur la Marina als seus pares?",
+        "options": [
+          "Que a l'estiu se'n va tres setmanes a Escòcia",
+          "Que farà un altre dinar per la festa major",
+          "Que ha guardat la jaqueta a l'armari"
+        ],
+        "correctIndex": 0,
+        "explanation": "El segundo párrafo explica: 'a l'estiu se'n va tres setmanes a Escòcia, però que als seus pares encara no els ho havia dit del tot segur'."
+      },
+      {
+        "id": "b1-u05-q3",
+        "question": "A què fa referència 'n'hi' a la frase 'Encara n'hi queda força a la cassola'?",
+        "options": [
+          "Als pares de la Marina i als amics",
+          "A la fideuà ('en') que queda a la cassola ('hi')",
+          "Al cava i a les postres del forn"
+        ],
+        "correctIndex": 1,
+        "explanation": "'n'' sustituye el partitivo 'de fideuà' y 'hi' señala el lugar ('a la cassola')."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "b1-u05-mp1",
+        "instruction": "Distingue el singular ('li ho' = a él/ella) del plural normativo ('els ho' = a ellos/ellas)",
+        "pair": [
+          { "text": "Li ho vaig dir", "pron": "[lju βádʒ ðí]", "meaning": "Se lo dije (a él/ella)", "speak": "Li ho vaig dir ahir al matí." },
+          { "text": "Els ho vaig dir", "pron": "[əl-zu βádʒ ðí]", "meaning": "Se lo dije (a ellos/ellas)", "speak": "Els ho vaig dir ahir al matí." }
+        ],
+        "targetIndex": 1,
+        "explanation": "'Li ho' suena [lju] (un destinatario); 'els ho' suena [əl-zu] (varios destinatarios) y sustituye al coloquial '*els hi'."
+      },
+      {
+        "id": "b1-u05-mp2",
+        "instruction": "Escucha el contraste entre 't'ho' (neutro: eso) y 'te'n' (partitivo: de eso / de ello)",
+        "pair": [
+          { "text": "T'ho porto", "pron": "[tu pɔ́r-tu]", "meaning": "Te lo traigo (eso / toda la cosa)", "speak": "T'ho porto ara mateix." },
+          { "text": "Te'n porto", "pron": "[təm pɔ́r-tu]", "meaning": "Te traigo (una parte / alguno de eso)", "speak": "Te'n porto dos del forn." }
+        ],
+        "targetIndex": 1,
+        "explanation": "'t'ho' [tu] sustituye una idea o hecho neutro; 'te'n' [tən/təm] sustituye una cantidad indeterminada o un complemento con 'de'."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "b1-u05-c1",
+        "context": "Dos compañeros de trabajo hablan de comunicar un cambio de fecha al equipo.",
+        "lines": [
+          {
+            "speaker": "Gemma",
+            "gender": "f",
+            "text": "Ja has avisat tots els clients que canviem la data? Encara no ___ he explicat!",
+            "answer": "els ho",
+            "accepted": ["els ho"],
+            "hint": "CI plural ('als clients') + CD neutro ('que canviem la data'). ¡No uses '*els hi'!"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "I a la cap del departament? Tampoc ___ has dit encara?",
+            "answer": "li ho",
+            "accepted": ["li ho"],
+            "hint": "CI singular ('a la cap') + CD neutro ('ho')"
+          },
+          {
+            "speaker": "Gemma",
+            "gender": "f",
+            "text": "A ella sí! ___ vaig enviar un correu aquest matí abans de les nou.",
+            "answer": "Li",
+            "accepted": ["Li", "li"],
+            "hint": "CI singular solo (ya aparece el CD 'un correu')"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "Fantàstic! Si vols, ara mateix preparo el correu per als clients i ___ envio en còpia.",
+            "answer": "t'ho",
+            "accepted": ["t'ho", "te l'"],
+            "hint": "Combinación 'et + ho' ('te lo envío' = el mensaje/borrador)"
+          }
+        ]
+      },
+      {
+        "id": "b1-u05-c2",
+        "context": "En casa de unos amigos en Gràcia, a punto de despedirse después de cenar.",
+        "lines": [
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Queden croquetes? Si ___ queda alguna, me la menjo abans de marxar!",
+            "answer": "n'hi",
+            "accepted": ["n'hi"],
+            "hint": "Combinación partitivo 'en' + 'hi' ('queda alguna de esas ahí')"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "Sí, en queden quatre! Si vols, ___ poso dues en una carmanyola per demà.",
+            "answer": "te'n",
+            "accepted": ["te'n"],
+            "hint": "CI 'et' + partitivo 'en' (apóstrofe a la derecha)"
+          },
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Gràcies, ___ agraeixo molt! I la bufanda que vas oblidar al meu pis, demà te la porto.",
+            "answer": "t'ho",
+            "accepted": ["t'ho"],
+            "hint": "CI 'et' + neutro 'ho'"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "Ostres, no ___ recordava gens! Doncs ara sí que és tard, me'n vaig a dormir.",
+            "answer": "me'n",
+            "accepted": ["me'n"],
+            "hint": "Verbo 'recordar-se'n' en 1ª persona singular"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "b1-u05-wt1",
+        "prompt": "Se lo hemos explicado todo a los vecinos esta mañana.",
+        "tiles": ["tot als veïns", "Els ho", "aquest matí.", "hem explicat"],
+        "answer": "Els ho hem explicat tot als veïns aquest matí.",
+        "speak": "Els ho hem explicat tot als veïns aquest matí."
+      },
+      {
+        "id": "b1-u05-wt2",
+        "prompt": "¿Te acuerdas de aquel restaurante del Poblenou?",
+        "tiles": ["d'aquell", "Te'n", "del Poblenou?", "recordes,", "restaurant"],
+        "answer": "Te'n recordes, d'aquell restaurant del Poblenou?",
+        "speak": "Te'n recordes, d'aquell restaurant del Poblenou?"
+      },
+      {
+        "id": "b1-u05-wt3",
+        "prompt": "Este abrigo me lo quedo y la chaqueta te la dejo.",
+        "tiles": ["me'l quedo", "i la jaqueta", "Aquest abric", "te la deixo."],
+        "answer": "Aquest abric me'l quedo i la jaqueta te la deixo.",
+        "speak": "Aquest abric me'l quedo i la jaqueta te la deixo."
+      },
+      {
+        "id": "b1-u05-wt4",
+        "prompt": "Ya no queda ninguno en la panadería.",
+        "tiles": ["n'hi queda", "Ja no", "al forn.", "cap"],
+        "answer": "Ja no n'hi queda cap al forn.",
+        "speak": "Ja no n'hi queda cap al forn."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "b1-u05-es1",
+        "sentence": "Als meus cosins els hi vaig regalar un llibre per Sant Jordi.",
+        "wrongSegment": "els hi",
+        "correction": "els",
+        "accepted": ["els"],
+        "explanation": "Cuando ya hay un objeto directo explícito ('un llibre'), el CI plural normativo es solo 'els', nunca el coloquial '*els hi'."
+      },
+      {
+        "id": "b1-u05-es2",
+        "sentence": "Els pares encara no saben la notícia; demà els hi explicaré.",
+        "wrongSegment": "els hi",
+        "correction": "els ho",
+        "accepted": ["els ho"],
+        "explanation": "Para sustituir CI plural ('als pares') + CD neutro ('això/la notícia'), la forma normativa es 'els ho', no '*els hi'."
+      },
+      {
+        "id": "b1-u05-es3",
+        "sentence": "No t'en vagis encara, que ara trec el cafè!",
+        "wrongSegment": "t'en",
+        "correction": "te'n",
+        "accepted": ["te'n"],
+        "explanation": "Por la regla del apóstrofe a la derecha, 'et + en' se escribe siempre 'te'n' (igual que 'me'n' y 'se'n')."
+      },
+      {
+        "id": "b1-u05-es4",
+        "sentence": "A la Laura no se ho he pogut dir perquè estava en una reunió.",
+        "wrongSegment": "se ho",
+        "correction": "li ho",
+        "accepted": ["li ho"],
+        "explanation": "En catalán el pronombre indirecto 'li' nunca cambia a 'se' delante de 'ho': se dice siempre 'li ho'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "b1-u05-tr1",
+        "instruction": "Sustituye los dos complementos subrayables ('als companys' + 'això') por la combinación normativa",
+        "source": "He explicat això als companys aquest matí.",
+        "target": "Els ho he explicat aquest matí.",
+        "accepted": [
+          "Els ho he explicat aquest matí.",
+          "Els ho he explicat aquest matí"
+        ],
+        "hint": "als companys (els) + això (ho) -> Els ho...",
+        "speak": "Els ho he explicat aquest matí."
+      },
+      {
+        "id": "b1-u05-tr2",
+        "instruction": "Cambia el destinatario de singular ('a ella' = li ho) a plural ('a ells')",
+        "source": "Li ho enviaré demà al matí.",
+        "target": "Els ho enviaré demà al matí.",
+        "accepted": [
+          "Els ho enviaré demà al matí.",
+          "Els ho enviaré demà al matí"
+        ],
+        "hint": "li ho -> els ho (¡nunca '*els hi'!)",
+        "speak": "Els ho enviaré demà al matí."
+      },
+      {
+        "id": "b1-u05-tr3",
+        "instruction": "Sustituye los complementos ('a tu' + 'la motxilla') usando los pronombres débiles delante del verbo",
+        "source": "Deixo la motxilla a tu per a l'excursió.",
+        "target": "Te la deixo per a l'excursió.",
+        "accepted": [
+          "Te la deixo per a l'excursió.",
+          "Te la deixo per l'excursió."
+        ],
+        "hint": "et + la -> Te la (sin apóstrofe ante consonante).",
+        "speak": "Te la deixo per a l'excursió."
+      },
+      {
+        "id": "b1-u05-tr4",
+        "instruction": "Pasa las dos acciones de 1ª persona singular ('me'n') a 3ª persona singular ('se'n')",
+        "source": "Me'n vaig de vacances divendres i ja no me'n recordo gens.",
+        "target": "Se'n va de vacances divendres i ja no se'n recorda gens.",
+        "accepted": [
+          "Se'n va de vacances divendres i ja no se'n recorda gens.",
+          "Se'n va de vacances divendres i ja no se'n recorda gens"
+        ],
+        "hint": "me'n vaig -> se'n va; me'n recordo -> se'n recorda.",
+        "speak": "Se'n va de vacances divendres i ja no se'n recorda gens."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "b1-u05-d1",
+        "audioText": "M'ho pots repetir més a poc a poc, si us plau?",
+        "accepted": [
+          "M'ho pots repetir més a poc a poc, si us plau?",
+          "M'ho pots repetir més a poc a poc si us plau?"
+        ],
+        "hint": "'M'ho' con apóstrofe y h muda.",
+        "es": "¿Me lo puedes repetir más despacio, por favor?"
+      },
+      {
+        "id": "b1-u05-d2",
+        "audioText": "Als veïns encara no els ho hem explicat.",
+        "accepted": [
+          "Als veïns encara no els ho hem explicat.",
+          "Als veïns encara no els ho hem explicat"
+        ],
+        "hint": "Combinación normativa 'els ho' (nunca '*els hi').",
+        "es": "A los vecinos todavía no se lo hemos explicado."
+      },
+      {
+        "id": "b1-u05-d3",
+        "audioText": "Te'n recordes, d'aquell forn? Ja no n'hi queda cap barra!",
+        "accepted": [
+          "Te'n recordes, d'aquell forn? Ja no n'hi queda cap barra!",
+          "Te'n recordes d'aquell forn? Ja no n'hi queda cap barra!",
+          "Te'n recordes, d'aquell forn? Ja no n'hi queda cap barra"
+        ],
+        "hint": "'Te'n' con apóstrofe a la derecha; 'n'hi' con h.",
+        "es": "¿Te acuerdas de aquella panadería? ¡Ya no queda ninguna barra!"
+      },
+      {
+        "id": "b1-u05-d4",
+        "audioText": "Aquest llibre me'l quedo i la revista te la deixo demà.",
+        "accepted": [
+          "Aquest llibre me'l quedo i la revista te la deixo demà.",
+          "Aquest llibre me'l quedo i la revista te la deixo demà"
+        ],
+        "hint": "'me'l' apostrofado a la derecha; 'te la' sin apóstrofe.",
+        "es": "Este libro me lo quedo y la revista te la dejo mañana."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "b1-u05-rt1",
+        "es": "Se lo dije ayer a ella, pero a ellos todavía no se lo he dicho.",
+        "accepted": [
+          "Li ho vaig dir ahir a ella, però a ells encara no els ho he dit.",
+          "A ella li ho vaig dir ahir, però a ells encara no els ho he dit.",
+          "Li ho vaig dir ahir, però a ells encara no els ho he dit."
+        ],
+        "hint": "a ella = li ho; a ells = els ho.",
+        "speak": "Li ho vaig dir ahir a ella, però a ells encara no els ho he dit."
+      },
+      {
+        "id": "b1-u05-rt2",
+        "es": "Te lo agradezco muchísimo, me has ayudado mucho.",
+        "accepted": [
+          "T'ho agraeixo moltíssim, m'has ajudat molt.",
+          "T'ho agraeixo molt, m'has ajudat molt."
+        ],
+        "hint": "T'ho agraeixo moltíssim...",
+        "speak": "T'ho agraeixo moltíssim, m'has ajudat molt."
+      },
+      {
+        "id": "b1-u05-rt3",
+        "es": "Me voy a casa ahora mismo, que mañana me levanto temprano.",
+        "accepted": [
+          "Me'n vaig a casa ara mateix, que demà em llevo d'hora.",
+          "Ara mateix me'n vaig a casa, que demà em llevo d'hora.",
+          "Me'n vaig cap a casa ara mateix, que demà em llevo d'hora."
+        ],
+        "hint": "Me'n vaig a casa...",
+        "speak": "Me'n vaig a casa ara mateix, que demà em llevo d'hora."
+      },
+      {
+        "id": "b1-u05-rt4",
+        "es": "Les he comprado un regalo a mis sobrinos para su cumpleaños.",
+        "accepted": [
+          "Els he comprat un regal als meus nebots pel seu aniversari.",
+          "Els he comprat un regal als meus nebots per al seu aniversari.",
+          "Als meus nebots els he comprat un regal pel seu aniversari."
+        ],
+        "hint": "Solo CI plural con CD explícito ('un regal'): usa 'els', nunca '*els hi'.",
+        "speak": "Els he comprat un regal als meus nebots pel seu aniversari."
+      },
+      {
+        "id": "b1-u05-rt5",
+        "es": "¿Quedan entradas para el concierto? Sí, todavía quedan muchas.",
+        "accepted": [
+          "Queden entrades per al concert? Sí, encara n'hi queden moltes.",
+          "Queden entrades pel concert? Sí, encara n'hi queden moltes.",
+          "Hi ha entrades per al concert? Sí, encara n'hi ha moltes."
+        ],
+        "hint": "encara n'hi queden moltes / n'hi ha moltes.",
+        "speak": "Queden entrades per al concert? Sí, encara n'hi queden moltes."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Berta",
+        "gender": "f",
+        "text": "Ei, Àlex! Al final has parlat amb els propietaris del pis de Sants?",
+        "es": "¡Ey, Àlex! ¿Al final has hablado con los propietarios del piso de Sants?",
+        "pron": "[éj á-ləks! əl fi-nál ás pər-lát əm əls pru-pjə-tá-riz ðəl pís də sáns?]"
+      },
+      {
+        "speaker": "Àlex",
+        "gender": "m",
+        "text": "Sí! Els vaig trucar ahir a la tarda i els ho vaig explicar tot amb detall.",
+        "es": "¡Sí! Les llamé ayer por la tarde y se lo expliqué todo con detalle.",
+        "pron": "[sí! əlz βádʒ tru-ká ə-í ə lə tár-ðə i əl-zu βádʒ əks-pli-ká tót əm də-táʎ]"
+      },
+      {
+        "speaker": "Berta",
+        "gender": "f",
+        "text": "I què et van dir de la caldera? Me'n recordo molt bé, perdia una mica d'aigua.",
+        "es": "¿Y qué te dijeron de la caldera? Me acuerdo muy bien, perdía un poco de agua.",
+        "pron": "[i kɛ́ ət bám dí ðə lə kəl-dé-rə? mən rə-kɔ́r-ðu mól bé pər-ðí-ə u-nə mí-kə ðáj-ɣwə]"
+      },
+      {
+        "speaker": "Àlex",
+        "gender": "m",
+        "text": "M'ho arreglaran demà al matí! Ja li ho han confirmat al tècnic.",
+        "es": "¡Me lo arreglarán mañana por la mañana! Ya se lo han confirmado al técnico.",
+        "pron": "[mu ə-rə-ɣlə-rán də-má əl mə-tí! ʒá lju áŋ kum-fir-mát əl tɛ́k-nik]"
+      },
+      {
+        "speaker": "Berta",
+        "gender": "f",
+        "text": "Quina sort! Per cert, te'n recordes, de la guia de muntanya que em vas demanar?",
+        "es": "¡Qué suerte! Por cierto, ¿te acuerdas de la guía de montaña que me pediste?",
+        "pron": "[kí-nə sɔ́rt! pər sɛ́rt tən rə-kɔ́r-ðəs də lə ɣí-ə ðə mun-tá-ɲə kə əm báz ðə-mə-ná?]"
+      },
+      {
+        "speaker": "Àlex",
+        "gender": "m",
+        "text": "I tant! Si no la fas servir aquest mes, me la deixes per a l'excursió?",
+        "es": "¡Y tanto! Si no la usas este mes, ¿me la dejas para la excursión?",
+        "pron": "[i tán! si nó lə fás sər-βí ə-kɛ́t més mə lə ðɛ́-ʃəs pər ə ləks-kur-sjó?]"
+      },
+      {
+        "speaker": "Berta",
+        "gender": "f",
+        "text": "Clar que sí, te la porto demà a l'oficina! I si vols, també tinc mapes: te'n porto un parell.",
+        "es": "¡Claro que sí, te la llevo mañana a la oficina! Y si quieres, también tengo mapas: te llevo un par.",
+        "pron": "[klá kə sí tə lə pɔ́r-tu ðə-má ə lu-fi-sí-nə! i si βɔ́ls təm-bé tíŋ má-pəs təm pɔ́r-tu um pə-rɛ́ʎ]"
+      },
+      {
+        "speaker": "Àlex",
+        "gender": "m",
+        "text": "T'ho agraeixo moltíssim, Berta! Ara me'n vaig cap al metro, ens veiem demà!",
+        "es": "¡Te lo agradezco muchísimo, Berta! Ahora me voy hacia el metro, ¡nos vemos mañana!",
+        "pron": "[tu ə-ɣrə-ɛ́-ʃu mul-tí-sim bɛ́r-tə! á-rə mən bádʒ káp əl mɛ́-tru ənz βə-jɛ́m də-má!]"
+      }
+    ],
+    "shadowingTips": "Practica este diálogo fijándote en que las combinaciones binarias nunca llevan acento propio: se pegan al verbo como un solo bloque rápido ('els ho vaig explicar' [əl-zu βádʒ], 'li ho han confirmat' [lju án], 'm'ho arreglaran' [mu ə-rə-ɣlə-rán], 'te'n porto' [təm pɔ́r-tu]).",
+    "ai_prompts": {
+      "roleplay": "Eres un compañero de piso en Barcelona y estamos hablando de regalos para unos amigos, cosas que nos prestamos y recados pendientes en el barrio. Practiquemos 6 turnos en catalán central obligándome a responder con pronoms febles combinados (m'ho, t'ho, te'n, me'n, se'n, me'l, te la, li ho, els ho, n'hi). Si uso '*els hi' en lugar de 'els' o 'els ho', o pongo mal un apóstrofe, corrígeme brevemente en español.",
+      "bilingual_quiz": "Hazme un quiz de 8 sustituciones rápidas con pronoms febles combinados (CI + CD/en/hi). Dame una frase completa en catalán o en español (por ejemplo 'Se lo dije a ellos', 'Me lo quedo', '¿Quedan panecillos?') y pídeme la versión con pronombres combinados normativos IEC.",
+      "spoken_glossary": "Practiquemos en voz alta estos verbos y expresiones con pronoms febles de B1: anar-se'n, recordar-se'n, passar-s'ho bé, quedar-se, emportar-se, creure's, pensar-s'ho, fideuà, festa major, nebot, d'allò més bé, deixar. Dame uno cada vez y pídeme una frase natural en voz alta."
+    }
+  }
+}

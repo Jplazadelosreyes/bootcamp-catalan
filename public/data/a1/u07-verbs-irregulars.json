@@ -1,0 +1,821 @@
+{
+  "id": "a1-u07",
+  "level": "A1",
+  "cpnlEquivalence": "CPNL · Nivell Inicial",
+  "unitNumber": 7,
+  "title": "Verbos Irregulares Imprescindibles",
+  "subtitle": "Tenir, fer, anar, venir, dir, voler, poder y saber en el día a día",
+  "estimatedMinutes": 35,
+  "objective": "Automatizar en presente los ocho verbos irregulares de mayor frecuencia del catalán (tenir, fer, anar, venir, dir, voler, poder y saber) para resolver planes, peticiones, preguntas y conversaciones reales en Barcelona.",
+  "theory": {
+    "summary": "Ocho verbos irregulares concentran más de la mitad de la conversación diaria en catalán: tenir, fer, anar, venir, dir, voler, poder y saber. Fíjate en tres patrones que aceleran su memorización: 1) Muchos terminan en -c en primera persona (tinc, vinc, dic, puc); 2) Dos formas clave terminan en el dígrafo -ig [tʃ] (faig, vaig); 3) En 'voler' y 'poder' no hay diptongo como en español (vols, pots, no 'quieres/puedes') y en 'nosaltres/vosaltres' la 'o' átona se pronuncia [u] (volem [bu-lɛ́m], podem [pu-ðɛ́m]).",
+    "phoneticFocus": {
+      "title": "Sonidos clave de los irregulares: -ig [tʃ], -ll [ʎ], -c [k] y o abierta/cerrada",
+      "rule": "1) El dígrafo final -ig en 'vaig' y 'faig' suena como 'ch' [tʃ]: [bátʃ], [fátʃ] (nunca como 'g'). 2) 'vull' termina en elle palatal [búʎ]. 3) En 'voler' y 'poder', la raíz tónica lleva o abierta [ɔ] (vols [bɔ́ls], pots [pɔ́ts]), pero en las átonas 'volem/podem' la o se cierra a [u] ([bu-lɛ́m], [pu-ðɛ́m]). 4) Mantén los diacríticos oficiales 'té' [té] y 'sé' [sé] (e cerrada), mientras que 've' y 'venen' (de venir) ya no llevan tilde según la normativa IEC vigente.",
+      "examples": [
+        {
+          "ca": "vaig / faig",
+          "pron": "[bátʃ] / [fátʃ]",
+          "es": "voy / hago",
+          "note": "Terminan en -ig [tʃ] sordo. En enlace ante vocal puede sonorizarse: 'vaig a casa' [bádʒ ə ká-zə].",
+          "speak": "Ara vaig al mercat i després faig el dinar."
+        },
+        {
+          "ca": "tinc / vinc / dic / puc",
+          "pron": "[tíŋk] / [bíŋk] / [dík] / [púk]",
+          "es": "tengo / vengo / digo / puedo",
+          "note": "Cuatro primeras personas acabadas en -c velar. En habla rápida ante consonante, la -c de 'tinc/vinc' suele suavizarse.",
+          "speak": "Tinc temps, vinc ara mateix, et dic la veritat i puc ajudar."
+        },
+        {
+          "ca": "vull / vols / volem",
+          "pron": "[búʎ] / [bɔ́ls] / [bu-lɛ́m]",
+          "es": "quiero / quieres / queremos",
+          "note": "'vull' acaba en [ʎ]; 'vols' lleva o abierta [ɔ]; 'volem' reduce la o átona a [u].",
+          "speak": "Jo vull un cafè, tu vols un te i nosaltres volem descansar."
+        },
+        {
+          "ca": "pots / podem / saben",
+          "pron": "[pɔ́ts] / [pu-ðɛ́m] / [sá-βən]",
+          "es": "puedes / podemos / saben",
+          "note": "La d intervocálica de 'podem' es suave [ð] y la b de 'saben' es aproximante [β].",
+          "speak": "Si pots venir avui, podem quedar amb ells perquè saben el camí."
+        },
+        {
+          "ca": "té / sé / ve",
+          "pron": "[té] / [sé] / [bé]",
+          "es": "tiene / sé / viene",
+          "note": "Los tres llevan e cerrada [e], pero solo 'té' y 'sé' llevan tilde diacrítica oficial.",
+          "speak": "No sé si ella té temps, però segur que ve demà."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a1-u07-t1",
+        "title": "Grupo 1: Tenir, Fer, Anar y Venir",
+        "headers": ["Persona", "Tenir (tener)", "Fer (hacer)", "Anar (ir)", "Venir (venir)"],
+        "rows": [
+          {
+            "cells": ["jo", "tinc", "faig", "vaig", "vinc"],
+            "pron": "[tíŋk] / [fátʃ] / [bátʃ] / [bíŋk]",
+            "es": "tengo / hago / voy / vengo",
+            "speak": "Jo tinc, faig, vaig i vinc."
+          },
+          {
+            "cells": ["tu", "tens", "fas", "vas", "vens"],
+            "pron": "[tɛ́ns] / [fás] / [bás] / [bɛ́ns]",
+            "es": "tienes / haces / vas / vienes",
+            "speak": "Tu tens, fas, vas i vens."
+          },
+          {
+            "cells": ["ell / ella / vostè", "té", "fa", "va", "ve"],
+            "pron": "[té] / [fá] / [bá] / [bé]",
+            "es": "tiene / hace / va / viene",
+            "speak": "Ell té, fa, va i ve."
+          },
+          {
+            "cells": ["nosaltres", "tenim", "fem", "anem", "venim"],
+            "pron": "[tə-ním] / [fɛ́m] / [ə-nɛ́m] / [bə-ním]",
+            "es": "tenemos / hacemos / vamos / venimos",
+            "speak": "Nosaltres tenim, fem, anem i venim."
+          },
+          {
+            "cells": ["vosaltres", "teniu", "feu", "aneu", "veniu"],
+            "pron": "[tə-níw] / [fɛ́w] / [ə-nɛ́w] / [bə-níw]",
+            "es": "tenéis / hacéis / vais / venís",
+            "speak": "Vosaltres teniu, feu, aneu i veniu."
+          },
+          {
+            "cells": ["ells / elles / vostès", "tenen", "fan", "van", "venen"],
+            "pron": "[tɛ́-nən] / [fán] / [bán] / [bɛ́-nən]",
+            "es": "tienen / hacen / van / vienen",
+            "speak": "Ells tenen, fan, van i venen."
+          }
+        ]
+      },
+      {
+        "id": "a1-u07-t2",
+        "title": "Grupo 2: Dir, Voler, Poder y Saber",
+        "headers": ["Persona", "Dir (decir)", "Voler (querer)", "Poder (poder)", "Saber (saber)"],
+        "rows": [
+          {
+            "cells": ["jo", "dic", "vull", "puc", "sé"],
+            "pron": "[dík] / [búʎ] / [púk] / [sé]",
+            "es": "digo / quiero / puedo / sé",
+            "speak": "Jo dic, vull, puc i sé."
+          },
+          {
+            "cells": ["tu", "dius", "vols", "pots", "saps"],
+            "pron": "[díws] / [bɔ́ls] / [pɔ́ts] / [sáps]",
+            "es": "dices / quieres / puedes / sabes",
+            "speak": "Tu dius, vols, pots i saps."
+          },
+          {
+            "cells": ["ell / ella / vostè", "diu", "vol", "pot", "sap"],
+            "pron": "[díw] / [bɔ́l] / [pɔ́t] / [sáp]",
+            "es": "dice / quiere / puede / sabe",
+            "speak": "Ella diu, vol, pot i sap."
+          },
+          {
+            "cells": ["nosaltres", "diem", "volem", "podem", "sabem"],
+            "pron": "[di-ɛ́m] / [bu-lɛ́m] / [pu-ðɛ́m] / [sə-βɛ́m]",
+            "es": "decimos / queremos / podemos / sabemos",
+            "speak": "Nosaltres diem, volem, podem i sabem."
+          },
+          {
+            "cells": ["vosaltres", "dieu", "voleu", "podeu", "sabeu"],
+            "pron": "[di-ɛ́w] / [bu-lɛ́w] / [pu-ðɛ́w] / [sə-βɛ́w]",
+            "es": "decís / queréis / podéis / sabéis",
+            "speak": "Vosaltres dieu, voleu, podeu i sabeu."
+          },
+          {
+            "cells": ["ells / elles / vostès", "diuen", "volen", "poden", "saben"],
+            "pron": "[dí-wən] / [bɔ́-lən] / [pɔ́-ðən] / [sá-βən]",
+            "es": "dicen / quieren / pueden / saben",
+            "speak": "Ells diuen, volen, poden i saben."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Aquesta tarda vaig al CAP perquè tinc visita a les cinc.",
+        "es": "Esta tarde voy al centro de salud porque tengo cita a las cinco.",
+        "pron": "[ə-kɛ́s-tə tár-ðə βádʒ əl káp pər-kɛ́ tíŋ bi-zí-tə ə ləs síŋk]",
+        "context": "CAP / Salud",
+        "note": "En Cataluña 'el CAP' es el Centre d'Atenció Primària y 'tenir visita' equivale a tener cita médica.",
+        "speak": "Aquesta tarda vaig al CAP perquè tinc visita a les cinc."
+      },
+      {
+        "ca": "Què fas aquest cap de setmana? Vens amb nosaltres a Sitges?",
+        "es": "¿Qué haces este fin de semana? ¿Vienes con nosotros a Sitges?",
+        "pron": "[kɛ́ fáz ə-kɛ́t káp də səm-má-nə? bɛ́nz əm nu-zál-trəs ə síd-ʒəs?]",
+        "context": "Amigos",
+        "note": "'vens' (sin tilde) de 'venir' y 'fas' de 'fer'.",
+        "speak": "Què fas aquest cap de setmana? Vens amb nosaltres a Sitges?"
+      },
+      {
+        "ca": "No puc venir avui, però demà fem un cafè a Gràcia.",
+        "es": "No puedo venir hoy, pero mañana tomamos un café en Gràcia.",
+        "pron": "[nó púk bə-ní ə-βúj pə-rɔ́ ðə-má fɛ́m uŋ kə-fɛ́ ə ɣrá-sjə]",
+        "context": "Quedar",
+        "note": "'fer un cafè' / 'fer una cervesa' es la forma más natural de decir 'tomar un café/una cerveza' en Cataluña.",
+        "speak": "No puc venir avui, però demà fem un cafè a Gràcia."
+      },
+      {
+        "ca": "Saps a quina hora passa l'últim autobús nocturn?",
+        "es": "¿Sabes a qué hora pasa el último autobús nocturno?",
+        "pron": "[sáps ə kí-nə ɔ́-rə pá-sə lúl-tim əw-tu-βúz nuk-túrn?]",
+        "context": "Transporte",
+        "note": "'saps' [sáps] pronuncia la -p- claramente antes de la -s.",
+        "speak": "Saps a quina hora passa l'últim autobús nocturn?"
+      },
+      {
+        "ca": "No ho sé, però ara miro l'horari al mòbil i t'ho dic.",
+        "es": "No lo sé, pero ahora miro el horario en el móvil y te lo digo.",
+        "pron": "[nó w sé pə-rɔ́ á-rə mí-ru lu-rá-ri əl mɔ́-βil i tú ðík]",
+        "context": "Calle",
+        "note": "'sé' lleva tilde diacrítica oficial; 'dic' es 1.ª persona de 'dir'.",
+        "speak": "No ho sé, però ara miro l'horari al mòbil i t'ho dic."
+      },
+      {
+        "ca": "Com es diu aquesta fruita en català?",
+        "es": "¿Cómo se dice esta fruta en catalán?",
+        "pron": "[kóm əz díw ə-kɛ́s-tə frúj-tə əŋ kə-tə-lá?]",
+        "context": "Mercat",
+        "note": "Frase de oro de supervivencia A1: 'Com es diu ... en català?'",
+        "speak": "Com es diu aquesta fruita en català?"
+      },
+      {
+        "ca": "Vull practicar més, però encara no sé totes les paraules.",
+        "es": "Quiero practicar más, pero todavía no sé todas las palabras.",
+        "pron": "[búʎ prək-ti-ká més pə-rɔ́ əŋ-ká-rə nó sé tó-təs ləs pə-ráw-ləs]",
+        "context": "Estudio",
+        "note": "'vull' + infinitivo para expresar deseos o intenciones.",
+        "speak": "Vull practicar més, però encara no sé totes les paraules."
+      },
+      {
+        "ca": "Els meus companys van en bici a la feina i no tenen cotxe.",
+        "es": "Mis compañeros van en bici al trabajo y no tienen coche.",
+        "pron": "[əlz mɛ́ws kum-páɲz bán əm bí-si ə lə fɛ́j-nə i nó tɛ́-nəŋ kó-tʃə]",
+        "context": "Movilidad",
+        "note": "'van' (anar) y 'tenen' (tenir) en 3.ª persona plural.",
+        "speak": "Els meus companys van en bici a la feina i no tenen cotxe."
+      },
+      {
+        "ca": "La meva amiga ve de Girona i té molta gana.",
+        "es": "Mi amiga viene de Girona y tiene mucha hambre.",
+        "pron": "[lə mɛ́-βə ə-mí-ɣə βé ðə ʒi-ró-nə i té mól-tə ɣá-nə]",
+        "context": "Estación de Sants",
+        "note": "Fíjate en la ortografía normativa: 've' sin tilde, 'té' con tilde diacrítica.",
+        "speak": "La meva amiga ve de Girona i té molta gana."
+      },
+      {
+        "ca": "Podem anar al cinema divendres? Voleu venir vosaltres també?",
+        "es": "¿Podemos ir al cine el viernes? ¿Queréis venir vosotros también?",
+        "pron": "[pu-ðɛ́m ə-ná əl si-nɛ́-mə ði-βɛ́n-drəs? bu-lɛ́w bə-ní βu-zál-trəs təm-bé?]",
+        "context": "Ocio",
+        "note": "Combinación natural de modal + infinitivo: 'podem anar', 'voleu venir'.",
+        "speak": "Podem anar al cinema divendres? Voleu venir vosaltres també?"
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Jo hago el sopar / Jo voy al mercat",
+        "correct": "Jo faig el sopar / Jo vaig al mercat",
+        "explanation": "Las formas de 1.ª persona de 'fer' y 'anar' acaban en -ig [tʃ]: 'faig' y 'vaig'. Pronúncialas como una 'ch' suave final.",
+        "speak": "Jo faig el sopar i vaig al mercat."
+      },
+      {
+        "wrong": "Nosaltres vam al cinema (en presente)",
+        "correct": "Nosaltres anem al cinema",
+        "explanation": "¡Trampa gravísima! En catalán 'vam' es el auxiliar de PASADO ('vam anar' = fuimos). El presente 'vamos' es SIEMPRE 'anem'.",
+        "speak": "Avui nosaltres anem al cinema."
+      },
+      {
+        "wrong": "Jo tinc que treballar demà",
+        "correct": "Demà he de treballar / Demà tinc molta feina",
+        "explanation": "'tenir que' es un castellanismo que debes evitar. Usa 'tenir' para poseer o sensaciones (tinc gana, tinc temps) y 'haver de' (he de) para obligación.",
+        "speak": "Demà tinc molta feina i he de treballar."
+      },
+      {
+        "wrong": "Ella vé aviat i ells vénen tard (diacrítico antiguo)",
+        "correct": "Ella ve aviat i ells venen tard",
+        "explanation": "Desde la reforma ortográfica IEC de 2016, 'vens', 've' y 'venen' (de venir) ya no llevan tilde diacrítica. En cambio, 'té' y 'sé' sí la conservan.",
+        "speak": "Ella ve aviat i té les entrades."
+      },
+      {
+        "wrong": "Jo puedo anar / Tu quieres un cafè?",
+        "correct": "Jo puc anar / Tu vols un cafè?",
+        "explanation": "'poder' y 'voler' no diptongan en catalán: puc/pots/pot y vull/vols/vol.",
+        "speak": "Puc venir i vull un cafè."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "tenir",
+        "pron": "[tə-ní]",
+        "translation": "tener",
+        "pos": "verb irregular",
+        "example": "Tinc una reunió a dos quarts d'onze.",
+        "exampleEs": "Tengo una reunión a las diez y media.",
+        "speak": "tenir",
+        "speakExample": "Tinc una reunió a dos quarts d'onze."
+      },
+      {
+        "term": "fer",
+        "pron": "[fé]",
+        "translation": "hacer (y tomar bebida/comida)",
+        "pos": "verb irregular",
+        "example": "Fem un cafè després de classe?",
+        "exampleEs": "¿Tomamos un café después de clase?",
+        "speak": "fer",
+        "speakExample": "Fem un cafè després de classe?"
+      },
+      {
+        "term": "anar",
+        "pron": "[ə-ná]",
+        "translation": "ir",
+        "pos": "verb irregular",
+        "example": "Els diumenges anem a passejar per Montjuïc.",
+        "exampleEs": "Los domingos vamos a pasear por Montjuïc.",
+        "speak": "anar",
+        "speakExample": "Els diumenges anem a passejar per Montjuïc."
+      },
+      {
+        "term": "venir",
+        "pron": "[bə-ní]",
+        "translation": "venir",
+        "pos": "verb irregular",
+        "example": "Els meus pares venen a Barcelona a l'estiu.",
+        "exampleEs": "Mis padres vienen a Barcelona en verano.",
+        "speak": "venir",
+        "speakExample": "Els meus pares venen a Barcelona a l'estiu."
+      },
+      {
+        "term": "dir",
+        "pron": "[dí]",
+        "translation": "decir / llamarse (dir-se)",
+        "pos": "verb irregular",
+        "example": "Sempre diu la veritat i parla clar.",
+        "exampleEs": "Siempre dice la verdad y habla claro.",
+        "speak": "dir",
+        "speakExample": "Sempre diu la veritat i parla clar."
+      },
+      {
+        "term": "voler",
+        "pron": "[bu-lɛ́]",
+        "translation": "querer",
+        "pos": "verb irregular",
+        "example": "Vull aprendre a parlar català amb fluïdesa.",
+        "exampleEs": "Quiero aprender a hablar catalán con fluidez.",
+        "speak": "voler",
+        "speakExample": "Vull aprendre a parlar català amb fluïdesa."
+      },
+      {
+        "term": "poder",
+        "pron": "[pu-ðɛ́]",
+        "translation": "poder",
+        "pos": "verb irregular",
+        "example": "Pots repetir la pregunta, si us plau?",
+        "exampleEs": "¿Puedes repetir la pregunta, por favor?",
+        "speak": "poder",
+        "speakExample": "Pots repetir la pregunta, si us plau?"
+      },
+      {
+        "term": "saber",
+        "pron": "[sə-βɛ́]",
+        "translation": "saber",
+        "pos": "verb irregular",
+        "example": "Sabeu on és l'estació de metro més propera?",
+        "exampleEs": "¿Sabéis dónde está la estación de metro más cercana?",
+        "speak": "saber",
+        "speakExample": "Sabeu on és l'estació de metro més propera?"
+      },
+      {
+        "term": "tenir gana",
+        "pron": "[tə-ní ɣá-nə]",
+        "translation": "tener hambre",
+        "pos": "expr.",
+        "example": "Ja són les dues i tinc molta gana.",
+        "exampleEs": "Ya son las dos y tengo mucha hambre.",
+        "speak": "tenir gana",
+        "speakExample": "Ja són les dues i tinc molta gana."
+      },
+      {
+        "term": "tenir pressa",
+        "pron": "[tə-ní prɛ́-sə]",
+        "translation": "tener prisa",
+        "pos": "expr.",
+        "example": "Perdona, ara tinc pressa i vaig corrents.",
+        "exampleEs": "Perdona, ahora tengo prisa y voy corriendo.",
+        "speak": "tenir pressa",
+        "speakExample": "Perdona, ara tinc pressa i vaig corrents."
+      },
+      {
+        "term": "fer un cafè",
+        "pron": "[fé uŋ kə-fɛ́]",
+        "translation": "tomar un café",
+        "pos": "expr.",
+        "example": "A la tarda fem un cafè a la plaça del Sol.",
+        "exampleEs": "Por la tarde tomamos un café en la plaza del Sol.",
+        "speak": "fer un cafè",
+        "speakExample": "A la tarda fem un cafè a la plaça del Sol."
+      },
+      {
+        "term": "cap de setmana",
+        "pron": "[káp də səm-má-nə]",
+        "translation": "fin de semana",
+        "pos": "nom m.",
+        "example": "Què feu aquest cap de setmana?",
+        "exampleEs": "¿Qué hacéis este fin de semana?",
+        "speak": "cap de setmana",
+        "speakExample": "Què feu aquest cap de setmana?"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Plans de divendres a Barcelona",
+    "context": "Grupo de amigos organizando el viernes por WhatsApp",
+    "paragraphs": [
+      {
+        "ca": "Avui és divendres i tots tenim ganes de desconnectar de la feina. Jo faig jornada intensiva i surto a les tres, però la Mireia té una reunió fins a les sis. A més, el seu germà ve de Tarragona en tren i vol conèixer el barri de Sants.",
+        "es": "Hoy es viernes y todos tenemos ganas de desconectar del trabajo. Yo hago jornada intensiva y salgo a las tres, pero Mireia tiene una reunión hasta las seis. Además, su hermano viene de Tarragona en tren y quiere conocer el barrio de Sants.",
+        "speak": "Avui és divendres i tots tenim ganes de desconnectar de la feina. Jo faig jornada intensiva i surto a les tres, però la Mireia té una reunió fins a les sis. A més, el seu germà ve de Tarragona en tren i vol conèixer el barri de Sants."
+      },
+      {
+        "ca": "Al grup de missatges ningú no sap encara on anem a sopar. En Pau diu que podem anar a una taverna nova a prop de la plaça d'Osca, on fan unes patates braves famoses. Jo dic que sí, perquè tinc molta gana i vull tastar aquest lloc des de fa mesos.",
+        "es": "En el grupo de mensajes nadie sabe todavía adónde vamos a cenar. Pau dice que podemos ir a una taberna nueva cerca de la plaza de Osca, donde hacen unas patatas bravas famosas. Yo digo que sí, porque tengo mucha hambre y quiero probar este sitio desde hace meses.",
+        "speak": "Al grup de missatges ningú no sap encara on anem a sopar. En Pau diu que podem anar a una taverna nova a prop de la plaça d'Osca, on fan unes patates braves famoses. Jo dic que sí, perquè tinc molta gana i vull tastar aquest lloc des de fa mesos."
+      },
+      {
+        "ca": "Al final quedem a dos quarts de nou davant del metro. Jo vaig primer a casa, faig una dutxa ràpida i vinc caminant sense pressa. No sé a quina hora tornem, però sabem segur que passem un bon vespre plegats.",
+        "es": "Al final quedamos a las ocho y media delante del metro. Yo voy primero a casa, me doy una ducha rápida y vengo caminando sin prisa. No sé a qué hora volvemos, pero sabemos seguro que pasamos una buena noche juntos.",
+        "speak": "Al final quedem a dos quarts de nou davant del metro. Jo vaig primer a casa, faig una dutxa ràpida i vinc caminant sense pressa. No sé a quina hora tornem, però sabem segur que passem un bon vespre plegats."
+      }
+    ],
+    "glossary": [
+      { "word": "desconnectar", "meaning": "desconectar", "note": "Con doble 'n' etimológica (des + connectar)." },
+      { "word": "a més", "meaning": "además", "note": "Se escribe separado y con acento agudo en 'més'." },
+      { "word": "tastar", "meaning": "probar (comida o bebida)", "note": "En catalán 'provar' es para ropa o intentos; para comida se usa 'tastar'." },
+      { "word": "quedem", "meaning": "quedamos (para vernos)", "note": "Verbo 'quedar' en presente; 'quedar-se' es permanecer en un sitio." },
+      { "word": "vespre", "meaning": "tarde-noche (desde que anochece hasta la cena)", "note": "Franja típica catalana entre 'tarda' y 'nit'." },
+      { "word": "plegats", "meaning": "juntos", "note": "Sinónimo muy genuino y frecuente de 'junts'." }
+    ],
+    "comprehension": [
+      {
+        "id": "a1-u07-q1",
+        "question": "Per què la Mireia no pot quedar a les tres?",
+        "options": ["Perquè va a Tarragona", "Perquè té una reunió fins a les sis", "Perquè té visita al CAP"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo dice: 'la Mireia té una reunió fins a les sis'."
+      },
+      {
+        "id": "a1-u07-q2",
+        "question": "Què proposa en Pau per sopar?",
+        "options": ["Anar a una taverna nova a prop de la plaça d'Osca", "Sopar a casa seva", "Fer un cafè a Gràcia"],
+        "correctIndex": 0,
+        "explanation": "En el segundo párrafo: 'En Pau diu que podem anar a una taverna nova a prop de la plaça d'Osca'."
+      },
+      {
+        "id": "a1-u07-q3",
+        "question": "A quina hora queden davant del metro?",
+        "options": ["A les vuit en punt", "A dos quarts de nou", "A les nou i mitja"],
+        "correctIndex": 1,
+        "explanation": "En el tercer párrafo: 'Al final quedem a dos quarts de nou davant del metro' (20:30)."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a1-u07-mp1",
+        "instruction": "Escucha la diferencia entre 'vaig' (voy) y 'faig' (hago)",
+        "pair": [
+          { "text": "vaig", "pron": "[bátʃ]", "meaning": "yo voy (de anar)", "speak": "Vaig a casa" },
+          { "text": "faig", "pron": "[fátʃ]", "meaning": "yo hago (de fer)", "speak": "Faig el sopar" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Ambas terminan en el mismo sonido [átʃ], distinguiéndose únicamente por la consonante inicial [b] vs [f]."
+      },
+      {
+        "id": "a1-u07-mp2",
+        "instruction": "Escucha el contraste entre 'tinc' (tengo) y 'vinc' (vengo)",
+        "pair": [
+          { "text": "tinc", "pron": "[tíŋk]", "meaning": "yo tengo (de tenir)", "speak": "Tinc temps" },
+          { "text": "vinc", "pron": "[bíŋk]", "meaning": "yo vengo (de venir)", "speak": "Vinc ara" }
+        ],
+        "targetIndex": 0,
+        "explanation": "Riman exactamente en [-íŋk]; atento a la oclusiva inicial [t] frente a [b]."
+      },
+      {
+        "id": "a1-u07-mp3",
+        "instruction": "Escucha la vocal o abierta [ɔ] en 'vols/pots' frente a la u de 'vull/puc'",
+        "pair": [
+          { "text": "vull", "pron": "[búʎ]", "meaning": "yo quiero (de voler)", "speak": "Jo vull venir" },
+          { "text": "vols", "pron": "[bɔ́ls]", "meaning": "tú quieres (de voler)", "speak": "Tu vols venir" }
+        ],
+        "targetIndex": 1,
+        "explanation": "'vull' tiene [ú] y palatal [ʎ]; 'vols' tiene o abierta [ɔ́] y grupo final [ls]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a1-u07-c1",
+        "context": "Llamada rápida para organizar una comida en Barcelona.",
+        "lines": [
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "Hola, Marc! Què ___ avui al migdia? Tens plans?",
+            "answer": "fas",
+            "accepted": ["fas"],
+            "hint": "Verbo 'fer' en 2.ª persona singular (tu)"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Ara mateix ___ al banc, però a la una ja soc lliure.",
+            "answer": "vaig",
+            "accepted": ["vaig"],
+            "hint": "Verbo 'anar' en 1.ª persona singular (jo)"
+          },
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "Genial! Nosaltres ___ a dinar a un restaurant del Born. Vens?",
+            "answer": "anem",
+            "accepted": ["anem"],
+            "hint": "Verbo 'anar' en 1.ª persona plural (nosaltres — nunca 'vam')"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "I tant! No ___ exactament on és, però em passes l'adreça i vinc directe.",
+            "answer": "sé",
+            "accepted": ["sé"],
+            "hint": "Verbo 'saber' en 1.ª persona singular (con tilde diacrítica)"
+          }
+        ]
+      },
+      {
+        "id": "a1-u07-c2",
+        "context": "En la recepción del CAP pidiendo información.",
+        "lines": [
+          {
+            "speaker": "Recepcionista",
+            "gender": "f",
+            "text": "Bon dia! Què ___? En què el puc ajudar?",
+            "answer": "vol",
+            "accepted": ["vol", "desitja"],
+            "hint": "Verbo 'voler' en 3.ª persona singular (vostè)"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Bon dia! ___ hora amb la doctora Serra a les onze.",
+            "answer": "Tinc",
+            "accepted": ["Tinc", "tinc"],
+            "hint": "Verbo 'tenir' en 1.ª persona singular (jo)"
+          },
+          {
+            "speaker": "Recepcionista",
+            "gender": "f",
+            "text": "Perfecte. Em ___ el seu nom i cognoms, si us plau?",
+            "answer": "diu",
+            "accepted": ["diu", "pot dir"],
+            "hint": "Verbo 'dir' en 3.ª persona singular (vostè)"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Em ___ David Soler. Sap si hi ha gaire retard avui?",
+            "answer": "dic",
+            "accepted": ["dic"],
+            "hint": "Verbo 'dir' en 1.ª persona singular (jo)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a1-u07-wt1",
+        "prompt": "Hoy voy al mercado y hago la comida.",
+        "tiles": ["el dinar.", "al mercat", "Avui", "i faig", "vaig"],
+        "answer": "Avui vaig al mercat i faig el dinar.",
+        "speak": "Avui vaig al mercat i faig el dinar."
+      },
+      {
+        "id": "a1-u07-wt2",
+        "prompt": "¿Puedes venir mañana? Queremos hacer un café.",
+        "tiles": ["demà?", "fer un cafè.", "Pots", "Volem", "venir"],
+        "answer": "Pots venir demà? Volem fer un cafè.",
+        "speak": "Pots venir demà? Volem fer un cafè."
+      },
+      {
+        "id": "a1-u07-wt3",
+        "prompt": "No sé dónde está, pero mi amigo viene ahora.",
+        "tiles": ["on és,", "No sé", "però el meu amic", "ara.", "ve"],
+        "answer": "No sé on és, però el meu amic ve ara.",
+        "speak": "No sé on és, però el meu amic ve ara."
+      },
+      {
+        "id": "a1-u07-wt4",
+        "prompt": "¿Cómo se dice esta palabra en catalán?",
+        "tiles": ["es diu", "en català?", "Com", "paraula", "aquesta"],
+        "answer": "Com es diu aquesta paraula en català?",
+        "speak": "Com es diu aquesta paraula en català?"
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a1-u07-es1",
+        "sentence": "Aquesta nit nosaltres vam al cinema del centre.",
+        "wrongSegment": "vam",
+        "correction": "anem",
+        "accepted": ["anem"],
+        "explanation": "En presente, 'vamos' siempre es 'anem'. 'vam' solo se usa como auxiliar de pasado (vam anar = fuimos)."
+      },
+      {
+        "id": "a1-u07-es2",
+        "sentence": "No se a quina hora arriba el tren de Girona.",
+        "wrongSegment": "se",
+        "correction": "sé",
+        "accepted": ["sé"],
+        "explanation": "'sé' (del verbo saber) conserva el acento diacrítico oficial para distinguirse del pronombre 'se'."
+      },
+      {
+        "id": "a1-u07-es3",
+        "sentence": "La meva germana te molta feina aquesta setmana.",
+        "wrongSegment": "te",
+        "correction": "té",
+        "accepted": ["té"],
+        "explanation": "'té' (del verbo tenir) lleva tilde diacrítica oficial para distinguirse de 'te' (infusión o pronombre)."
+      },
+      {
+        "id": "a1-u07-es4",
+        "sentence": "Jo puedo ajudar-te perquè tinc temps lliure.",
+        "wrongSegment": "puedo",
+        "correction": "puc",
+        "accepted": ["puc"],
+        "explanation": "La 1.ª persona de 'poder' en catalán es 'puc' (sin diptongo)."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a1-u07-tr1",
+        "instruction": "Cambia el sujeto de 'Jo' a 'Nosaltres'",
+        "source": "Jo vaig a Gràcia, faig un cafè i dic hola als amics.",
+        "target": "Nosaltres anem a Gràcia, fem un cafè i diem hola als amics.",
+        "accepted": [
+          "Nosaltres anem a Gràcia, fem un cafè i diem hola als amics.",
+          "Anem a Gràcia, fem un cafè i diem hola als amics."
+        ],
+        "hint": "vaig → anem; faig → fem; dic → diem",
+        "speak": "Nosaltres anem a Gràcia, fem un cafè i diem hola als amics."
+      },
+      {
+        "id": "a1-u07-tr2",
+        "instruction": "Cambia el sujeto de 'Jo' a 'Ella'",
+        "source": "Jo tinc temps, vinc d'hora i vull dinar aquí.",
+        "target": "Ella té temps, ve d'hora i vol dinar aquí.",
+        "accepted": [
+          "Ella té temps, ve d'hora i vol dinar aquí.",
+          "Té temps, ve d'hora i vol dinar aquí."
+        ],
+        "hint": "tinc → té (con tilde); vinc → ve (sin tilde); vull → vol",
+        "speak": "Ella té temps, ve d'hora i vol dinar aquí."
+      },
+      {
+        "id": "a1-u07-tr3",
+        "instruction": "Cambia el sujeto de 'Tu' a 'Vosaltres'",
+        "source": "Tu saps on és el mercat i pots venir avui?",
+        "target": "Vosaltres sabeu on és el mercat i podeu venir avui?",
+        "accepted": [
+          "Vosaltres sabeu on és el mercat i podeu venir avui?",
+          "Sabeu on és el mercat i podeu venir avui?"
+        ],
+        "hint": "saps → sabeu; pots → podeu",
+        "speak": "Vosaltres sabeu on és el mercat i podeu venir avui?"
+      },
+      {
+        "id": "a1-u07-tr4",
+        "instruction": "Pasa la frase a 3.ª persona plural ('Ells')",
+        "source": "Ell fa esport, ve al barri i diu que té gana.",
+        "target": "Ells fan esport, venen al barri i diuen que tenen gana.",
+        "accepted": [
+          "Ells fan esport, venen al barri i diuen que tenen gana.",
+          "Fan esport, venen al barri i diuen que tenen gana."
+        ],
+        "hint": "fa → fan; ve → venen (sin tilde); diu → diuen; té → tenen",
+        "speak": "Ells fan esport, venen al barri i diuen que tenen gana."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a1-u07-d1",
+        "audioText": "Avui vaig a la feina en metro perquè tinc pressa.",
+        "accepted": [
+          "Avui vaig a la feina en metro perquè tinc pressa.",
+          "Avui vaig a la feina en metro perquè tinc pressa"
+        ],
+        "hint": "Fíjate en 'vaig', 'perquè' (è grave) y 'tinc'.",
+        "es": "Hoy voy al trabajo en metro porque tengo prisa."
+      },
+      {
+        "id": "a1-u07-d2",
+        "audioText": "No sé si ella ve demà, però té les claus.",
+        "accepted": [
+          "No sé si ella ve demà, però té les claus.",
+          "No sé si ella ve demà, però té les claus",
+          "No sé si ella ve demà però té les claus"
+        ],
+        "hint": "'sé' y 'té' con tilde diacrítica; 've' sin tilde.",
+        "es": "No sé si ella viene mañana, pero tiene las llaves."
+      },
+      {
+        "id": "a1-u07-d3",
+        "audioText": "Què feu aquest cap de setmana? Voleu venir?",
+        "accepted": [
+          "Què feu aquest cap de setmana? Voleu venir?",
+          "Què feu aquest cap de setmana? Voleu venir"
+        ],
+        "hint": "'Què' con grave; 'feu' sin tilde.",
+        "es": "¿Qué hacéis este fin de semana? ¿Queréis venir?"
+      },
+      {
+        "id": "a1-u07-d4",
+        "audioText": "Puc parlar amb tu un moment? Vull fer-te una pregunta.",
+        "accepted": [
+          "Puc parlar amb tu un moment? Vull fer-te una pregunta.",
+          "Puc parlar amb tu un moment? Vull fer-te una pregunta"
+        ],
+        "hint": "puc (poder) + vull (voler) + fer-te.",
+        "es": "¿Puedo hablar contigo un momento? Quiero hacerte una pregunta."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a1-u07-rt1",
+        "es": "No puedo ir hoy porque tengo mucho trabajo.",
+        "accepted": [
+          "No puc anar-hi avui perquè tinc molta feina.",
+          "No puc anar avui perquè tinc molta feina.",
+          "Avui no puc anar perquè tinc molta feina.",
+          "Avui no puc anar-hi perquè tinc molta feina."
+        ],
+        "hint": "puc + anar + tinc molta feina.",
+        "speak": "No puc anar avui perquè tinc molta feina."
+      },
+      {
+        "id": "a1-u07-rt2",
+        "es": "¿Qué haces esta tarde? ¿Tomamos un café?",
+        "accepted": [
+          "Què fas aquesta tarda? Fem un cafè?",
+          "Què fas aquesta tarda? Fem un cafè"
+        ],
+        "hint": "En catalán 'tomar un café' es 'fer un cafè'.",
+        "speak": "Què fas aquesta tarda? Fem un cafè?"
+      },
+      {
+        "id": "a1-u07-rt3",
+        "es": "Quiero hablar mejor catalán, pero todavía no sé muchas palabras.",
+        "accepted": [
+          "Vull parlar millor català, però encara no sé moltes paraules.",
+          "Jo vull parlar millor català, però encara no sé moltes paraules.",
+          "Vull parlar millor el català, però encara no sé moltes paraules."
+        ],
+        "hint": "vull + però encara no sé (con tilde).",
+        "speak": "Vull parlar millor català, però encara no sé moltes paraules."
+      },
+      {
+        "id": "a1-u07-rt4",
+        "es": "Mis amigos vienen de Girona y dicen que tienen mucha hambre.",
+        "accepted": [
+          "Els meus amics venen de Girona i diuen que tenen molta gana.",
+          "Els meus amics venen de Girona i diuen que tenen molta gana"
+        ],
+        "hint": "venen (sin tilde), diuen, tenen molta gana.",
+        "speak": "Els meus amics venen de Girona i diuen que tenen molta gana."
+      },
+      {
+        "id": "a1-u07-rt5",
+        "es": "¿Sabéis a qué hora vamos al restaurante?",
+        "accepted": [
+          "Sabeu a quina hora anem al restaurant?",
+          "Vosaltres sabeu a quina hora anem al restaurant?",
+          "Sabeu a quina hora anem al restaurant"
+        ],
+        "hint": "sabeu + a quina hora + anem (nunca 'vam').",
+        "speak": "Sabeu a quina hora anem al restaurant?"
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Ei! Què fas aquest dissabte? Tens algun pla?",
+        "es": "¡Oye! ¿Qué haces este sábado? ¿Tienes algún plan?",
+        "pron": "[ɛ́j! kɛ́ fáz ə-kɛ́t di-sáp-tə? tɛ́nz əl-ɣúm plá?]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Al matí vaig al mercat de Sant Antoni, però a la tarda soc lliure.",
+        "es": "Por la mañana voy al mercado de Sant Antoni, pero por la tarde estoy libre.",
+        "pron": "[əl mə-tí βádʒ əl mər-kát də sán ən-tɔ́-ni pə-rɔ́ ə lə tár-ðə sók ʎíw-rə]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Nosaltres anem a la platja de la Barceloneta i després fem unes tapes. Vens?",
+        "es": "Nosotros vamos a la playa de la Barceloneta y después tomamos unas tapas. ¿Vienes?",
+        "pron": "[nu-zál-trəs ə-nɛ́m ə lə plád-ʒə ðə lə βər-sə-lu-nɛ́-tə i ðəs-prés fɛ́m u-nəs tá-pəs. bɛ́ns?]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Sí, i tant! Vinc encantat. Saps qui més ve del grup?",
+        "es": "¡Sí, por supuesto! Vengo encantado. ¿Sabes quién más viene del grupo?",
+        "pron": "[sí i tán! bíŋ əŋ-kən-tát. sáps kí méz bé ðəl ɣrúp?]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "En Sergi diu que pot venir cap a les sis, però la Clara no ho sap segur.",
+        "es": "Sergi dice que puede venir hacia las seis, pero Clara no lo sabe seguro.",
+        "pron": "[ən sɛ́r-ʒi ðíw kə pɔ́t bə-ní káp ə ləs sís pə-rɔ́ lə klá-rə nó w sáp sə-ɣú]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "No passa res! Jo vull portar alguna cosa per picar. Què voleu que porti?",
+        "es": "¡No pasa nada! Yo quiero llevar algo para picar. ¿Qué queréis que lleve?",
+        "pron": "[nó pá-sə rɛ́s! ʒɔ́ βúʎ pur-tá əl-ɣú-nə kɔ́-zə pər pi-ká. kɛ́ βu-lɛ́w kə pɔ́r-ti?]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "No cal res, però si pots portar aigua freda, ens fas un gran favor!",
+        "es": "No hace falta nada, pero si puedes traer agua fría, ¡nos haces un gran favor!",
+        "pron": "[nó kál rɛ́s pə-rɔ́ sí pɔ́ts pur-tá áj-ɣwə frɛ́-ðə əns fáz uŋ ɣrám fə-βó!]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Fet! Doncs ens veiem dissabte. Si tinc cap dubte, t'ho dic per missatge.",
+        "es": "¡Hecho! Pues nos vemos el sábado. Si tengo alguna duda, te lo digo por mensaje.",
+        "pron": "[fét! dɔ́nz ənz βə-jɛ́m di-sáp-tə. sí tíŋ káb dúp-tə tú ðík pər mi-sád-ʒə]"
+      }
+    ],
+    "shadowingTips": "Presta atención a cómo se enlazan los verbos irregulares cortos en el habla rápida: 'vaig al' suena [bádʒ əl], 'no ho sap' se funde en [nó w sáp], y 'tens algun' sonoriza la s [tɛ́nz əl-ɣún]. Practica primero al 60% marcando la o abierta de 'pots / voleu [u] / vol' y la -ig [tʃ] de 'vaig'.",
+    "ai_prompts": {
+      "roleplay": "Actúa como amigo catalán en Barcelona con quien organizo un plan de fin de semana (ir a la playa o a la montaña, quedar a comer, decidir quién viene). Hagamos un diálogo de 6-8 turnos usando activamente tenir, fer, anar, venir, dir, voler, poder y saber. Corrige brevemente en español si mezclo 'vam' con 'anem' o digo 'tinc que'.",
+      "bilingual_quiz": "Hazme un drill rápido de 8 frases cortas de español a catalán centradas en tenir, fer, anar, venir, dir, voler, poder y saber (por ejemplo: '¿Vamos al cine?', 'No sé dónde viene', 'Hago un café'). Dame una frase cada vez, espera mi respuesta y corrige señalando tildes diacríticas ('té', 'sé') y pronunciación central.",
+      "spoken_glossary": "Practiquemos en voz alta estos verbos y expresiones: tenir, fer, anar, venir, dir, voler, poder, saber, tenir gana, tenir pressa, fer un cafè, cap de setmana. Pídeme una situación cotidiana cada vez para que yo responda usando uno de ellos en voz alta."
+    }
+  }
+}

@@ -1,0 +1,784 @@
+{
+  "id": "a1-u04",
+  "level": "A1",
+  "cpnlEquivalence": "CPNL · Nivell Inicial (A1)",
+  "unitNumber": 4,
+  "title": "Haver-hi (Hi ha) y Moverse por Barcelona",
+  "subtitle": "Describir barrios, pedir indicaciones, metro (TMB) y preposiciones de lugar",
+  "estimatedMinutes": 30,
+  "objective": "Usar 'hi ha' (siempre invariable) para describir barrios y servicios, contrastarlo con 'és/són', manejar las preposiciones de lugar y pedir o entender indicaciones reales por el metro (TMB) y las calles de Barcelona.",
+  "theory": {
+    "summary": "El equivalente del español 'hay' es 'hi ha' (del verbo 'haver-hi'). Al igual que 'hay', es completamente invariable: se usa 'hi ha' tanto para singular como para plural ('Hi ha un mercat', 'Hi ha molts bars' — jamás '*hi han'). Para situar lugares concretos y conocidos recuerda usar 'és/són' ('On és la sortida?'), y para moverte por Barcelona aprende las locuciones clave ('davant de', 'al costat de', 'tot recte', 'a la cantonada').",
+    "phoneticFocus": {
+      "title": "Cómo suena 'hi ha' y el ritmo de las indicaciones urbanas",
+      "rule": "1) 'hi ha' se pronuncia rápido y unido: [já] o [i á] ('Hi ha un forn' → [já um fórn]). 2) En negativa, 'no hi ha' suena [nój á] o [nó já] (el 'no' y 'hi' se funden en diptongo). 3) En 'davant de' y 'lluny de', recuerda que '-t' final de 'davant' enmudece ante consonante ([də-βán də]) y 'ny' suena [ɲ] ([ʎúɲ də]).",
+      "examples": [
+        {
+          "ca": "Hi ha un supermercat a la cantonada.",
+          "pron": "[já un su-pər-mər-kát ə lə kən-tu-ná-ðə]",
+          "es": "Hay un supermercado en la esquina.",
+          "note": "'hi ha' se enlaza en un solo golpe de voz [já]; 'h' muda en ambos.",
+          "speak": "Hi ha un supermercat a la cantonada."
+        },
+        {
+          "ca": "No hi ha metro directe fins al barri.",
+          "pron": "[nój á mɛ́-tru ði-rɛ́k-tə finz əl βá-ri]",
+          "es": "No hay metro directo hasta el barrio.",
+          "note": "'no hi ha' se pronuncia ligado [nój á], nunca separado en tres sílabas rígidas.",
+          "speak": "No hi ha metro directe fins al barri."
+        },
+        {
+          "ca": "Hi ha moltes places tranquil·les a Gràcia.",
+          "pron": "[já mól-təs plá-səs trəŋ-kíl-ləz ə ɣrá-sjə]",
+          "es": "Hay muchas plazas tranquilas en Gràcia.",
+          "note": "Incluso con plural ('moltes places'), el verbo sigue siendo singular: 'hi ha'.",
+          "speak": "Hi ha moltes places tranquil·les a Gràcia."
+        },
+        {
+          "ca": "Segueix tot recte i gira a l'esquerra.",
+          "pron": "[sə-ɣɛ́ʃ tód rɛ́k-tə i ʒí-rə ə ləs-kɛ́-rə]",
+          "es": "Sigue todo recto y gira a la izquierda.",
+          "note": "'segueix' acaba en [ʃ] y 'gira' empieza por [ʒ] suave vibrante.",
+          "speak": "Segueix tot recte i gira a l'esquerra."
+        },
+        {
+          "ca": "La parada és davant del mercat.",
+          "pron": "[lə pə-rá-ðə éz də-βán dəl mər-kát]",
+          "es": "La parada está delante del mercado.",
+          "note": "Recuerda: lugar concreto identificado ('la parada') → 'és', no '*està' ni '*hi ha'.",
+          "speak": "La parada és davant del mercat."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a1-u04-t1",
+        "title": "Hi ha (existencia) vs. És / Són (ubicación concreta)",
+        "headers": ["Estructura", "Cuándo se usa", "Ejemplos en Barcelona"],
+        "rows": [
+          {
+            "cells": ["Hi ha + un/una/molts...", "Existencia de algo indeterminado (sing. y pl.)", "Hi ha una farmàcia a prop? / Hi ha dos bancs."],
+            "pron": "[já u-nə fər-má-sjə ə prɔ́p?]",
+            "es": "¿Hay una farmacia cerca? / Hay dos bancos.",
+            "speak": "Hi ha una farmàcia a prop? Sí, i hi ha dos bancs."
+          },
+          {
+            "cells": ["No hi ha + (cap)...", "Ausencia o inexistencia", "No hi ha ascensor. / No hi ha cap problema."],
+            "pron": "[nój á əs-sən-só] / [nój á káp pru-βlɛ́-mə]",
+            "es": "No hay ascensor. / No hay ningún problema.",
+            "speak": "No hi ha ascensor, però no hi ha cap problema."
+          },
+          {
+            "cells": ["És / Són + el/la/aquest...", "Ubicación de un lugar concreto conocido", "On és el metro de Fontana? És a la dreta."],
+            "pron": "[ón éz əl mɛ́-tru ðə fun-tá-nə?]",
+            "es": "¿Dónde está el metro de Fontana? Está a la derecha.",
+            "speak": "On és el metro de Fontana? És a la dreta."
+          }
+        ]
+      },
+      {
+        "id": "a1-u04-t2",
+        "title": "Preposiciones de lugar e indicaciones por la ciudad",
+        "headers": ["Catalán", "Español", "Ejemplo real (TMB / calle)"],
+        "rows": [
+          {
+            "cells": ["davant de / darrere de", "delante de / detrás de", "El bus para davant de l'estació i darrere del parc."],
+            "pron": "[də-βán də] / [də-ré-rə ðə]",
+            "es": "delante de la estación / detrás del parque",
+            "speak": "El bus para davant de l'estació."
+          },
+          {
+            "cells": ["al costat de / entre", "al lado de / entre", "El CAP és al costat del forn, entre dos carrers."],
+            "pron": "[əl kus-tát də] / [ɛ́n-trə]",
+            "es": "al lado de la panadería, entre dos calles",
+            "speak": "El CAP és al costat del forn."
+          },
+          {
+            "cells": ["a prop de / lluny de", "cerca de / lejos de", "Visc a prop del metro, però lluny de la platja."],
+            "pron": "[ə prɔ́p də] / [ʎúɲ də]",
+            "es": "cerca del metro, lejos de la playa",
+            "speak": "Visc a prop del metro, però lluny de la platja."
+          },
+          {
+            "cells": ["a la dreta / a l'esquerra", "a la derecha / a la izquierda", "Al semàfor gira a la dreta i després a l'esquerra."],
+            "pron": "[ə lə ðrɛ́-tə] / [ə ləs-kɛ́-rə]",
+            "es": "en el semáforo gira a la derecha y luego a la izquierda",
+            "speak": "Al semàfor gira a la dreta i després a l'esquerra."
+          },
+          {
+            "cells": ["tot recte / a la cantonada", "todo recto / en la esquina", "Segueix tot recte fins a la cantonada del mercat."],
+            "pron": "[tód rɛ́k-tə] / [ə lə kən-tu-ná-ðə]",
+            "es": "sigue todo recto hasta la esquina del mercado",
+            "speak": "Segueix tot recte fins a la cantonada del mercat."
+          },
+          {
+            "cells": ["agafar / fer transbordament / baixar", "coger / hacer transbordo / bajar", "Agafa la línia verda, fes transbordament a Diagonal i baixa a Sants."],
+            "pron": "[ə-ɣə-fá] / [trənz-βur-ðə-mɛ́n] / [bə-ʃá]",
+            "es": "vocabulario clave del metro de Barcelona (TMB)",
+            "speak": "Agafa la línia verda i baixa a Diagonal."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Al meu barri hi ha un mercat molt gran i molts forns de pa.",
+        "es": "En mi barrio hay un mercado muy grande y muchas panaderías.",
+        "pron": "[əl méw βá-ri já um mər-kát mól grán i móls fórnz də pá]",
+        "context": "Describir el barrio",
+        "note": "Un solo 'hi ha' sirve tanto para el singular ('un mercat') como para el plural ('molts forns').",
+        "speak": "Al meu barri hi ha un mercat molt gran i molts forns de pa."
+      },
+      {
+        "ca": "Perdona, hi ha alguna farmàcia oberta a prop d'aquí?",
+        "es": "Perdona, ¿hay alguna farmacia abierta cerca de aquí?",
+        "pron": "[pər-ðó-nə, já əl-ɣú-nə fər-má-sjə u-βɛ́r-tə ə prɔ́p də-kí?]",
+        "context": "Calle",
+        "note": "'a prop d'aquí' lleva apóstrofe obligatorio en 'd'aquí'.",
+        "speak": "Perdona, hi ha alguna farmàcia oberta a prop d'aquí?"
+      },
+      {
+        "ca": "Sí! Segueix tot recte dos carrers i gira a la dreta al semàfor.",
+        "es": "¡Sí! Sigue todo recto dos calles y gira a la derecha en el semáforo.",
+        "pron": "[sí! sə-ɣɛ́ʃ tód rɛ́k-tə ðós kə-rés i ʒí-rə ə lə ðrɛ́-tə əl sə-má-fu]",
+        "context": "Indicaciones",
+        "note": "'carrer' es masculino → 'dos carrers' (no '*dues carrers').",
+        "speak": "Sí! Segueix tot recte dos carrers i gira a la dreta al semàfor."
+      },
+      {
+        "ca": "Per anar a la Sagrada Família has d'agafar la línia blava del metro.",
+        "es": "Para ir a la Sagrada Familia tienes que coger la línea azul del metro.",
+        "pron": "[pər ə-ná ə lə sə-ɣrá-ðə fə-mí-ljə áz də-ɣə-fá lə lí-njə βlá-βə ðəl mɛ́-tru]",
+        "context": "Metro (TMB)",
+        "note": "En Barcelona se suele llamar a las líneas por su número (L5) o color (línia blava, L3 verda, L1 vermella, L4 groga).",
+        "speak": "Per anar a la Sagrada Família has d'agafar la línia blava del metro."
+      },
+      {
+        "ca": "A Passeig de Gràcia hi ha transbordament entre la línia verda i la groga.",
+        "es": "En Passeig de Gràcia hay transbordo entre la línea verde y la amarilla.",
+        "pron": "[ə pə-sɛ́tʃ də ɣrá-sjə já trənz-βur-ðə-mɛ́n ɛ́n-trə lə lí-njə βɛ́r-ðə i lə ɣrɔ́-ɣə]",
+        "context": "Metro (TMB)",
+        "note": "'transbordament' (transbordo); 'entre' se usa igual que en español.",
+        "speak": "A Passeig de Gràcia hi ha transbordament entre la línia verda i la groga."
+      },
+      {
+        "ca": "La sortida del carrer de Balmes és al fons de l'andana, a l'esquerra.",
+        "es": "La salida de la calle de Balmes está al fondo del andén, a la izquierda.",
+        "pron": "[lə sur-tí-ðə ðəl kə-ré ðə βál-məz éz əl fónz də lən-dá-nə, ə ləs-kɛ́-rə]",
+        "context": "Estación de metro",
+        "note": "'andana' (andén) y 'sortida' (salida) son dos palabras que verás en cada cartel de TMB.",
+        "speak": "La sortida del carrer de Balmes és al fons de l'andana, a l'esquerra."
+      },
+      {
+        "ca": "La biblioteca és davant del parc i al costat del centre cívic.",
+        "es": "La biblioteca está delante del parque y al lado del centro cívico.",
+        "pron": "[lə βi-βlju-tɛ́-kə éz də-βán dəl párk i əl kus-tát dəl sɛ́n-trə sí-βik]",
+        "context": "Equipamientos del barrio",
+        "note": "En Cataluña cada barrio tiene su 'centre cívic' (centro cultural vecinal).",
+        "speak": "La biblioteca és davant del parc i al costat del centre cívic."
+      },
+      {
+        "ca": "Avui hi ha molta gent al metro perquè plou.",
+        "es": "Hoy hay mucha gente en el metro porque llueve.",
+        "pron": "[ə-βúj já mól-tə ʒén əl mɛ́-tru pər-kɛ́ plɔ́w]",
+        "context": "Transporte",
+        "note": "'al metro' (contracción 'a + el'): en catalán el lugar estático suele ir con 'a' cuando lleva artículo determinado.",
+        "speak": "Avui hi ha molta gent al metro perquè plou."
+      },
+      {
+        "ca": "No hi ha cap parada d'autobús en aquest carrer, has de baixar fins a l'avinguda.",
+        "es": "No hay ninguna parada de autobús en esta calle, tienes que bajar hasta la avenida.",
+        "pron": "[nój á káp pə-rá-ðə ðəw-tu-βúz ən ə-kɛ́t kə-ré, áz də βə-ʃá finz ə lə-βiŋ-gú-ðə]",
+        "context": "Indicaciones",
+        "note": "'No hi ha cap...' es la forma natural de decir 'No hay ningún/ninguna...'.",
+        "speak": "No hi ha cap parada d'autobús en aquest carrer, has de baixar fins a l'avinguda."
+      },
+      {
+        "ca": "Baixem a la pròxima parada? Sí, la nostra feina és a cinc minuts caminant.",
+        "es": "¿Bajamos en la próxima parada? Sí, nuestro trabajo está a cinco minutos caminando.",
+        "pron": "[bə-ʃɛ́m ə lə prɔ́k-si-mə pə-rá-ðə? sí, lə nɔ́s-trə fɛ́j-nə éz ə síŋ mi-núts kə-mi-nán]",
+        "context": "Bus / Metro",
+        "note": "'a cinc minuts caminant' (a cinco minutos andando) es muy usado en Barcelona.",
+        "speak": "Baixem a la pròxima parada? Sí, la nostra feina és a cinc minuts caminant."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*Hi han molts bars al barri / *Hi han dues sortides",
+        "correct": "Hi ha molts bars al barri / Hi ha dues sortides",
+        "explanation": "'haver-hi' es un verbo impersonal SIEMPRE en singular. Nunca pluralices a '*hi han' aunque el sustantivo que siga sea plural.",
+        "speak": "Hi ha molts bars i dues sortides de metro."
+      },
+      {
+        "wrong": "*Visc en Barcelona / *El mercat és en el centre (abusando de 'en')",
+        "correct": "Visc a Barcelona / El mercat és al centre",
+        "explanation": "En catalán, la ubicación en ciudades, barrios o lugares con artículo definido ('el centre', 'la plaça', 'el metro') lleva la preposición 'a' ('a Barcelona', 'al centre', 'a la plaça'), no 'en'. ('en' se usa ante 'un/aquest/algun': 'en aquest carrer').",
+        "speak": "Visc a Barcelona, al centre, en aquest carrer."
+      },
+      {
+        "wrong": "*El banc és prop el metro / *davant l'estació (omitiendo 'de')",
+        "correct": "El banc és a prop del metro / davant de l'estació",
+        "explanation": "Las locuciones 'a prop de', 'lluny de', 'davant de', 'darrere de' y 'al costat de' requieren siempre la preposición 'de' (o 'del / de l'').",
+        "speak": "El banc és a prop del metro i davant de l'estació."
+      },
+      {
+        "wrong": "*Gira a la dreta en la esquina / *tot recte fins la plaça",
+        "correct": "Gira a la dreta a la cantonada / tot recte fins a la plaça",
+        "explanation": "'esquina' es 'cantonada' (¡nunca '*esquina'!), y 'fins' delante de artículo definido lleva 'a': 'fins a la plaça', 'fins al parc'.",
+        "speak": "Segueix tot recte fins a la plaça i gira a la cantonada."
+      },
+      {
+        "wrong": "*On hi ha el mercat de la Boqueria? (usando 'hi ha' con lugar definido)",
+        "correct": "On és el mercat de la Boqueria?",
+        "explanation": "Cuando preguntas por un lugar concreto y determinado ('el mercat de la Boqueria', 'la farmàcia del carrer'), usa 'és/són', NO 'hi ha'.",
+        "speak": "On és el mercat de la Boqueria? És a la Rambla."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "cantonada",
+        "pron": "[kən-tu-ná-ðə]",
+        "translation": "esquina",
+        "pos": "nom f.",
+        "example": "El forn de pa és a la cantonada del meu carrer.",
+        "exampleEs": "La panadería está en la esquina de mi calle.",
+        "speak": "cantonada",
+        "speakExample": "El forn de pa és a la cantonada del meu carrer."
+      },
+      {
+        "term": "parada",
+        "pron": "[pə-rá-ðə]",
+        "translation": "parada (metro/bus/mercado)",
+        "pos": "nom f.",
+        "example": "La parada de metro més propera és Verdaguer.",
+        "exampleEs": "La parada de metro más cercana es Verdaguer.",
+        "speak": "parada",
+        "speakExample": "La parada de metro més propera és Verdaguer."
+      },
+      {
+        "term": "sortida",
+        "pron": "[sur-tí-ðə]",
+        "translation": "salida",
+        "pos": "nom f.",
+        "example": "Agafa la sortida del carrer de Mallorca.",
+        "exampleEs": "Coge la salida de la calle de Mallorca.",
+        "speak": "sortida",
+        "speakExample": "Agafa la sortida del carrer de Mallorca."
+      },
+      {
+        "term": "andana",
+        "pron": "[ən-dá-nə]",
+        "translation": "andén",
+        "pos": "nom f.",
+        "example": "Hi ha molta gent esperant a l'andana.",
+        "exampleEs": "Hay mucha gente esperando en el andén.",
+        "speak": "andana",
+        "speakExample": "Hi ha molta gent esperant a l'andana."
+      },
+      {
+        "term": "transbordament",
+        "pron": "[trənz-βur-ðə-mɛ́n]",
+        "translation": "transbordo",
+        "pos": "nom m.",
+        "example": "El transbordament de Passeig de Gràcia és força llarg.",
+        "exampleEs": "El transbordo de Passeig de Gràcia es bastante largo.",
+        "speak": "transbordament",
+        "speakExample": "El transbordament de Passeig de Gràcia és força llarg."
+      },
+      {
+        "term": "semàfor",
+        "pron": "[sə-má-fu]",
+        "translation": "semáforo",
+        "pos": "nom m.",
+        "example": "Creua el carrer pel semàfor i gira a l'esquerra.",
+        "exampleEs": "Cruza la calle por el semáforo y gira a la izquierda.",
+        "speak": "semàfor",
+        "speakExample": "Creua el carrer pel semàfor i gira a l'esquerra."
+      },
+      {
+        "term": "vorera",
+        "pron": "[bu-ré-rə]",
+        "translation": "acera",
+        "pos": "nom f.",
+        "example": "Les voreres de l'Eixample són molt amples.",
+        "exampleEs": "Las aceras del Eixample son muy anchas.",
+        "speak": "vorera",
+        "speakExample": "Les voreres de l'Eixample són molt amples."
+      },
+      {
+        "term": "tot recte",
+        "pron": "[tód rɛ́k-tə]",
+        "translation": "todo recto",
+        "pos": "expr.",
+        "example": "Segueix tot recte fins al final de l'avinguda.",
+        "exampleEs": "Sigue todo recto hasta el final de la avenida.",
+        "speak": "tot recte",
+        "speakExample": "Segueix tot recte fins al final de l'avinguda."
+      },
+      {
+        "term": "a la dreta",
+        "pron": "[ə lə ðrɛ́-tə]",
+        "translation": "a la derecha",
+        "pos": "expr.",
+        "example": "La biblioteca és al segon carrer a la dreta.",
+        "exampleEs": "La biblioteca está en la segunda calle a la derecha.",
+        "speak": "a la dreta",
+        "speakExample": "La biblioteca és al segon carrer a la dreta."
+      },
+      {
+        "term": "a l'esquerra",
+        "pron": "[ə ləs-kɛ́-rə]",
+        "translation": "a la izquierda",
+        "pos": "expr.",
+        "example": "Gira a l'esquerra just davant de la farmàcia.",
+        "exampleEs": "Gira a la izquierda justo delante de la farmacia.",
+        "speak": "a l'esquerra",
+        "speakExample": "Gira a l'esquerra just davant de la farmàcia."
+      },
+      {
+        "term": "a prop de",
+        "pron": "[ə prɔ́p də]",
+        "translation": "cerca de",
+        "pos": "loc. prep.",
+        "example": "El meu despatx és molt a prop de plaça d'Espanya.",
+        "exampleEs": "Mi despacho está muy cerca de plaza de Espanya.",
+        "speak": "a prop de",
+        "speakExample": "El meu despatx és molt a prop de plaça d'Espanya."
+      },
+      {
+        "term": "lluny de",
+        "pron": "[ʎúɲ də]",
+        "translation": "lejos de",
+        "pos": "loc. prep.",
+        "example": "L'aeroport no és gaire lluny del centre en metro.",
+        "exampleEs": "El aeropuerto no está muy lejos del centro en metro.",
+        "speak": "lluny de",
+        "speakExample": "L'aeroport no és gaire lluny del centre en metro."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Com arribar al mercat de Sant Antoni",
+    "context": "Indicaciones por el Eixample · Metro TMB",
+    "paragraphs": [
+      {
+        "ca": "El barri de Sant Antoni és un dels llocs amb més vida de Barcelona. Hi ha un mercat històric preciós, moltes cafeteries modernes, llibreries petites i voreres amples on sempre hi ha gent passejant. A més, és molt a prop del centre i ben comunicat amb transport públic.",
+        "es": "El barrio de Sant Antoni es uno de los lugares con más vida de Barcelona. Hay un mercado histórico precioso, muchas cafeterías modernas, librerías pequeñas y aceras anchas donde siempre hay gente paseando. Además, está muy cerca del centro y bien comunicado con transporte público.",
+        "speak": "El barri de Sant Antoni és un dels llocs amb més vida de Barcelona. Hi ha un mercat històric preciós, moltes cafeteries modernes, llibreries petites i voreres amples on sempre hi ha gent passejant. A més, és molt a prop del centre i ben comunicat amb transport públic."
+      },
+      {
+        "ca": "Si vens des de plaça de Catalunya, tens dues opcions molt fàcils. Pots agafar la línia vermella del metro fins a Universitat i fer transbordament a la línia lila fins a la parada de Sant Antoni. Quan pugis de l'andana, busca la sortida del carrer del Comte d'Urgell: el mercat és just davant teu.",
+        "es": "Si vienes desde plaza de Catalunya, tienes dos opciones muy fáciles. Puedes coger la línea roja del metro hasta Universitat y hacer transbordo a la línea morada hasta la parada de Sant Antoni. Cuando subas del andén, busca la salida de la calle del Comte d'Urgell: el mercado está justo delante de ti.",
+        "speak": "Si vens des de plaça de Catalunya, tens dues opcions molt fàcils. Pots agafar la línia vermella del metro fins a Universitat i fer transbordament a la línia lila fins a la parada de Sant Antoni. Quan pugis de l'andana, busca la sortida del carrer del Comte d'Urgell: el mercat és just davant teu."
+      },
+      {
+        "ca": "Si prefereixes caminar, només són quinze minuts des de la ronda. Segueix tot recte fins al segon semàfor, gira a l'esquerra a la cantonada de la farmàcia i continua tres illes més. No hi ha pèrdua: veuràs l'edifici del mercat al fons del carrer!",
+        "es": "Si prefieres caminar, solo son quince minutos desde la ronda. Sigue todo recto hasta el segundo semáforo, gira a la izquierda en la esquina de la farmacia y continúa tres manzanas más. No tiene pérdida: ¡verás el edificio del mercado al fondo de la calle!",
+        "speak": "Si prefereixes caminar, només són quinze minuts des de la ronda. Segueix tot recte fins al segon semàfor, gira a l'esquerra a la cantonada de la farmàcia i continua tres illes més. No hi ha pèrdua: veuràs l'edifici del mercat al fons del carrer!"
+      }
+    ],
+    "glossary": [
+      { "word": "voreres", "meaning": "aceras", "note": "Plural femenino en '-es' de 'vorera'." },
+      { "word": "transbordament", "meaning": "transbordo", "note": "Palabra clave en el metro de Barcelona (TMB)." },
+      { "word": "andana", "meaning": "andén", "note": "Femenino en catalán ('l'andana')." },
+      { "word": "sortida", "meaning": "salida", "note": "Cada estación de metro indica el nombre de la calle en la 'sortida'." },
+      { "word": "semàfor", "meaning": "semáforo", "note": "La '-r' final es muda en catalán central [sə-má-fu]." },
+      { "word": "cantonada", "meaning": "esquina", "note": "En el Eixample las esquinas tienen forma de chaflán ('xamfrà')." }
+    ],
+    "comprehension": [
+      {
+        "id": "a1-u04-q1",
+        "question": "On has de fer transbordament si vas al mercat de Sant Antoni des de plaça de Catalunya en metro?",
+        "options": ["A Diagonal", "A Universitat", "A Passeig de Gràcia"],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo explica: 'agafar la línia vermella del metro fins a Universitat i fer transbordament a la línia lila'."
+      },
+      {
+        "id": "a1-u04-q2",
+        "question": "Quina sortida de metro et deixa just davant del mercat?",
+        "options": ["La sortida del carrer del Comte d'Urgell", "La sortida de la ronda", "La sortida de la farmàcia"],
+        "correctIndex": 0,
+        "explanation": "El texto dice: 'busca la sortida del carrer del Comte d'Urgell: el mercat és just davant teu'."
+      },
+      {
+        "id": "a1-u04-q3",
+        "question": "Quant es triga caminant des de la ronda fins al mercat?",
+        "options": ["Cinc minuts", "Quinze minuts", "Trenta minuts"],
+        "correctIndex": 1,
+        "explanation": "En el tercer párrafo: 'Si prefereixes caminar, només són quinze minuts des de la ronda'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a1-u04-mp1",
+        "instruction": "Escucha el enlace de 'hi ha' [já] frente a la negativa ligada 'no hi ha' [nój á]",
+        "pair": [
+          { "text": "Hi ha metro", "pron": "[já mɛ́-tru]", "meaning": "Hay metro (afirmativa)", "speak": "Hi ha metro directe" },
+          { "text": "No hi ha metro", "pron": "[nój á mɛ́-tru]", "meaning": "No hay metro (negativa ligada)", "speak": "No hi ha metro directe" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Al hablar rápido, 'no hi ha' suena [nój á] con diptongo, muy compacto y fluido."
+      },
+      {
+        "id": "a1-u04-mp2",
+        "instruction": "Distingue las dos direcciones esenciales: 'dreta' [ɛ́] y 'esquerra' [ɛ́]",
+        "pair": [
+          { "text": "a la dreta", "pron": "[ə lə ðrɛ́-tə]", "meaning": "a la derecha", "speak": "Gira a la dreta" },
+          { "text": "a l'esquerra", "pron": "[ə ləs-kɛ́-rə]", "meaning": "a la izquierda (con apóstrofe)", "speak": "Gira a l'esquerra" }
+        ],
+        "targetIndex": 0,
+        "explanation": "Recuerda que 'esquerra' lleva apóstrofe ('a l'esquerra') y doble 'rr' fuerte."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a1-u04-c1",
+        "context": "Pidiendo indicaciones por la calle en el Eixample.",
+        "lines": [
+          {
+            "speaker": "Paula",
+            "gender": "f",
+            "text": "Perdona, ___ alguna parada de metro a prop d'aquí?",
+            "answer": "hi ha",
+            "accepted": ["hi ha"],
+            "hint": "Existencia: '¿hay...?' (dos palabras)"
+          },
+          {
+            "speaker": "Ferran",
+            "gender": "m",
+            "text": "Sí! Segueix ___ fins al segon semàfor i gira a la dreta.",
+            "answer": "tot recte",
+            "accepted": ["tot recte"],
+            "hint": "Todo recto (dos palabras)"
+          },
+          {
+            "speaker": "Paula",
+            "gender": "f",
+            "text": "Perfecte! I la boca de metro és a la ___ de la farmàcia?",
+            "answer": "cantonada",
+            "accepted": ["cantonada"],
+            "hint": "Esquina"
+          },
+          {
+            "speaker": "Ferran",
+            "gender": "m",
+            "text": "Exacte, just ___ del supermercat gran. No hi ha pèrdua!",
+            "answer": "davant",
+            "accepted": ["davant", "al costat"],
+            "hint": "Delante (sin incluir 'del', que ya está escrito)"
+          }
+        ]
+      },
+      {
+        "id": "a1-u04-c2",
+        "context": "Describiendo el barrio de Gràcia a un compañero nuevo.",
+        "lines": [
+          {
+            "speaker": "Lluís",
+            "gender": "m",
+            "text": "Com és el teu barri? Què ___ a prop de casa teva?",
+            "answer": "hi ha",
+            "accepted": ["hi ha"],
+            "hint": "Verbo existencial 'haver-hi'"
+          },
+          {
+            "speaker": "Sònia",
+            "gender": "f",
+            "text": "A Gràcia ___ moltes places, petits cinemes i bars molt tranquils.",
+            "answer": "hi ha",
+            "accepted": ["hi ha"],
+            "hint": "Siempre invariable en singular, incluso con 'moltes places'"
+          },
+          {
+            "speaker": "Lluís",
+            "gender": "m",
+            "text": "Que bé! I és molt ___ de la platja?",
+            "answer": "lluny",
+            "accepted": ["lluny"],
+            "hint": "Lejos (con 'ny')"
+          },
+          {
+            "speaker": "Sònia",
+            "gender": "f",
+            "text": "No gaire! Agafes la línia groga amb un ___ i en vint minuts hi ets.",
+            "answer": "transbordament",
+            "accepted": ["transbordament"],
+            "hint": "Transbordo en metro"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a1-u04-wt1",
+        "prompt": "En mi barrio hay muchas plazas y dos mercados.",
+        "tiles": ["hi ha", "Al meu", "moltes places", "i dos mercats.", "barri"],
+        "answer": "Al meu barri hi ha moltes places i dos mercats.",
+        "speak": "Al meu barri hi ha moltes places i dos mercats."
+      },
+      {
+        "id": "a1-u04-wt2",
+        "prompt": "Sigue todo recto y gira a la izquierda en el semáforo.",
+        "tiles": ["al semàfor.", "tot recte", "a l'esquerra", "Segueix", "i gira"],
+        "answer": "Segueix tot recte i gira a l'esquerra al semàfor.",
+        "speak": "Segueix tot recte i gira a l'esquerra al semàfor."
+      },
+      {
+        "id": "a1-u04-wt3",
+        "prompt": "La biblioteca está delante del parque y al lado del CAP.",
+        "tiles": ["del parc", "La biblioteca", "del CAP.", "i al costat", "és davant"],
+        "answer": "La biblioteca és davant del parc i al costat del CAP.",
+        "speak": "La biblioteca és davant del parc i al costat del CAP."
+      },
+      {
+        "id": "a1-u04-wt4",
+        "prompt": "No hay ningún metro directo hasta la playa.",
+        "tiles": ["directe", "cap metro", "No hi ha", "fins a", "la platja."],
+        "answer": "No hi ha cap metro directe fins a la platja.",
+        "speak": "No hi ha cap metro directe fins a la platja."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a1-u04-es1",
+        "sentence": "En aquest barri hi han moltes cafeteries i llibreries.",
+        "wrongSegment": "hi han",
+        "correction": "hi ha",
+        "accepted": ["hi ha"],
+        "explanation": "'haver-hi' es siempre invariable en singular: 'hi ha moltes cafeteries', nunca '*hi han'."
+      },
+      {
+        "id": "a1-u04-es2",
+        "sentence": "La meva oficina és en el centre, al costat del metro.",
+        "wrongSegment": "en el centre",
+        "correction": "al centre",
+        "accepted": ["al centre"],
+        "explanation": "Para indicar ubicación con artículo determinado ('el centre') se usa 'a + el = al centre', no '*en el centre'."
+      },
+      {
+        "id": "a1-u04-es3",
+        "sentence": "El forn de pa és a la esquina, davant del parc.",
+        "wrongSegment": "esquina",
+        "correction": "cantonada",
+        "accepted": ["cantonada"],
+        "explanation": "En catalán 'esquina' es 'cantonada' ('a la cantonada')."
+      },
+      {
+        "id": "a1-u04-es4",
+        "sentence": "Segueix tot recte fins la plaça i gira a la dreta.",
+        "wrongSegment": "fins la plaça",
+        "correction": "fins a la plaça",
+        "accepted": ["fins a la plaça"],
+        "explanation": "Delante de un sustantivo con artículo determinado ('la plaça', 'el parc') se escribe 'fins a'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a1-u04-tr1",
+        "instruction": "Pasa el sustantivo a plural ('molts bars') recordando que 'hi ha' NO cambia",
+        "source": "En aquest carrer hi ha un bar molt tranquil.",
+        "target": "En aquest carrer hi ha molts bars molt tranquils.",
+        "accepted": [
+          "En aquest carrer hi ha molts bars molt tranquils.",
+          "En aquest carrer hi ha molts bars tranquils.",
+          "En aquest carrer hi ha molts bars molt tranquils"
+        ],
+        "hint": "'hi ha' permanece invariable; 'un bar tranquil' → 'molts bars tranquils'",
+        "speak": "En aquest carrer hi ha molts bars molt tranquils."
+      },
+      {
+        "id": "a1-u04-tr2",
+        "instruction": "Transforma la frase afirmativa en negativa usando 'No hi ha cap...'",
+        "source": "Hi ha una parada de metro a prop de casa.",
+        "target": "No hi ha cap parada de metro a prop de casa.",
+        "accepted": [
+          "No hi ha cap parada de metro a prop de casa.",
+          "No hi ha cap parada de metro a prop de casa"
+        ],
+        "hint": "Hi ha una... → No hi ha cap...",
+        "speak": "No hi ha cap parada de metro a prop de casa."
+      },
+      {
+        "id": "a1-u04-tr3",
+        "instruction": "Cambia todas las indicaciones por sus contrarios (dreta/esquerra, a prop/lluny, davant/darrere)",
+        "source": "Gira a la dreta: el parc és a prop i davant de l'escola.",
+        "target": "Gira a l'esquerra: el parc és lluny i darrere de l'escola.",
+        "accepted": [
+          "Gira a l'esquerra: el parc és lluny i darrere de l'escola.",
+          "Gira a l'esquerra: el parc és lluny i darrere de l'escola"
+        ],
+        "hint": "a la dreta → a l'esquerra; a prop → lluny; davant de → darrere de",
+        "speak": "Gira a l'esquerra: el parc és lluny i darrere de l'escola."
+      },
+      {
+        "id": "a1-u04-tr4",
+        "instruction": "Cambia esta pregunta de existencia ('hi ha') por una de ubicación concreta ('On és...?') referida a 'la farmàcia'",
+        "source": "Hi ha una farmàcia en aquest barri?",
+        "target": "On és la farmàcia d'aquest barri?",
+        "accepted": [
+          "On és la farmàcia d'aquest barri?",
+          "On és la farmàcia en aquest barri?"
+        ],
+        "hint": "Lugar definido → 'On és la farmàcia...?'",
+        "speak": "On és la farmàcia d'aquest barri?"
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a1-u04-d1",
+        "audioText": "Al meu barri hi ha un mercat i moltes botigues.",
+        "accepted": [
+          "Al meu barri hi ha un mercat i moltes botigues",
+          "Al meu barri hi ha un mercat i moltes botigues."
+        ],
+        "hint": "'Al meu barri' + 'hi ha' invariable.",
+        "es": "En mi barrio hay un mercado y muchas tiendas."
+      },
+      {
+        "id": "a1-u04-d2",
+        "audioText": "Segueix tot recte fins al semàfor i gira a l'esquerra.",
+        "accepted": [
+          "Segueix tot recte fins al semàfor i gira a l'esquerra",
+          "Segueix tot recte fins al semàfor i gira a l'esquerra."
+        ],
+        "hint": "Atento a 'fins al', 'semàfor' y 'a l'esquerra'.",
+        "es": "Sigue todo recto hasta el semáforo y gira a la izquierda."
+      },
+      {
+        "id": "a1-u04-d3",
+        "audioText": "La sortida del metro és davant de la cantonada.",
+        "accepted": [
+          "La sortida del metro és davant de la cantonada",
+          "La sortida del metro és davant de la cantonada."
+        ],
+        "hint": "'davant de' + 'cantonada'.",
+        "es": "La salida del metro está delante de la esquina."
+      },
+      {
+        "id": "a1-u04-d4",
+        "audioText": "No hi ha cap transbordament fins a la parada de Sants.",
+        "accepted": [
+          "No hi ha cap transbordament fins a la parada de Sants",
+          "No hi ha cap transbordament fins a la parada de Sants."
+        ],
+        "hint": "'No hi ha cap' + 'transbordament' + 'fins a'.",
+        "es": "No hay ningún transbordo hasta la parada de Sants."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a1-u04-rt1",
+        "es": "¿Hay una farmacia cerca de aquí?",
+        "accepted": [
+          "Hi ha una farmàcia a prop d'aquí?",
+          "Hi ha alguna farmàcia a prop d'aquí?"
+        ],
+        "hint": "Hi ha una farmàcia a prop d'aquí?",
+        "speak": "Hi ha una farmàcia a prop d'aquí?"
+      },
+      {
+        "id": "a1-u04-rt2",
+        "es": "Sigue todo recto hasta la esquina y gira a la derecha.",
+        "accepted": [
+          "Segueix tot recte fins a la cantonada i gira a la dreta.",
+          "Segueix tot recte fins a la cantonada i gira a la dreta"
+        ],
+        "hint": "'tot recte', 'fins a la cantonada', 'a la dreta'.",
+        "speak": "Segueix tot recte fins a la cantonada i gira a la dreta."
+      },
+      {
+        "id": "a1-u04-rt3",
+        "es": "La parada de metro está al lado del mercado.",
+        "accepted": [
+          "La parada de metro és al costat del mercat.",
+          "La parada de metro és al costat del mercat",
+          "La parada del metro és al costat del mercat."
+        ],
+        "hint": "Ubicación concreta → 'és al costat del mercat'.",
+        "speak": "La parada de metro és al costat del mercat."
+      },
+      {
+        "id": "a1-u04-rt4",
+        "es": "En Barcelona hay muchas líneas de metro y autobús.",
+        "accepted": [
+          "A Barcelona hi ha moltes línies de metro i autobús.",
+          "A Barcelona hi ha moltes línies de metro i d'autobús.",
+          "A Barcelona hi ha moltes línies de metro i autobús"
+        ],
+        "hint": "'A Barcelona' (no 'en') + 'hi ha' invariable.",
+        "speak": "A Barcelona hi ha moltes línies de metro i autobús."
+      },
+      {
+        "id": "a1-u04-rt5",
+        "es": "No hay ningún problema, vivo muy cerca del centro.",
+        "accepted": [
+          "No hi ha cap problema, visc molt a prop del centre.",
+          "No hi ha cap problema, visc molt a prop del centre"
+        ],
+        "hint": "'No hi ha cap problema' + 'a prop del centre'.",
+        "speak": "No hi ha cap problema, visc molt a prop del centre."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Paula",
+        "gender": "f",
+        "text": "Perdona! Saps com puc arribar al mercat de Sant Antoni des d'aquí?",
+        "es": "¡Perdona! ¿Sabes cómo puedo llegar al mercado de Sant Antoni desde aquí?",
+        "pron": "[pər-ðó-nə! sáps kɔ́m púk ə-ri-βá əl mər-kát də sán ən-tɔ́-ni dɛ́z də-kí?]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "Sí, és molt fàcil! Pots anar-hi caminant o en metro. Vols agafar el metro?",
+        "es": "¡Sí, es muy fácil! Puedes ir caminando o en metro. ¿Quieres coger el metro?",
+        "pron": "[sí, éz mól fá-sil! pɔ́ts ə-ná-ri kə-mi-nán u əm mɛ́-tru. bɔ́lz ə-ɣə-fá əl mɛ́-tru?]"
+      },
+      {
+        "speaker": "Paula",
+        "gender": "f",
+        "text": "Si no és gaire lluny, prefereixo caminar. Quants minuts hi ha caminant?",
+        "es": "Si no está muy lejos, prefiero caminar. ¿Cuántos minutos hay caminando?",
+        "pron": "[si nó éz ɣáj-rə ʎúɲ, prə-fə-rɛ́-ʃu kə-mi-ná. kwánz mi-núts já kə-mi-nán?]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "Només deu minuts! Segueix tot recte per aquest carrer fins al tercer semàfor.",
+        "es": "¡Solo diez minutos! Sigue todo recto por esta calle hasta el tercer semáforo.",
+        "pron": "[nu-méz dɛ́w mi-núts! sə-ɣɛ́ʃ tód rɛ́k-tə pər ə-kɛ́t kə-ré finz əl tər-sé sə-má-fu]"
+      },
+      {
+        "speaker": "Paula",
+        "gender": "f",
+        "text": "D'acord, fins al tercer semàfor. I després giro a la dreta o a l'esquerra?",
+        "es": "De acuerdo, hasta el tercer semáforo. ¿Y después giro a la derecha o a la izquierda?",
+        "pron": "[də-kɔ́rt, finz əl tər-sé sə-má-fu. i ðəs-prés ʒí-ru ə lə ðrɛ́-tə u ə ləs-kɛ́-rə?]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "Gira a l'esquerra a la cantonada de la farmàcia i veuràs el mercat just davant teu, al costat del metro.",
+        "es": "Gira a la izquierda en la esquina de la farmacia y verás el mercado justo delante de ti, al lado del metro.",
+        "pron": "[ʒí-rə ə ləs-kɛ́-rə ə lə kən-tu-ná-ðə ðə lə fər-má-sjə i βəw-ráz əl mər-kát ʒúst də-βán téw, əl kus-tát dəl mɛ́-tru]"
+      },
+      {
+        "speaker": "Paula",
+        "gender": "f",
+        "text": "Moltes gràcies per l'ajuda! Que vagi molt bé!",
+        "es": "¡Muchas gracias por la ayuda! ¡Que vaya muy bien!",
+        "pron": "[mól-təz ɣrá-sjəs pər lə-ʒú-ðə! kə βá-ʒi mól bé!]"
+      }
+    ],
+    "shadowingTips": "Entrena especialmente el enlace rápido de 'hi ha' [já] y las secuencias de preposiciones ('fins al tercer semàfor', 'a la cantonada de la farmàcia', 'al costat del metro'). Prueba después a explicar en voz alta cómo se llega desde tu parada de metro más cercana hasta tu casa.",
+    "ai_prompts": {
+      "roleplay": "Actúa como un vecino de Barcelona al que le pido indicaciones en plaça de Catalunya para llegar al mercat de Sant Antoni o a la Sagrada Família en metro (TMB) o andando. Hagamos un diálogo de 6 turnos y corrígeme en español si digo '*hi han', '*en Barcelona' o '*esquina'.",
+      "bilingual_quiz": "Hazme un quiz interactivo de 6 situaciones urbanas en Barcelona donde tenga que elegir entre 'hi ha' y 'és/són' y usar correctamente 'davant de, darrere de, al costat de, a prop de, fins a, a la dreta/esquerra'. Corrígeme al instante.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario urbano: cantonada, parada, sortida, andana, transbordament, semàfor, vorera, tot recte, a la dreta, a l'esquerra, a prop de, lluny de. Pídeme describir mi propio barrio y dar una indicación sencilla con cada término."
+    }
+  }
+}

@@ -1,0 +1,895 @@
+{
+  "id": "a1-u05",
+  "level": "A1",
+  "cpnlEquivalence": "CPNL · Nivell Inicial (A1)",
+  "unitNumber": 5,
+  "title": "Números, Fechas y el Sistema Catalán de las Horas",
+  "subtitle": "Un quart de, dos quarts i cinc, dies de la setmana y quedar con gente",
+  "estimatedMinutes": 35,
+  "objective": "Dominar de verdad el sistema catalán de las horas (un quart, dos quarts, tres quarts, i cinc, menys cinc) sin confundir la hora al quedar con gente, además de los números con la regla D-U-C, los días de la semana y las fechas.",
+  "theory": {
+    "summary": "El sistema horario catalán (sistema de campanar) funciona de forma opuesta al español: en lugar de contar desde la hora actual, cuentas cuántos cuartos han pasado HACIA LA HORA SIGUIENTE. Así, las 7:30 son 'dos quarts de vuit' (dos cuartos camino de las 8) y las 8:15 son 'un quart de nou'. Además, aprenderás la regla D-U-C para escribir números compuestos con guion ('vint-i-dos', 'trenta-cinc') y cómo expresar fechas y citas sin calcos.",
+    "phoneticFocus": {
+      "title": "Cómo suena el reloj catalán en conversación rápida",
+      "rule": "1) 'un quart' [uŋ kwárt] usa verbo singular ('És un quart de set'); 'dos quarts / tres quarts' usan plural ('Són dos quarts de vuit'). 2) Recuerda el apóstrofe ante vocal: 'd'una' [dú-nə] (12:15–12:45) y 'd'onze' [dón-zə] (10:15–10:45), pero 'de vuit' [də βújt] sin apóstrofe. 3) En Barcelona, 'quarts' suena muy ligado [kwárts] o [kwárs], y 'vuit' es un diptongo breve de una sola sílaba [bújt].",
+      "examples": [
+        {
+          "ca": "És un quart de nou (8:15)",
+          "pron": "[éz uŋ kwárd də nɔ́w]",
+          "es": "Son las ocho y cuarto",
+          "note": "Un cuarto camino de las 9; verbo en singular 'És'.",
+          "speak": "És un quart de nou."
+        },
+        {
+          "ca": "Són dos quarts de vuit (7:30)",
+          "pron": "[són dós kwárts də βújt]",
+          "es": "Son las siete y media",
+          "note": "Dos cuartos camino de las 8; nunca '*dos quarts d'vuit'.",
+          "speak": "Són dos quarts de vuit."
+        },
+        {
+          "ca": "Són tres quarts de set (6:45)",
+          "pron": "[són trɛ́s kwárts də sɛ́t]",
+          "es": "Son las siete menos cuarto",
+          "note": "Tres cuartos camino de las 7; 'set' lleva 'è' abierta [ɛ́].",
+          "speak": "Són tres quarts de set."
+        },
+        {
+          "ca": "Quedem a dos quarts i cinc d'una (12:35)",
+          "pron": "[kə-ðɛ́m ə ðós kwárts i síŋ dú-nə]",
+          "es": "Quedamos a las doce y treinta y cinco",
+          "note": "Sin artículo delante de los cuartos ('a dos quarts', jamás '*als dos quarts') y apóstrofe en 'd'una'.",
+          "speak": "Quedem a dos quarts i cinc d'una."
+        },
+        {
+          "ca": "El tren surt a tres quarts menys cinc d'onze (10:40)",
+          "pron": "[əl trɛ́n súrt ə trɛ́s kwárts mɛ́ɲs síŋ dón-zə]",
+          "es": "El tren sale a las once menos veinte",
+          "note": "Cinco minutos antes de tres quarts d'onze (10:45) = 10:40.",
+          "speak": "El tren surt a tres quarts menys cinc d'onze."
+        },
+        {
+          "ca": "vint-i-dues / trenta-cinc",
+          "pron": "[bin-ti-ðú-əs] / [trɛ́n-tə-síŋ]",
+          "es": "veintidós (fem.) / treinta y cinco",
+          "note": "Solo los veinte llevan '-i-'; a partir de treinta va un solo guion.",
+          "speak": "Tinc trenta-cinc anys i vint-i-dues pàgines per llegir."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a1-u05-t1",
+        "title": "El reloj catalán completo de 5 en 5 minutos (ejemplo de 3:00 a 3:55)",
+        "headers": ["Hora digital", "Sistema catalán tradicional", "Lógica hacia la hora siguiente"],
+        "rows": [
+          {
+            "cells": ["3:00 / 3:05", "Són les tres (en punt) / Són les tres i cinc", "Hora en punto / +5 min"],
+            "pron": "[són ləs trɛ́z əm pún] / [ləs trɛ́z i síŋ]",
+            "es": "Las tres en punto / Las tres y cinco",
+            "speak": "Són les tres en punt. Ara són les tres i cinc."
+          },
+          {
+            "cells": ["3:10", "És un quart menys cinc de quatre", "5 min antes de 3:15 (también: les tres i deu)"],
+            "pron": "[éz uŋ kwárt mɛ́ɲs síŋ də kwá-trə]",
+            "es": "Las tres y diez",
+            "speak": "És un quart menys cinc de quatre."
+          },
+          {
+            "cells": ["3:15", "És un quart de quatre", "1 cuarto completado hacia las 4 (verbo singular: És)"],
+            "pron": "[éz uŋ kwárd də kwá-trə]",
+            "es": "Las tres y cuarto",
+            "speak": "És un quart de quatre."
+          },
+          {
+            "cells": ["3:20", "És un quart i cinc de quatre", "3:15 + 5 minutos"],
+            "pron": "[éz uŋ kwárt i síŋ də kwá-trə]",
+            "es": "Las tres y veinte",
+            "speak": "És un quart i cinc de quatre."
+          },
+          {
+            "cells": ["3:25", "Són dos quarts menys cinc de quatre", "5 min antes de 3:30"],
+            "pron": "[són dós kwárts mɛ́ɲs síŋ də kwá-trə]",
+            "es": "Las tres y veinticinco",
+            "speak": "Són dos quarts menys cinc de quatre."
+          },
+          {
+            "cells": ["3:30", "Són dos quarts de quatre", "2 cuartos completados hacia las 4 (verbo plural: Són)"],
+            "pron": "[són dós kwárts də kwá-trə]",
+            "es": "Las tres y media",
+            "speak": "Són dos quarts de quatre."
+          },
+          {
+            "cells": ["3:35", "Són dos quarts i cinc de quatre", "3:30 + 5 minutos"],
+            "pron": "[són dós kwárts i síŋ də kwá-trə]",
+            "es": "Las cuatro menos veinticinco / tres y treinta y cinco",
+            "speak": "Són dos quarts i cinc de quatre."
+          },
+          {
+            "cells": ["3:40", "Són tres quarts menys cinc de quatre", "5 min antes de 3:45"],
+            "pron": "[són trɛ́s kwárts mɛ́ɲs síŋ də kwá-trə]",
+            "es": "Las cuatro menos veinte",
+            "speak": "Són tres quarts menys cinc de quatre."
+          },
+          {
+            "cells": ["3:45", "Són tres quarts de quatre", "3 cuartos completados hacia las 4"],
+            "pron": "[són trɛ́s kwárts də kwá-trə]",
+            "es": "Las cuatro menos cuarto",
+            "speak": "Són tres quarts de quatre."
+          },
+          {
+            "cells": ["3:50 / 3:55", "Són tres quarts i cinc de quatre / Són les quatre menys cinc", "3:45 + 5 min / 5 min antes de las 4"],
+            "pron": "[són trɛ́s kwárts i síŋ də kwá-trə] / [ləs kwá-trə mɛ́ɲs síŋ]",
+            "es": "Las cuatro menos diez / Las cuatro menos cinco",
+            "speak": "Són tres quarts i cinc de quatre. Ara són les quatre menys cinc."
+          }
+        ]
+      },
+      {
+        "id": "a1-u05-t2",
+        "title": "Números del 0 al 100 y la regla D-U-C (guiones obligatorios)",
+        "headers": ["Tramo", "Formas en catalán", "Truco D-U-C y género"],
+        "rows": [
+          {
+            "cells": ["0 – 10", "zero, u (un/una), dos (dues), tres, quatre, cinc, sis, set, vuit, nou, deu", "Concuerdan en femenino: una, dues (dues hores)"],
+            "pron": "[zɛ́-ru], [dós/dú-əs], [síŋ], [sɛ́t], [bújt]",
+            "es": "0 a 10 ('cinc' sin -o, 'vuit' monosílabo)",
+            "speak": "U, dos, tres, quatre, cinc, sis, set, vuit, nou, deu."
+          },
+          {
+            "cells": ["11 – 20", "onze, dotze, tretze, catorze, quinze, setze, disset, divuit, dinou, vint", "Atento a 'z' sonora en 11–16 y 'disset' (doble ss)"],
+            "pron": "[ón-zə], [dód-zə], [sɛ́d-zə], [di-sɛ́t], [bín]",
+            "es": "11 a 20",
+            "speak": "Onze, dotze, tretze, catorze, quinze, setze, disset, divuit, dinou, vint."
+          },
+          {
+            "cells": ["21 – 29", "vint-i-u, vint-i-dos, vint-i-tres, vint-i-quatre, vint-i-cinc... vint-i-nou", "D-U (Desenes-Unitats): los 20 SIEMPRE llevan '-i-'"],
+            "pron": "[bin-ti-ú], [bin-ti-ðós], [bin-ti-síŋ]",
+            "es": "21 a 29 (femenino: vint-i-una, vint-i-dues)",
+            "speak": "Vint-i-u, vint-i-dos, vint-i-cinc, vint-i-nou."
+          },
+          {
+            "cells": ["30 – 99", "trenta, quaranta, cinquanta, seixanta, setanta, vuitanta, noranta", "Guion SIN 'i': trenta-u, quaranta-cinc, noranta-nou"],
+            "pron": "[trɛ́n-tə], [kwə-rán-tə], [sə-ʃán-tə], [nu-rán-tə]",
+            "es": "30 a 99 (ojo: 'seixanta' lleva 'ix' [ʃ])",
+            "speak": "Trenta-dos, quaranta-cinc, seixanta-vuit, noranta-nou."
+          },
+          {
+            "cells": ["100 – 1000", "cent, dos-cents / dues-centes, tres-cents, cinc-cents, mil", "U-C (Unitats-Centenes): guion antes de '-cents/-centes'"],
+            "pron": "[sén], [dós-séns], [dú-əs-sén-təs], [míl]",
+            "es": "100 a 1000",
+            "speak": "Cent, dos-cents, dues-centes, mil."
+          }
+        ]
+      },
+      {
+        "id": "a1-u05-t3",
+        "title": "Días de la semana, meses, fechas y franjas del día",
+        "headers": ["Grupo", "Catalán", "Uso práctico"],
+        "rows": [
+          {
+            "cells": ["Días (todos masc.)", "dilluns, dimarts, dimecres, dijous, divendres, dissabte, diumenge", "Día concreto sin preposición: 'Dilluns tinc classe' · Rutina: 'Els dilluns'"],
+            "pron": "[di-ʎúns], [di-mɛ́-krəs], [di-sáp-tə], [diw-mɛ́n-ʒə]",
+            "es": "lunes a domingo (en minúscula)",
+            "speak": "Dilluns, dimarts, dimecres, dijous, divendres, dissabte i diumenge."
+          },
+          {
+            "cells": ["Meses", "gener, febrer, març, abril, maig, juny, juliol, agost, setembre, octubre, novembre, desembre", "Fecha: 'Avui som 23 d'abril' / 'El 14 de maig'"],
+            "pron": "[ʒə-né], [márs], [mátʃ], [ʒúɲ], [də-zɛ́m-brə]",
+            "es": "enero a diciembre (en minúscula)",
+            "speak": "El vint-i-tres d'abril és Sant Jordi."
+          },
+          {
+            "cells": ["Franjas horarias", "del matí (6–12) · del migdia (12–15) · de la tarda (15–20) · del vespre (20–22) · de la nit (22–6)", "'del vespre' se usa para cenar y quedar a las 20–21h"],
+            "pron": "[dəl mə-tí], [dəl mid-ʒí-ə], [dəl βɛ́s-prə], [də lə nít]",
+            "es": "de la mañana / mediodía / tarde / tarde-noche / noche",
+            "speak": "Quedem a dos quarts de nou del vespre per sopar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Quina hora és? — Són dos quarts de vuit del matí.",
+        "es": "¿Qué hora es? — Son las siete y media de la mañana.",
+        "pron": "[kí-nə ɔ́-rə és? són dós kwárts də βújt dəl mə-tí]",
+        "context": "Al despertarse",
+        "note": "7:30 = dos cuartos hacia las 8 ('dos quarts de vuit'). Nunca digas '*les set i mitja'.",
+        "speak": "Quina hora és? Són dos quarts de vuit del matí."
+      },
+      {
+        "ca": "Quedem a un quart de nou a la sortida del metro de Fontana?",
+        "es": "¿Quedamos a las ocho y cuarto en la salida del metro de Fontana?",
+        "pron": "[kə-ðɛ́m ə uŋ kwárd də nɔ́w ə lə sur-tí-ðə ðəl mɛ́-tru ðə fun-tá-nə?]",
+        "context": "Quedar con amigos",
+        "note": "8:15 = 'a un quart de nou' (sin artículo delante de 'un quart').",
+        "speak": "Quedem a un quart de nou a la sortida del metro de Fontana?"
+      },
+      {
+        "ca": "La reunió comença a tres quarts d'onze i acaba a un quart d'una.",
+        "es": "La reunión empieza a las once menos cuarto (10:45) y termina a las doce y cuarto (12:15).",
+        "pron": "[lə rəw-njó ku-mɛ́n-sə ə trɛ́s kwárts dón-zə i ə-ká-βə ə uŋ kwárd dú-nə]",
+        "context": "Oficina",
+        "note": "Dos apóstrofes obligatorios en el reloj: 'd'onze' (10:45) y 'd'una' (12:15).",
+        "speak": "La reunió comença a tres quarts d'onze i acaba a un quart d'una."
+      },
+      {
+        "ca": "Afanya't! Ja són dos quarts i cinc de quatre i el tren surt a les quatre menys cinc.",
+        "es": "¡Date prisa! Ya son las tres y treinta y cinco (3:35) y el tren sale a las cuatro menos cinco (3:55).",
+        "pron": "[ə-fá-ɲət! ʒá són dós kwárts i síŋ də kwá-trə i əl trɛ́n súrt ə ləs kwá-trə mɛ́ɲs síŋ]",
+        "context": "Estación de Sants",
+        "note": "3:35 = 'dos quarts i cinc de quatre'; 3:55 = 'les quatre menys cinc'.",
+        "speak": "Afanya't! Ja són dos quarts i cinc de quatre i el tren surt a les quatre menys cinc."
+      },
+      {
+        "ca": "Tinc visita al CAP dijous a un quart menys cinc de deu.",
+        "es": "Tengo visita en el CAP el jueves a las nueve y diez (9:10).",
+        "pron": "[tíŋ bi-zí-tə əl káp di-ʒɔ́wz ə uŋ kwárt mɛ́ɲs síŋ də ðɛ́w]",
+        "context": "Cita médica",
+        "note": "9:10 = 5 minutos antes de 'un quart de deu' (9:15). Y 'dijous' sin preposición.",
+        "speak": "Tinc visita al CAP dijous a un quart menys cinc de deu."
+      },
+      {
+        "ca": "Cada dimarts i dijous faig classe de català de sis a dos quarts de vuit.",
+        "es": "Cada martes y jueves tengo clase de catalán de seis a siete y media (18:00–19:30).",
+        "pron": "[ká-ðə ði-márs i ði-ʒɔ́ws fátʃ klá-sə ðə kə-tə-lá ðə síz ə ðós kwárts də βújt]",
+        "context": "CPNL",
+        "note": "Observa el rango horario natural: 'de sis a dos quarts de vuit'.",
+        "speak": "Cada dimarts i dijous faig classe de català de sis a dos quarts de vuit."
+      },
+      {
+        "ca": "Divendres al vespre anem a sopar a dos quarts de nou a Gràcia.",
+        "es": "El viernes por la noche (20:30) vamos a cenar a Gràcia.",
+        "pron": "[di-βɛ́n-drəz əl βɛ́s-prə ə-nɛ́m ə su-pá ə ðós kwárts də nɔ́w ə ɣrá-sjə]",
+        "context": "Cena con amigos",
+        "note": "8:30 de la tarde-noche (20:30) se sitúa siempre 'al vespre / del vespre' en Cataluña.",
+        "speak": "Divendres al vespre anem a sopar a dos quarts de nou a Gràcia."
+      },
+      {
+        "ca": "El forn obre a les set en punt i tanca a tres quarts de nou del vespre.",
+        "es": "La panadería abre a las siete en punto y cierra a las nueve menos cuarto de la tarde-noche (20:45).",
+        "pron": "[əl fórn ɔ́-βrə ə ləs sɛ́t əm pún i táŋ-kə ə trɛ́s kwárts də nɔ́w ðəl βɛ́s-prə]",
+        "context": "Horarios comerciales",
+        "note": "'a les set en punt' (con artículo 'les') vs 'a tres quarts de nou' (sin artículo).",
+        "speak": "El forn obre a les set en punt i tanca a tres quarts de nou del vespre."
+      },
+      {
+        "ca": "Avui som dimecres vint-i-tres d'abril, la diada de Sant Jordi!",
+        "es": "Hoy es miércoles veintitrés de abril, ¡el día de Sant Jordi!",
+        "pron": "[ə-βúj sóm di-mɛ́-krəz βin-ti-trɛ́z də-βríl, lə ði-á-ðə ðə sán ʒɔ́r-ði!]",
+        "context": "Calendario cultural",
+        "note": "En catalán es muy habitual preguntar 'Quin dia som avui?' y responder con 'Som...'. 'vint-i-tres' con guiones.",
+        "speak": "Avui som dimecres vint-i-tres d'abril, la diada de Sant Jordi!"
+      },
+      {
+        "ca": "La pel·lícula dura dues hores i costa nou euros amb cinquanta.",
+        "es": "La película dura dos horas y cuesta nueve euros con cincuenta.",
+        "pron": "[lə pəl-lí-ku-lə ðú-rə ðú-əz ɔ́-rəz i kɔ́s-tə nɔ́w ɛ́w-ruz əm siŋ-kwán-tə]",
+        "context": "Cine",
+        "note": "Concordancia femenina obligatoria: 'dues hores' (jamás '*dos hores').",
+        "speak": "La pel·lícula dura dues hores i costa nou euros amb cinquanta."
+      },
+      {
+        "ca": "El meu aniversari és el trenta-u de maig i faig trenta-nou anys.",
+        "es": "Mi cumpleaños es el treinta y uno de mayo y cumplo treinta y nueve años.",
+        "pron": "[əl méw ə-ni-βər-sá-ri éz əl trɛ́n-tə-ú ðə mátʃ i fátʃ trɛ́n-tə-nɔ́w áɲs]",
+        "context": "Fechas y edad",
+        "note": "Regla D-U-C: 'trenta-u' y 'trenta-nou' llevan guion sin 'i'; 'fer anys' = cumplir años.",
+        "speak": "El meu aniversari és el trenta-u de maig i faig trenta-nou anys."
+      },
+      {
+        "ca": "És migdia en punt, anem a dinar cap a dos quarts de dues?",
+        "es": "Es mediodía en punto (12:00), ¿vamos a comer hacia la una y media (13:30)?",
+        "pron": "[éz mid-ʒí-ə əm pún, ə-nɛ́m ə ði-ná káp ə ðós kwárts də ðú-əs?]",
+        "context": "Comida en la oficina",
+        "note": "1:30 = 'dos quarts de dues' (femenino 'dues', nunca '*de dos'). 'cap a' = hacia / sobre.",
+        "speak": "És migdia en punt, anem a dinar cap a dos quarts de dues?"
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Creer que 'dos quarts de vuit' son las 8:30 (el malentendido clásico al llegar a Barcelona)",
+        "correct": "dos quarts de vuit = 7:30 (son 2 cuartos camino de las 8; las 8:30 son 'dos quarts de nou')",
+        "explanation": "Al quedar con catalanes, resta 1 hora al número que oigas tras 'quart(s) de': 'un quart de nou' = 8:15; 'dos quarts de nou' = 8:30; 'tres quarts de nou' = 8:45.",
+        "speak": "Dos quarts de vuit són les set i mitja, i dos quarts de nou són les vuit i mitja."
+      },
+      {
+        "wrong": "*Quedem als dos quarts de set / *Són un quart de cinc",
+        "correct": "Quedem a dos quarts de set / És un quart de cinc",
+        "explanation": "Delante de 'un/dos/tres quarts' NO se pone artículo ('a dos quarts', jamás '*als dos quarts'). Además, con 'un quart' el verbo va en singular: 'És un quart de...'.",
+        "speak": "És un quart de cinc i quedem a dos quarts de set."
+      },
+      {
+        "wrong": "*dos quarts de dos (1:30) / *dos hores / *a les dos",
+        "correct": "dos quarts de dues / dues hores / a les dues",
+        "explanation": "'hora' es femenino, por lo tanto el número 2 siempre adopta la forma femenina 'dues': 'les dues', 'un quart de dues', 'dos quarts de dues', 'dues hores'.",
+        "speak": "Són les dues i tinc dues hores lliures."
+      },
+      {
+        "wrong": "*trenta i cinc / *vint-i-dos euros → *vintidos / *dos cents",
+        "correct": "trenta-cinc / vint-i-dos / dos-cents (Regla D-U-C)",
+        "explanation": "Recuerda D-U-C: solo los 20 llevan '-i-' ('vint-i-cinc'); de 31 a 99 llevan guion sin 'i' ('trenta-cinc', 'quaranta-vuit'); y las centenas llevan guion ('dos-cents', 'dues-centes').",
+        "speak": "Vint-i-cinc, trenta-cinc i dues-centes."
+      },
+      {
+        "wrong": "*En dilluns tinc reunió / *El 14 de abril",
+        "correct": "Dilluns tinc reunió / El catorze d'abril",
+        "explanation": "Los días de la semana para una cita concreta van sin preposición ('Dilluns tinc reunió', nunca '*En dilluns'), y 'de' se apostrofa ante 'abril', 'agost' y 'octubre' ('d'abril', 'd'agost', 'd'octubre').",
+        "speak": "Dilluns catorze d'abril tinc reunió."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "un quart de...",
+        "pron": "[uŋ kwárd də]",
+        "translation": "y cuarto (de la hora anterior)",
+        "pos": "expr.",
+        "example": "És un quart de deu, o sigui, les 9:15.",
+        "exampleEs": "Son las nueve y cuarto, o sea, las 9:15.",
+        "speak": "un quart de deu",
+        "speakExample": "És un quart de deu."
+      },
+      {
+        "term": "dos quarts de...",
+        "pron": "[dós kwárts də]",
+        "translation": "y media (de la hora anterior)",
+        "pos": "expr.",
+        "example": "Quedem a dos quarts de vuit (7:30) al metro.",
+        "exampleEs": "Quedamos a las siete y media en el metro.",
+        "speak": "dos quarts de vuit",
+        "speakExample": "Quedem a dos quarts de vuit al metro."
+      },
+      {
+        "term": "tres quarts de...",
+        "pron": "[trɛ́s kwárts də]",
+        "translation": "menos cuarto (de la hora nombrada)",
+        "pos": "expr.",
+        "example": "La pel·lícula comença a tres quarts de nou (8:45).",
+        "exampleEs": "La película empieza a las nueve menos cuarto (8:45).",
+        "speak": "tres quarts de nou",
+        "speakExample": "La pel·lícula comença a tres quarts de nou."
+      },
+      {
+        "term": "i cinc / menys cinc",
+        "pron": "[i síŋ] / [mɛ́ɲs síŋ]",
+        "translation": "+5 min / -5 min sobre un cuarto",
+        "pos": "expr.",
+        "example": "Són dos quarts i cinc de sis (5:35).",
+        "exampleEs": "Son las cinco y treinta y cinco (5:35).",
+        "speak": "dos quarts i cinc de sis",
+        "speakExample": "Són dos quarts i cinc de sis."
+      },
+      {
+        "term": "en punt",
+        "pron": "[əm pún]",
+        "translation": "en punto",
+        "pos": "expr.",
+        "example": "La classe comença a les sis en punt.",
+        "exampleEs": "La clase empieza a las seis en punto.",
+        "speak": "en punt",
+        "speakExample": "La classe comença a les sis en punt."
+      },
+      {
+        "term": "migdia",
+        "pron": "[mid-ʒí-ə]",
+        "translation": "mediodía (12:00 / franja 12–15h)",
+        "pos": "nom m.",
+        "example": "Al migdia dinem junts a la terrassa.",
+        "exampleEs": "Al mediodía comemos juntos en la terraza.",
+        "speak": "migdia",
+        "speakExample": "Al migdia dinem junts a la terrassa."
+      },
+      {
+        "term": "vespre",
+        "pron": "[bɛ́s-prə]",
+        "translation": "tarde-noche / atardecer (20–22h)",
+        "pos": "nom m.",
+        "example": "Al vespre passejo pel barri abans de sopar.",
+        "exampleEs": "Al atardecer paseo por el barrio antes de cenar.",
+        "speak": "al vespre",
+        "speakExample": "Al vespre passejo pel barri abans de sopar."
+      },
+      {
+        "term": "mitjanit",
+        "pron": "[mid-ʒə-nít]",
+        "translation": "medianoche (00:00)",
+        "pos": "nom f.",
+        "example": "Els divendres el metro funciona fins passades les dues, més enllà de mitjanit.",
+        "exampleEs": "Los viernes el metro funciona hasta pasadas las dos, más allá de medianoche.",
+        "speak": "mitjanit",
+        "speakExample": "El metro funciona fins a mitjanit entre setmana."
+      },
+      {
+        "term": "dilluns / dimecres / divendres",
+        "pron": "[di-ʎúns] / [di-mɛ́-krəs] / [di-βɛ́n-drəs]",
+        "translation": "lunes / miércoles / viernes",
+        "pos": "nom m.",
+        "example": "Els dilluns i els dimecres treballo des de casa.",
+        "exampleEs": "Los lunes y los miércoles trabajo desde casa.",
+        "speak": "dilluns, dimecres, divendres",
+        "speakExample": "Els dilluns i els dimecres treballo des de casa."
+      },
+      {
+        "term": "dissabte / diumenge",
+        "pron": "[di-sáp-tə] / [diw-mɛ́n-ʒə]",
+        "translation": "sábado / domingo",
+        "pos": "nom m.",
+        "example": "Dissabte anem al mercat i diumenge a la platja.",
+        "exampleEs": "El sábado vamos al mercado y el domingo a la playa.",
+        "speak": "dissabte i diumenge",
+        "speakExample": "Dissabte anem al mercat i diumenge a la platja."
+      },
+      {
+        "term": "cap a",
+        "pron": "[káp ə]",
+        "translation": "hacia / sobre (hora aproximada)",
+        "pos": "prep.",
+        "example": "Arribo a casa cap a tres quarts de set.",
+        "exampleEs": "Llego a casa sobre las siete menos cuarto (18:45).",
+        "speak": "cap a tres quarts de set",
+        "speakExample": "Arribo a casa cap a tres quarts de set."
+      },
+      {
+        "term": "quedar",
+        "pron": "[kə-ðá]",
+        "translation": "quedar (citarse con alguien)",
+        "pos": "verb",
+        "example": "A quina hora quedem demà al vespre?",
+        "exampleEs": "¿A qué hora quedamos mañana por la noche?",
+        "speak": "quedar",
+        "speakExample": "A quina hora quedem demà al vespre?"
+      },
+      {
+        "term": "aniversari",
+        "pron": "[ə-ni-βər-sá-ri]",
+        "translation": "cumpleaños / aniversario",
+        "pos": "nom m.",
+        "example": "El meu aniversari és el divuit d'octubre.",
+        "exampleEs": "Mi cumpleaños es el dieciocho de octubre.",
+        "speak": "aniversari",
+        "speakExample": "El meu aniversari és el divuit d'octubre."
+      },
+      {
+        "term": "dues",
+        "pron": "[dú-əs]",
+        "translation": "dos (femenino)",
+        "pos": "num. f.",
+        "example": "La reunió dura dues hores i acaba a dos quarts de dues.",
+        "exampleEs": "La reunión dura dos horas y termina a la una y media.",
+        "speak": "dues hores",
+        "speakExample": "La reunió dura dues hores."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Una setmana plena de cites a Barcelona",
+    "context": "Agenda semanal · Trabajo, CAP y amigos",
+    "paragraphs": [
+      {
+        "ca": "Aquesta setmana és molt intensa i miro l'agenda cada matí per no arribar tard enlloc. Dilluns tinc una reunió important a l'oficina a dos quarts de deu del matí, així que agafo el metro a tres quarts de nou. Al migdia dinem amb l'equip a dos quarts de dues al restaurant de la cantonada.",
+        "es": "Esta semana es muy intensa y miro la agenda cada mañana para no llegar tarde a ningún sitio. El lunes tengo una reunión importante en la oficina a las nueve y media de la mañana (9:30), así que cojo el metro a las nueve menos cuarto (8:45). Al mediodía comemos con el equipo a la una y media (13:30) en el restaurante de la esquina.",
+        "speak": "Aquesta setmana és molt intensa i miro l'agenda cada matí per no arribar tard enlloc. Dilluns tinc una reunió important a l'oficina a dos quarts de deu del matí, així que agafo el metro a tres quarts de nou. Al migdia dinem amb l'equip a dos quarts de dues al restaurant de la cantonada."
+      },
+      {
+        "ca": "Dimecres tinc visita al CAP a un quart d'onze. Abans em confonia sempre amb les hores catalanes i arribava una hora tard o una hora d'hora, però ara ja penso automàticament en quarts cap a l'hora següent: un quart d'onze són les deu i quart! A la tarda faig classe de català de sis a dos quarts de vuit.",
+        "es": "El miércoles tengo visita en el CAP a las diez y cuarto (10:15). Antes me confundía siempre con las horas catalanas y llegaba una hora tarde o una hora temprano, pero ahora ya pienso automáticamente en cuartos hacia la hora siguiente: ¡'un quart d'onze' son las diez y cuarto! Por la tarde tengo clase de catalán de seis a siete y media (18:00–19:30).",
+        "speak": "Dimecres tinc visita al CAP a un quart d'onze. Abans em confonia sempre amb les hores catalanes i arribava una hora tard o una hora d'hora, però ara ja penso automàticament en quarts cap a l'hora següent: un quart d'onze són les deu i quart! A la tarda faig classe de català de sis a dos quarts de vuit."
+      },
+      {
+        "ca": "Per fi, divendres vint-i-cinc d'abril és l'aniversari de la meva amiga Laia. Hem quedat a dos quarts i cinc de nou del vespre davant del cine Verdi de Gràcia. Quan ja domines el rellotge català, organitzar la setmana amb amics és molt més fàcil!",
+        "es": "Por fin, el viernes veinticinco de abril es el cumpleaños de mi amiga Laia. Hemos quedado a las ocho y treinta y cinco de la tarde-noche (20:35) delante del cine Verdi de Gràcia. Cuando ya dominas el reloj catalán, ¡organizar la semana con amigos es mucho más fácil!",
+        "speak": "Per fi, divendres vint-i-cinc d'abril és l'aniversari de la meva amiga Laia. Hem quedat a dos quarts i cinc de nou del vespre davant del cine Verdi de Gràcia. Quan ja domines el rellotge català, organitzar la setmana amb amics és molt més fàcil!"
+      }
+    ],
+    "glossary": [
+      { "word": "dos quarts de deu", "meaning": "las nueve y media (9:30)", "note": "Dos cuartos camino de las 10." },
+      { "word": "tres quarts de nou", "meaning": "las nueve menos cuarto (8:45)", "note": "Tres cuartos camino de las 9." },
+      { "word": "dos quarts de dues", "meaning": "la una y media (13:30)", "note": "Femenino obligatorio 'dues'." },
+      { "word": "un quart d'onze", "meaning": "las diez y cuarto (10:15)", "note": "Apóstrofe obligatorio en 'd'onze'." },
+      { "word": "vint-i-cinc", "meaning": "veinticinco (25)", "note": "Regla D-U-C: los veinte llevan '-i-'." },
+      { "word": "dos quarts i cinc de nou", "meaning": "las ocho y treinta y cinco (20:35)", "note": "Dos cuartos de nueve (20:30) + 5 minutos." }
+    ],
+    "comprehension": [
+      {
+        "id": "a1-u05-q1",
+        "question": "A quina hora digital comença la reunió de dilluns al matí ('a dos quarts de deu')?",
+        "options": ["A les 10:30", "A les 9:30", "A les 9:15"],
+        "correctIndex": 1,
+        "explanation": "'dos quarts de deu' son dos cuartos camino de las diez, es decir, las 9:30."
+      },
+      {
+        "id": "a1-u05-q2",
+        "question": "A quina hora digital té visita al CAP dimecres ('a un quart d'onze')?",
+        "options": ["A les 10:15", "A les 11:15", "A les 10:45"],
+        "correctIndex": 0,
+        "explanation": "'un quart d'onze' es un cuarto camino de las once, es decir, las 10:15."
+      },
+      {
+        "id": "a1-u05-q3",
+        "question": "A quina hora exacta han quedat divendres davant del cine Verdi ('a dos quarts i cinc de nou del vespre')?",
+        "options": ["A les 21:35", "A les 20:25", "A les 20:35"],
+        "correctIndex": 2,
+        "explanation": "'dos quarts de nou' = 20:30; añadiendo 'i cinc' (+5 minutos) son las 20:35."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a1-u05-mp1",
+        "instruction": "Distingue el reloj catalán entre 'un quart' (verbo singular) y 'dos quarts' (verbo plural)",
+        "pair": [
+          { "text": "És un quart de vuit", "pron": "[éz uŋ kwárd də βújt]", "meaning": "Son las 7:15 (singular: És)", "speak": "És un quart de vuit" },
+          { "text": "Són dos quarts de vuit", "pron": "[són dós kwárts də βújt]", "meaning": "Son las 7:30 (plural: Són)", "speak": "Són dos quarts de vuit" }
+        ],
+        "targetIndex": 1,
+        "explanation": "'un quart' va con 'És'; 'dos quarts' y 'tres quarts' van siempre con 'Són'."
+      },
+      {
+        "id": "a1-u05-mp2",
+        "instruction": "Escucha la diferencia exacta de 10 minutos entre 'menys cinc' y 'i cinc'",
+        "pair": [
+          { "text": "dos quarts menys cinc de quatre", "pron": "[dós kwárts mɛ́ɲs síŋ də kwá-trə]", "meaning": "3:25 (5 min antes de 3:30)", "speak": "Són dos quarts menys cinc de quatre" },
+          { "text": "dos quarts i cinc de quatre", "pron": "[dós kwárts i síŋ də kwá-trə]", "meaning": "3:35 (5 min después de 3:30)", "speak": "Són dos quarts i cinc de quatre" }
+        ],
+        "targetIndex": 0,
+        "explanation": "Respecto a 'dos quarts de quatre' (3:30), 'menys cinc' resta 5 minutos (3:25) e 'i cinc' suma 5 minutos (3:35)."
+      },
+      {
+        "id": "a1-u05-mp3",
+        "instruction": "Escucha el contraste de género y sonido en 'dos' [dós] vs 'dues' [dú-əs]",
+        "pair": [
+          { "text": "dos euros", "pron": "[dóz ɛ́w-rus]", "meaning": "dos euros (masculino)", "speak": "dos euros" },
+          { "text": "dues hores", "pron": "[dú-əz ɔ́-rəs]", "meaning": "dos horas (femenino)", "speak": "dues hores" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Con palabras femeninas ('hores', 'persones', 'les dues') es obligatorio usar 'dues'."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a1-u05-c1",
+        "context": "Quedando para cenar en Barcelona usando el reloj catalán.",
+        "lines": [
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "Quina hora és ara? — ___ un quart de set (6:15).",
+            "answer": "És",
+            "accepted": ["És", "és"],
+            "hint": "Con 'un quart' el verbo 'ser' va en singular (con diacrítico)"
+          },
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "Encara tenim temps! A quina hora quedem per sopar? A dos quarts de ___ (8:30)?",
+            "answer": "nou",
+            "accepted": ["nou"],
+            "hint": "8:30 = dos cuartos hacia las..."
+          },
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "Millor quinze minuts més tard, a ___ quarts de nou (8:45) del vespre.",
+            "answer": "tres",
+            "accepted": ["tres"],
+            "hint": "8:45 = ___ quarts de nou"
+          },
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "Perfecte! I el tren de tornada surt a un quart ___ (12:15) de la nit.",
+            "answer": "d'una",
+            "accepted": ["d'una"],
+            "hint": "de + una con apóstrofe obligatorio"
+          }
+        ]
+      },
+      {
+        "id": "a1-u05-c2",
+        "context": "Confirmando citas de trabajo y fechas por teléfono.",
+        "lines": [
+          {
+            "speaker": "Martí",
+            "gender": "m",
+            "text": "Bon dia! Volia confirmar la cita de ___ (miércoles) a les 10:20.",
+            "answer": "dimecres",
+            "accepted": ["dimecres"],
+            "hint": "Miércoles en catalán"
+          },
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Sí, aquí la tinc: a un quart ___ cinc d'onze (10:20).",
+            "answer": "i",
+            "accepted": ["i"],
+            "hint": "10:15 + 5 minutos = un quart ___ cinc d'onze"
+          },
+          {
+            "speaker": "Martí",
+            "gender": "m",
+            "text": "Molt bé, la visita dura ___ hores o només una?",
+            "answer": "dues",
+            "accepted": ["dues"],
+            "hint": "Femenino de 'dos' concordando con 'hores'"
+          },
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Només una hora: acabarem a un quart i cinc de dotze, el dia ___ (24) d'abril.",
+            "answer": "vint-i-quatre",
+            "accepted": ["vint-i-quatre"],
+            "hint": "24 en letras (recuerda los guiones de la regla D-U-C)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a1-u05-wt1",
+        "prompt": "Quedamos a las siete y media (7:30) delante del metro.",
+        "tiles": ["de vuit", "davant", "dos quarts", "Quedem a", "del metro."],
+        "answer": "Quedem a dos quarts de vuit davant del metro.",
+        "speak": "Quedem a dos quarts de vuit davant del metro."
+      },
+      {
+        "id": "a1-u05-wt2",
+        "prompt": "Son las nueve y veinticinco (9:25) de la mañana.",
+        "tiles": ["menys cinc", "de deu", "Són dos quarts", "del matí."],
+        "answer": "Són dos quarts menys cinc de deu del matí.",
+        "speak": "Són dos quarts menys cinc de deu del matí."
+      },
+      {
+        "id": "a1-u05-wt3",
+        "prompt": "La clase empieza a las diez y cuarto (10:15).",
+        "tiles": ["comença", "d'onze.", "La classe", "a un quart"],
+        "answer": "La classe comença a un quart d'onze.",
+        "speak": "La classe comença a un quart d'onze."
+      },
+      {
+        "id": "a1-u05-wt4",
+        "prompt": "Hoy es miércoles veintitrés de abril.",
+        "tiles": ["d'abril.", "dimecres", "Avui som", "vint-i-tres"],
+        "answer": "Avui som dimecres vint-i-tres d'abril.",
+        "speak": "Avui som dimecres vint-i-tres d'abril."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a1-u05-es1",
+        "sentence": "Quedem als dos quarts de vuit a la plaça de Gràcia?",
+        "wrongSegment": "als dos quarts",
+        "correction": "a dos quarts",
+        "accepted": ["a dos quarts"],
+        "explanation": "Delante de 'un/dos/tres quarts' nunca se pone artículo ('a dos quarts de vuit', jamás '*als dos quarts')."
+      },
+      {
+        "id": "a1-u05-es2",
+        "sentence": "Ara mateix són un quart de deu del matí.",
+        "wrongSegment": "són un quart",
+        "correction": "és un quart",
+        "accepted": ["és un quart"],
+        "explanation": "'un quart' es singular y exige el verbo en singular: 'És un quart de deu'."
+      },
+      {
+        "id": "a1-u05-es3",
+        "sentence": "La pel·lícula comença a dos quarts de dos i dura dues hores.",
+        "wrongSegment": "de dos",
+        "correction": "de dues",
+        "accepted": ["de dues"],
+        "explanation": "Las horas son femeninas en catalán: siempre se dice 'dues' ('les dues', 'dos quarts de dues')."
+      },
+      {
+        "id": "a1-u05-es4",
+        "sentence": "Tinc trenta i cinc anys i visc a Barcelona.",
+        "wrongSegment": "trenta i cinc",
+        "correction": "trenta-cinc",
+        "accepted": ["trenta-cinc"],
+        "explanation": "Según la regla D-U-C, solo los números del 21 al 29 llevan '-i-'; del 31 al 99 van solo con guion: 'trenta-cinc'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a1-u05-tr1",
+        "instruction": "Pasa esta hora digital al sistema catalán tradicional completo: 7:30",
+        "source": "Són les 7:30 del matí.",
+        "target": "Són dos quarts de vuit del matí.",
+        "accepted": [
+          "Són dos quarts de vuit del matí.",
+          "Són dos quarts de vuit del matí"
+        ],
+        "hint": "7:30 = dos cuartos hacia las 8 ('dos quarts de vuit')",
+        "speak": "Són dos quarts de vuit del matí."
+      },
+      {
+        "id": "a1-u05-tr2",
+        "instruction": "Pasa esta hora digital al sistema catalán tradicional: 10:15 (atento al singular y al apóstrofe)",
+        "source": "Són les 10:15.",
+        "target": "És un quart d'onze.",
+        "accepted": [
+          "És un quart d'onze.",
+          "És un quart d'onze"
+        ],
+        "hint": "Verbo singular 'És' + un quart + d'onze",
+        "speak": "És un quart d'onze."
+      },
+      {
+        "id": "a1-u05-tr3",
+        "instruction": "Suma 5 minutos a las 6:30 ('dos quarts de set') usando 'i cinc'",
+        "source": "Quedem a dos quarts de set (6:30).",
+        "target": "Quedem a dos quarts i cinc de set.",
+        "accepted": [
+          "Quedem a dos quarts i cinc de set.",
+          "Quedem a dos quarts i cinc de set"
+        ],
+        "hint": "6:35 = a dos quarts i cinc de set",
+        "speak": "Quedem a dos quarts i cinc de set."
+      },
+      {
+        "id": "a1-u05-tr4",
+        "instruction": "Resta 5 minutos a las 8:45 ('tres quarts de nou') usando 'menys cinc'",
+        "source": "El tren arriba a tres quarts de nou (8:45).",
+        "target": "El tren arriba a tres quarts menys cinc de nou.",
+        "accepted": [
+          "El tren arriba a tres quarts menys cinc de nou.",
+          "El tren arriba a tres quarts menys cinc de nou"
+        ],
+        "hint": "8:40 = a tres quarts menys cinc de nou",
+        "speak": "El tren arriba a tres quarts menys cinc de nou."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a1-u05-d1",
+        "audioText": "Quedem a dos quarts de nou del vespre.",
+        "accepted": [
+          "Quedem a dos quarts de nou del vespre",
+          "Quedem a dos quarts de nou del vespre."
+        ],
+        "hint": "'a dos quarts de nou' sin artículo delante de dos quarts (20:30).",
+        "es": "Quedamos a las ocho y media de la tarde-noche (20:30)."
+      },
+      {
+        "id": "a1-u05-d2",
+        "audioText": "És un quart i cinc de nou del matí.",
+        "accepted": [
+          "És un quart i cinc de nou del matí",
+          "És un quart i cinc de nou del matí."
+        ],
+        "hint": "8:20: verbo singular 'És' + un quart i cinc de nou.",
+        "es": "Son las ocho y veinte de la mañana."
+      },
+      {
+        "id": "a1-u05-d3",
+        "audioText": "La reunió acaba a tres quarts d'una.",
+        "accepted": [
+          "La reunió acaba a tres quarts d'una",
+          "La reunió acaba a tres quarts d'una."
+        ],
+        "hint": "12:45: tres quarts d'una (con apóstrofe).",
+        "es": "La reunión termina a la una menos cuarto (12:45)."
+      },
+      {
+        "id": "a1-u05-d4",
+        "audioText": "Divendres vint-i-cinc d'abril tinc dues hores lliures.",
+        "accepted": [
+          "Divendres vint-i-cinc d'abril tinc dues hores lliures",
+          "Divendres vint-i-cinc d'abril tinc dues hores lliures."
+        ],
+        "hint": "Guiones en 'vint-i-cinc', apóstrofe en 'd'abril' y femenino 'dues'.",
+        "es": "El viernes veinticinco de abril tengo dos horas libres."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a1-u05-rt1",
+        "es": "¿Qué hora es? Son las ocho y media (8:30).",
+        "accepted": [
+          "Quina hora és? Són dos quarts de nou.",
+          "Quina hora és? Són dos quarts de nou"
+        ],
+        "hint": "8:30 = dos cuartos camino de las 9 ('Són dos quarts de nou').",
+        "speak": "Quina hora és? Són dos quarts de nou."
+      },
+      {
+        "id": "a1-u05-rt2",
+        "es": "La clase empieza a las seis y cuarto (6:15).",
+        "accepted": [
+          "La classe comença a un quart de set.",
+          "La classe comença a un quart de set"
+        ],
+        "hint": "6:15 = a un quart de set (sin artículo).",
+        "speak": "La classe comença a un quart de set."
+      },
+      {
+        "id": "a1-u05-rt3",
+        "es": "Quedamos a las nueve menos cuarto (8:45) de la noche-tarde (vespre).",
+        "accepted": [
+          "Quedem a tres quarts de nou del vespre.",
+          "Quedem a tres quarts de nou del vespre"
+        ],
+        "hint": "8:45 = a tres quarts de nou del vespre.",
+        "speak": "Quedem a tres quarts de nou del vespre."
+      },
+      {
+        "id": "a1-u05-rt4",
+        "es": "Son las doce y treinta y cinco (12:35).",
+        "accepted": [
+          "Són dos quarts i cinc d'una.",
+          "Són dos quarts i cinc d'una"
+        ],
+        "hint": "12:30 = dos quarts d'una; +5 min = 'dos quarts i cinc d'una'.",
+        "speak": "Són dos quarts i cinc d'una."
+      },
+      {
+        "id": "a1-u05-rt5",
+        "es": "El lunes tengo visita en el CAP a las diez menos veinticinco (9:35).",
+        "accepted": [
+          "Dilluns tinc visita al CAP a dos quarts i cinc de deu.",
+          "Dilluns tinc visita al CAP a dos quarts i cinc de deu"
+        ],
+        "hint": "9:35 = dos quarts i cinc de deu; 'dilluns' sin preposición.",
+        "speak": "Dilluns tinc visita al CAP a dos quarts i cinc de deu."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Hola Jordi! Fem un cafè aquesta setmana? Quan et va bé?",
+        "es": "¡Hola Jordi! ¿Tomamos un café esta semana? ¿Cuándo te va bien?",
+        "pron": "[ɔ́-lə ʒɔ́r-ði! fɛ́m uŋ kə-fɛ́ ə-kɛ́s-tə səm-má-nə? kwán ət βá βé?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "I tant! Dilluns i dimarts acabo tard, però dimecres tinc la tarda lliure.",
+        "es": "¡Por supuesto! El lunes y el martes acabo tarde, pero el miércoles tengo la tarde libre.",
+        "pron": "[i tán! di-ʎúnz i ði-márs ə-ká-βu tárt, pə-rɔ́ ði-mɛ́-krəs tíŋ lə tár-ðə ʎíw-rə]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Perfecte! Quedem dimecres a dos quarts de sis davant de la biblioteca?",
+        "es": "¡Perfecto! ¿Quedamos el miércoles a las cinco y media (17:30) delante de la biblioteca?",
+        "pron": "[pər-fɛ́k-tə! kə-ðɛ́m di-mɛ́-krəz ə ðós kwárts də síz də-βán də lə βi-βlju-tɛ́-kə?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Espera, a dos quarts de sis són les cinc i mitja, oi? Jo surto del despatx a un quart de sis.",
+        "es": "Espera, 'dos quarts de sis' son las cinco y media, ¿verdad? Yo salgo del despacho a las cinco y cuarto (17:15).",
+        "pron": "[əs-pé-rə, ə ðós kwárts də sís són ləs síŋg i míd-ʒə, ɔ́j? ʒɔ́ súr-tu ðəl dəs-pátʃ ə uŋ kwárd də sís]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Exacte! Doncs si vols anem sense pressa i quedem a dos quarts i cinc de sis, a les 17:35.",
+        "es": "¡Exacto! Pues si quieres vamos sin prisa y quedamos a las cinco y treinta y cinco, a las 17:35.",
+        "pron": "[əg-zák-tə! dɔ́ns si βɔ́lz ə-nɛ́m sɛ́n-sə prɛ́-sə i kə-ðɛ́m ə ðós kwárts i síŋ də sís]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Genial! I així tenim temps fins a tres quarts de vuit, que he d'agafar el tren.",
+        "es": "¡Genial! Y así tenemos tiempo hasta las ocho menos cuarto (19:45), que tengo que coger el tren.",
+        "pron": "[ʒə-njál! i ə-ʃí tə-ním téms finz ə trɛ́s kwárts də βújt, kə ɛ́ ðə-ɣə-fá əl trɛ́n]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Tracte fet! Ens veiem dimecres a dos quarts i cinc de sis. Fins aviat!",
+        "es": "¡Trato hecho! Nos vemos el miércoles a las cinco y treinta y cinco. ¡Hasta pronto!",
+        "pron": "[trák-tə fét! ənz βə-jɛ́m di-mɛ́-krəz ə ðós kwárts i síŋ də sís. finz ə-βját!]"
+      }
+    ],
+    "shadowingTips": "El truco de oro para automatizar el reloj catalán en voz alta es mirar tu reloj real cada vez que cambie la hora y decirla en voz alta en catalán: 'És un quart de...', 'Són dos quarts de...', 'Són tres quarts de...'. En Shadowing practica enlazar 'a dos quarts i cinc de sis' sin pausas artificiales.",
+    "ai_prompts": {
+      "roleplay": "Actúa como una amiga de Barcelona que intenta cuadrar tres planes conmigo esta semana (un café, una película y una cena) usando SIEMPRE el sistema horario catalán tradicional (un quart, dos quarts, tres quarts, i cinc, menys cinc). Pídeme que te confirme la hora en formato digital en español o que proponga otra hora en catalán, y corrígeme enseguida si me baila una hora.",
+      "bilingual_quiz": "Hazme un entrenamiento intensivo de 10 horas aleatorias (por ejemplo 7:15, 8:30, 10:45, 12:20, 15:35, 19:25, 20:50). Dime una hora digital cada vez y espera a que te la diga en catalán tradicional con la franja del día; luego invierte el juego y dime horas en catalán para que yo acierte la hora digital.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario de tiempo y calendario: un quart de, dos quarts de, tres quarts de, i cinc, menys cinc, en punt, migdia, vespre, mitjanit, dilluns/dimecres/divendres, dissabte/diumenge, cap a, quedar, dues. Pídeme crear una cita realista en Barcelona con cada expresión."
+    }
+  }
+}

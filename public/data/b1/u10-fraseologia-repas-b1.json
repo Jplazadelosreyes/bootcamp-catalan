@@ -1,0 +1,845 @@
+{
+  "id": "b1-u10",
+  "level": "B1",
+  "cpnlEquivalence": "CPNL · Certificat Elemental (B1)",
+  "unitNumber": 10,
+  "title": "Fraseología Cotidiana y Repaso Integrador B1",
+  "subtitle": "Modismos reales de Cataluña (fer un cop d'ull, posar-se les piles, anar de bòlit) y cierre Elemental",
+  "estimatedMinutes": 40,
+  "objective": "Incorporar modismos genuinos del día a día en Cataluña para sonar natural y consolidar todos los pilares gramaticales del Certificat Elemental (B1): pasados, condicional, subjuntivo, pronoms febles, relativos, conectores y régimen verbal.",
+  "theory": {
+    "summary": "La fraseología es el puente entre hablar un catalán correcto y hablar un catalán vivo. Expresiones como 'fer un cop d'ull', 'anar de bòlit', 'tocar el dos' o 'fer mans i mànigues' se escuchan cada día en oficinas, bares y pisos de Barcelona. En esta unidad de cierre del Nivel B1 las combinaremos además con un repaso integrador de toda la gramática clave del Certificat Elemental.",
+    "phoneticFocus": {
+      "title": "Acentuación y enlaces en los modismos catalanes",
+      "rule": "Presta atención a las vocales abiertas de 'bòlit' [bɔ́-lit] y 'cop' [kɔ́p], a la palatal 'll' de 'ull' [úʎ], al ensordecimiento y caída de la -t final tras -n en 'capdamunt' [kab-də-mún], y a la ó cerrada de 'dos' [dós] en 'tocar el dos'.",
+      "examples": [
+        {
+          "ca": "fer un cop d'ull",
+          "pron": "[fé uŋ kɔ́p dúʎ]",
+          "es": "echar un vistazo",
+          "note": "'cop' lleva ò abierta [ɔ́]; 'ull' acaba en sonido palatal [ʎ].",
+          "speak": "Hi pots fer un cop d'ull?"
+        },
+        {
+          "ca": "anar de bòlit",
+          "pron": "[ə-ná ðə βɔ́-lit]",
+          "es": "ir de cabeza / saturado",
+          "note": "'bòlit' es llana con ò abierta [ɔ́] y -t final audible.",
+          "speak": "Aquesta setmana vaig de bòlit."
+        },
+        {
+          "ca": "fer mans i mànigues",
+          "pron": "[fé mánz i má-ni-ɣəs]",
+          "es": "hacer lo imposible",
+          "note": "'mànigues' es esdrújula con -s final sonora antes de vocal y 'gu' suave [ɣ].",
+          "speak": "Hem fet mans i mànigues per acabar-ho."
+        },
+        {
+          "ca": "estar fins al capdamunt",
+          "pron": "[əs-tá finz əl kab-də-mún]",
+          "es": "estar harto / hasta la coronilla",
+          "note": "En 'capdamunt', la -p se sonoriza ante d y la -t final tras -n es muda.",
+          "speak": "Estic fins al capdamunt d'aquest soroll."
+        },
+        {
+          "ca": "tocar el dos",
+          "pron": "[tu-ká əl dós]",
+          "es": "largarse / irse rápido",
+          "note": "La o átona de 'tocar' suena [u], la -r final es muda y 'dos' tiene ó cerrada [ó].",
+          "speak": "Ja és tard, toquem el dos!"
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "b1-u10-t1",
+        "title": "Fraseología del trabajo y el ritmo diario",
+        "headers": ["Modismo catalán", "Significado en ES", "Ejemplo cotidiano"],
+        "rows": [
+          {
+            "cells": ["fer un cop d'ull (a)", "echar un vistazo (a)", "Fes un cop d'ull a l'informe abans de la reunió."],
+            "pron": "[fɛ́z uŋ kɔ́p dúʎ]",
+            "es": "Echa un vistazo al informe antes de la reunión.",
+            "speak": "Fes un cop d'ull a l'informe abans de la reunió."
+          },
+          {
+            "cells": ["anar de bòlit", "ir de cabeza / ir desbordado", "Aquest mes anem de bòlit amb dos projectes alhora."],
+            "pron": "[ə-nɛ́m də βɔ́-lit]",
+            "es": "Este mes vamos de cabeza con dos proyectos a la vez.",
+            "speak": "Aquest mes anem de bòlit amb dos projectes alhora."
+          },
+          {
+            "cells": ["posar-se les piles", "ponerse las pilas / aplicarse", "Ens hem de posar les piles si volem acabar divendres."],
+            "pron": "[pu-zár-sə ləs pí-ləs]",
+            "es": "Nos tenemos que poner las pilas si queremos acabar el viernes.",
+            "speak": "Ens hem de posar les piles si volem acabar divendres."
+          },
+          {
+            "cells": ["fer mans i mànigues", "hacer lo imposible / mover cielo y tierra", "Va fer mans i mànigues per trobar entrades del concert."],
+            "pron": "[fé mánz i má-ni-ɣəs]",
+            "es": "Hizo lo imposible para encontrar entradas del concierto.",
+            "speak": "Va fer mans i mànigues per trobar entrades del concert."
+          },
+          {
+            "cells": ["pagar els plats trencats", "pagar los platos rotos", "Quan falla la logística, sempre paguem els plats trencats nosaltres."],
+            "pron": "[pə-ɣá əls pláts trəŋ-káts]",
+            "es": "Cuando falla la logística, siempre pagamos los platos rotos nosotros.",
+            "speak": "Quan falla la logística, sempre paguem els plats trencats nosaltres."
+          }
+        ]
+      },
+      {
+        "id": "b1-u10-t2",
+        "title": "Fraseología expresiva y conversación coloquial",
+        "headers": ["Modismo catalán", "Significado en ES", "Ejemplo real"],
+        "rows": [
+          {
+            "cells": ["tocar el dos", "largarse / pirarse", "Són les onze i demà matino; toco el dos cap a casa."],
+            "pron": "[tu-ká əl dós]",
+            "es": "Son las once y mañana madrugo; me largo a casa.",
+            "speak": "Són les onze i demà matino; toco el dos cap a casa."
+          },
+          {
+            "cells": ["estar fins al capdamunt (de)", "estar harto / hasta las narices", "Estic fins al capdamunt de les obres del carrer."],
+            "pron": "[əs-tá finz əl kab-də-mún]",
+            "es": "Estoy harto de las obras de la calle.",
+            "speak": "Estic fins al capdamunt de les obres del carrer."
+          },
+          {
+            "cells": ["ser bufat / bufada", "ser pan comido / chupado", "Després de practicar tant, aquest exercici és bufat!"],
+            "pron": "[sé βu-fát]",
+            "es": "¡Después de practicar tanto, este ejercicio está chupado!",
+            "speak": "Després de practicar tant, aquest exercici és bufat!"
+          },
+          {
+            "cells": ["fer un pensament", "decidirse de una vez", "Hauríem de fer un pensament i reservar el vol avui."],
+            "pron": "[fé um pən-sə-mén]",
+            "es": "Deberíamos decidirnos de una vez y reservar el vuelo hoy.",
+            "speak": "Hauríem de fer un pensament i reservar el vol avui."
+          },
+          {
+            "cells": ["treure's el barret", "quitarse el sombrero (admiración)", "Em trec el barret davant de la paciència que tens."],
+            "pron": "[trɛ́w-rəs əl βə-rɛ́t]",
+            "es": "Me quito el sombrero ante la paciencia que tienes.",
+            "speak": "Em trec el barret davant de la paciència que tens."
+          }
+        ]
+      },
+      {
+        "id": "b1-u10-t3",
+        "title": "Repaso integrador: los 6 pilares del Nivel B1 (Elemental)",
+        "headers": ["Pilar B1", "Regla esencial", "Ejemplo integrador"],
+        "rows": [
+          {
+            "cells": ["Pasados + pluscuamperfecto", "vaig + inf. / he + part. / -ava,-ia / havia + part.", "Quan vaig arribar, ja havien començat la reunió."],
+            "pron": "[kwám bádʒ ə-ri-βá ʒá ə-βí-əŋ ku-mən-sát]",
+            "es": "Cuando llegué, ya habían empezado la reunión.",
+            "speak": "Quan vaig arribar, ja havien començat la reunió."
+          },
+          {
+            "cells": ["Condicional y subjuntivo", "podries, m'agradaria / cal que facis, quan arribis", "T'agrairia que hi fessis un cop d'ull quan tinguis temps."],
+            "pron": "[tə-ɣrə-i-rí-ə kə i fé-siz uŋ kɔ́p dúʎ]",
+            "es": "Te agradecería que le echaras un vistazo cuando tengas tiempo.",
+            "speak": "T'agrairia que hi fessis un cop d'ull quan tinguis temps."
+          },
+          {
+            "cells": ["Pronoms febles combinados", "m'ho, te'n, li ho, els ho, se'n, n'hi", "Si tens dubtes sobre l'informe, te'ls resolc ara mateix."],
+            "pron": "[təls rə-zɔ́lk á-rə mə-téʃ]",
+            "es": "Si tienes dudas sobre el informe, te las resuelvo ahora mismo.",
+            "speak": "Si tens dubtes sobre l'informe, te'ls resolc ara mateix."
+          },
+          {
+            "cells": ["Relativos y conectores", "el que, amb qui, de què, on / tot i que, tanmateix, per tant", "El que necessito és calma; tanmateix, avui vaig de bòlit."],
+            "pron": "[əl kə nə-sə-sí-tu és kál-mə]",
+            "es": "Lo que necesito es calma; sin embargo, hoy voy de cabeza.",
+            "speak": "El que necessito és calma; tanmateix, avui vaig de bòlit."
+          },
+          {
+            "cells": ["Régimen verbal y registro", "adonar-se que, pensar a / Benvolgut, termini, vostè", "M'he adonat que el termini acaba demà; ens hem de posar les piles."],
+            "pron": "[mɛ ðu-nát kə əl tər-mí-ni ə-ká-βə ðə-má]",
+            "es": "Me he dado cuenta de que el plazo acaba mañana; tenemos que ponernos las pilas.",
+            "speak": "M'he adonat que el termini acaba demà; ens hem de posar les piles."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Quan tinguis cinc minuts, podries fer un cop d'ull al correu que he preparat?",
+        "es": "Cuando tengas cinco minutos, ¿podrías echar un vistazo al correo que he preparado?",
+        "pron": "[kwán tíŋ-ɡis síŋ mi-núts pu-ðrí-əs fé uŋ kɔ́p dúʎ əl ku-rɛ́w kə é prə-pə-rát?]",
+        "context": "Oficina (subjuntivo + condicional + modismo)",
+        "note": "Combina 'quan + subjuntivo' ('tinguis'), condicional de cortesía y 'fer un cop d'ull'.",
+        "speak": "Quan tinguis cinc minuts, podries fer un cop d'ull al correu que he preparat?"
+      },
+      {
+        "ca": "Aquesta setmana vaig de bòlit; tanmateix, buscaré una estona per dinar plegats.",
+        "es": "Esta semana voy de cabeza; sin embargo, buscaré un rato para comer juntos.",
+        "pron": "[ə-kɛ́s-tə səm-má-nə βádʒ də βɔ́-lit təm-mə-téʃ bus-kə-ré u-nə əs-tó-nə pər di-ná plə-ɣáts]",
+        "context": "Amigos (modismo + conector + léxico genuino)",
+        "note": "'plegats' significa 'juntos' y suena muy natural en Barcelona.",
+        "speak": "Aquesta setmana vaig de bòlit; tanmateix, buscaré una estona per dinar plegats."
+      },
+      {
+        "ca": "Si volem aprovar l'Elemental al juny, cal que ens posem les piles des d'avui.",
+        "es": "Si queremos aprobar el Elemental en junio, hace falta que nos pongamos las pilas desde hoy.",
+        "pron": "[si βu-lɛ́m ə-pru-βá lə-lə-mən-tál əl ʒúɲ kál kə ənz pu-zɛ́m ləs pí-ləs dɛ́z ðə-βúj]",
+        "context": "CPNL (cal que + subjuntivo + modismo)",
+        "note": "'cal que' exige subjuntivo ('ens posem les piles').",
+        "speak": "Si volem aprovar l'Elemental al juny, cal que ens posem les piles des d'avui."
+      },
+      {
+        "ca": "M'he adonat que ja són dos quarts d'onze; per tant, toco el dos abans no perdi l'últim tren.",
+        "es": "Me he dado cuenta de que ya son las diez y media; por lo tanto, me largo antes de que pierda el último tren.",
+        "pron": "[mɛ ðu-nát kə ʒá són dós kwárs dón-zə pər-tán tɔ́-ku əl dós ə-βánz nó pɛ́r-ði lúl-tim trɛ́n]",
+        "context": "Ocio nocturno (régimen + horas + conector + modismo)",
+        "note": "Reúne caída preposicional ('m'he adonat que'), horas catalanas, 'per tant' y 'tocar el dos'.",
+        "speak": "M'he adonat que ja són dos quarts d'onze; per tant, toco el dos abans no perdi l'últim tren."
+      },
+      {
+        "ca": "Els de màrqueting van cometre l'error, però qui va pagar els plats trencats va ser l'equip de suport.",
+        "es": "Los de marketing cometieron el error, pero quien pagó los platos rotos fue el equipo de soporte.",
+        "pron": "[əlz ðə már-kə-tiŋ bám ku-mɛ́-trə lə-ró pə-rɔ́ kí βá pə-ɣá əls pláts trəŋ-káts bá sé lə-kíp də su-pɔ́rt]",
+        "context": "Empresa (relativo 'qui' + perifrástico + modismo)",
+        "note": "'qui' sin antecedente equivale a 'quien / el que' referido a personas.",
+        "speak": "Els de màrqueting van cometre l'error, però qui va pagar els plats trencats va ser l'equip de suport."
+      },
+      {
+        "ca": "Tot i que el termini era molt just, vam fer mans i mànigues perquè el projecte sortís perfecte.",
+        "es": "Aunque el plazo era muy justo, hicimos lo imposible para que el proyecto saliera perfecto.",
+        "pron": "[tót i kə əl tər-mí-ni ɛ́-rə mól ʒúst bám fé mánz i má-ni-ɣəs pər-kɛ́ əl pru-ʒɛ́k-tə sur-tís pər-fɛ́k-tə]",
+        "context": "Proyecto (concesiva + finalidad + modismo)",
+        "note": "Para expresar finalidad usa 'perquè' + subjuntivo (nunca '*per a que').",
+        "speak": "Tot i que el termini era molt just, vam fer mans i mànigues perquè el projecte sortís perfecte."
+      },
+      {
+        "ca": "Estic fins al capdamunt dels retards de Rodalies; hauríem de fer un pensament i buscar pis més a prop.",
+        "es": "Estoy harto de los retrasos de Rodalies; deberíamos decidirnos de una vez y buscar piso más cerca.",
+        "pron": "[əs-tík finz əl kab-də-mún dəlz rə-tárz ðə ru-ðə-lí-əs əw-rí-əm də fé um pən-sə-mén i βus-ká pís méz ə prɔ́p]",
+        "context": "Transporte / Vivienda (dos modismos + condicional)",
+        "note": "'capdamunt' siempre en una palabra; 'fer un pensament' = tomar una decisión postergada.",
+        "speak": "Estic fins al capdamunt dels retards de Rodalies; hauríem de fer un pensament i buscar pis més a prop."
+      },
+      {
+        "ca": "Al principi els pronoms febles em semblaven impossibles, però ara que els domino, això és bufat!",
+        "es": "Al principio los pronombres débiles me parecían imposibles, pero ahora que los domino, ¡esto está chupado!",
+        "pron": "[əl prin-sí-pi əls pru-nɔ́ms fɛ́-βləz əm səm-blá-βən im-pu-sí-βləs pə-rɔ́ á-rə kə əlz ðu-mí-nu ə-ʃɔ́ éz βu-fát]",
+        "context": "Aprendizaje (imperfecto + pronoms febles + modismo)",
+        "note": "'bufat / bufada' (o 'bufat i fer ampolles') significa facilísimo.",
+        "speak": "Al principi els pronoms febles em semblaven impossibles, però ara que els domino, això és bufat!"
+      },
+      {
+        "ca": "Va arribar a corre-cuita a la reunió i no va dir ni piu durant tota l'hora.",
+        "es": "Llegó a toda prisa a la reunión y no dijo ni pío durante toda la hora.",
+        "pron": "[bá ə-ri-βá ə ko-rə-kú-jtə ə lə rə-w-njó i nó βá ðí ni píw du-rán tó-tə lɔ́-rə]",
+        "context": "Oficina (dos modismos + perifrástico)",
+        "note": "'a corre-cuita' lleva guion; 'no dir ni piu' equivale a quedarse completamente callado.",
+        "speak": "Va arribar a corre-cuita a la reunió i no va dir ni piu durant tota l'hora."
+      },
+      {
+        "ca": "Em trec el barret davant de la companya amb qui has organitzat l'esdeveniment: li ho has de dir!",
+        "es": "Me quito el sombrero ante la compañera con quien has organizado el evento: ¡se lo tienes que decir!",
+        "pron": "[əm trɛ́k əl βə-rɛ́t də-βán də lə kum-pá-ɲə əm kí áz ur-ɣə-ni-dzát ləz-ðə-βə-ni-mén li u áz ðə ðí]",
+        "context": "Reconocimiento (modismo + relativo 'amb qui' + 'li ho')",
+        "note": "Observa la combinación de pronombres 'li ho' (a ella + eso) y la obligación 'has de dir'.",
+        "speak": "Em trec el barret davant de la companya amb qui has organitzat l'esdeveniment: li ho has de dir!"
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*Pots donar un cop d'ull a aquest document?",
+        "correct": "Pots fer un cop d'ull a aquest document?",
+        "explanation": "La expresión idiomática catalana siempre usa el verbo 'fer' ('fer un cop d'ull'), nunca '*donar un cop d'ull' ni '*tirar un ull'.",
+        "speak": "Pots fer un cop d'ull a aquest document?"
+      },
+      {
+        "wrong": "*Hem fet mans i mànigues per a que arribessis a temps.",
+        "correct": "Hem fet mans i mànigues perquè arribessis a temps.",
+        "explanation": "Repaso B1 clave: para expresar finalidad delante de verbo conjugado, en catalán siempre se escribe 'perquè', jamás '*per a que'.",
+        "speak": "Hem fet mans i mànigues perquè arribessis a temps."
+      },
+      {
+        "wrong": "*Estic fins a la coronilla d'anar de cap tota la setmana.",
+        "correct": "Estic fins al capdamunt d'anar de bòlit tota la setmana.",
+        "explanation": "Evita calcar modismos palabra por palabra del español: usa las equivalencias genuinas 'estar fins al capdamunt' y 'anar de bòlit'.",
+        "speak": "Estic fins al capdamunt d'anar de bòlit tota la setmana."
+      },
+      {
+        "wrong": "*Toco el dos doncs demà m'he de llevar molt d'hora.",
+        "correct": "Toco el dos perquè demà m'he de llevar molt d'hora.",
+        "explanation": "Repaso B1 clave: nunca uses 'doncs' para introducir una causa; usa 'perquè' o 'ja que'.",
+        "speak": "Toco el dos perquè demà m'he de llevar molt d'hora."
+      },
+      {
+        "wrong": "*Lo que em preocupa és que no t'has donat compte del termini.",
+        "correct": "El que em preocupa és que no t'has adonat del termini.",
+        "explanation": "Repaso B1 doble: sustituye '*lo que' por 'El que' y el calco '*donar-se compte' por 'adonar-se'.",
+        "speak": "El que em preocupa és que no t'has adonat del termini."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "fer un cop d'ull",
+        "pron": "[fé uŋ kɔ́p dúʎ]",
+        "translation": "echar un vistazo",
+        "pos": "loc. verb.",
+        "example": "Abans d'enviar el correu, fes-hi un cop d'ull.",
+        "exampleEs": "Antes de enviar el correo, échale un vistazo.",
+        "speak": "fer un cop d'ull",
+        "speakExample": "Abans d'enviar el correu, fes-hi un cop d'ull."
+      },
+      {
+        "term": "posar-se les piles",
+        "pron": "[pu-zár-sə ləs pí-ləs]",
+        "translation": "ponerse las pilas",
+        "pos": "loc. verb.",
+        "example": "S'ha posat les piles i ha aprovat el B1 a la primera.",
+        "exampleEs": "Se ha puesto las pilas y ha aprobado el B1 a la primera.",
+        "speak": "posar-se les piles",
+        "speakExample": "S'ha posat les piles i ha aprovat el B1 a la primera."
+      },
+      {
+        "term": "anar de bòlit",
+        "pron": "[ə-ná ðə βɔ́-lit]",
+        "translation": "ir de cabeza / ir saturado",
+        "pos": "loc. verb.",
+        "example": "Al desembre les botigues del centre van de bòlit.",
+        "exampleEs": "En diciembre las tiendas del centro van de cabeza.",
+        "speak": "anar de bòlit",
+        "speakExample": "Al desembre les botigues del centre van de bòlit."
+      },
+      {
+        "term": "tocar el dos",
+        "pron": "[tu-ká əl dós]",
+        "translation": "largarse / marcharse",
+        "pos": "loc. verb.",
+        "example": "Quan va començar a ploure, tothom va tocar el dos.",
+        "exampleEs": "Cuando empezó a llover, todo el mundo se largó.",
+        "speak": "tocar el dos",
+        "speakExample": "Quan va començar a ploure, tothom va tocar el dos."
+      },
+      {
+        "term": "pagar els plats trencats",
+        "pron": "[pə-ɣá əls pláts trəŋ-káts]",
+        "translation": "pagar los platos rotos",
+        "pos": "loc. verb.",
+        "example": "No és just que tu paguis els plats trencats d'un error seu.",
+        "exampleEs": "No es justo que tú pagues los platos rotos de un error suyo.",
+        "speak": "pagar els plats trencats",
+        "speakExample": "No és just que tu paguis els plats trencats d'un error seu."
+      },
+      {
+        "term": "fer mans i mànigues",
+        "pron": "[fé mánz i má-ni-ɣəs]",
+        "translation": "hacer lo imposible",
+        "pos": "loc. verb.",
+        "example": "Vam fer mans i mànigues per aconseguir taula dissabte.",
+        "exampleEs": "Hicimos lo imposible para conseguir mesa el sábado.",
+        "speak": "fer mans i mànigues",
+        "speakExample": "Vam fer mans i mànigues per aconseguir taula dissabte."
+      },
+      {
+        "term": "estar fins al capdamunt",
+        "pron": "[əs-tá finz əl kab-də-mún]",
+        "translation": "estar harto / hasta la coronilla",
+        "pos": "loc. verb.",
+        "example": "Estem fins al capdamunt de les reunions sense ordre del dia.",
+        "exampleEs": "Estamos hartos de las reuniones sin orden del día.",
+        "speak": "estar fins al capdamunt",
+        "speakExample": "Estem fins al capdamunt de les reunions sense ordre del dia."
+      },
+      {
+        "term": "bufat / bufada",
+        "pron": "[bu-fát] / [bu-fá-ðə]",
+        "translation": "chupado / facilísimo",
+        "pos": "adj.",
+        "example": "Amb aquesta guia, muntar el moble serà bufat.",
+        "exampleEs": "Con esta guía, montar el mueble estará chupado.",
+        "speak": "bufat, bufada",
+        "speakExample": "Amb aquesta guia, muntar el moble serà bufat."
+      },
+      {
+        "term": "fer un pensament",
+        "pron": "[fé um pən-sə-mén]",
+        "translation": "decidirse de una vez",
+        "pos": "loc. verb.",
+        "example": "Són les dotze; fem un pensament i demanem el compte?",
+        "exampleEs": "Son las doce; ¿nos decidimos de una vez y pedimos la cuenta?",
+        "speak": "fer un pensament",
+        "speakExample": "Són les dotze; fem un pensament i demanem el compte?"
+      },
+      {
+        "term": "a corre-cuita",
+        "pron": "[ə ko-rə-kú-jtə]",
+        "translation": "a toda prisa / corriendo",
+        "pos": "loc. adv.",
+        "example": "He dinat a corre-cuita perquè tenia una trucada a les dues.",
+        "exampleEs": "He comido a toda prisa porque tenía una llamada a las dos.",
+        "speak": "a corre-cuita",
+        "speakExample": "He dinat a corre-cuita perquè tenia una trucada a les dues."
+      },
+      {
+        "term": "no dir ni piu",
+        "pron": "[nó ðí ni píw]",
+        "translation": "no decir ni pío",
+        "pos": "loc. verb.",
+        "example": "Quan va entrar el director, ningú no va dir ni piu.",
+        "exampleEs": "Cuando entró el director, nadie dijo ni pío.",
+        "speak": "no dir ni piu",
+        "speakExample": "Quan va entrar el director, ningú no va dir ni piu."
+      },
+      {
+        "term": "treure's el barret",
+        "pron": "[trɛ́w-rəs əl βə-rɛ́t]",
+        "translation": "quitarse el sombrero",
+        "pos": "loc. verb.",
+        "example": "Em trec el barret per la feina que heu fet tot l'any.",
+        "exampleEs": "Me quito el sombrero por el trabajo que habéis hecho todo el año.",
+        "speak": "treure's el barret",
+        "speakExample": "Em trec el barret per la feina que heu fet tot l'any."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Una setmana de bòlit abans de l'Elemental",
+    "context": "Crónica cotidiana · Recta final del Certificat B1 en Barcelona",
+    "paragraphs": [
+      {
+        "ca": "La setmana passada vaig anar de bòlit com feia mesos que no m'hi trobava. A l'oficina s'havia ajornat un lliurament important i, com que un proveïdor havia fallat, vam estar a punt de pagar els plats trencats nosaltres. Vam haver de fer mans i mànigues durant tres dies seguits, dinant a corre-cuita davant l'ordinador, per aconseguir el vistiplau del client abans de dijous.",
+        "es": "La semana pasada fui de cabeza como hacía meses que no me veía. En la oficina se había aplazado una entrega importante y, como un proveedor había fallado, estuvimos a punto de pagar los platos rotos nosotros. Tuvimos que hacer lo imposible durante tres días seguidos, comiendo a toda prisa delante del ordenador, para conseguir el visto bueno del cliente antes del jueves.",
+        "speak": "La setmana passada vaig anar de bòlit com feia mesos que no m'hi trobava. A l'oficina s'havia ajornat un lliurament important i, com que un proveïdor havia fallat, vam estar a punt de pagar els plats trencats nosaltres. Vam haver de fer mans i mànigues durant tres dies seguits, dinant a corre-cuita davant l'ordinador, per aconseguir el vistiplau del client abans de dijous."
+      },
+      {
+        "ca": "Divendres al matí ja estava fins al capdamunt de tanta pressió, però em vaig adonar que encara em faltava repassar per al simulacre del Certificat Elemental. Tot i que tenia ganes de tocar el dos cap a la platja, vaig decidir fer un pensament i posar-me les piles. Li vaig demanar a la Gemma, la companya amb qui estudio català, que fes un cop d'ull a la meva redacció formal i que em corregís els connectors.",
+        "es": "El viernes por la mañana ya estaba harto de tanta presión, pero me di cuenta de que todavía me faltaba repasar para el simulacro del Certificat Elemental. Aunque tenía ganas de largarme hacia la playa, decidí ponerme a ello y aplicarme. Le pedí a Gemma, la compañera con quien estudio catalán, que echara un vistazo a mi redacción formal y que me corrigiera los conectores.",
+        "speak": "Divendres al matí ja estava fins al capdamunt de tanta pressió, però em vaig adonar que encara em faltava repassar per al simulacre del Certificat Elemental. Tot i que tenia ganes de tocar el dos cap a la platja, vaig decidir fer un pensament i posar-me les piles. Li vaig demanar a la Gemma, la companya amb qui estudio català, que fes un cop d'ull a la meva redacció formal i que em corregís els connectors."
+      },
+      {
+        "ca": "El resultat ens va sorprendre a tots dos: el que fa sis mesos em semblava una muntanya ara em va sortir gairebé bufat! La Gemma es va treure el barret en veure que no havia fet cap error amb 'doncs' ni amb els pronoms febles. Per tant, aquesta nit ho celebrarem al Poblenou: quan s'acaba una etapa així, cal gaudir-ne sense presses.",
+        "es": "El resultado nos sorprendió a ambos: ¡lo que hace seis meses me parecía una montaña ahora me salió casi chupado! Gemma se quitó el sombrero al ver que no había cometido ningún error con 'doncs' ni con los pronombres débiles. Por lo tanto, esta noche lo celebraremos en el Poblenou: cuando se acaba una etapa así, hay que disfrutarla sin prisas.",
+        "speak": "El resultat ens va sorprendre a tots dos: el que fa sis mesos em semblava una muntanya ara em va sortir gairebé bufat! La Gemma es va treure el barret en veure que no havia fet cap error amb doncs ni amb els pronoms febles. Per tant, aquesta nit ho celebrarem al Poblenou: quan s'acaba una etapa així, cal gaudir-ne sense presses."
+      }
+    ],
+    "glossary": [
+      { "word": "anar de bòlit", "meaning": "ir de cabeza / saturado", "note": "Con ò abierta en 'bòlit'." },
+      { "word": "fer mans i mànigues", "meaning": "hacer lo imposible", "note": "Modismo muy usado cuando se resuelve una situación difícil." },
+      { "word": "a corre-cuita", "meaning": "a toda prisa", "note": "Locución adverbial escrita siempre con guion." },
+      { "word": "fins al capdamunt", "meaning": "hasta la coronilla / harto", "note": "'capdamunt' es una sola palabra." },
+      { "word": "tocar el dos", "meaning": "largarse / irse", "note": "Registro coloquial vivo de Cataluña." },
+      { "word": "bufat", "meaning": "chupado / facilísimo", "note": "Adjetivo coloquial para algo que sale sin esfuerzo." }
+    ],
+    "comprehension": [
+      {
+        "id": "b1-u10-q1",
+        "question": "Per què va anar de bòlit el protagonista a l'oficina la setmana passada?",
+        "options": [
+          "Perquè havia perdut l'informe abans de la reunió",
+          "Perquè un proveïdor havia fallat i van haver de salvar un lliurament abans de dijous",
+          "Perquè tots els seus companys estaven de vacances"
+        ],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo explica que un proveedor había fallado y tuvieron que hacer lo imposible para conseguir el visto bueno antes del jueves."
+      },
+      {
+        "id": "b1-u10-q2",
+        "question": "Què va fer divendres en comptes de tocar el dos cap a la platja?",
+        "options": [
+          "Va fer un pensament, es va posar les piles i va demanar a la Gemma que revisés la seva redacció",
+          "Va ajornar el simulacre del Certificat Elemental fins al mes vinent",
+          "Es va quedar a l'oficina treballant fins a mitjanit"
+        ],
+        "correctIndex": 0,
+        "explanation": "En el segundo párrafo decide ponerse las pilas y pide a Gemma que eche un vistazo a su redacción formal."
+      },
+      {
+        "id": "b1-u10-q3",
+        "question": "Què va elogiar especialment la Gemma al tercer paràgraf?",
+        "options": [
+          "Que el protagonista havia parlat molt ràpid",
+          "Que no havia fet cap error amb 'doncs' ni amb els pronoms febles",
+          "Que havia escrit una carta de deu pàgines"
+        ],
+        "correctIndex": 1,
+        "explanation": "El texto señala: 'La Gemma es va treure el barret en veure que no havia fet cap error amb doncs ni amb els pronoms febles'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "b1-u10-mp1",
+        "instruction": "Escucha el contraste de vocal abierta/átona entre 'bòlit' (modismo) y 'bolet' (seta)",
+        "pair": [
+          { "text": "bòlit", "pron": "[bɔ́-lit]", "meaning": "en 'anar de bòlit' (ò abierta tónica)", "speak": "Avui vaig de bòlit." },
+          { "text": "bolet", "pron": "[bu-lɛ́t]", "meaning": "seta (o átona [u] y è abierta)", "speak": "Hem collit un bolet." }
+        ],
+        "targetIndex": 0,
+        "explanation": "En 'bòlit' el acento cae en la ò abierta [ɔ́]; en 'bolet' (seta, palabra muy catalana en otoño) la o inicial es átona [u] y el acento va en la è abierta final."
+      },
+      {
+        "id": "b1-u10-mp2",
+        "instruction": "Distingue entre 'bufat' (facilísimo) y 'bufet' (bufete / mesa de bufé)",
+        "pair": [
+          { "text": "bufat", "pron": "[bu-fát]", "meaning": "pan comido / chupado", "speak": "Aquest examen és bufat." },
+          { "text": "bufet", "pron": "[bu-fɛ́t]", "meaning": "bufete de abogados / bufé", "speak": "Treballa en un bufet d'advocats." }
+        ],
+        "targetIndex": 0,
+        "explanation": "Ambas comparten la o/u inicial [u], pero 'bufat' termina en [át] y 'bufet' en [ɛ́t]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "b1-u10-c1",
+        "context": "Dos compañeros desahogándose tras una semana intensa en la oficina.",
+        "lines": [
+          {
+            "speaker": "Gemma",
+            "gender": "f",
+            "text": "Quina setmana! Hem anat de ___ des de dilluns a les vuit del matí.",
+            "answer": "bòlit",
+            "accepted": ["bòlit"],
+            "hint": "Modismo 'anar de ___' (con acento grave en la ò)"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "I tant! Jo ja estic fins al ___ de respondre correus urgents.",
+            "answer": "capdamunt",
+            "accepted": ["capdamunt"],
+            "hint": "'estar fins al ___' (en una sola palabra)"
+          },
+          {
+            "speaker": "Gemma",
+            "gender": "f",
+            "text": "Abans de marxar, pots fer un ___ d'ull a l'última factura?",
+            "answer": "cop",
+            "accepted": ["cop"],
+            "hint": "Modismo 'fer un ___ d'ull'"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "Fet! Ara sí que toquem el ___ i anem a fer una cervesa ben fresca.",
+            "answer": "dos",
+            "accepted": ["dos"],
+            "hint": "Modismo 'tocar el ___' (marcharse)"
+          }
+        ]
+      },
+      {
+        "id": "b1-u10-c2",
+        "context": "Repaso integrador B1 antes de presentarse al examen del Certificat Elemental.",
+        "lines": [
+          {
+            "speaker": "Gemma",
+            "gender": "f",
+            "text": "___ que al principi costava una mica, ara ja entens gairebé tot el que sents al carrer.",
+            "answer": "Tot i",
+            "accepted": ["Tot i", "Malgrat"],
+            "hint": "Conector concesivo + 'que'"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "Sí! M'he ___ que el secret era posar-me les piles parlant-lo cada dia al barri.",
+            "answer": "adonat",
+            "accepted": ["adonat"],
+            "hint": "Participio de 'adonar-se' (sin 'de' ante 'que')"
+          },
+          {
+            "speaker": "Gemma",
+            "gender": "f",
+            "text": "Exacte! I la professora amb ___ vam fer les pràctiques orals ens va ajudar moltíssim.",
+            "answer": "qui",
+            "accepted": ["qui", "la qual"],
+            "hint": "Relativo de persona tras preposición"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "Espero que demà ens ___ molt bé l'examen oral!",
+            "answer": "vagi",
+            "accepted": ["vagi", "surti"],
+            "hint": "Presente de subjuntivo de 'anar' (o 'sortir') tras 'Espero que'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "b1-u10-wt1",
+        "prompt": "¿Puedes echar un vistazo al correo que te he enviado?",
+        "tiles": ["que t'he enviat?", "un cop d'ull", "Pots fer", "al correu"],
+        "answer": "Pots fer un cop d'ull al correu que t'he enviat?",
+        "speak": "Pots fer un cop d'ull al correu que t'he enviat?"
+      },
+      {
+        "id": "b1-u10-wt2",
+        "prompt": "Hicimos lo imposible para entregar el proyecto a tiempo.",
+        "tiles": ["per lliurar", "mans i mànigues", "Vam fer", "el projecte a temps."],
+        "answer": "Vam fer mans i mànigues per lliurar el projecte a temps.",
+        "speak": "Vam fer mans i mànigues per lliurar el projecte a temps."
+      },
+      {
+        "id": "b1-u10-wt3",
+        "prompt": "Nos tenemos que poner las pilas antes de que acabe el plazo.",
+        "tiles": ["el termini.", "posar les piles", "Ens hem de", "abans que acabi"],
+        "answer": "Ens hem de posar les piles abans que acabi el termini.",
+        "speak": "Ens hem de posar les piles abans que acabi el termini."
+      },
+      {
+        "id": "b1-u10-wt4",
+        "prompt": "Estoy harto de pagar los platos rotos por errores ajenos.",
+        "tiles": ["d'errors aliens.", "els plats trencats", "fins al capdamunt", "Estic", "de pagar"],
+        "answer": "Estic fins al capdamunt de pagar els plats trencats d'errors aliens.",
+        "speak": "Estic fins al capdamunt de pagar els plats trencats d'errors aliens."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "b1-u10-es1",
+        "sentence": "Quan puguis, dona un cop d'ull a l'esborrany que t'he passat.",
+        "wrongSegment": "dona",
+        "correction": "fes",
+        "accepted": ["fes"],
+        "explanation": "El modismo correcto en catalán es 'fer un cop d'ull' (imperativo: 'fes'), no 'donar un cop d'ull'."
+      },
+      {
+        "id": "b1-u10-es2",
+        "sentence": "Hem fet mans i mànigues per a que tothom estigui content.",
+        "wrongSegment": "per a que",
+        "correction": "perquè",
+        "accepted": ["perquè"],
+        "explanation": "La conjunción final delante de verbo conjugado es siempre 'perquè', nunca '*per a que'."
+      },
+      {
+        "id": "b1-u10-es3",
+        "sentence": "Avui toquem el dos d'hora doncs demà hem d'agafar el primer tren.",
+        "wrongSegment": "doncs",
+        "correction": "perquè",
+        "accepted": ["perquè", "ja que"],
+        "explanation": "'doncs' solo expresa consecuencia; para expresar causa debe usarse 'perquè' o 'ja que'."
+      },
+      {
+        "id": "b1-u10-es4",
+        "sentence": "Lo que vull és aprovar el B1 i parlar amb confiança.",
+        "wrongSegment": "Lo que",
+        "correction": "El que",
+        "accepted": ["El que", "Allò que"],
+        "explanation": "El neutro '*lo que' no existe en catalán estándar; usa siempre 'El que' o 'Allò que'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "b1-u10-tr1",
+        "instruction": "Reescribe usando el modismo 'anar de bòlit'",
+        "source": "Aquesta setmana tinc massa feina i no paro ni un segon.",
+        "target": "Aquesta setmana vaig de bòlit.",
+        "accepted": [
+          "Aquesta setmana vaig de bòlit.",
+          "Aquesta setmana vaig de bòlit i no paro ni un segon."
+        ],
+        "hint": "Sustituye 'tinc massa feina' por 'vaig de bòlit'.",
+        "speak": "Aquesta setmana vaig de bòlit."
+      },
+      {
+        "id": "b1-u10-tr2",
+        "instruction": "Reescribe usando 'fer un cop d'ull' y subjuntivo tras 'T'agrairia que'",
+        "source": "Pots mirar ràpidament el meu informe?",
+        "target": "T'agrairia que fessis un cop d'ull al meu informe.",
+        "accepted": [
+          "T'agrairia que fessis un cop d'ull al meu informe.",
+          "T'agrairia que facis un cop d'ull al meu informe."
+        ],
+        "hint": "'T'agrairia que fessis un cop d'ull a...'",
+        "speak": "T'agrairia que fessis un cop d'ull al meu informe."
+      },
+      {
+        "id": "b1-u10-tr3",
+        "instruction": "Reescribe usando el modismo 'estar fins al capdamunt'",
+        "source": "Estic molt cansat de sentir sempre les mateixes excuses.",
+        "target": "Estic fins al capdamunt de sentir sempre les mateixes excuses.",
+        "accepted": [
+          "Estic fins al capdamunt de sentir sempre les mateixes excuses."
+        ],
+        "hint": "Cambia 'molt cansat' por 'fins al capdamunt'.",
+        "speak": "Estic fins al capdamunt de sentir sempre les mateixes excuses."
+      },
+      {
+        "id": "b1-u10-tr4",
+        "instruction": "Reescribe sustituyendo el complemento por los pronombres combinados 'li ho' y manteniendo el modismo",
+        "source": "Ja he explicat a la directora que vam fer mans i mànigues.",
+        "target": "Ja li ho he explicat.",
+        "accepted": [
+          "Ja li ho he explicat.",
+          "Ja li ho he explicat a la directora."
+        ],
+        "hint": "'a la directora' = li; 'que vam fer...' = ho -> 'li ho'.",
+        "speak": "Ja li ho he explicat."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "b1-u10-d1",
+        "audioText": "Aquesta setmana vaig de bòlit, però trobaré una estona.",
+        "accepted": [
+          "Aquesta setmana vaig de bòlit, però trobaré una estona",
+          "Aquesta setmana vaig de bòlit, però trobaré una estona.",
+          "Aquesta setmana vaig de bòlit però trobaré una estona"
+        ],
+        "hint": "Acento grave en 'bòlit' y 'però'.",
+        "es": "Esta semana voy de cabeza, pero encontraré un rato."
+      },
+      {
+        "id": "b1-u10-d2",
+        "audioText": "Hem fet mans i mànigues per arribar abans del termini.",
+        "accepted": [
+          "Hem fet mans i mànigues per arribar abans del termini",
+          "Hem fet mans i mànigues per arribar abans del termini."
+        ],
+        "hint": "'mànigues' lleva tilde grave en la à y dígrafo 'gu'.",
+        "es": "Hemos hecho lo imposible para llegar antes del plazo."
+      },
+      {
+        "id": "b1-u10-d3",
+        "audioText": "Estic fins al capdamunt de dinar a corre-cuita cada dia.",
+        "accepted": [
+          "Estic fins al capdamunt de dinar a corre-cuita cada dia",
+          "Estic fins al capdamunt de dinar a corre-cuita cada dia."
+        ],
+        "hint": "'capdamunt' junto y 'a corre-cuita' con guion.",
+        "es": "Estoy harto de comer a toda prisa cada día."
+      },
+      {
+        "id": "b1-u10-d4",
+        "audioText": "Després de tant d'esforç, aquest examen serà bufat!",
+        "accepted": [
+          "Després de tant d'esforç, aquest examen serà bufat!",
+          "Després de tant d'esforç, aquest examen serà bufat.",
+          "Després de tant d'esforç, aquest examen serà bufat"
+        ],
+        "hint": "'esforç' con ç y 'bufat' (chupado).",
+        "es": "¡Después de tanto esfuerzo, este examen estará chupado!"
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "b1-u10-rt1",
+        "es": "¿Podrías echar un vistazo a la propuesta cuando tengas tiempo?",
+        "accepted": [
+          "Podries fer un cop d'ull a la proposta quan tinguis temps?",
+          "Podries fer un cop d'ull a la proposta quan tinguis una estona?"
+        ],
+        "hint": "Podries + fer un cop d'ull + quan tinguis (subjuntivo).",
+        "speak": "Podries fer un cop d'ull a la proposta quan tinguis temps?"
+      },
+      {
+        "id": "b1-u10-rt2",
+        "es": "Nos tenemos que poner las pilas para aprobar el Elemental.",
+        "accepted": [
+          "Ens hem de posar les piles per aprovar l'Elemental.",
+          "Hem de posar-nos les piles per aprovar l'Elemental."
+        ],
+        "hint": "Obligación con 'haver de' + 'posar-se les piles'.",
+        "speak": "Ens hem de posar les piles per aprovar l'Elemental."
+      },
+      {
+        "id": "b1-u10-rt3",
+        "es": "Ya es muy tarde; me largo antes de que cierre el metro.",
+        "accepted": [
+          "Ja és molt tard; toco el dos abans que tanqui el metro.",
+          "Ja és molt tard, toco el dos abans que tanqui el metro.",
+          "Ja és molt tard; toco el dos abans no tanqui el metro."
+        ],
+        "hint": "'toco el dos' + 'abans que tanqui' (subjuntivo).",
+        "speak": "Ja és molt tard; toco el dos abans que tanqui el metro."
+      },
+      {
+        "id": "b1-u10-rt4",
+        "es": "No es justo que paguemos los platos rotos nosotros.",
+        "accepted": [
+          "No és just que paguem els plats trencats nosaltres.",
+          "No és just que nosaltres paguem els plats trencats."
+        ],
+        "hint": "Valoración negativa + subjuntivo ('paguem').",
+        "speak": "No és just que paguem els plats trencats nosaltres."
+      },
+      {
+        "id": "b1-u10-rt5",
+        "es": "Me quito el sombrero: lo que has conseguido este año es impresionante.",
+        "accepted": [
+          "Em trec el barret: el que has aconseguit aquest any és impressionant.",
+          "Em trec el barret: allò que has aconseguit aquest any és impressionant."
+        ],
+        "hint": "'Em trec el barret' + 'el que' (nunca '*lo que').",
+        "speak": "Em trec el barret: el que has aconseguit aquest any és impressionant."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Roger, em trec el barret! Com ha anat el simulacre del Certificat Elemental?",
+        "es": "¡Roger, me quito el sombrero! ¿Cómo ha ido el simulacro del Certificat Elemental?",
+        "pron": "[ru-ʒé əm trɛ́k əl βə-rɛ́t! kɔ́m á ə-nát əl si-mu-lá-krə ðəl sər-ti-fi-kát ə-lə-mən-tál?]"
+      },
+      {
+        "speaker": "Roger",
+        "gender": "m",
+        "text": "Molt millor del que esperava! Tot i que aquesta setmana he anat de bòlit, la part escrita m'ha semblat gairebé bufada.",
+        "es": "¡Mucho mejor de lo que esperaba! Aunque esta semana he ido de cabeza, la parte escrita me ha parecido casi chupada.",
+        "pron": "[mól mi-ʎó ðəl kə əs-pə-rá-βə! tót i kə ə-kɛ́s-tə səm-má-nə é ə-nát də βɔ́-lit lə párt əs-krí-tə má səm-blát ɣáj-rə-βé βu-fá-ðə]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Quina alegria! Es nota que t'has posat les piles de valent els últims mesos.",
+        "es": "¡Qué alegría! Se nota que te has puesto las pilas de verdad los últimos meses.",
+        "pron": "[kí-nə ə-lə-ɣrí-ə! əz nɔ́-tə kə táz pu-zát ləs pí-ləz ðə βə-lɛ́n əlz úl-timz mé-zus]"
+      },
+      {
+        "speaker": "Roger",
+        "gender": "m",
+        "text": "Sí, i gràcies a tu per haver fet un cop d'ull als meus correus formals! Si no m'haguessis ajudat, hauria suspès segur.",
+        "es": "¡Sí, y gracias a ti por haber echado un vistazo a mis correos formales! Si no me hubieras ayudado, habría suspendido seguro.",
+        "pron": "[sí i ɣrá-sjəz ə tú pər ə-βé fét uŋ kɔ́p dúʎ əlz mɛ́ws ku-rɛ́ws fur-máls! si nó mə-ɣɛ́-siz ə-ʒu-ðát əw-rí-ə sus-pɛ́s sə-ɣú]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "I ara! Has fet mans i mànigues per combinar la feina amb les classes, t'ho mereixes molt.",
+        "es": "¡Qué va! Has hecho lo imposible para combinar el trabajo con las clases, te lo mereces mucho.",
+        "pron": "[i á-rə! áz fét mánz i má-ni-ɣəs pər kum-bi-ná lə fɛ́j-nə əm ləs klá-səs tu mə-rɛ́-ʃəz mól]"
+      },
+      {
+        "speaker": "Roger",
+        "gender": "m",
+        "text": "La veritat és que ja estava fins al capdamunt d'estudiar a corre-cuita al metro cada matí.",
+        "es": "La verdad es que ya estaba harto de estudiar a toda prisa en el metro cada mañana.",
+        "pron": "[lə βə-ri-tát és kə ʒá əs-tá-βə finz əl kab-də-mún dəs-tu-ði-á ə ko-rə-kú-jtə əl mɛ́-tru ká-ðə mə-tí]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Doncs avui fem un pensament i ho celebrem sense mirar el rellotge, d'acord?",
+        "es": "Pues hoy nos decidimos de una vez y lo celebramos sin mirar el reloj, ¿de acuerdo?",
+        "pron": "[dɔ́ŋs ə-βúj fɛ́m um pən-sə-mén i u sə-lə-βrɛ́m sɛ́n-sə mi-rá əl rə-ʎɔ́-dʒə də-kɔ́rt?]"
+      },
+      {
+        "speaker": "Roger",
+        "gender": "m",
+        "text": "I tant! Però abans de mitjanit tocaré el dos, que demà encara toca matinar.",
+        "es": "¡Por supuesto! Pero antes de medianoche me largaré, que mañana todavía toca madrugar.",
+        "pron": "[i tán! pə-rɔ́ ə-βánz də midʒ-ə-nít tu-kə-ré əl dós kə ðə-má əŋ-ká-rə tɔ́-kə mə-ti-ná]"
+      }
+    ],
+    "shadowingTips": "Disfruta de este diálogo final de Nivel B1 al 80% y luego al 100%: los modismos se pronuncian siempre en bloque rítmico compacto ('fer-un-cop-d'ull', 'anar-de-bòlit', 'mans-i-mànigues', 'fins-al-capdamunt', 'tocar-el-dos'). Escucha también la entonación espontánea de 'I ara!' (¡Qué va!) y 'Quina alegria!'.",
+    "ai_prompts": {
+      "roleplay": "Hazme una simulación oral completa de cierre del Certificat Elemental (B1) en catalán central: somos dos amigos tomando algo en el Poblenou comentando una semana estresante de trabajo y nuestros planes de futuro. Anímame a usar de forma natural al menos 5 modismos (fer un cop d'ull, anar de bòlit, posar-se les piles, tocar el dos, pagar els plats trencats, fer mans i mànigues, estar fins al capdamunt, bufat) junto con subjuntivo, conectores y pronoms febles. Al final dame una evaluación global de mi nivel B1 en español.",
+      "bilingual_quiz": "Hazme un examen relámpago integrador de 10 preguntas de nivel B1 (CPNL Elemental) mezclando modismos catalanes, relativos (el que, amb qui, de què), conectores (doncs vs perquè, tot i que, malgrat, sinó), régimen verbal (adonar-se que, pensar a) y correos formales (vostè, termini). Haz una pregunta cada vez y lleva la puntuación final.",
+      "spoken_glossary": "Practiquemos en voz alta estos 12 modismos catalanes: fer un cop d'ull, posar-se les piles, anar de bòlit, tocar el dos, pagar els plats trencats, fer mans i mànigues, estar fins al capdamunt, bufat, fer un pensament, a corre-cuita, no dir ni piu, treure's el barret. Dame una situación cotidiana de Barcelona en español y pídeme que responda usando el modismo adecuado."
+    }
+  }
+}

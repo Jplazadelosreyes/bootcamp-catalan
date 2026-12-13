@@ -1,0 +1,18 @@
+{
+  "name": "Curs de Català — Edició Editorial",
+  "short_name": "Català",
+  "description": "Curso completo de catalán (Fonética M0, A1, A2, B1 · CPNL/MCER) con audio neuronal nativo de velocidad 0.35x-1.25x, lecturas graduadas y repaso FSRS.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#8C2D19",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

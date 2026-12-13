@@ -1,0 +1,863 @@
+{
+  "id": "b1-u02",
+  "level": "B1",
+  "cpnlEquivalence": "CPNL · Certificat Elemental (E1–E3)",
+  "unitNumber": 2,
+  "title": "Condicional Simple: Hipótesis, Consejos y Cortesía",
+  "subtitle": "M'agradaria, podries, jo faria y peticiones profesionales naturales",
+  "estimatedMinutes": 35,
+  "objective": "Formar y pronunciar correctamente el condicional simple regular e irregular en catalán para formular peticiones corteses en el trabajo, dar consejos naturales y expresar hipótesis con 'si' evitando calcos del español.",
+  "theory": {
+    "summary": "El condicional simple en catalán se construye exactamente sobre la misma raíz que el futuro simple añadiendo las terminaciones -ia, -ies, -ia, -íem, -íeu, -ien. A diferencia del español, nunca lleva tilde gráfica en singular ni en tercera del plural (faria, podries, tindrien), y solo se acentúa en nosaltres (-íem) y vosaltres (-íeu). Es la herramienta clave del nivel B1 para suavizar peticiones en la oficina (voldria, podries, et faria res), aconsejar (hauries de, caldria) y plantear escenarios hipotéticos (si fos tu, si tingués temps).",
+    "phoneticFocus": {
+      "title": "Raíces átonas [u]/[ə] y ausencia de tilde en -ia",
+      "rule": "1) En verbos con 'o' en la raíz (podria, voldria, dormiria), la 'o' es átona y suena [u] en Barcelona: [pu-ðrí-ə], [bul-drí-ə]. 2) En verbos en -ar (m'agradaria, treballaria), las 'a' previas suenan [ə]: [mə-ɣrə-ðə-rí-ə]. 3) Aunque el golpe de voz siempre recae en la 'i' de -ia, en catalán solo llevan tilde -íem y -íeu. 4) Atento al grupo consonántico -dr- en 'tindria', 'vindria', 'voldria', 'caldria'.",
+      "examples": [
+        {
+          "ca": "M'agradaria canviar de torn.",
+          "pron": "[mə-ɣrə-ðə-rí-ə kəm-bjá ðə tórn]",
+          "es": "Me gustaría cambiar de turno.",
+          "note": "Las tres 'a' átonas de 'm'agradaria' suenan [ə] y la '-ia' final no lleva acento gráfico.",
+          "speak": "M'agradaria canviar de torn."
+        },
+        {
+          "ca": "Voldria demanar hora al CAP.",
+          "pron": "[bul-drí-ə ðə-mə-ná ɔ́-rə əl káp]",
+          "es": "Querría pedir hora en el CAP.",
+          "note": "'voldria' suena [bul-drí-ə]: la o átona se cierra a [u] y se pronuncia la -d-.",
+          "speak": "Voldria demanar hora al CAP."
+        },
+        {
+          "ca": "Em podries enviar l'informe?",
+          "pron": "[əm pu-ðrí-əs əm-bjá lim-fór-mə?]",
+          "es": "¿Me podrías enviar el informe?",
+          "note": "La o átona de 'podries' pasa a [u] y la 'e' de -ies a [ə].",
+          "speak": "Em podries enviar l'informe?"
+        },
+        {
+          "ca": "Caldria revisar el pressupost.",
+          "pron": "[kəl-drí-ə rə-βi-zá əl prə-su-pɔ́st]",
+          "es": "Haría falta revisar el presupuesto.",
+          "note": "'caldria' viene de 'caldre' y reduce la primera 'a' a [ə].",
+          "speak": "Caldria revisar el pressupost."
+        },
+        {
+          "ca": "Nosaltres ho faríem diferent.",
+          "pron": "[nu-zál-trəz u fə-rí-əm di-fə-rén]",
+          "es": "Nosotros lo haríamos diferente.",
+          "note": "'faríem' sí lleva tilde aguda en la í porque acaba en -em.",
+          "speak": "Nosaltres ho faríem diferent."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "b1-u02-t1",
+        "title": "Condicional simple regular (las 3 conjugaciones)",
+        "headers": ["Persona", "1ª conj. (parlar)", "2ª conj. (perdre)", "3ª conj. (servir)"],
+        "rows": [
+          {
+            "cells": ["jo", "parlaria", "perdria", "serviria"],
+            "pron": "[pər-lə-rí-ə] / [pər-ðrí-ə] / [sər-βi-rí-ə]",
+            "es": "hablaría / perdería / serviría",
+            "speak": "Jo parlaria amb ella avui mateix."
+          },
+          {
+            "cells": ["tu", "parlaries", "perdries", "serviries"],
+            "pron": "[pər-lə-rí-əs] / [pər-ðrí-əs] / [sər-βi-rí-əs]",
+            "es": "hablarías / perderías / servirías",
+            "speak": "Tu parlaries amb el director?"
+          },
+          {
+            "cells": ["ell / ella / vostè", "parlaria", "perdria", "serviria"],
+            "pron": "[pər-lə-rí-ə] / [pər-ðrí-ə] / [sər-βi-rí-ə]",
+            "es": "hablaría / perdería / serviría",
+            "speak": "Això serviria per millorar el procés."
+          },
+          {
+            "cells": ["nosaltres", "parlaríem", "perdríem", "serviríem"],
+            "pron": "[pər-lə-rí-əm] / [pər-ðrí-əm] / [sər-βi-rí-əm]",
+            "es": "hablaríamos / perderíamos / serviríamos",
+            "speak": "Nosaltres no perdríem aquesta oportunitat."
+          },
+          {
+            "cells": ["vosaltres", "parlaríeu", "perdríeu", "serviríeu"],
+            "pron": "[pər-lə-rí-əw] / [pər-ðrí-əw] / [sər-βi-rí-əw]",
+            "es": "hablaríais / perderíais / serviríais",
+            "speak": "Vosaltres parlaríeu en català a la reunió?"
+          },
+          {
+            "cells": ["ells / elles / vostès", "parlarien", "perdrien", "servirien"],
+            "pron": "[pər-lə-rí-ən] / [pər-ðrí-ən] / [sər-βi-rí-ən]",
+            "es": "hablarían / perderían / servirían",
+            "speak": "Ells parlarien amb el proveïdor demà."
+          }
+        ]
+      },
+      {
+        "id": "b1-u02-t2",
+        "title": "Verbos irregulares imprescindibles en condicional",
+        "headers": ["Infinitivo", "Raíz", "Condicional (jo / tu / nosaltres)", "Uso frecuente"],
+        "rows": [
+          {
+            "cells": ["fer", "far-", "faria / faries / faríem", "Jo faria una pausa ara."],
+            "pron": "[fə-rí-ə] / [fə-rí-əs] / [fə-rí-əm]",
+            "es": "haría / harías / haríamos",
+            "speak": "Jo faria una pausa ara."
+          },
+          {
+            "cells": ["tenir", "tindr-", "tindria / tindries / tindríem", "Tindries cinc minuts?"],
+            "pron": "[tin-drí-ə] / [tin-drí-əs] / [tin-drí-əm]",
+            "es": "tendría / tendrías / tendríamos",
+            "speak": "Tindries cinc minuts per parlar?"
+          },
+          {
+            "cells": ["venir", "vindr-", "vindria / vindries / vindríem", "Vindria encantat, però treballo."],
+            "pron": "[bin-drí-ə] / [bin-drí-əs] / [bin-drí-əm]",
+            "es": "vendría / vendrías / vendríamos",
+            "speak": "Vindria encantat, però treballo."
+          },
+          {
+            "cells": ["voler", "voldr-", "voldria / voldries / voldríem", "Voldria reservar una taula."],
+            "pron": "[bul-drí-ə] / [bul-drí-əs] / [bul-drí-əm]",
+            "es": "querría / querrías / querríamos",
+            "speak": "Voldria reservar una taula per a quatre."
+          },
+          {
+            "cells": ["poder", "podr-", "podria / podries / podríem", "Podries revisar aquest correu?"],
+            "pron": "[pu-ðrí-ə] / [pu-ðrí-əs] / [pu-ðrí-əm]",
+            "es": "podría / podrías / podríamos",
+            "speak": "Podries revisar aquest correu, si us plau?"
+          },
+          {
+            "cells": ["haver (de)", "haur-", "hauria / hauries / hauríem", "Hauries de descansar més."],
+            "pron": "[əw-rí-ə] / [əw-rí-əs] / [əw-rí-əm]",
+            "es": "debería / deberías / deberíamos",
+            "speak": "Hauries de descansar una mica més."
+          },
+          {
+            "cells": ["caldre", "caldr-", "caldria / caldrien", "Caldria confirmar l'horari."],
+            "pron": "[kəl-drí-ə] / [kəl-drí-ən]",
+            "es": "haría falta / convendría",
+            "speak": "Caldria confirmar l'horari abans de divendres."
+          },
+          {
+            "cells": ["saber / anar", "sabr- / anir-", "sabria / aniria / aniríem", "No sabria dir-te on és."],
+            "pron": "[sə-βrí-ə] / [ə-ni-rí-ə] / [ə-ni-rí-əm]",
+            "es": "sabría / iría / iríamos",
+            "speak": "No sabria dir-te on és aquella oficina."
+          }
+        ]
+      },
+      {
+        "id": "b1-u02-t3",
+        "title": "Fórmulas de hipótesis (si + imperfet) y cortesía profesional",
+        "headers": ["Función", "Estructura clave", "Ejemplo real"],
+        "rows": [
+          {
+            "cells": ["Hipótesis normativa (CPNL/IEC)", "Si + imperfet de subjuntiu, + condicional", "Si tingués més temps, aniria al gimnàs."],
+            "pron": "[si tiŋ-gɛ́z mɛ́s téms ə-ni-rí-ə əl ʒim-nás]",
+            "es": "Si tuviera más tiempo, iría al gimnasio.",
+            "speak": "Si tingués més temps, aniria al gimnàs."
+          },
+          {
+            "cells": ["Consejo personal", "Si fos tu / Jo, en el teu lloc, + condicional", "Si fos tu, acceptaria l'oferta de feina."],
+            "pron": "[si fɔ́s tú ək-səp-tə-rí-ə lu-fɛ́r-tə ðə fɛ́j-nə]",
+            "es": "Si fuera tú, aceptaría la oferta de trabajo.",
+            "speak": "Si fos tu, acceptaria l'oferta de feina."
+          },
+          {
+            "cells": ["Recomendación firme", "Hauries de + inf. / Caldria + inf.", "Hauries de parlar amb recursos humans."],
+            "pron": "[əw-rí-əz də pər-lá əm rə-kúr-suz u-máns]",
+            "es": "Deberías hablar con recursos humanos.",
+            "speak": "Hauries de parlar amb recursos humans."
+          },
+          {
+            "cells": ["Petición muy cortés", "Et / Li faria res + infinitiu?", "Et faria res tancar la finestra?"],
+            "pron": "[ət fə-rí-ə rɛ́s təŋ-ká lə fi-nɛ́s-trə?]",
+            "es": "¿Te importaría cerrar la ventana?",
+            "speak": "Et faria res tancar la finestra?"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Bon dia, voldria demanar un certificat d'empadronament, si us plau.",
+        "es": "Buenos días, querría pedir un certificado de empadronamiento, por favor.",
+        "pron": "[bɔ́n dí-ə bul-drí-ə ðə-mə-ná un sər-ti-fi-kát dəm-pə-ðru-nə-mén siws pláw]",
+        "context": "Ayuntamiento / Trámites",
+        "note": "'voldria' es mucho más elegante y profesional que 'vull' ante una ventanilla o cliente.",
+        "speak": "Bon dia, voldria demanar un certificat d'empadronament, si us plau."
+      },
+      {
+        "ca": "M'agradaria molt poder teletreballar dos dies a la setmana.",
+        "es": "Me gustaría mucho poder teletrabajar dos días a la semana.",
+        "pron": "[mə-ɣrə-ðə-rí-ə mól pu-ðɛ́ tə-lə-trə-βə-ʎá ðóz dí-əz ə lə səm-má-nə]",
+        "context": "Feina",
+        "note": "Deseo suave con 'm'agradaria + infinitiu'.",
+        "speak": "M'agradaria molt poder teletreballar dos dies a la setmana."
+      },
+      {
+        "ca": "Em podries passar el contacte del tècnic abans de les dues?",
+        "es": "¿Me podrías pasar el contacto del técnico antes de las dos?",
+        "pron": "[əm pu-ðrí-əs pə-sá əl kun-ták-tə ðəl tɛ́k-nik ə-βánz də ləz dú-əs?]",
+        "context": "Oficina",
+        "note": "Petición directa y amable entre compañeros.",
+        "speak": "Em podries passar el contacte del tècnic abans de les dues?"
+      },
+      {
+        "ca": "Si fos tu, no deixaria la feina fins a tenir un altre contracte signat.",
+        "es": "Si fuera tú, no dejaría el trabajo hasta tener otro contrato firmado.",
+        "pron": "[si fɔ́s tú nó ðə-ʃə-rí-ə lə fɛ́j-nə fínz ə tə-ní un ál-trə kun-trák-tə siŋ-nát]",
+        "context": "Consejo laboral",
+        "note": "'Si fos tu' (imperfet de subjuntiu de ser) es la fórmula estándar para aconsejar.",
+        "speak": "Si fos tu, no deixaria la feina fins a tenir un altre contracte signat."
+      },
+      {
+        "ca": "Si tingués un pis amb terrassa a Gràcia, soparia fora tot l'estiu.",
+        "es": "Si tuviera un piso con terraza en Gràcia, cenaría fuera todo el verano.",
+        "pron": "[si tiŋ-gɛ́z um pís əm tə-rá-sə ə ɣrá-sjə su-pə-rí-ə fɔ́-rə tót ləs-tíw]",
+        "context": "Hipótesis / Vivienda",
+        "note": "Hipótesis irreal: 'si tingués' + condicional simple 'soparia'.",
+        "speak": "Si tingués un pis amb terrassa a Gràcia, soparia fora tot l'estiu."
+      },
+      {
+        "ca": "Caldria avisar els veïns abans de tallar l'aigua de l'escala.",
+        "es": "Haría falta avisar a los vecinos antes de cortar el agua de la escalera.",
+        "pron": "[kəl-drí-ə ə-βi-zá əlz βə-ínz ə-βánz də tə-ʎá láj-ɣwə ðə ləs-ká-lə]",
+        "context": "Comunidad de vecinos",
+        "note": "'caldria' expresa conveniencia o necesidad atenuada, muy usada en reuniones y actas.",
+        "speak": "Caldria avisar els veïns abans de tallar l'aigua de l'escala."
+      },
+      {
+        "ca": "Et faria res canviar la reunió de dijous per divendres al matí?",
+        "es": "¿Te importaría cambiar la reunión del jueves para el viernes por la mañana?",
+        "pron": "[ət fə-rí-ə rɛ́s kəm-bjá lə rə-u-njó ðə ði-ʒɔ́ws pər ði-βɛ́n-drəz əl mə-tí?]",
+        "context": "Agenda / Reuniones",
+        "note": "'Et faria res + infinitiu?' es la fórmula más natural en catalán para '¿Te importaría...?'.",
+        "speak": "Et faria res canviar la reunió de dijous per divendres al matí?"
+      },
+      {
+        "ca": "Hauríem de sortir ara si volem agafar el metro sense presses.",
+        "es": "Deberíamos salir ahora si queremos coger el metro sin prisas.",
+        "pron": "[əw-rí-əm də sur-tí á-rə si βu-lɛ́m ə-ɣə-fá əl mɛ́-tru sén-sə prɛ́-səs]",
+        "context": "Metro TMB",
+        "note": "'hauríem de' lleva tilde aguda en la í y equivale a 'deberíamos'.",
+        "speak": "Hauríem de sortir ara si volem agafar el metro sense presses."
+      },
+      {
+        "ca": "Si poguéssim estalviar una mica més, faríem un viatge al Japó.",
+        "es": "Si pudiéramos ahorrar un poco más, haríamos un viaje a Japón.",
+        "pron": "[si pu-ɣɛ́-sim əs-təl-βjá u-nə mí-kə més fə-rí-əm um bjá-dʒə əl ʒə-pó]",
+        "context": "Planes hipotéticos",
+        "note": "'poguéssim' (imperfet de subjuntiu) + 'faríem' (condicional con tilde).",
+        "speak": "Si poguéssim estalviar una mica més, faríem un viatge al Japó."
+      },
+      {
+        "ca": "No sabria dir-te el preu exacte, però seria al voltant de vuitanta euros.",
+        "es": "No sabría decirte el precio exacto, pero sería alrededor de ochenta euros.",
+        "pron": "[nó sə-βrí-ə ðir-tə əl prɛ́w ək-zák-tə pə-rɔ́ sə-rí-ə əl βul-tán də βuj-tán-tə ɛ́w-rus]",
+        "context": "Comercio / Presupuestos",
+        "note": "El condicional también suaviza afirmaciones o cálculos aproximados.",
+        "speak": "No sabria dir-te el preu exacte, però seria al voltant de vuitanta euros."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*M'agradaría molt anar-hi, però no *podría.",
+        "correct": "M'agradaria molt anar-hi, però no podria.",
+        "explanation": "En catalán el condicional NO lleva tilde gráfica en singular ni en 3ª del plural (-ia, -ies, -ia, -ien). Solo se acentúa en -íem y -íeu.",
+        "speak": "M'agradaria molt anar-hi, però no podria."
+      },
+      {
+        "wrong": "Jo *tendria temps demà i *vendria a la reunió.",
+        "correct": "Jo tindria temps demà i vindria a la reunió.",
+        "explanation": "Las raíces de 'tenir' y 'venir' en futuro y condicional cambian la 'e' por 'i': tindria, vindria (nunca *tendria ni *vendria).",
+        "speak": "Jo tindria temps demà i vindria a la reunió."
+      },
+      {
+        "wrong": "*Si tindria més diners, compraria un pis al Poblenou.",
+        "correct": "Si tingués més diners, compraria un pis al Poblenou.",
+        "explanation": "Nunca se pone condicional justo después de la conjunción condicional 'si'. En catalán normativo (CPNL/IEC) se usa el imperfet de subjuntiu (si tingués, si pogués, si fos). En habla muy coloquial de Barcelona se oye a veces 'si tenia', pero en exámenes y escritura usa siempre 'si tingués'.",
+        "speak": "Si tingués més diners, compraria un pis al Poblenou."
+      },
+      {
+        "wrong": "*Voldria que em diguessis si *hauria que portar el DNI.",
+        "correct": "Voldria saber si caldria portar el DNI.",
+        "explanation": "Evita el calco '*hauria que' ('habría que'). En catalán la obligación impersonal en condicional es siempre 'caldria + infinitiu'.",
+        "speak": "Voldria saber si caldria portar el DNI."
+      },
+      {
+        "wrong": "*T'importaria obrir la porta?",
+        "correct": "Et faria res obrir la porta?",
+        "explanation": "Aunque 't'importaria' se entiende, la expresión genuina y más natural en Cataluña para pedir un favor con cortesía es 'Et faria res...?' (o 'Li faria res...?' de usted).",
+        "speak": "Et faria res obrir la porta?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "caldria",
+        "pron": "[kəl-drí-ə]",
+        "translation": "haría falta / convendría",
+        "pos": "verb imp.",
+        "example": "Caldria enviar la factura abans de final de mes.",
+        "exampleEs": "Haría falta enviar la factura antes de final de mes.",
+        "speak": "caldria",
+        "speakExample": "Caldria enviar la factura abans de final de mes."
+      },
+      {
+        "term": "et faria res...?",
+        "pron": "[ət fə-rí-ə rɛ́s]",
+        "translation": "¿te importaría...?",
+        "pos": "expr.",
+        "example": "Et faria res baixar una mica el volum?",
+        "exampleEs": "¿Te importaría bajar un poco el volumen?",
+        "speak": "et faria res",
+        "speakExample": "Et faria res baixar una mica el volum?"
+      },
+      {
+        "term": "en el teu lloc",
+        "pron": "[ən əl tɛ́w ʎɔ́k]",
+        "translation": "en tu lugar",
+        "pos": "loc. adv.",
+        "example": "Jo, en el teu lloc, demanaria una segona opinió.",
+        "exampleEs": "Yo, en tu lugar, pediría una segunda opinión.",
+        "speak": "en el teu lloc",
+        "speakExample": "Jo, en el teu lloc, demanaria una segona opinió."
+      },
+      {
+        "term": "pressupost",
+        "pron": "[prə-su-pɔ́st]",
+        "translation": "presupuesto",
+        "pos": "nom m.",
+        "example": "Podries preparar un pressupost detallat per demà?",
+        "exampleEs": "¿Podrías preparar un presupuesto detallado para mañana?",
+        "speak": "pressupost",
+        "speakExample": "Podries preparar un pressupost detallat per demà?"
+      },
+      {
+        "term": "proposta",
+        "pron": "[pru-pɔ́s-tə]",
+        "translation": "propuesta",
+        "pos": "nom f.",
+        "example": "M'agradaria comentar la vostra proposta amb l'equip.",
+        "exampleEs": "Me gustaría comentar vuestra propuesta con el equipo.",
+        "speak": "proposta",
+        "speakExample": "M'agradaria comentar la vostra proposta amb l'equip."
+      },
+      {
+        "term": "ajornar",
+        "pron": "[ə-ʒur-ná]",
+        "translation": "aplazar / posponer",
+        "pos": "verb",
+        "example": "Podríem ajornar la trucada fins a la tarda?",
+        "exampleEs": "¿Podríamos aplazar la llamada hasta la tarde?",
+        "speak": "ajornar",
+        "speakExample": "Podríem ajornar la trucada fins a la tarda?"
+      },
+      {
+        "term": "estalviar",
+        "pron": "[əs-təl-βjá]",
+        "translation": "ahorrar",
+        "pos": "verb",
+        "example": "Si cuinéssim més a casa, estalviaríem força diners.",
+        "exampleEs": "Si cocináramos más en casa, ahorraríamos bastante dinero.",
+        "speak": "estalviar",
+        "speakExample": "Si cuinéssim més a casa, estalviaríem força diners."
+      },
+      {
+        "term": "teletreballar",
+        "pron": "[tə-lə-trə-βə-ʎá]",
+        "translation": "teletrabajar",
+        "pos": "verb",
+        "example": "T'agradaria teletreballar els divendres?",
+        "exampleEs": "¿Te gustaría teletrabajar los viernes?",
+        "speak": "teletreballar",
+        "speakExample": "T'agradaria teletreballar els divendres?"
+      },
+      {
+        "term": "dubte",
+        "pron": "[dúp-tə]",
+        "translation": "duda",
+        "pos": "nom m.",
+        "example": "Voldria aclarir un petit dubte sobre el contracte.",
+        "exampleEs": "Querría aclarar una pequeña duda sobre el contrato.",
+        "speak": "dubte",
+        "speakExample": "Voldria aclarir un petit dubte sobre el contracte."
+      },
+      {
+        "term": "empadronament",
+        "pron": "[əm-pə-ðru-nə-mén]",
+        "translation": "empadronamiento",
+        "pos": "nom m.",
+        "example": "Caldria portar el volant d'empadronament actualitzat.",
+        "exampleEs": "Haría falta llevar el volante de empadronamiento actualizado.",
+        "speak": "empadronament",
+        "speakExample": "Caldria portar el volant d'empadronament actualitzat."
+      },
+      {
+        "term": "al voltant de",
+        "pron": "[əl βul-tán də]",
+        "translation": "alrededor de / cerca de",
+        "pos": "loc. prep.",
+        "example": "L'obra duraria al voltant de tres setmanes.",
+        "exampleEs": "La obra duraría alrededor de tres semanas.",
+        "speak": "al voltant de",
+        "speakExample": "L'obra duraria al voltant de tres setmanes."
+      },
+      {
+        "term": "agrair",
+        "pron": "[ə-ɣrə-í]",
+        "translation": "agradecer",
+        "pos": "verb",
+        "example": "Us agrairia molt una resposta abans de dimarts.",
+        "exampleEs": "Os agradecería mucho una respuesta antes del martes.",
+        "speak": "agrair",
+        "speakExample": "Us agrairia molt una resposta abans de dimarts."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Una proposta per millorar l'horari a l'oficina",
+    "context": "Empresa tecnológica en el 22@ (Poblenou) · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Aquesta setmana, el nostre equip del Poblenou ha preparat una proposta formal per millorar la conciliació laboral. Al correu que hem enviat a direcció, hem fet servir un to respectuós i constructiu: «Ens agradaria plantejar un model híbrid amb dos dies fixos de teletreball. Creiem que tindríem menys estrès amb el transport i rendiríem molt millor».",
+        "es": "Esta semana, nuestro equipo de Poblenou ha preparado una propuesta formal para mejorar la conciliación laboral. En el correo que hemos enviado a dirección, hemos usado un tono respetuoso y constructivo: «Nos gustaría plantear un modelo híbrido con dos días fijos de teletrabajo. Creemos que tendríamos menos estrés con el transporte y rendiríamos mucho mejor».",
+        "speak": "Aquesta setmana, el nostre equip del Poblenou ha preparat una proposta formal per millorar la conciliació laboral. Al correu que hem enviat a direcció, hem fet servir un to respectuós i constructiu: Ens agradaria plantejar un model híbrid amb dos dies fixos de teletreball. Creiem que tindríem menys estrès amb el transport i rendiríem molt millor."
+      },
+      {
+        "ca": "També hi hem afegit idees pràctiques sobre les reunions internes. Si poguéssim concentrar les trucades importants entre les deu i la una, evitaríem interrupcions constants a la tarda. A més, caldria definir un protocol clar per ajornar les reunions que no tinguin un ordre del dia concret.",
+        "es": "También hemos añadido ideas prácticas sobre las reuniones internas. Si pudiéramos concentrar las llamadas importantes entre las diez y la una, evitaríamos interrupciones constantes por la tarde. Además, haría falta definir un protocolo claro para aplazar las reuniones que no tengan un orden del día concreto.",
+        "speak": "També hi hem afegit idees pràctiques sobre les reunions internes. Si poguéssim concentrar les trucades importants entre les deu i la una, evitaríem interrupcions constants a la tarda. A més, caldria definir un protocol clar per ajornar les reunions que no tinguin un ordre del dia concret."
+      },
+      {
+        "ca": "Al final del missatge hem tancat amb una petició cortesa: «Us agrairíem molt que reviséssiu el document abans de divendres. Si fos possible, podríem fer una prova pilot durant al voltant de dos mesos i avaluar-ne els resultats». La resposta de direcció ha arribat al cap d'una hora i ha estat molt positiva.",
+        "es": "Al final del mensaje hemos cerrado con una petición cortés: «Os agradeceríamos mucho que revisarais el documento antes del viernes. Si fuera posible, podríamos hacer una prueba piloto durante alrededor de dos meses y evaluar sus resultados». La respuesta de dirección ha llegado al cabo de una hora y ha sido muy positiva.",
+        "speak": "Al final del missatge hem tancat amb una petició cortesa: Us agrairíem molt que reviséssiu el document abans de divendres. Si fos possible, podríem fer una prova pilot durant al voltant de dos mesos i avaluar-ne els resultats. La resposta de direcció ha arribat al cap d'una hora i ha estat molt positiva."
+      }
+    ],
+    "glossary": [
+      { "word": "proposta", "meaning": "propuesta", "note": "O abierta en la sílaba tónica: [pru-pɔ́s-tə]." },
+      { "word": "tindríem", "meaning": "tendríamos", "note": "Condicional de 'tenir' (raíz tindr- + -íem con tilde)." },
+      { "word": "poguéssim", "meaning": "pudiéramos", "note": "Imperfet de subjuntiu de 'poder' en cláusula hipotética con 'si'." },
+      { "word": "caldria", "meaning": "haría falta / convendría", "note": "Forma impersonal de cortesía del verbo 'caldre'." },
+      { "word": "ajornar", "meaning": "aplazar / posponer", "note": "Verbo estándar muy habitual en entorno laboral catalán." },
+      { "word": "al voltant de", "meaning": "alrededor de", "note": "Locución para expresar cantidades o duraciones aproximadas." }
+    ],
+    "comprehension": [
+      {
+        "id": "b1-u02-q1",
+        "question": "Quin model laboral proposa l'equip del Poblenou a direcció?",
+        "options": [
+          "Treballar només des de casa tota la setmana",
+          "Un model híbrid amb dos dies fixos de teletreball",
+          "Reduir l'horari a mitja jornada els divendres"
+        ],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo indica: 'Ens agradaria plantejar un model híbrid amb dos dies fixos de teletreball'."
+      },
+      {
+        "id": "b1-u02-q2",
+        "question": "Quin avantatge tindria concentrar les trucades entre les deu i la una?",
+        "options": [
+          "Estalviar diners en transport públic",
+          "Evitar interrupcions constants a la tarda",
+          "Eliminar completament totes les reunions internes"
+        ],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo dice: 'Si poguéssim concentrar les trucades importants entre les deu i la una, evitaríem interrupcions constants a la tarda'."
+      },
+      {
+        "id": "b1-u02-q3",
+        "question": "Quant de temps duraria la prova pilot proposada?",
+        "options": [
+          "Dues setmanes",
+          "Un any sencer",
+          "Al voltant de dos mesos"
+        ],
+        "correctIndex": 2,
+        "explanation": "En el tercer párrafo: 'podríem fer una prova pilot durant al voltant de dos mesos'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "b1-u02-mp1",
+        "instruction": "Distingue el futuro seguro (futur simple) del deseo o hipótesis (condicional)",
+        "pair": [
+          { "text": "farà", "pron": "[fə-rá]", "meaning": "hará (futuro seguro)", "speak": "Demà farà bon temps." },
+          { "text": "faria", "pron": "[fə-rí-ə]", "meaning": "haría (condicional / hipótesis)", "speak": "Jo faria una altra cosa." }
+        ],
+        "targetIndex": 1,
+        "explanation": "En 'faria' [fə-rí-ə] aparece la vocal tónica [í] seguida de la neutra [ə]; en 'farà' la última sílaba es tónica [á]."
+      },
+      {
+        "id": "b1-u02-mp2",
+        "instruction": "Escucha el contraste de persona entre singular (-ia) y plural (-íem)",
+        "pair": [
+          { "text": "podria", "pron": "[pu-ðrí-ə]", "meaning": "podría (yo / él / ella)", "speak": "Jo podria venir demà." },
+          { "text": "podríem", "pron": "[pu-ðrí-əm]", "meaning": "podríamos (nosotros)", "speak": "Nosaltres podríem venir demà." }
+        ],
+        "targetIndex": 1,
+        "explanation": "Fíjate en la -m final nítida de 'podríem' [pu-ðrí-əm], que además obliga a escribir tilde gráfica en la í."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "b1-u02-c1",
+        "context": "Pidiendo un favor y organizando la agenda en la oficina.",
+        "lines": [
+          {
+            "speaker": "Anna",
+            "gender": "f",
+            "text": "Perdona, Marc, ___ cinc minuts per revisar aquest pressupost amb mi?",
+            "answer": "tindries",
+            "accepted": ["tindries"],
+            "hint": "Condicional de 'tenir' en 2ª persona singular (recuerda la i en la raíz)"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Ara mateix entro a una trucada, però m'___ ajudar-te després de dinar.",
+            "answer": "agradaria",
+            "accepted": ["agradaria"],
+            "hint": "Condicional de 'agradar' (sin tilde)"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "f",
+            "text": "Genial! Et ___ res quedar a les tres a la sala petita?",
+            "answer": "faria",
+            "accepted": ["faria"],
+            "hint": "Fórmula cortés 'Et ___ res...?'"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Cap problema! També ___ convidar la Laura perquè en sàpiga els detalls.",
+            "answer": "caldria",
+            "accepted": ["caldria", "hauríem de", "podríem"],
+            "hint": "Verbo impersonal equivalente a 'haría falta'"
+          }
+        ]
+      },
+      {
+        "id": "b1-u02-c2",
+        "context": "Una amiga pide consejo sobre cambiar de piso en Barcelona.",
+        "lines": [
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "M'han ofert un pis més gran a Sants, però és una mica més car. Què ___ tu?",
+            "answer": "faries",
+            "accepted": ["faries"],
+            "hint": "Condicional de 'fer' (tu)"
+          },
+          {
+            "speaker": "Sergi",
+            "gender": "m",
+            "text": "Si ___ tu, aniria a veure'l de nit per comprovar si hi ha soroll al carrer.",
+            "answer": "fos",
+            "accepted": ["fos"],
+            "hint": "Imperfet de subjuntiu de 'ser' ('Si ___ tu')"
+          },
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Tens raó, ___ de mirar bé les despeses de comunitat abans de decidir.",
+            "answer": "hauria",
+            "accepted": ["hauria"],
+            "hint": "Condicional de 'haver (de)' en 1ª persona singular"
+          },
+          {
+            "speaker": "Sergi",
+            "gender": "m",
+            "text": "Exacte. Si el preu baixés cinquanta euros, jo el ___ sense dubtar-ho.",
+            "answer": "llogaria",
+            "accepted": ["llogaria", "agafaria"],
+            "hint": "Condicional de 'llogar' (alquilar)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "b1-u02-wt1",
+        "prompt": "¿Te importaría enviarme el correo antes de las cinco?",
+        "tiles": ["enviar-me", "abans de", "Et faria res", "les cinc?", "el correu"],
+        "answer": "Et faria res enviar-me el correu abans de les cinc?",
+        "speak": "Et faria res enviar-me el correu abans de les cinc?"
+      },
+      {
+        "id": "b1-u02-wt2",
+        "prompt": "Si fuera tú, hablaría con la directora mañana.",
+        "tiles": ["amb la directora", "Si fos tu,", "parlaria", "demà."],
+        "answer": "Si fos tu, parlaria amb la directora demà.",
+        "speak": "Si fos tu, parlaria amb la directora demà."
+      },
+      {
+        "id": "b1-u02-wt3",
+        "prompt": "Querría pedir hora para el médico de cabecera.",
+        "tiles": ["per al metge", "demanar hora", "Voldria", "de capçalera."],
+        "answer": "Voldria demanar hora per al metge de capçalera.",
+        "speak": "Voldria demanar hora per al metge de capçalera."
+      },
+      {
+        "id": "b1-u02-wt4",
+        "prompt": "Haría falta revisar el presupuesto antes de firmar.",
+        "tiles": ["el pressupost", "abans de", "Caldria", "signar.", "revisar"],
+        "answer": "Caldria revisar el pressupost abans de signar.",
+        "speak": "Caldria revisar el pressupost abans de signar."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "b1-u02-es1",
+        "sentence": "M'agradaría molt practicar català amb tu cada setmana.",
+        "wrongSegment": "M'agradaría",
+        "correction": "M'agradaria",
+        "accepted": ["M'agradaria"],
+        "explanation": "Las formas en -ia del condicional no llevan acento gráfico en catalán (m'agradaria, faria, podria)."
+      },
+      {
+        "id": "b1-u02-es2",
+        "sentence": "Si tindria més vacances, viatjaria per tot el Pirineu.",
+        "wrongSegment": "Si tindria",
+        "correction": "Si tingués",
+        "accepted": ["Si tingués"],
+        "explanation": "Detrás de 'si' condicional nunca va un condicional; en catalán normativo se usa el imperfet de subjuntiu ('si tingués')."
+      },
+      {
+        "id": "b1-u02-es3",
+        "sentence": "Jo tendria un dubte sobre la factura d'aquest mes.",
+        "wrongSegment": "tendria",
+        "correction": "tindria",
+        "accepted": ["tindria"],
+        "explanation": "El verbo 'tenir' forma el condicional con la raíz 'tindr-': tindria, tindries, tindríem."
+      },
+      {
+        "id": "b1-u02-es4",
+        "sentence": "Crec que hauria que avisar els clients amb més temps.",
+        "wrongSegment": "hauria que",
+        "correction": "caldria",
+        "accepted": ["caldria"],
+        "explanation": "'hauria que' es un calco del español 'habría que'. En catalán se dice 'caldria + infinitiu'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "b1-u02-tr1",
+        "instruction": "Haz más cortés la petición cambiando 'vull' por el condicional de 'voler'",
+        "source": "Bon dia, vull reservar una taula per a dues persones.",
+        "target": "Bon dia, voldria reservar una taula per a dues persones.",
+        "accepted": [
+          "Bon dia, voldria reservar una taula per a dues persones.",
+          "Bon dia, voldria reservar una taula per a dues persones"
+        ],
+        "hint": "'vull' -> 'voldria'",
+        "speak": "Bon dia, voldria reservar una taula per a dues persones."
+      },
+      {
+        "id": "b1-u02-tr2",
+        "instruction": "Transforma la orden en un consejo amable usando 'hauries de'",
+        "source": "Descansa més i dorm vuit hores.",
+        "target": "Hauries de descansar més i dormir vuit hores.",
+        "accepted": [
+          "Hauries de descansar més i dormir vuit hores.",
+          "Hauries de descansar més i dormir vuit hores"
+        ],
+        "hint": "Hauries de + infinitiu",
+        "speak": "Hauries de descansar més i dormir vuit hores."
+      },
+      {
+        "id": "b1-u02-tr3",
+        "instruction": "Pasa la frase de 1ª persona singular ('jo') a 1ª persona plural ('nosaltres') cuidando la tilde",
+        "source": "Jo faria la reunió dimarts al matí.",
+        "target": "Nosaltres faríem la reunió dimarts al matí.",
+        "accepted": [
+          "Nosaltres faríem la reunió dimarts al matí.",
+          "Faríem la reunió dimarts al matí."
+        ],
+        "hint": "'faria' -> 'faríem' (con acento agudo en la í).",
+        "speak": "Nosaltres faríem la reunió dimarts al matí."
+      },
+      {
+        "id": "b1-u02-tr4",
+        "instruction": "Convierte la condición real (present + futur) en hipótesis (si + imperfet de subjuntiu + condicional)",
+        "source": "Si tinc temps, vindré a sopar amb vosaltres.",
+        "target": "Si tingués temps, vindria a sopar amb vosaltres.",
+        "accepted": [
+          "Si tingués temps, vindria a sopar amb vosaltres.",
+          "Si tingués temps, vindria a sopar amb vosaltres"
+        ],
+        "hint": "tinc -> tingués; vindré -> vindria.",
+        "speak": "Si tingués temps, vindria a sopar amb vosaltres."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "b1-u02-d1",
+        "audioText": "M'agradaria reservar una taula per a dissabte a la nit.",
+        "accepted": [
+          "M'agradaria reservar una taula per a dissabte a la nit.",
+          "M'agradaria reservar una taula per a dissabte a la nit"
+        ],
+        "hint": "Recuerda: 'agradaria' no lleva tilde.",
+        "es": "Me gustaría reservar una mesa para el sábado por la noche."
+      },
+      {
+        "id": "b1-u02-d2",
+        "audioText": "Em podries enviar la proposta abans de divendres?",
+        "accepted": [
+          "Em podries enviar la proposta abans de divendres?",
+          "Em podries enviar la proposta abans de divendres"
+        ],
+        "hint": "'podries' sin tilde; la o átona suena [u].",
+        "es": "¿Me podrías enviar la propuesta antes del viernes?"
+      },
+      {
+        "id": "b1-u02-d3",
+        "audioText": "Si fos tu, jo acceptaria aquesta feina sense dubtar-ho.",
+        "accepted": [
+          "Si fos tu, jo acceptaria aquesta feina sense dubtar-ho.",
+          "Si fos tu, jo acceptaria aquesta feina sense dubtar-ho"
+        ],
+        "hint": "'fos' (monosílabo sin tilde) + 'acceptaria' con doble c.",
+        "es": "Si fuera tú, yo aceptaría este trabajo sin dudarlo."
+      },
+      {
+        "id": "b1-u02-d4",
+        "audioText": "Caldria confirmar l'horari i hauríem d'avisar tot l'equip.",
+        "accepted": [
+          "Caldria confirmar l'horari i hauríem d'avisar tot l'equip.",
+          "Caldria confirmar l'horari i hauríem d'avisar tot l'equip"
+        ],
+        "hint": "'caldria' sin tilde, pero 'hauríem' lleva tilde en la í.",
+        "es": "Haría falta confirmar el horario y deberíamos avisar a todo el equipo."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "b1-u02-rt1",
+        "es": "Me gustaría mucho aprender a hablar catalán con más fluidez.",
+        "accepted": [
+          "M'agradaria molt aprendre a parlar català amb més fluïdesa.",
+          "M'agradaria molt aprendre a parlar català amb més fluïdesa"
+        ],
+        "hint": "M'agradaria molt aprendre a parlar...",
+        "speak": "M'agradaria molt aprendre a parlar català amb més fluïdesa."
+      },
+      {
+        "id": "b1-u02-rt2",
+        "es": "¿Te importaría aplazar la reunión hasta el lunes?",
+        "accepted": [
+          "Et faria res ajornar la reunió fins dilluns?",
+          "Et faria res ajornar la reunió fins a dilluns?",
+          "Et faria res ajornar la reunió fins al dilluns?"
+        ],
+        "hint": "Et faria res ajornar...?",
+        "speak": "Et faria res ajornar la reunió fins dilluns?"
+      },
+      {
+        "id": "b1-u02-rt3",
+        "es": "Si tuviera más tiempo libre, vendría al curso contigo.",
+        "accepted": [
+          "Si tingués més temps lliure, vindria al curs amb tu.",
+          "Si tingués més temps lliure, vindria al curs amb tu"
+        ],
+        "hint": "Si tingués... vindria...",
+        "speak": "Si tingués més temps lliure, vindria al curs amb tu."
+      },
+      {
+        "id": "b1-u02-rt4",
+        "es": "Haría falta revisar el contrato antes de firmarlo.",
+        "accepted": [
+          "Caldria revisar el contracte abans de signar-lo.",
+          "Caldria revisar el contracte abans de signar-lo"
+        ],
+        "hint": "Caldria + revisar... abans de signar-lo.",
+        "speak": "Caldria revisar el contracte abans de signar-lo."
+      },
+      {
+        "id": "b1-u02-rt5",
+        "es": "Nosotros podríamos ayudarte con la mudanza el sábado.",
+        "accepted": [
+          "Nosaltres podríem ajudar-te amb la mudança dissabte.",
+          "Podríem ajudar-te amb la mudança dissabte.",
+          "Nosaltres podríem ajudar-te amb la mudança el dissabte."
+        ],
+        "hint": "podríem (con tilde) + ajudar-te",
+        "speak": "Nosaltres podríem ajudar-te amb la mudança dissabte."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Helena",
+        "gender": "f",
+        "text": "Bon dia, Joan! Tindries cinc minuts per parlar de la reunió amb el client?",
+        "es": "¡Buenos días, Joan! ¿Tendrías cinco minutos para hablar de la reunión con el cliente?",
+        "pron": "[bɔ́n dí-ə ʒu-án! tin-drí-əs síŋ mi-núts pər pər-lá ðə lə rə-u-njó əm əl kli-én?]"
+      },
+      {
+        "speaker": "Joan",
+        "gender": "m",
+        "text": "I tant! Passa, passa. Què voldries revisar?",
+        "es": "¡Por supuesto! Pasa, pasa. ¿Qué querrías revisar?",
+        "pron": "[i tán! pá-sə pá-sə. kɛ́ βul-drí-əz rə-βi-zá?]"
+      },
+      {
+        "speaker": "Helena",
+        "gender": "f",
+        "text": "M'agradaria ajustar una mica el pressupost abans d'enviar-lo aquesta tarda.",
+        "es": "Me gustaría ajustar un poco el presupuesto antes de enviarlo esta tarde.",
+        "pron": "[mə-ɣrə-ðə-rí-ə ə-ʒus-tá u-nə mí-kə əl prə-su-pɔ́st ə-βánz dəm-bjár-lu ə-kɛ́s-tə tár-ðə]"
+      },
+      {
+        "speaker": "Joan",
+        "gender": "m",
+        "text": "D'acord. Jo, en el teu lloc, hi afegiria una opció més econòmica per donar marge.",
+        "es": "De acuerdo. Yo, en tu lugar, añadiría una opción más económica para dar margen.",
+        "pron": "[də-kɔ́rt. ʒɔ́ ən əl tɛ́w ʎɔ́k i ə-fə-ʒi-rí-ə u-nə up-sjó méz ə-ku-nɔ́-mi-kə pər ðu-ná már-ʒə]"
+      },
+      {
+        "speaker": "Helena",
+        "gender": "f",
+        "text": "Bona idea! I et faria res mirar la segona pàgina per detectar possibles dubtes?",
+        "es": "¡Buena idea! ¿Y te importaría mirar la segunda página para detectar posibles dudas?",
+        "pron": "[bɔ́-nə i-ðɛ́-ə! i ət fə-rí-ə rɛ́s mi-rá lə sə-ɣó-nə pá-ʒi-nə pər ðə-tək-tá pu-sí-bləz ðúp-təs?]"
+      },
+      {
+        "speaker": "Joan",
+        "gender": "m",
+        "text": "Gens ni mica! Ara mateix m'ho miro. També caldria confirmar la data de lliurament.",
+        "es": "¡En absoluto! Ahora mismo me lo miro. También haría falta confirmar la fecha de entrega.",
+        "pron": "[ʒɛ́nz ni mí-kə! á-rə mə-tɛ́ʃ mu mí-ru. təm-bé kəl-drí-ə kum-fir-má lə ðá-tə ðə ʎiw-rə-mén]"
+      },
+      {
+        "speaker": "Helena",
+        "gender": "f",
+        "text": "Si poguéssim tancar-ho abans de les dues, tindríem tota la tarda tranquil·la.",
+        "es": "Si pudiéramos cerrarlo antes de las dos, tendríamos toda la tarde tranquila.",
+        "pron": "[si pu-ɣɛ́-sim təŋ-ká-ru ə-βánz də ləz dú-əs tin-drí-əm tó-tə lə tár-ðə trəŋ-kíl-lə]"
+      },
+      {
+        "speaker": "Joan",
+        "gender": "m",
+        "text": "Perfecte! A la una i mitja t'envio els comentaris i ho deixem enllestit.",
+        "es": "¡Perfecto! A la una y media te envío los comentarios y lo dejamos listo.",
+        "pron": "[pər-fɛ́k-tə! ə lə ú-nə i mí-dʒə təm-bí-u əls ku-mən-tá-riz i u ðə-ʃɛ́m əɲ-ʎəs-tít]"
+      }
+    ],
+    "shadowingTips": "Presta atención al cierre de la 'o' átona en [u] dentro de 'voldries' [bul-drí-əs], 'podries' [pu-ðrí-əs] y 'poguéssim' [pu-ɣɛ́-sim], y mantén las terminaciones -ia ágiles sin alargar en exceso la [ə] final.",
+    "ai_prompts": {
+      "roleplay": "Eres el responsable de un equipo en Barcelona (zona 22@) y yo te pido ajustar mi horario laboral y aplazar una entrega con cortesía profesional. Practiquemos un diálogo de 6 turnos usando condicionales (voldria, m'agradaria, podries, caldria, et faria res, si poguéssim). Al final de cada turno dame una breve corrección en español si uso un calco como '*tendria', '*hauria que' o '*si tindria'.",
+      "bilingual_quiz": "Hazme un quiz interactivo de 6 situaciones en español (pedir un favor en la oficina, aconsejar a un amigo, plantear una hipótesis) y pídemelas en catalán usando el condicional simple. Valora si uso bien las raíces irregulares (tindr-, vindr-, voldr-, caldr-, haur-) y los acentos en -íem/-íeu.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario de B1: caldria, et faria res, en el teu lloc, pressupost, proposta, ajornar, estalviar, teletreballar, dubte, empadronament, al voltant de, agrair. Dame una palabra en español cada vez y pídeme una frase natural en condicional."
+    }
+  }
+}

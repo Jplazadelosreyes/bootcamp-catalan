@@ -1,0 +1,781 @@
+{
+  "id": "m0-u02",
+  "level": "M0",
+  "cpnlEquivalence": "Mòdul 0 · Fonètica central",
+  "unitNumber": 2,
+  "title": "Consonantes Clave, Sibilantes y la Geminada (l·l)",
+  "subtitle": "S sorda vs sonora, x/ix/tx/tg/tj, ny, ll vs l·l y ensordecimiento final",
+  "estimatedMinutes": 25,
+  "objective": "Distinguir y pronunciar con precisión las consonantes que más diferencian el catalán del español: s/z sonoras, la familia de palatales (x/ix, j/g, tx/ig, tg/tj), ny, la ela geminada (l·l) y las consonantes finales sordas o mudas.",
+  "theory": {
+    "summary": "El español apenas tiene consonantes sibilantes sonoras y usa la jota fuerte [x], que no existe en catalán. En catalán central debes activar la vibración de la garganta en la 's' entre vocales [z] y en 'j/g' [ʒ], suavizar 'x/ix' a [ʃ] (como 'sh'), leer 'l·l' como doble ele alargada (nunca como 'll') y recordar que la 'b/d/g' finales suenan sordas [p/t/k].",
+    "phoneticFocus": {
+      "title": "El mapa sonoro de las sibilantes y la l·l",
+      "rule": "1) s entre vocales y z → [z] vibrante (casa [ká-zə]). 2) x / ix → [ʃ] (peix [péʃ], baixar [bə-ʃá]). 3) g (e/i) / j → [ʒ] vibrante suave, jamás jota española (gent [ʒén], jove [ʒɔ́-βə]). 4) tg / tj → [dʒ] (platja [plá-dʒə], metge [mɛ́-dʒə]). 5) l·l → [ll] larga, jamás [ʎ] (pel·lícula [pəl-lí-ku-lə]).",
+      "examples": [
+        {
+          "ca": "casa / passa",
+          "pron": "[ká-zə] vs [pá-sə]",
+          "es": "casa vs pasa",
+          "note": "Una sola 's' entre vocales vibra [z]; doble 'ss' suena sorda [s].",
+          "speak": "A casa passa molta gent."
+        },
+        {
+          "ca": "baixar a la platja",
+          "pron": "[bə-ʃá ə lə plá-dʒə]",
+          "es": "bajar a la playa",
+          "note": "'ix' suena [ʃ] ('sh') y 'tj' suena africada sonora [dʒ] (como 'j' en inglés 'job').",
+          "speak": "Vull baixar a la platja."
+        },
+        {
+          "ca": "gent jove",
+          "pron": "[ʒén ʒɔ́-βə]",
+          "es": "gente joven",
+          "note": "La 'g' ante e/i y la 'j' suenan [ʒ] suave y vibrante; la '-t' final de 'gent' enmudece.",
+          "speak": "Hi ha molta gent jove."
+        },
+        {
+          "ca": "pel·lícula tranquil·la",
+          "pron": "[pəl-lí-ku-lə trəŋ-kíl-lə]",
+          "es": "película tranquila",
+          "note": "El punt volat (·) separa dos eles claras; nunca suenan como la 'll' de 'llet'.",
+          "speak": "És una pel·lícula molt tranquil·la."
+        },
+        {
+          "ca": "passeig / despatx",
+          "pron": "[pə-sɛ́tʃ] / [dəs-pátʃ]",
+          "es": "paseo / despacho",
+          "note": "Tanto '-ig' al final de palabra como 'tx' suenan [tʃ] (como la 'ch' española).",
+          "speak": "El despatx és al passeig de Gràcia."
+        },
+        {
+          "ca": "fred / verd",
+          "pron": "[frɛ́t] / [bɛ́rt]",
+          "es": "frío / verde",
+          "note": "La '-d' final absoluta se ensordece y suena [t]; pasa igual con '-b' → [p] y '-g' → [k].",
+          "speak": "Avui fa molt fred al parc verd."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "m0-u02-t1",
+        "title": "Las 6 sibilantes y palatales esenciales del catalán central",
+        "headers": ["Grafía", "Sonido", "Comparación útil", "Ejemplos"],
+        "rows": [
+          {
+            "cells": ["s- / ss / c(e,i) / ç", "[s] sorda", "Como la 's' española", "sol, passar, ciutat, plaça"],
+            "pron": "[sɔ́l], [pə-sá], [siw-tát], [plá-sə]",
+            "es": "sol, pasar, ciudad, plaza",
+            "speak": "Passejo per la plaça de la ciutat."
+          },
+          {
+            "cells": ["V-s-V / z / -s + vocal", "[z] sonora", "Como zumbido de abeja / 'z' inglesa", "casa, música, dotze, dos euros"],
+            "pron": "[ká-zə], [mú-zi-kə], [dód-zə], [dóz ɛ́w-rus]",
+            "es": "casa, música, doce, dos euros",
+            "speak": "A casa escolto música a les dotze."
+          },
+          {
+            "cells": ["x- / cons+x / ix", "[ʃ] sorda", "Como 'sh' inglesa ('shoe')", "xocolata, caixa, peix, baixar"],
+            "pron": "[ʃu-ku-lá-tə], [ká-ʃə], [péʃ], [bə-ʃá]",
+            "es": "chocolate, caja, pescado, bajar",
+            "speak": "Compro peix fresc i xocolata a la caixa."
+          },
+          {
+            "cells": ["j / g (e,i)", "[ʒ] sonora", "Como 'j' francesa ('bonjour')", "jove, gener, gent, menjar, viatjar"],
+            "pron": "[ʒɔ́-βə], [ʒə-né], [ʒén], [mən-ʒá]",
+            "es": "joven, enero, gente, comer, viajar",
+            "speak": "Al gener la gent jove surt a menjar."
+          },
+          {
+            "cells": ["tx / -ig final", "[tʃ] sorda", "Como 'ch' española ('coche')", "cotxe, despatx, passeig, maig"],
+            "pron": "[kó-tʃə], [dəs-pátʃ], [pə-sɛ́tʃ], [mátʃ]",
+            "es": "coche, despacho, paseo, mayo",
+            "speak": "Al maig deixo el cotxe prop del despatx."
+          },
+          {
+            "cells": ["tg (e,i) / tj (a,o,u)", "[dʒ] sonora", "Como 'j' inglesa ('job')", "metge, formatge, platja, viatge"],
+            "pron": "[mɛ́-dʒə], [fur-má-dʒə], [plá-dʒə], [bjá-dʒə]",
+            "es": "médico, queso, playa, viaje",
+            "speak": "El metge menja formatge després del viatge."
+          }
+        ]
+      },
+      {
+        "id": "m0-u02-t2",
+        "title": "Dígrafos clave (ny, ll, l·l) y consonantes finales",
+        "headers": ["Grafía / Regla", "Sonido", "Atención ES→CA", "Ejemplos"],
+        "rows": [
+          {
+            "cells": ["ny", "[ɲ]", "Equivalente exacto a la 'ñ' española", "Catalunya, any, muntanya, company"],
+            "pron": "[kə-tə-lú-ɲə], [áɲ], [mun-tá-ɲə], [kum-páɲ]",
+            "es": "Cataluña, año, montaña, compañero",
+            "speak": "El meu company viu a Catalunya fa un any."
+          },
+          {
+            "cells": ["ll", "[ʎ]", "Lateral palatal (como 'lluvia' clásica)", "llet, llibre, lloc, millor"],
+            "pron": "[ʎét], [ʎí-βrə], [ʎɔ́k], [mi-ʎó]",
+            "es": "leche, libro, lugar, mejor",
+            "speak": "Aquest llibre és en un lloc millor."
+          },
+          {
+            "cells": ["l·l (geminada)", "[ll]", "Doble 'l' alargada, NUNCA [ʎ]", "pel·lícula, col·legi, tranquil·la, intel·ligent"],
+            "pron": "[pəl-lí-ku-lə], [kul-lɛ́-ʒi], [trəŋ-kíl-lə]",
+            "es": "película, colegio, tranquila, inteligente",
+            "speak": "La pel·lícula del col·legi és intel·ligent."
+          },
+          {
+            "cells": ["-b, -d, -g finales", "[p], [t], [k]", "Se ensordecen ante pausa", "club, fred, sud, verd, llarg"],
+            "pron": "[klúp], [frɛ́t], [sút], [bɛ́rt], [ʎárk]",
+            "es": "club, frío, sur, verde, largo",
+            "speak": "Fa fred i el camí és llarg."
+          },
+          {
+            "cells": ["-nt / -lt finales", "[n] / [l]", "La -t final suele ser muda en central", "molt, gent, sant, diferent, calent"],
+            "pron": "[mól], [ʒén], [sán], [di-fə-rɛ́n], [kə-lɛ́n]",
+            "es": "mucho, gente, santo, diferente, caliente",
+            "speak": "Hi ha molta gent i el te és molt calent."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Baixem a la platja de la Barceloneta aquest diumenge?",
+        "es": "¿Bajamos a la playa de la Barceloneta este domingo?",
+        "pron": "[bə-ʃɛ́m ə lə plá-dʒə ðə lə βər-sə-lu-nɛ́-tə ə-kɛ́t diw-mɛ́n-ʒə?]",
+        "context": "Plan con amigos",
+        "note": "Reúne tres sonidos clave: 'ix' [ʃ], 'tj' [dʒ] y 'g' ante e [ʒ].",
+        "speak": "Baixem a la platja de la Barceloneta aquest diumenge?"
+      },
+      {
+        "ca": "La meva amiga compra formatge i peix al mercat.",
+        "es": "Mi amiga compra queso y pescado en el mercado.",
+        "pron": "[lə mɛ́-βə ə-mí-ɣə kóm-prə fur-má-dʒə i péʃ əl mər-kát]",
+        "context": "Mercado de barrio",
+        "note": "'formatge' lleva [dʒ] y 'peix' acaba en [ʃ] limpia (sin pronunciar la 'i').",
+        "speak": "La meva amiga compra formatge i peix al mercat."
+      },
+      {
+        "ca": "Tinc visita amb el metge al CAP del meu barri.",
+        "es": "Tengo visita con el médico en el centro de salud de mi barrio.",
+        "pron": "[tíŋ bi-zí-tə əm əl mɛ́-dʒə əl káp dəl mɛ́w βá-ri]",
+        "context": "Salud / CAP",
+        "note": "'visita' tiene 's' sonora [z]; 'metge' lleva [dʒ]; 'amb' antes de vocal puede sonar [əmb] o [əm].",
+        "speak": "Tinc visita amb el metge al CAP del meu barri."
+      },
+      {
+        "ca": "Aquesta pel·lícula és molt tranquil·la i interessant.",
+        "es": "Esta película es muy tranquila e interesante.",
+        "pron": "[ə-kɛ́s-tə pəl-lí-ku-lə éz mól trəŋ-kíl-lə i in-tə-rə-sán]",
+        "context": "Cine",
+        "note": "Dos elas geminadas claras [ll] y '-t' muda al final de 'molt' e 'interessant'.",
+        "speak": "Aquesta pel·lícula és molt tranquil·la i interessant."
+      },
+      {
+        "ca": "El meu company de feina viu al passeig de Sant Joan.",
+        "es": "Mi compañero de trabajo vive en el paseo de Sant Joan.",
+        "pron": "[əl mɛ́w kum-páɲ də fɛ́j-nə bíw əl pə-sɛ́tʃ də sán ʒu-án]",
+        "context": "Trabajo",
+        "note": "'ny' = [ɲ], '-ig' = [tʃ], 'Sant' pierde la '-t' [sán], y 'Joan' lleva [ʒ] suave.",
+        "speak": "El meu company de feina viu al passeig de Sant Joan."
+      },
+      {
+        "ca": "A casa escolto música mentre preparo el sopar.",
+        "es": "En casa escucho música mientras preparo la cena.",
+        "pron": "[ə ká-zə əs-kól-tu mú-zi-kə mɛ́n-trə prə-pá-ru əl su-pá]",
+        "context": "Rutina",
+        "note": "Siente la vibración [z] en 'casa' y 'música', frente a la [s] sorda de 'sopar'.",
+        "speak": "A casa escolto música mentre preparo el sopar."
+      },
+      {
+        "ca": "Dos euros i mig per una xocolata desfeta molt calenta.",
+        "es": "Dos euros y medio por un chocolate a la taza muy caliente.",
+        "pron": "[dóz ɛ́w-ruz i mítʃ pər u-nə ʃu-ku-lá-tə dəs-fɛ́-tə mól kə-lɛ́n-tə]",
+        "context": "Granja / Cafetería",
+        "note": "Enlace sonoro en 'dos euros' [dóz ɛ́wrus] y 'mig' acabado en [tʃ].",
+        "speak": "Dos euros i mig per una xocolata desfeta molt calenta."
+      },
+      {
+        "ca": "Al gener fa bastant fred a la muntanya.",
+        "es": "En enero hace bastante frío en la montaña.",
+        "pron": "[əl ʒə-né fá βəs-tán frɛ́t ə lə mun-tá-ɲə]",
+        "context": "Tiempo / Clima",
+        "note": "'gener' suena [ʒəné] (con -r final muda) y 'fred' se ensordece a [frɛ́t].",
+        "speak": "Al gener fa bastant fred a la muntanya."
+      },
+      {
+        "ca": "Deixo el cotxe al pàrquing i pujo al despatx.",
+        "es": "Dejo el coche en el aparcamiento y subo al despacho.",
+        "pron": "[dɛ́-ʃu əl kó-tʃə əl pár-kiŋ i pú-ʒu əl dəs-pátʃ]",
+        "context": "Oficina",
+        "note": "Contraste completo en una sola frase: 'deixo' [ʃ], 'cotxe' [tʃ], 'pujo' [ʒ], 'despatx' [tʃ].",
+        "speak": "Deixo el cotxe al pàrquing i pujo al despatx."
+      },
+      {
+        "ca": "La línia verda del metro passa per Catalunya i Diagonal.",
+        "es": "La línea verde del metro pasa por Catalunya y Diagonal.",
+        "pron": "[lə lí-njə βɛ́r-ðə ðəl mɛ́-tru pá-sə pər kə-tə-lú-ɲə i di-ə-ɣu-nál]",
+        "context": "Metro (TMB)",
+        "note": "'passa' lleva 'ss' sorda [s] para no confundirse con una [z] sonora.",
+        "speak": "La línia verda del metro passa per Catalunya i Diagonal."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Pronunciar 'gent', 'jove' o 'viatge' con la jota áspera del español [x]",
+        "correct": "gent [ʒén], jove [ʒɔ́-βə], viatge [bjá-dʒə]",
+        "explanation": "El sonido de la jota castellana [x] NO existe en catalán. La 'j' y la 'g' (e/i) se pronuncian siempre suaves y vibrantes [ʒ], como en francés.",
+        "speak": "La gent jove fa un viatge al gener."
+      },
+      {
+        "wrong": "Leer la ela geminada 'l·l' como si fuera una 'll' (*película → [pəʎíkulə])",
+        "correct": "pel·lícula [pəl-lí-ku-lə], col·legi [kul-lɛ́-ʒi], tranquil·la [trəŋ-kíl-lə]",
+        "explanation": "El punt volat (·) indica dos eles seguidas, nunca el sonido palatal [ʎ]. Además, se escribe con punt volat (·), jamás con punto normal (.).",
+        "speak": "Aquesta pel·lícula és molt tranquil·la."
+      },
+      {
+        "wrong": "No distinguir entre 's' sonora [z] y 'ss' sorda [s] al escribir o hablar",
+        "correct": "casa [ká-zə] vs passa [pá-sə] / cosa [kɔ́-zə] vs bossa [bó-sə]",
+        "explanation": "Entre vocales, una sola 's' siempre vibra [z]. Para obtener una [s] sorda entre vocales es obligatorio escribir doble 'ss' o 'c/ç'.",
+        "speak": "Deixo la bossa a casa."
+      },
+      {
+        "wrong": "Pronunciar la 'i' de 'ix' como diptongo en Barcelona (*peix → [péjʃ], *caixa → [kájʃə])",
+        "correct": "peix [péʃ], caixa [ká-ʃə], baixar [bə-ʃá]",
+        "explanation": "En catalán central (Barcelona), la 'i' del dígrafo 'ix' tras vocal (a, e, o, u) no se pronuncia: solo avisa de que la 'x' suena [ʃ].",
+        "speak": "Vaig a baixar a comprar peix."
+      },
+      {
+        "wrong": "Escribir 'ñ' en lugar de 'ny' en palabras catalanas",
+        "correct": "Catalunya, any, muntanya, bany, company",
+        "explanation": "La letra 'ñ' no existe en el alfabeto catalán: su sonido [ɲ] se representa siempre con el dígrafo 'ny'.",
+        "speak": "Catalunya té mar i muntanya."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "platja",
+        "pron": "[plá-dʒə]",
+        "translation": "playa",
+        "pos": "nom f.",
+        "example": "A l'estiu anem sovint a la platja.",
+        "exampleEs": "En verano vamos a menudo a la playa.",
+        "speak": "platja",
+        "speakExample": "A l'estiu anem sovint a la platja."
+      },
+      {
+        "term": "metge / metgessa",
+        "pron": "[mɛ́-dʒə] / [məd-ʒɛ́-sə]",
+        "translation": "médico / médica",
+        "pos": "nom m./f.",
+        "example": "Demà tinc hora amb la metgessa del CAP.",
+        "exampleEs": "Mañana tengo cita con la médica del CAP.",
+        "speak": "metge",
+        "speakExample": "Demà tinc hora amb la metgessa del CAP."
+      },
+      {
+        "term": "formatge",
+        "pron": "[fur-má-dʒə]",
+        "translation": "queso",
+        "pos": "nom m.",
+        "example": "Vull un entrepà de formatge i tomàquet.",
+        "exampleEs": "Quiero un bocadillo de queso y tomate.",
+        "speak": "formatge",
+        "speakExample": "Vull un entrepà de formatge i tomàquet."
+      },
+      {
+        "term": "peix",
+        "pron": "[péʃ]",
+        "translation": "pescado / pez",
+        "pos": "nom m.",
+        "example": "Al mercat de Santa Caterina hi ha molt bon peix.",
+        "exampleEs": "En el mercado de Santa Caterina hay muy buen pescado.",
+        "speak": "peix",
+        "speakExample": "Al mercat de Santa Caterina hi ha molt bon peix."
+      },
+      {
+        "term": "baixar",
+        "pron": "[bə-ʃá]",
+        "translation": "bajar",
+        "pos": "verb",
+        "example": "Baixo a la parada de Diagonal.",
+        "exampleEs": "Bajo en la parada de Diagonal.",
+        "speak": "baixar",
+        "speakExample": "Baixo a la parada de Diagonal."
+      },
+      {
+        "term": "pujar",
+        "pron": "[pu-ʒá]",
+        "translation": "subir",
+        "pos": "verb",
+        "example": "Pujo per les escales perquè l'ascensor no funciona.",
+        "exampleEs": "Subo por las escaleras porque el ascensor no funciona.",
+        "speak": "pujar",
+        "speakExample": "Pujo per les escales perquè l'ascensor no funciona."
+      },
+      {
+        "term": "despatx",
+        "pron": "[dəs-pátʃ]",
+        "translation": "despacho / oficina",
+        "pos": "nom m.",
+        "example": "Avui treballo des del despatx fins a les sis.",
+        "exampleEs": "Hoy trabajo desde el despacho hasta las seis.",
+        "speak": "despatx",
+        "speakExample": "Avui treballo des del despatx fins a les sis."
+      },
+      {
+        "term": "passeig",
+        "pron": "[pə-sɛ́tʃ]",
+        "translation": "paseo",
+        "pos": "nom m.",
+        "example": "Fem un passeig pel barri després de dinar.",
+        "exampleEs": "Damos un paseo por el barrio después de comer.",
+        "speak": "passeig",
+        "speakExample": "Fem un passeig pel barri després de dinar."
+      },
+      {
+        "term": "pel·lícula",
+        "pron": "[pəl-lí-ku-lə]",
+        "translation": "película",
+        "pos": "nom f.",
+        "example": "Aquesta nit veiem una pel·lícula en versió original.",
+        "exampleEs": "Esta noche vemos una película en versión original.",
+        "speak": "pel·lícula",
+        "speakExample": "Aquesta nit veiem una pel·lícula en versió original."
+      },
+      {
+        "term": "tranquil·la",
+        "pron": "[trəŋ-kíl-lə]",
+        "translation": "tranquila",
+        "pos": "adj. f.",
+        "example": "Aquesta plaça és molt tranquil·la al vespre.",
+        "exampleEs": "Esta plaza es muy tranquila al atardecer.",
+        "speak": "tranquil·la",
+        "speakExample": "Aquesta plaça és molt tranquil·la al vespre."
+      },
+      {
+        "term": "company / companya",
+        "pron": "[kum-páɲ] / [kum-pá-ɲə]",
+        "translation": "compañero / compañera",
+        "pos": "nom m./f.",
+        "example": "La meva companya de pis és de Girona.",
+        "exampleEs": "Mi compañera de piso es de Girona.",
+        "speak": "company",
+        "speakExample": "La meva companya de pis és de Girona."
+      },
+      {
+        "term": "bossa",
+        "pron": "[bó-sə]",
+        "translation": "bolsa",
+        "pos": "nom f.",
+        "example": "No necessito bossa, gràcies, en porto una de tela.",
+        "exampleEs": "No necesito bolsa, gracias, llevo una de tela.",
+        "speak": "bossa",
+        "speakExample": "No necessito bossa, gràcies, en porto una de tela."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Diumenge entre el mercat i la platja",
+    "context": "Poblenou · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Aquest diumenge fa sol i la meva companya de pis proposa baixar cap a la platja del Poblenou. Abans, però, passem pel mercat del barri a comprar formatge, fruita fresca i una mica de peix per al dinar. Sempre portem una bossa de tela per no demanar plàstic a la caixa.",
+        "es": "Este domingo hace sol y mi compañera de piso propone bajar hacia la playa del Poblenou. Antes, sin embargo, pasamos por el mercado del barrio a comprar queso, fruta fresca y un poco de pescado para la comida. Siempre llevamos una bolsa de tela para no pedir plástico en la caja.",
+        "speak": "Aquest diumenge fa sol i la meva companya de pis proposa baixar cap a la platja del Poblenou. Abans, però, passem pel mercat del barri a comprar formatge, fruita fresca i una mica de peix per al dinar. Sempre portem una bossa de tela per no demanar plàstic a la caixa."
+      },
+      {
+        "ca": "De camí fem un passeig per la rambla, que al matí encara és força tranquil·la. Hi ha gent jove corrent, famílies que esmorzen xocolata desfeta i veïns que xerren davant del forn. M'agrada escoltar tots aquests sons nous: la essa sonora de 'casa', la 'tx' de 'cotxe' i la 'g' suau de 'gent'.",
+        "es": "De camino damos un paseo por la rambla, que por la mañana todavía es bastante tranquila. Hay gente joven corriendo, familias que desayunan chocolate a la taza y vecinos que charlan delante de la panadería. Me gusta escuchar todos estos sonidos nuevos: la ese sonora de 'casa', la 'tx' de 'cotxe' y la 'g' suave de 'gent'.",
+        "speak": "De camí fem un passeig per la rambla, que al matí encara és força tranquil·la. Hi ha gent jove corrent, famílies que esmorzen xocolata desfeta i veïns que xerren davant del forn. M'agrada escoltar tots aquests sons nous: la essa sonora de 'casa', la 'tx' de 'cotxe' i la 'g' suau de 'gent'."
+      },
+      {
+        "ca": "A la tarda, quan torna a fer una mica de fred vora el mar, pugem cap a casa i escollim una pel·lícula en català amb subtítols. Sense pressa, l'oïda s'acostuma al ritme real de Catalunya.",
+        "es": "Por la tarde, cuando vuelve a hacer un poco de frío junto al mar, subimos hacia casa y elegimos una película en catalán con subtítulos. Sin prisa, el oído se acostumbra al ritmo real de Cataluña.",
+        "speak": "A la tarda, quan torna a fer una mica de fred vora el mar, pugem cap a casa i escollim una pel·lícula en català amb subtítols. Sense pressa, l'oïda s'acostuma al ritme real de Catalunya."
+      }
+    ],
+    "glossary": [
+      { "word": "companya", "meaning": "compañera", "note": "Con 'ny' [ɲ]; masculino 'company'." },
+      { "word": "platja", "meaning": "playa", "note": "Dígrafo 'tj' sonoro [dʒ]; plural 'platges'." },
+      { "word": "formatge", "meaning": "queso", "note": "Dígrafo 'tg' sonoro [dʒ] ante 'e'." },
+      { "word": "bossa", "meaning": "bolsa", "note": "Doble 'ss' para marcar sonido sordo [s] entre vocales." },
+      { "word": "passeig", "meaning": "paseo", "note": "La terminación '-ig' se pronuncia [tʃ]." },
+      { "word": "pel·lícula", "meaning": "película", "note": "Ela geminada 'l·l' con punt volat: dos eles largas [ll]." }
+    ],
+    "comprehension": [
+      {
+        "id": "m0-u02-q1",
+        "question": "Què compren al mercat del barri abans d'anar a la platja?",
+        "options": ["Pa, cafè i llet", "Formatge, fruita fresca i peix", "Una bossa de plàstic i xocolata"],
+        "correctIndex": 1,
+        "explanation": "En el primer párrafo dicen: 'passem pel mercat del barri a comprar formatge, fruita fresca i una mica de peix'."
+      },
+      {
+        "id": "m0-u02-q2",
+        "question": "Per què porten una bossa de tela?",
+        "options": ["Per posar-hi la tovallola de platja", "Per no demanar plàstic a la caixa", "Perquè és més barata al forn"],
+        "correctIndex": 1,
+        "explanation": "El texto explica: 'Sempre portem una bossa de tela per no demanar plàstic a la caixa'."
+      },
+      {
+        "id": "m0-u02-q3",
+        "question": "Què fan a la tarda quan comença a fer fred vora el mar?",
+        "options": ["Van al despatx a treballar", "Pugen a casa i miren una pel·lícula en català", "Tornen al mercat del Poblenou"],
+        "correctIndex": 1,
+        "explanation": "En el tercer párrafo: 'pugem cap a casa i escollim una pel·lícula en català amb subtítols'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "m0-u02-mp1",
+        "instruction": "Escucha la diferencia entre 's' sonora [z] y 'ss' sorda [s]",
+        "pair": [
+          { "text": "casa", "pron": "[ká-zə]", "meaning": "casa (s sonora vibrante)", "speak": "casa" },
+          { "text": "caça", "pron": "[ká-sə]", "meaning": "caza (ç sorda)", "speak": "caça" }
+        ],
+        "targetIndex": 0,
+        "explanation": "Una sola 's' entre vocales vibra siempre [z] ('casa'); 'ç' o 'ss' suenan sordas [s] ('caça', 'passa')."
+      },
+      {
+        "id": "m0-u02-mp2",
+        "instruction": "Distingue la fricativa sorda [ʃ] frente a la sonora [ʒ]",
+        "pair": [
+          { "text": "baixar", "pron": "[bə-ʃá]", "meaning": "bajar ('ix' = sh sorda)", "speak": "baixar" },
+          { "text": "pujar", "pron": "[pu-ʒá]", "meaning": "subir ('j' = sonora vibrante)", "speak": "pujar" }
+        ],
+        "targetIndex": 1,
+        "explanation": "'baixar' lleva [ʃ] sin vibración; 'pujar' lleva [ʒ] sonora y suave, nunca jota castellana."
+      },
+      {
+        "id": "m0-u02-mp3",
+        "instruction": "Escucha el contraste entre 'll' [ʎ] y la ela geminada 'l·l' [ll]",
+        "pair": [
+          { "text": "llet", "pron": "[ʎét]", "meaning": "leche ('ll' palatal)", "speak": "llet" },
+          { "text": "pel·lícula", "pron": "[pəl-lí-ku-lə]", "meaning": "película ('l·l' doble ele)", "speak": "pel·lícula" }
+        ],
+        "targetIndex": 1,
+        "explanation": "'ll' se pronuncia palatal [ʎ]; 'l·l' se articula como una ele doble alargada [ll]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "m0-u02-c1",
+        "context": "Conversación en un mercado de barrio de Barcelona.",
+        "lines": [
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Bon dia! Em pots posar un tros d'aquest ___ curat?",
+            "answer": "formatge",
+            "accepted": ["formatge"],
+            "hint": "Queso (lleva el dígrafo sonoro 'tg')"
+          },
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "I tant! Vols alguna cosa més? Avui tenim molt bon ___ fresc a la parada del costat.",
+            "answer": "peix",
+            "accepted": ["peix"],
+            "hint": "Pescado (termina en 'ix' [ʃ])"
+          },
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Gràcies, ara hi passo! Em cobres aquí o a la ___?",
+            "answer": "caixa",
+            "accepted": ["caixa"],
+            "hint": "Caja (lleva 'ix' [ʃ])"
+          },
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "Aquí mateix. Necessites una ___ de paper o en portes una de tela?",
+            "answer": "bossa",
+            "accepted": ["bossa"],
+            "hint": "Bolsa (con doble 'ss' sorda)"
+          }
+        ]
+      },
+      {
+        "id": "m0-u02-c2",
+        "context": "Planes de fin de semana entre compañeros de piso.",
+        "lines": [
+          {
+            "speaker": "Pau",
+            "gender": "m",
+            "text": "Què fem avui? Podem ___ cap a la platja a fer un cafè.",
+            "answer": "baixar",
+            "accepted": ["baixar"],
+            "hint": "Bajar (con 'ix' [ʃ])"
+          },
+          {
+            "speaker": "Carla",
+            "gender": "f",
+            "text": "Bona idea, però fa una mica de ___ al costat del mar.",
+            "answer": "fred",
+            "accepted": ["fred"],
+            "hint": "Frío (se escribe con '-d' final que suena [t])"
+          },
+          {
+            "speaker": "Pau",
+            "gender": "m",
+            "text": "Tens raó. Doncs fem un ___ curt pel barri i tornem d'hora.",
+            "answer": "passeig",
+            "accepted": ["passeig"],
+            "hint": "Paseo (termina en '-ig' [tʃ])"
+          },
+          {
+            "speaker": "Carla",
+            "gender": "f",
+            "text": "Perfecte! I al vespre mirem una ___ tranquil·la al sofà.",
+            "answer": "pel·lícula",
+            "accepted": ["pel·lícula"],
+            "hint": "Película (con ela geminada l·l y tilde en la í)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "m0-u02-wt1",
+        "prompt": "Esta película es muy tranquila.",
+        "tiles": ["molt", "pel·lícula", "tranquil·la.", "Aquesta", "és"],
+        "answer": "Aquesta pel·lícula és molt tranquil·la.",
+        "speak": "Aquesta pel·lícula és molt tranquil·la."
+      },
+      {
+        "id": "m0-u02-wt2",
+        "prompt": "Bajo a la playa con mi compañera.",
+        "tiles": ["la platja", "Baixo", "la meva", "companya.", "amb", "a"],
+        "answer": "Baixo a la platja amb la meva companya.",
+        "speak": "Baixo a la platja amb la meva companya."
+      },
+      {
+        "id": "m0-u02-wt3",
+        "prompt": "Hoy tengo visita con el médico del CAP.",
+        "tiles": ["el metge", "Avui", "visita", "del CAP.", "tinc", "amb"],
+        "answer": "Avui tinc visita amb el metge del CAP.",
+        "speak": "Avui tinc visita amb el metge del CAP."
+      },
+      {
+        "id": "m0-u02-wt4",
+        "prompt": "Dejo el coche cerca del despacho.",
+        "tiles": ["del despatx.", "el cotxe", "prop", "Deixo"],
+        "answer": "Deixo el cotxe prop del despatx.",
+        "speak": "Deixo el cotxe prop del despatx."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "m0-u02-es1",
+        "sentence": "Aquesta pel.lícula és molt interessant.",
+        "wrongSegment": "pel.lícula",
+        "correction": "pel·lícula",
+        "accepted": ["pel·lícula"],
+        "explanation": "La ela geminada se escribe siempre con punt volat (·), nunca con un punto normal (.)."
+      },
+      {
+        "id": "m0-u02-es2",
+        "sentence": "El meu españyol i el meu català milloren cada any.",
+        "wrongSegment": "españyol",
+        "correction": "espanyol",
+        "accepted": ["espanyol"],
+        "explanation": "En catalán no existe la letra 'ñ'; el sonido [ɲ] se escribe siempre solo con 'ny'."
+      },
+      {
+        "id": "m0-u02-es3",
+        "sentence": "El metro pasa per plaça de Catalunya.",
+        "wrongSegment": "pasa",
+        "correction": "passa",
+        "accepted": ["passa"],
+        "explanation": "Con una sola 's' entre vocales sonaría sonora [z]; el verbo 'passar' lleva doble 'ss' sorda [s]."
+      },
+      {
+        "id": "m0-u02-es4",
+        "sentence": "Avui fa molt fret a la muntanya.",
+        "wrongSegment": "fret",
+        "correction": "fred",
+        "accepted": ["fred"],
+        "explanation": "Aunque la '-d' final suena sorda [t], se escribe 'fred' (como muestra su femenino 'freda')."
+      }
+    ],
+    "transform": [
+      {
+        "id": "m0-u02-tr1",
+        "instruction": "Pasa el adjetivo 'tranquil' al femenino concordando con 'plaça' (recuerda la l·l)",
+        "source": "Aquest carrer és molt tranquil.",
+        "target": "Aquesta plaça és molt tranquil·la.",
+        "accepted": ["Aquesta plaça és molt tranquil·la.", "Aquesta plaça és molt tranquil·la"],
+        "hint": "tranquil → tranquil·la (con punt volat)",
+        "speak": "Aquesta plaça és molt tranquil·la."
+      },
+      {
+        "id": "m0-u02-tr2",
+        "instruction": "Cambia 'baixar' por su opuesto 'pujar' manteniendo el sujeto 'jo'",
+        "source": "Jo baixo al despatx pel passeig.",
+        "target": "Jo pujo al despatx pel passeig.",
+        "accepted": ["Jo pujo al despatx pel passeig.", "Jo pujo al despatx pel passeig"],
+        "hint": "baixar → baixo [ʃ]; pujar → pujo [ʒ]",
+        "speak": "Jo pujo al despatx pel passeig."
+      },
+      {
+        "id": "m0-u02-tr3",
+        "instruction": "Cambia 'company' al femenino concordando con 'la meva'",
+        "source": "El meu company de feina viu a Catalunya.",
+        "target": "La meva companya de feina viu a Catalunya.",
+        "accepted": ["La meva companya de feina viu a Catalunya.", "La meva companya de feina viu a Catalunya"],
+        "hint": "company → companya (con ny)",
+        "speak": "La meva companya de feina viu a Catalunya."
+      },
+      {
+        "id": "m0-u02-tr4",
+        "instruction": "Pasa 'metge' al femenino ('la metgessa')",
+        "source": "Tinc visita amb el metge al CAP.",
+        "target": "Tinc visita amb la metgessa al CAP.",
+        "accepted": ["Tinc visita amb la metgessa al CAP.", "Tinc visita amb la metgessa al CAP"],
+        "hint": "el metge → la metgessa (con doble ss)",
+        "speak": "Tinc visita amb la metgessa al CAP."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "m0-u02-d1",
+        "audioText": "Aquesta pel·lícula és molt tranquil·la.",
+        "accepted": ["Aquesta pel·lícula és molt tranquil·la", "Aquesta pel·lícula és molt tranquil·la."],
+        "hint": "Usa punt volat (·) en ambas palabras con l·l.",
+        "es": "Esta película es muy tranquila."
+      },
+      {
+        "id": "m0-u02-d2",
+        "audioText": "Compro formatge i peix al mercat.",
+        "accepted": ["Compro formatge i peix al mercat", "Compro formatge i peix al mercat."],
+        "hint": "Atento a 'tg' en formatge e 'ix' en peix.",
+        "es": "Compro queso y pescado en el mercado."
+      },
+      {
+        "id": "m0-u02-d3",
+        "audioText": "Fem un passeig per la platja.",
+        "accepted": ["Fem un passeig per la platja", "Fem un passeig per la platja."],
+        "hint": "'passeig' acaba en -ig y 'platja' lleva tj.",
+        "es": "Damos un paseo por la playa."
+      },
+      {
+        "id": "m0-u02-d4",
+        "audioText": "Al gener fa molt fred a la muntanya.",
+        "accepted": ["Al gener fa molt fred a la muntanya", "Al gener fa molt fred a la muntanya."],
+        "hint": "'fred' con -d final y 'muntanya' con ny.",
+        "es": "En enero hace mucho frío en la montaña."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "m0-u02-rt1",
+        "es": "Quiero un bocadillo de queso, por favor.",
+        "accepted": [
+          "Vull un entrepà de formatge, si us plau.",
+          "Vull un entrepà de formatge, si us plau"
+        ],
+        "hint": "entrepà = bocadillo; formatge = queso.",
+        "speak": "Vull un entrepà de formatge, si us plau."
+      },
+      {
+        "id": "m0-u02-rt2",
+        "es": "No necesito bolsa, gracias.",
+        "accepted": [
+          "No necessito bossa, gràcies.",
+          "No necessito bossa, gràcies",
+          "No necessito una bossa, gràcies."
+        ],
+        "hint": "bossa con doble 'ss'.",
+        "speak": "No necessito bossa, gràcies."
+      },
+      {
+        "id": "m0-u02-rt3",
+        "es": "Hoy trabajo desde el despacho.",
+        "accepted": [
+          "Avui treballo des del despatx.",
+          "Avui treballo des del despatx",
+          "Treballo des del despatx avui."
+        ],
+        "hint": "despatx termina en 'tx'.",
+        "speak": "Avui treballo des del despatx."
+      },
+      {
+        "id": "m0-u02-rt4",
+        "es": "Esta plaza es muy tranquila al atardecer.",
+        "accepted": [
+          "Aquesta plaça és molt tranquil·la al vespre.",
+          "Aquesta plaça és molt tranquil·la al vespre"
+        ],
+        "hint": "plaça con ç; tranquil·la con l·l; al vespre.",
+        "speak": "Aquesta plaça és molt tranquil·la al vespre."
+      },
+      {
+        "id": "m0-u02-rt5",
+        "es": "Mi compañero de piso es de Catalunya.",
+        "accepted": [
+          "El meu company de pis és de Catalunya.",
+          "El meu company de pis és de Catalunya"
+        ],
+        "hint": "Usa 'ny' en company y Catalunya.",
+        "speak": "El meu company de pis és de Catalunya."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Carla",
+        "gender": "f",
+        "text": "Hola Pau! Baixes ara al mercat o vas al despatx?",
+        "es": "¡Hola Pau! ¿Bajas ahora al mercado o vas al despacho?",
+        "pron": "[ɔ́-lə páw! bá-ʃəz á-rə əl mər-kát u βáz əl dəs-pátʃ?]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Primer baixo al mercat a comprar peix i formatge, i després pujo a casa.",
+        "es": "Primero bajo al mercado a comprar pescado y queso, y después subo a casa.",
+        "pron": "[pri-mé βá-ʃu əl mər-kát ə kum-prá péʃ i fur-má-dʒə, i ðəs-prés pú-ʒu ə ká-zə]"
+      },
+      {
+        "speaker": "Carla",
+        "gender": "f",
+        "text": "Que bé! Porta una bossa gran, que avui hi ha molta gent a la plaça.",
+        "es": "¡Qué bien! Lleva una bolsa grande, que hoy hay mucha gente en la plaza.",
+        "pron": "[kə βé! pɔ́r-tə u-nə βó-sə ɣrán, kə ə-βúj i á mól-tə ʒén ə lə plá-sə]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Sí, ja la porto! Al vespre et ve de gust fer un passeig per la platja?",
+        "es": "¡Sí, ya la llevo! Al atardecer, ¿te apetece dar un paseo por la playa?",
+        "pron": "[sí, ʒá lə pɔ́r-tu! əl βɛ́s-prə ət βɛ́ ðə ɣúst fé um pə-sɛ́tʃ pər lə plá-dʒə?]"
+      },
+      {
+        "speaker": "Carla",
+        "gender": "f",
+        "text": "Si no fa gaire fred, i tant! I després podem mirar aquella pel·lícula tranquil·la.",
+        "es": "Si no hace mucho frío, ¡por supuesto! Y después podemos ver aquella película tranquila.",
+        "pron": "[si nó fá ɣáj-rə frɛ́t, i tán! i ðəs-prés pu-ðɛ́m mi-rá ə-kɛ́-ʎə pəl-lí-ku-lə trəŋ-kíl-lə]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Tracte fet! Ens veiem a casa cap a les dues.",
+        "es": "¡Trato hecho! Nos vemos en casa hacia las dos.",
+        "pron": "[trák-tə fét! ənz βə-jɛ́m ə ká-zə káp ə ləz dú-əs]"
+      }
+    ],
+    "shadowingTips": "Pon tu mano suavemente en la garganta al repetir en Shadowing: debes notar vibración real en 'casa', 'pujo', 'gent', 'platja' y 'formatge', y cero vibración en 'bossa', 'baixar', 'peix' y 'despatx'. Alarga claramente las dos eles en 'pel·lícula' y 'tranquil·la'.",
+    "ai_prompts": {
+      "roleplay": "Actúa como vendedor en el mercado de Santa Caterina (Barcelona) hablando catalán central claro. Practiquemos un diálogo de 6 turnos donde compro pescado, queso y fruta, llevo bolsa de tela y comento el tiempo. Tras cada turno, corrige en español si confundo s/ss, j/g, x/ix o la l·l.",
+      "bilingual_quiz": "Hazme un entrenamiento auditivo-ortográfico de 6 palabras sobre sibilantes y dígrafos catalanes (s/ss, x/ix, j/g, tx/ig, tg/tj, ny, l·l). Dame pistas de sonido y significado en español, espera que escriba o diga la palabra en catalán y corrígeme la pronunciación de Barcelona.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario: platja, metge, formatge, peix, baixar, pujar, despatx, passeig, pel·lícula, tranquil·la, company, bossa. Pídeme una frase cotidiana de Barcelona por cada palabra y revisa especialmente mis consonantes palatales y finales."
+    }
+  }
+}

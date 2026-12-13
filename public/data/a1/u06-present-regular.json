@@ -1,0 +1,834 @@
+{
+  "id": "a1-u06",
+  "level": "A1",
+  "cpnlEquivalence": "CPNL · Nivell Inicial",
+  "unitNumber": 6,
+  "title": "Presente de Indicativo Regular e Incoativos (-eix-)",
+  "subtitle": "Las 3 conjugaciones (-ar, -er/-re, -ir) y el patrón clave servir → serveixo",
+  "estimatedMinutes": 35,
+  "objective": "Conjugar con seguridad los verbos regulares de las tres conjugaciones (-ar, -er/-re, -ir) y dominar el incremento incoativo -eix- (servir, preferir, llegir, compartir) que afecta a casi el 90% de los verbos en -ir.",
+  "theory": {
+    "summary": "El presente de indicativo catalán comparte las tres conjugaciones con el español (-ar, -er/-re, -ir), pero presenta tres diferencias clave que debes automatizar desde el principio: 1) En Barcelona la terminación -o de primera persona suena [u] (parlo = [pár-lu]); 2) La primera conjugación cambia -a- por -e- en tu, nosaltres, vosaltres y ells (parles, parlem, parleu, parlen); 3) Casi todos los verbos en -ir son incoativos y añaden -eix- [ɛ́ʃ] en las tres personas del singular y la tercera del plural (serveixo, serveixes, serveix, serveixen), pero nunca en nosaltres ni vosaltres (servim, serviu).",
+    "phoneticFocus": {
+      "title": "Cómo suenan las terminaciones verbales en Barcelona",
+      "rule": "1) La -o final de 'jo' es átona y suena siempre [u]: treballo [trə-βá-ʎu], arribo [ə-rí-βu]. 2) En 1.ª conjugación, -a, -es y -en finales se reducen a vocal neutra [ə]: parla [pár-lə], parles [pár-ləs], parlen [pár-lən]. 3) El dígrafo -eix- de los incoativos se pronuncia con e abierta + sh [ɛ́ʃ] (la 'i' no suena aparte): serveixo [sər-βɛ́-ʃu], llegeix [ʎə-ʒɛ́ʃ]. 4) Las terminaciones -em / -eu llevan e abierta en catalán central: parlem [pər-lɛ́m], perdeu [pər-ðɛ́w].",
+      "examples": [
+        {
+          "ca": "treballo / treballes / treballa",
+          "pron": "[trə-βá-ʎu] / [trə-βá-ʎəs] / [trə-βá-ʎə]",
+          "es": "trabajo / trabajas / trabaja",
+          "note": "Observa que -o suena [u] y tanto -es como -a final suenan con vocal neutra [ə].",
+          "speak": "Jo treballo, tu treballes, ella treballa."
+        },
+        {
+          "ca": "serveixo / serveix / servim",
+          "pron": "[sər-βɛ́-ʃu] / [sər-βɛ́ʃ] / [sər-βím]",
+          "es": "sirvo / sirve / servimos",
+          "note": "En catalán central la 'i' de -eix- forma dígrafo con la 'x' para sonar [ʃ], sin diptongo.",
+          "speak": "Serveixo el cafè, ella serveix el pa i nosaltres servim les begudes."
+        },
+        {
+          "ca": "llegeixo / llegim",
+          "pron": "[ʎə-ʒɛ́-ʃu] / [ʎə-ʒím]",
+          "es": "leo / leemos",
+          "note": "La 'g' ante 'e/i' suena [ʒ] sonora (como 'j' francesa) y en 'llegim' desaparece el incremento -eix-.",
+          "speak": "Cada vespre llegeixo al metro i els diumenges llegim el diari."
+        },
+        {
+          "ca": "prefereixen / preferiu",
+          "pron": "[prə-fə-rɛ́-ʃən] / [prə-fə-ríw]",
+          "es": "prefieren / preferís",
+          "note": "Todas las 'e' átonas iniciales pasan a [ə]; solo la sílaba tónica (-rɛ́- o -rí-) suena plena.",
+          "speak": "Ells prefereixen el tren, però vosaltres preferiu el metro."
+        },
+        {
+          "ca": "perdem / dormim",
+          "pron": "[pər-ðɛ́m] / [dur-mím]",
+          "es": "perdemos / dormimos",
+          "note": "En 'perdem' la e tónica es abierta [ɛ]; en 'dormim' la o átona inicial suena [u].",
+          "speak": "Si no correm, perdem el bus i dormim poc."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a1-u06-t1",
+        "title": "1.ª Conjugación (-ar: parlar, arribar) y 2.ª Conjugación (-er/-re: perdre, témer)",
+        "headers": ["Persona", "1.ª -ar (parlar)", "1.ª -ar (arribar)", "2.ª -re (perdre)"],
+        "rows": [
+          {
+            "cells": ["jo", "parlo", "arribo", "perdo"],
+            "pron": "[pár-lu] / [ə-rí-βu] / [pɛ́r-ðu]",
+            "es": "hablo / llego / pierdo",
+            "speak": "Jo parlo, jo arribo, jo perdo."
+          },
+          {
+            "cells": ["tu", "parles", "arribes", "perds"],
+            "pron": "[pár-ləs] / [ə-rí-βəs] / [pɛ́rts]",
+            "es": "hablas / llegas / pierdes",
+            "speak": "Tu parles, tu arribes, tu perds."
+          },
+          {
+            "cells": ["ell / ella / vostè", "parla", "arriba", "perd"],
+            "pron": "[pár-lə] / [ə-rí-βə] / [pɛ́rt]",
+            "es": "habla / llega / pierde",
+            "speak": "Ella parla, ell arriba, ella perd."
+          },
+          {
+            "cells": ["nosaltres", "parlem", "arribem", "perdem"],
+            "pron": "[pər-lɛ́m] / [ə-ri-βɛ́m] / [pər-ðɛ́m]",
+            "es": "hablamos / llegamos / perdemos",
+            "speak": "Nosaltres parlem, arribem i perdem."
+          },
+          {
+            "cells": ["vosaltres", "parleu", "arribeu", "perdeu"],
+            "pron": "[pər-lɛ́w] / [ə-ri-βɛ́w] / [pər-ðɛ́w]",
+            "es": "habláis / llegáis / perdéis",
+            "speak": "Vosaltres parleu, arribeu i perdeu."
+          },
+          {
+            "cells": ["ells / elles / vostès", "parlen", "arriben", "perden"],
+            "pron": "[pár-lən] / [ə-rí-βən] / [pɛ́r-ðən]",
+            "es": "hablan / llegan / pierden",
+            "speak": "Ells parlen, arriben i perden."
+          }
+        ]
+      },
+      {
+        "id": "a1-u06-t2",
+        "title": "3.ª Conjugación (-ir): Puros (dormir, obrir) vs. Incoativos con -eix- (servir, preferir, llegir)",
+        "headers": ["Persona", "Puro (dormir)", "Puro (obrir)", "Incoativo (servir)", "Incoativo (llegir)"],
+        "rows": [
+          {
+            "cells": ["jo", "dormo", "obro", "serveixo", "llegeixo"],
+            "pron": "[dɔ́r-mu] / [ɔ́-βru] / [sər-βɛ́-ʃu] / [ʎə-ʒɛ́-ʃu]",
+            "es": "duermo / abro / sirvo / leo",
+            "speak": "Jo dormo, obro, serveixo i llegeixo."
+          },
+          {
+            "cells": ["tu", "dorms", "obres", "serveixes", "llegeixes"],
+            "pron": "[dɔ́rms] / [ɔ́-βrəs] / [sər-βɛ́-ʃəs] / [ʎə-ʒɛ́-ʃəs]",
+            "es": "duermes / abres / sirves / lees",
+            "speak": "Tu dorms, obres, serveixes i llegeixes."
+          },
+          {
+            "cells": ["ell / ella", "dorm", "obre", "serveix", "llegeix"],
+            "pron": "[dɔ́rm] / [ɔ́-βrə] / [sər-βɛ́ʃ] / [ʎə-ʒɛ́ʃ]",
+            "es": "duerme / abre / sirve / lee",
+            "speak": "Ell dorm, obre, serveix i llegeix."
+          },
+          {
+            "cells": ["nosaltres", "dormim", "obrim", "servim", "llegim"],
+            "pron": "[dur-mím] / [u-βrím] / [sər-βím] / [ʎə-ʒím]",
+            "es": "dormimos / abrimos / servimos / leemos",
+            "speak": "Nosaltres dormim, obrim, servim i llegim."
+          },
+          {
+            "cells": ["vosaltres", "dormiu", "obriu", "serviu", "llegiu"],
+            "pron": "[dur-míw] / [u-βríw] / [sər-βíw] / [ʎə-ʒíw]",
+            "es": "dormís / abrís / servís / leéis",
+            "speak": "Vosaltres dormiu, obriu, serviu i llegiu."
+          },
+          {
+            "cells": ["ells / elles", "dormen", "obren", "serveixen", "llegeixen"],
+            "pron": "[dɔ́r-mən] / [ɔ́-βrən] / [sər-βɛ́-ʃən] / [ʎə-ʒɛ́-ʃən]",
+            "es": "duermen / abren / sirven / leen",
+            "speak": "Ells dormen, obren, serveixen i llegeixen."
+          }
+        ]
+      },
+      {
+        "id": "a1-u06-t3",
+        "title": "Cambios ortográficos en -ar y particularidades frecuentes en presente",
+        "headers": ["Infinitivo", "Cambio", "Ejemplo en presente", "Nota práctica"],
+        "rows": [
+          {
+            "cells": ["buscar / tocar", "c → qu ante e", "busco, busques, busquem", "Mantiene el sonido [k] fuerte."],
+            "pron": "[bús-ku] / [bús-kəs]",
+            "es": "busco, buscas, buscamos",
+            "speak": "Jo busco pis i tu busques feina."
+          },
+          {
+            "cells": ["pagar / jugar", "g → gu ante e", "pago, pagues, paguem", "Mantiene el sonido [g] suave."],
+            "pron": "[pá-ɣu] / [pá-ɣəs]",
+            "es": "pago, pagas, pagamos",
+            "speak": "Avui pago jo i demà pagues tu."
+          },
+          {
+            "cells": ["començar", "ç → c ante e", "començo, comences, comencem", "Nunca se escribe 'çe' ni 'çi' en catalán."],
+            "pron": "[ku-mɛ́n-su] / [ku-mɛ́n-səs]",
+            "es": "empiezo, empiezas, empezamos",
+            "speak": "Començo a les nou i comencem la reunió junts."
+          },
+          {
+            "cells": ["viatjar / menjar", "j → g ante e", "menjo, menges, mengem", "Nunca se escribe 'je' en verbos -jar."],
+            "pron": "[mɛ́n-ʒu] / [mɛ́n-ʒəs]",
+            "es": "como, comes, comemos",
+            "speak": "Menjo verdura i mengem al menjador."
+          },
+          {
+            "cells": ["sortir (puro)", "o → u tónica", "surto, surts, surt, sortim, sortiu, surten", "Sin -eix-, pero cambia o por u en la raíz tónica."],
+            "pron": "[súr-tu] / [sur-tím]",
+            "es": "salgo, sales, sale, salimos",
+            "speak": "Surto a les vuit i sortim tots de l'oficina."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Treballo en una oficina al Poblenou i arribo a les nou en punt.",
+        "es": "Trabajo en una oficina en el Poblenou y llego a las nueve en punto.",
+        "pron": "[trə-βá-ʎu ən u-nə u-fi-sí-nə əl pu-blə-nɔ́w i ə-rí-βu ə ləz nɔ́w əm pún]",
+        "context": "Feina",
+        "note": "Dos verbos regulares en -ar en 1.ª persona (-o = [u]).",
+        "speak": "Treballo en una oficina al Poblenou i arribo a les nou en punt."
+      },
+      {
+        "ca": "Tu parles català molt bé, però nosaltres encara practiquem cada dia.",
+        "es": "Tú hablas catalán muy bien, pero nosotros todavía practicamos cada día.",
+        "pron": "[tú pár-ləs kə-tə-lá mól bé pə-rɔ́ nu-zál-trəs əŋ-ká-rə prək-ti-kɛ́m ká-ðə ðí-ə]",
+        "context": "Conversación",
+        "note": "Fíjate en 'parles' (no 'parlas') y en el cambio ortográfico 'practicar → practiquem' (c → qu).",
+        "speak": "Tu parles català molt bé, però nosaltres encara practiquem cada dia."
+      },
+      {
+        "ca": "En aquest bar serveixen un menú molt bo al migdia.",
+        "es": "En este bar sirven un menú muy bueno al mediodía.",
+        "pron": "[ən ə-kɛ́t bár sər-βɛ́-ʃən um mə-nú mól bɔ́ əl midʒ-dí-ə]",
+        "context": "Restaurante",
+        "note": "'servir' es incoativo: 3.ª persona plural lleva -eixen [ɛ́-ʃən].",
+        "speak": "En aquest bar serveixen un menú molt bo al migdia."
+      },
+      {
+        "ca": "Jo prefereixo el metro, però ells prefereixen caminar fins a Sants.",
+        "es": "Yo prefiero el metro, pero ellos prefieren caminar hasta Sants.",
+        "pron": "[ʒɔ́ prə-fə-rɛ́-ʃu əl mɛ́-tru pə-rɔ́ éʎs prə-fə-rɛ́-ʃən kə-mi-ná fínz ə sáns]",
+        "context": "Transporte",
+        "note": "'preferir' nunca diptonga como en español ('prefiero'); usa el incremento -eix-.",
+        "speak": "Jo prefereixo el metro, però ells prefereixen caminar fins a Sants."
+      },
+      {
+        "ca": "Cada matí llegeixo les notícies mentre prenc el cafè.",
+        "es": "Cada mañana leo las noticias mientras tomo el café.",
+        "pron": "[ká-ðə mə-tí ʎə-ʒɛ́-ʃu ləz nu-tí-sjəs mɛ́n-trə prɛ́ŋ əl kə-fɛ́]",
+        "context": "Rutina",
+        "note": "'llegir' es incoativo: llegeixo, llegeixes, llegeix, llegim, llegiu, llegeixen.",
+        "speak": "Cada matí llegeixo les notícies mentre prenc el cafè."
+      },
+      {
+        "ca": "Si no correm una mica, perdem el tren de Rodalies.",
+        "es": "Si no corremos un poco, perdemos el tren de Cercanías.",
+        "pron": "[sí nó ku-rɛ́m u-nə mí-kə pər-ðɛ́m əl trɛ́n də ru-ðə-lí-əs]",
+        "context": "Estación",
+        "note": "'córrer' y 'perdre' son verbos de 2.ª conjugación: nosaltres acaba en -em [ɛ́m].",
+        "speak": "Si no correm una mica, perdem el tren de Rodalies."
+      },
+      {
+        "ca": "El forn del carrer obre a les set i els veïns compren pa calent.",
+        "es": "La panadería de la calle abre a las siete y los vecinos compran pan caliente.",
+        "pron": "[əl fórn dəl kə-ré ɔ́-βrə ə ləs sɛ́t i əlz βə-íns kóm-prən pá kə-lɛ́n]",
+        "context": "Barrio",
+        "note": "'obrir' es un verbo puro en -ir (sin -eix-): obre, no 'obreix'.",
+        "speak": "El forn del carrer obre a les set i els veïns compren pa calent."
+      },
+      {
+        "ca": "Compartim un pis a l'Eixample i decidim les tasques els diumenges.",
+        "es": "Compartimos un piso en el Eixample y decidimos las tareas los domingos.",
+        "pron": "[kum-pər-tím um píz ə lə-ʃám-plə i ðə-si-ðím ləs tás-kəs əlz ði-w-mɛ́n-ʒəs]",
+        "context": "Vivienda",
+        "note": "'compartir' y 'decidir' son incoativos, pero con 'nosaltres' no llevan -eix-: compartim, decidim.",
+        "speak": "Compartim un pis a l'Eixample i decidim les tasques els diumenges."
+      },
+      {
+        "ca": "Sempre dormo vuit hores i surto de casa abans de les vuit.",
+        "es": "Siempre duermo ocho horas y salgo de casa antes de las ocho.",
+        "pron": "[sɛ́m-prə ðɔ́r-mu βújt ɔ́-rəs i súr-tu ðə ká-zə ə-βánz ðə ləz βújt]",
+        "context": "Casa",
+        "note": "'dormir' (sin diptongo!) y 'sortir' (o → u en raíz tónica) son puros en -ir.",
+        "speak": "Sempre dormo vuit hores i surto de casa abans de les vuit."
+      },
+      {
+        "ca": "A quina hora comences la classe i a quina hora acabes?",
+        "es": "¿A qué hora empiezas la clase y a qué hora terminas?",
+        "pron": "[ə kí-nə ɔ́-rə ku-mɛ́n-səs lə klá-sə i ə kí-nə ɔ́-rə ə-ká-βəs?]",
+        "context": "Estudio",
+        "note": "En 'començar', la ç cambia a c ante e: comences (nunca 'començes').",
+        "speak": "A quina hora comences la classe i a quina hora acabes?"
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Tu parlas català / Ells parlan molt ràpid",
+        "correct": "Tu parles català / Ells parlen molt ràpid",
+        "explanation": "En catalán, la 1.ª conjugación (-ar) lleva -e- en tu (-es), nosaltres (-em), vosaltres (-eu) y ells (-en). Nunca uses -as, -amos ni -an.",
+        "speak": "Tu parles català i ells parlen molt ràpid."
+      },
+      {
+        "wrong": "Jo prefiero el cafè / Ell serveix → Ell sirv",
+        "correct": "Jo prefereixo el cafè / Ell serveix",
+        "explanation": "Casi el 90% de los verbos en -ir no cambian la vocal de la raíz como en español, sino que añaden el incremento incoativo -eix-.",
+        "speak": "Jo prefereixo el cafè i ell serveix les taules."
+      },
+      {
+        "wrong": "Nosaltres serveixem / Vosaltres prefereixeu",
+        "correct": "Nosaltres servim / Vosaltres preferiu",
+        "explanation": "El incremento -eix- NUNCA aparece en nosaltres ni vosaltres. Esas dos personas siempre terminan en -im y -iu.",
+        "speak": "Nosaltres servim i vosaltres preferiu."
+      },
+      {
+        "wrong": "La botiga obreix a les deu / Jo dormeixo poc",
+        "correct": "La botiga obre a les deu / Jo dormo poc",
+        "explanation": "Ojo con hipercorregir: 'obrir', 'dormir', 'sentir' y 'sortir' son verbos puros en -ir y NO llevan -eix-.",
+        "speak": "La botiga obre a les deu i jo dormo poc."
+      },
+      {
+        "wrong": "Jo duermo molt / Nosaltres parlam català",
+        "correct": "Jo dormo molt / Nosaltres parlem català",
+        "explanation": "En catalán central no diptongamos 'dormo' ni 'perdo' (nunca 'duermo', 'pierdo') y el estándar de 1.ª plural es -em (parlem, arribem).",
+        "speak": "Jo dormo molt i nosaltres parlem català."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "treballar",
+        "pron": "[trə-βə-ʎá]",
+        "translation": "trabajar",
+        "pos": "verb (1.ª)",
+        "example": "Treballo des de casa els divendres.",
+        "exampleEs": "Trabajo desde casa los viernes.",
+        "speak": "treballar",
+        "speakExample": "Treballo des de casa els divendres."
+      },
+      {
+        "term": "arribar",
+        "pron": "[ə-ri-βá]",
+        "translation": "llegar",
+        "pos": "verb (1.ª)",
+        "example": "El metro arriba cada tres minuts.",
+        "exampleEs": "El metro llega cada tres minutos.",
+        "speak": "arribar",
+        "speakExample": "El metro arriba cada tres minuts."
+      },
+      {
+        "term": "començar",
+        "pron": "[ku-mən-sá]",
+        "translation": "empezar / comenzar",
+        "pos": "verb (1.ª)",
+        "example": "Comencem la reunió a dos quarts de deu.",
+        "exampleEs": "Empezamos la reunión a las nueve y media.",
+        "speak": "començar",
+        "speakExample": "Comencem la reunió a dos quarts de deu."
+      },
+      {
+        "term": "perdre",
+        "pron": "[pɛ́r-ðrə]",
+        "translation": "perder",
+        "pos": "verb (2.ª)",
+        "example": "Sempre perdo les claus dins la motxilla.",
+        "exampleEs": "Siempre pierdo las llaves dentro de la mochila.",
+        "speak": "perdre",
+        "speakExample": "Sempre perdo les claus dins la motxilla."
+      },
+      {
+        "term": "córrer",
+        "pron": "[kó-rə]",
+        "translation": "correr",
+        "pos": "verb (2.ª)",
+        "example": "Els dissabtes corro pel passeig Marítim.",
+        "exampleEs": "Los sábados corro por el paseo Marítimo.",
+        "speak": "córrer",
+        "speakExample": "Els dissabtes corro pel passeig Marítim."
+      },
+      {
+        "term": "servir",
+        "pron": "[sər-βí]",
+        "translation": "servir",
+        "pos": "verb (3.ª incoatiu)",
+        "example": "Aquí serveixen tapes fins a les onze.",
+        "exampleEs": "Aquí sirven tapas hasta las once.",
+        "speak": "servir",
+        "speakExample": "Aquí serveixen tapes fins a les onze."
+      },
+      {
+        "term": "preferir",
+        "pron": "[prə-fə-rí]",
+        "translation": "preferir",
+        "pos": "verb (3.ª incoatiu)",
+        "example": "Prefereixo seure a la terrassa.",
+        "exampleEs": "Prefiero sentarme en la terraza.",
+        "speak": "preferir",
+        "speakExample": "Prefereixo seure a la terrassa."
+      },
+      {
+        "term": "llegir",
+        "pron": "[ʎə-ʒí]",
+        "translation": "leer",
+        "pos": "verb (3.ª incoatiu)",
+        "example": "Llegeixes molts llibres en català?",
+        "exampleEs": "¿Lees muchos libros en catalán?",
+        "speak": "llegir",
+        "speakExample": "Llegeixes molts llibres en català?"
+      },
+      {
+        "term": "compartir",
+        "pron": "[kum-pər-tí]",
+        "translation": "compartir",
+        "pos": "verb (3.ª incoatiu)",
+        "example": "Comparteixo pis amb dos amics de Girona.",
+        "exampleEs": "Comparto piso con dos amigos de Girona.",
+        "speak": "compartir",
+        "speakExample": "Comparteixo pis amb dos amics de Girona."
+      },
+      {
+        "term": "decidir",
+        "pron": "[də-si-ðí]",
+        "translation": "decidir",
+        "pos": "verb (3.ª incoatiu)",
+        "example": "Avui decideixo on anem a sopar.",
+        "exampleEs": "Hoy decido adónde vamos a cenar.",
+        "speak": "decidir",
+        "speakExample": "Avui decideixo on anem a sopar."
+      },
+      {
+        "term": "obrir",
+        "pron": "[u-βrí]",
+        "translation": "abrir",
+        "pos": "verb (3.ª pur)",
+        "example": "La biblioteca obre a les nou del matí.",
+        "exampleEs": "La biblioteca abre a las nueve de la mañana.",
+        "speak": "obrir",
+        "speakExample": "La biblioteca obre a les nou del matí."
+      },
+      {
+        "term": "sortir",
+        "pron": "[sur-tí]",
+        "translation": "salir",
+        "pos": "verb (3.ª pur)",
+        "example": "Surto de la feina a les sis de la tarda.",
+        "exampleEs": "Salgo del trabajo a las seis de la tarde.",
+        "speak": "sortir",
+        "speakExample": "Surto de la feina a les sis de la tarda."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Un dia normal al coworking del Poblenou",
+    "context": "Distrito tecnológico 22@ · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "De dilluns a divendres arribo al coworking cap a dos quarts de nou. L'edifici obre a les vuit i la recepcionista sempre saluda amb un somriure. Jo comparteixo una taula gran amb tres col·legues i comencem el dia repassant els correus.",
+        "es": "De lunes a viernes llego al coworking hacia las ocho y media. El edificio abre a las ocho y la recepcionista siempre saluda con una sonrisa. Yo comparto una mesa grande con tres colegas y empezamos el día repasando los correos.",
+        "speak": "De dilluns a divendres arribo al coworking cap a dos quarts de nou. L'edifici obre a les vuit i la recepcionista sempre saluda amb un somriure. Jo comparteixo una taula gran amb tres col·legues i comencem el dia repassant els correus."
+      },
+      {
+        "ca": "A mig matí baixem a la cafeteria de la cantonada, on serveixen un cafè excel·lent i entrepans acabats de fer. La meva companya Núria prefereix un te verd, però jo sempre demano un tallat. Mentre mengem, parlem de la feina i practiquem català una estona.",
+        "es": "A media mañana bajamos a la cafetería de la esquina, donde sirven un café excelente y bocadillos recién hechos. Mi compañera Núria prefiere un té verde, pero yo siempre pido un cortado. Mientras comemos, hablamos del trabajo y practicamos catalán un rato.",
+        "speak": "A mig matí baixem a la cafeteria de la cantonada, on serveixen un cafè excel·lent i entrepans acabats de fer. La meva companya Núria prefereix un te verd, però jo sempre demano un tallat. Mentre mengem, parlem de la feina i practiquem català una estona."
+      },
+      {
+        "ca": "A la tarda llegeixo informes, escric missatges i decideixo les prioritats del dia següent. Normalment surto de l'oficina a les sis, agafo la línia groga del metro i torno cap a casa tranquil·lament, sense perdre el temps.",
+        "es": "Por la tarde leo informes, escribo mensajes y decido las prioridades del día siguiente. Normalmente salgo de la oficina a las seis, cojo la línea amarilla del metro y vuelvo a casa tranquilamente, sin perder el tiempo.",
+        "speak": "A la tarda llegeixo informes, escric missatges i decideixo les prioritats del dia següent. Normalment surto de l'oficina a les sis, agafo la línia groga del metro i torno cap a casa tranquil·lament, sense perdre el temps."
+      }
+    ],
+    "glossary": [
+      { "word": "col·legues", "meaning": "colegas / compañeros de trabajo", "note": "Lleva ela geminada (l·l) y cambio g → gu ante e." },
+      { "word": "entrepans", "meaning": "bocadillos", "note": "Singular: un entrepà (lleva acento grave en à)." },
+      { "word": "tallat", "meaning": "café cortado", "note": "Imprescindible en cualquier bar de Cataluña." },
+      { "word": "una estona", "meaning": "un rato", "note": "Expresión cotidianísima; nunca se dice 'un rato' en catalán." },
+      { "word": "línia groga", "meaning": "línea amarilla (L4 del metro de Barcelona)", "note": "En Barcelona es habitual referirse al metro por el color de la línea." },
+      { "word": "tranquil·lament", "meaning": "tranquilamente", "note": "Adverbio en -ment formado sobre el femenino 'tranquil·la'." }
+    ],
+    "comprehension": [
+      {
+        "id": "a1-u06-q1",
+        "question": "A quina hora obre l'edifici del coworking?",
+        "options": ["A les vuit", "A dos quarts de nou", "A les nou"],
+        "correctIndex": 0,
+        "explanation": "El protagonista llega hacia las 8:30 ('dos quarts de nou'), pero el texto dice: 'L'edifici obre a les vuit'."
+      },
+      {
+        "id": "a1-u06-q2",
+        "question": "Què prefereix prendre la Núria a mig matí?",
+        "options": ["Un tallat", "Un te verd", "Un entrepà"],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo indica: 'La meva companya Núria prefereix un te verd'."
+      },
+      {
+        "id": "a1-u06-q3",
+        "question": "Com torna a casa el protagonista quan surt a les sis?",
+        "options": ["Caminant fins a Sants", "En autobús", "Amb la línia groga del metro"],
+        "correctIndex": 2,
+        "explanation": "Al final del texto: 'agafo la línia groga del metro i torno cap a casa'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a1-u06-mp1",
+        "instruction": "Escucha el contraste entre 1.ª persona (-o = [u]) y 3.ª persona (-a = [ə])",
+        "pair": [
+          { "text": "parlo", "pron": "[pár-lu]", "meaning": "yo hablo", "speak": "Jo parlo català" },
+          { "text": "parla", "pron": "[pár-lə]", "meaning": "él/ella habla", "speak": "Ella parla català" }
+        ],
+        "targetIndex": 0,
+        "explanation": "En Barcelona el contraste final entre 'jo' y 'ell/ella' en 1.ª conjugación es [u] frente a [ə]."
+      },
+      {
+        "id": "a1-u06-mp2",
+        "instruction": "Escucha el sonido incoativo [ʃ] en 'serveix' frente al plural 'servim'",
+        "pair": [
+          { "text": "serveix", "pron": "[sər-βɛ́ʃ]", "meaning": "él/ella sirve (con -eix-)", "speak": "El bar serveix menús" },
+          { "text": "servim", "pron": "[sər-βím]", "meaning": "nosotros servimos (sin -eix-)", "speak": "Nosaltres servim cafè" }
+        ],
+        "targetIndex": 0,
+        "explanation": "'serveix' lleva la sílaba tónica abierta con [ʃ]; 'servim' elimina el incremento -eix- y termina en [ím]."
+      },
+      {
+        "id": "a1-u06-mp3",
+        "instruction": "Escucha la diferencia entre 2.ª persona singular (-es) y 3.ª persona plural (-en)",
+        "pair": [
+          { "text": "arribes", "pron": "[ə-rí-βəs]", "meaning": "tú llegas", "speak": "Tu arribes d'hora" },
+          { "text": "arriben", "pron": "[ə-rí-βən]", "meaning": "ellos/ellas llegan", "speak": "Ells arriben d'hora" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Ambas reducen la 'e' a [ə], así que debes afinar el oído en la consonante final: [-s] vs [-n]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a1-u06-c1",
+        "context": "Dos compañeros de piso hablan en la cocina antes de salir a trabajar.",
+        "lines": [
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "Bon dia, Pol! A quina hora ___ tu avui a l'oficina?",
+            "answer": "arribes",
+            "accepted": ["arribes"],
+            "hint": "Verbo 'arribar' en 2.ª persona singular (tu)"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "Avui ___ la reunió a les nou, o sigui que surto ara mateix.",
+            "answer": "començo",
+            "accepted": ["començo"],
+            "hint": "Verbo 'començar' en 1.ª persona singular (con ç)"
+          },
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "Jo ___ el metro de les nou i sempre llegeixo al vagó.",
+            "answer": "agafo",
+            "accepted": ["agafo", "prefereixo"],
+            "hint": "Verbo 'agafar' (coger) o 'preferir' en 1.ª persona singular"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "Doncs vinga, si no ___ ara, perdem el tren!",
+            "answer": "sortim",
+            "accepted": ["sortim", "correm"],
+            "hint": "Verbo 'sortir' (o 'córrer') en 1.ª persona plural (nosaltres)"
+          }
+        ]
+      },
+      {
+        "id": "a1-u06-c2",
+        "context": "Escogiendo restaurante para comer en el Eixample.",
+        "lines": [
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "En aquest local ___ un menú casolà molt bo.",
+            "answer": "serveixen",
+            "accepted": ["serveixen"],
+            "hint": "Verbo incoativo 'servir' en 3.ª persona plural"
+          },
+          {
+            "speaker": "Carla",
+            "gender": "f",
+            "text": "Genial! A quina hora ___ la cuina?",
+            "answer": "obre",
+            "accepted": ["obre", "obren"],
+            "hint": "Verbo puro 'obrir' en 3.ª persona singular (sin -eix-)"
+          },
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "A la una. Tu què ___, taula a dins o a la terrassa?",
+            "answer": "prefereixes",
+            "accepted": ["prefereixes"],
+            "hint": "Verbo incoativo 'preferir' en 2.ª persona singular (tu)"
+          },
+          {
+            "speaker": "Carla",
+            "gender": "f",
+            "text": "Jo ___ la terrassa, avui fa molt bon temps!",
+            "answer": "prefereixo",
+            "accepted": ["prefereixo"],
+            "hint": "Verbo incoativo 'preferir' en 1.ª persona singular (jo)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a1-u06-wt1",
+        "prompt": "En este bar sirven un café muy bueno.",
+        "tiles": ["bar", "un cafè", "En aquest", "molt bo.", "serveixen"],
+        "answer": "En aquest bar serveixen un cafè molt bo.",
+        "speak": "En aquest bar serveixen un cafè molt bo."
+      },
+      {
+        "id": "a1-u06-wt2",
+        "prompt": "Yo prefiero el metro, pero ellos caminan.",
+        "tiles": ["caminen.", "el metro,", "Jo", "però ells", "prefereixo"],
+        "answer": "Jo prefereixo el metro, però ells caminen.",
+        "speak": "Jo prefereixo el metro, però ells caminen."
+      },
+      {
+        "id": "a1-u06-wt3",
+        "prompt": "Cada noche leo un poco antes de dormir.",
+        "tiles": ["abans", "llegeixo", "Cada nit", "de dormir.", "una mica"],
+        "answer": "Cada nit llegeixo una mica abans de dormir.",
+        "speak": "Cada nit llegeixo una mica abans de dormir."
+      },
+      {
+        "id": "a1-u06-wt4",
+        "prompt": "Compartimos piso y hablamos catalán en casa.",
+        "tiles": ["a casa.", "pis", "i parlem", "Compartim", "català"],
+        "answer": "Compartim pis i parlem català a casa.",
+        "speak": "Compartim pis i parlem català a casa."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a1-u06-es1",
+        "sentence": "Tu treballas molt a l'oficina del Poblenou.",
+        "wrongSegment": "treballas",
+        "correction": "treballes",
+        "accepted": ["treballes"],
+        "explanation": "La 2.ª persona singular de los verbos en -ar siempre acaba en -es, nunca en -as."
+      },
+      {
+        "id": "a1-u06-es2",
+        "sentence": "Nosaltres prefereixem anar al mercat dissabte al matí.",
+        "wrongSegment": "prefereixem",
+        "correction": "preferim",
+        "accepted": ["preferim"],
+        "explanation": "Los verbos incoativos nunca llevan -eix- en nosaltres ni vosaltres: la forma correcta es 'preferim'."
+      },
+      {
+        "id": "a1-u06-es3",
+        "sentence": "El forn del barri obreix a les set del matí.",
+        "wrongSegment": "obreix",
+        "correction": "obre",
+        "accepted": ["obre"],
+        "explanation": "'obrir' es un verbo puro en -ir y no toma el incremento -eix-: 3.ª singular es 'obre'."
+      },
+      {
+        "id": "a1-u06-es4",
+        "sentence": "Jo començes la classe de català a les sis.",
+        "wrongSegment": "començes",
+        "correction": "començo",
+        "accepted": ["començo"],
+        "explanation": "Para 1.ª persona singular ('jo') es 'començo'; además, ante 'e' la ç siempre cambia a 'c' (tu comences)."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a1-u06-tr1",
+        "instruction": "Cambia el sujeto de 'Jo' a 'Nosaltres' (recuerda qué pasa con -eix-)",
+        "source": "Jo serveixo cafè i prefereixo treballar al matí.",
+        "target": "Nosaltres servim cafè i preferim treballar al matí.",
+        "accepted": ["Nosaltres servim cafè i preferim treballar al matí.", "Servim cafè i preferim treballar al matí."],
+        "hint": "servir → servim; preferir → preferim",
+        "speak": "Nosaltres servim cafè i preferim treballar al matí."
+      },
+      {
+        "id": "a1-u06-tr2",
+        "instruction": "Pasa la frase de 'Ella' a 'Ells' (3.ª persona plural)",
+        "source": "Ella arriba d'hora i llegeix el diari al bar.",
+        "target": "Ells arriben d'hora i llegeixen el diari al bar.",
+        "accepted": ["Ells arriben d'hora i llegeixen el diari al bar.", "Arriben d'hora i llegeixen el diari al bar."],
+        "hint": "arribar → arriben; llegir → llegeixen",
+        "speak": "Ells arriben d'hora i llegeixen el diari al bar."
+      },
+      {
+        "id": "a1-u06-tr3",
+        "instruction": "Cambia el sujeto de 'Jo' a 'Tu' aplicando los cambios ortográficos",
+        "source": "Jo busco un pis i pago el lloguer cada mes.",
+        "target": "Tu busques un pis i pagues el lloguer cada mes.",
+        "accepted": ["Tu busques un pis i pagues el lloguer cada mes.", "Busques un pis i pagues el lloguer cada mes."],
+        "hint": "buscar → busques (c→qu); pagar → pagues (g→gu)",
+        "speak": "Tu busques un pis i pagues el lloguer cada mes."
+      },
+      {
+        "id": "a1-u06-tr4",
+        "instruction": "Cambia de 'Nosaltres' a 'Jo' (atención a 'sortir' y 'dormir')",
+        "source": "Nosaltres dormim poc i sortim de casa a les set.",
+        "target": "Jo dormo poc i surto de casa a les set.",
+        "accepted": ["Jo dormo poc i surto de casa a les set.", "Dormo poc i surto de casa a les set."],
+        "hint": "dormir → dormo; sortir → surto (o→u)",
+        "speak": "Jo dormo poc i surto de casa a les set."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a1-u06-d1",
+        "audioText": "Treballo a Barcelona i parlo català cada dia.",
+        "accepted": ["Treballo a Barcelona i parlo català cada dia.", "Treballo a Barcelona i parlo català cada dia"],
+        "hint": "Dos verbos en -ar en 1.ª persona (-o).",
+        "es": "Trabajo en Barcelona y hablo catalán cada día."
+      },
+      {
+        "id": "a1-u06-d2",
+        "audioText": "En aquest restaurant serveixen menús al migdia.",
+        "accepted": ["En aquest restaurant serveixen menús al migdia.", "En aquest restaurant serveixen menús al migdia"],
+        "hint": "Atento al incoativo 'serveixen' y a la tilde en 'menús'.",
+        "es": "En este restaurante sirven menús al mediodía."
+      },
+      {
+        "id": "a1-u06-d3",
+        "audioText": "Cada vespre llegeixo una estona abans de dormir.",
+        "accepted": ["Cada vespre llegeixo una estona abans de dormir.", "Cada vespre llegeixo una estona abans de dormir"],
+        "hint": "llegir → llegeixo (con g y -eix-).",
+        "es": "Cada tarde-noche leo un rato antes de dormir."
+      },
+      {
+        "id": "a1-u06-d4",
+        "audioText": "Si no correm, perdem el metro.",
+        "accepted": ["Si no correm, perdem el metro.", "Si no correm perdem el metro", "Si no correm, perdem el metro"],
+        "hint": "Dos verbos de 2.ª conjugación en 'nosaltres' (-em).",
+        "es": "Si no corremos, perdemos el metro."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a1-u06-rt1",
+        "es": "Llego a la oficina a las nueve y empiezo a trabajar.",
+        "accepted": [
+          "Arribo a l'oficina a les nou i començo a treballar.",
+          "Arribo a l'oficina a les nou i començo a treballar",
+          "Jo arribo a l'oficina a les nou i començo a treballar."
+        ],
+        "hint": "arribar → arribo; començar → començo; l'oficina",
+        "speak": "Arribo a l'oficina a les nou i començo a treballar."
+      },
+      {
+        "id": "a1-u06-rt2",
+        "es": "Yo prefiero leer en catalán, pero ellos prefieren ver películas.",
+        "accepted": [
+          "Jo prefereixo llegir en català, però ells prefereixen veure pel·lícules.",
+          "Prefereixo llegir en català, però ells prefereixen veure pel·lícules.",
+          "Jo prefereixo llegir en català, però ells prefereixen mirar pel·lícules."
+        ],
+        "hint": "preferir (incoativo: prefereixo / prefereixen); pel·lícules",
+        "speak": "Jo prefereixo llegir en català, però ells prefereixen veure pel·lícules."
+      },
+      {
+        "id": "a1-u06-rt3",
+        "es": "La panadería abre a las siete y sirve pan caliente.",
+        "accepted": [
+          "El forn de pa obre a les set i serveix pa calent.",
+          "El forn obre a les set i serveix pa calent.",
+          "La fleca obre a les set i serveix pa calent."
+        ],
+        "hint": "obrir (puro → obre) i servir (incoativo → serveix).",
+        "speak": "El forn de pa obre a les set i serveix pa calent."
+      },
+      {
+        "id": "a1-u06-rt4",
+        "es": "Nosotros compartimos piso en Gràcia y hablamos catalán en casa.",
+        "accepted": [
+          "Nosaltres compartim pis a Gràcia i parlem català a casa.",
+          "Compartim pis a Gràcia i parlem català a casa.",
+          "Nosaltres compartim un pis a Gràcia i parlem català a casa."
+        ],
+        "hint": "compartir sin -eix- en nosaltres → compartim; parlem.",
+        "speak": "Nosaltres compartim pis a Gràcia i parlem català a casa."
+      },
+      {
+        "id": "a1-u06-rt5",
+        "es": "Salgo del trabajo a las seis y nunca pierdo el tren.",
+        "accepted": [
+          "Surto de la feina a les sis i mai no perdo el tren.",
+          "Surto de la feina a les sis i no perdo mai el tren.",
+          "Surto de la feina a les sis i mai perdo el tren."
+        ],
+        "hint": "sortir → surto; perdre → perdo.",
+        "speak": "Surto de la feina a les sis i no perdo mai el tren."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "Hola! A quina hora arribes normalment a la feina?",
+        "es": "¡Hola! ¿A qué hora llegas normalmente al trabajo?",
+        "pron": "[ɔ́-lə! ə kí-nə ɔ́-rə ə-rí-βəs nur-məl-mɛ́n ə lə fɛ́j-nə?]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Arribo cap a dos quarts de nou, perquè surto de casa a les vuit.",
+        "es": "Llego hacia las ocho y media, porque salgo de casa a las ocho.",
+        "pron": "[ə-rí-βu káp ə ðós kwárts də nɔ́w pər-kɛ́ súr-tu ðə ká-zə ə ləz βújt]"
+      },
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "I què fas al metro? Escoltes música o llegeixes?",
+        "es": "¿Y qué haces en el metro? ¿Escuchas música o lees?",
+        "pron": "[i kɛ́ fáz əl mɛ́-tru? əs-kól-təs mú-zi-kə u ʎə-ʒɛ́-ʃəs?]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Sempre llegeixo una novel·la o repasso vocabulari en català.",
+        "es": "Siempre leo una novela o repaso vocabulario en catalán.",
+        "pron": "[sɛ́m-prə ʎə-ʒɛ́-ʃu u-nə nu-βɛ́l-lə u rə-pá-su βu-kə-βu-lá-ri əŋ kə-tə-lá]"
+      },
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "Quina bona idea! Nosaltres aquí parlem català tot el matí, oi?",
+        "es": "¡Qué buena idea! Nosotros aquí hablamos catalán toda la mañana, ¿verdad?",
+        "pron": "[kí-nə βɔ́-nə i-ðɛ́-ə! nu-zál-trəs ə-kí pər-lɛ́m kə-tə-lá tót əl mə-tí ɔ́j?]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Sí, i m'ajuda molt. A mig matí baixem al bar del carrer?",
+        "es": "Sí, y me ayuda mucho. ¿A media mañana bajamos al bar de la calle?",
+        "pron": "[sí i mə-ʒú-ðə mól. ə mídʒ mə-tí bə-ʃɛ́m əl bár dəl kə-ré?]"
+      },
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "I tant! Allà serveixen uns entrepans boníssims i obren molt d'hora.",
+        "es": "¡Por supuesto! Allí sirven unos bocadillos buenísimos y abren muy temprano.",
+        "pron": "[i tán! ə-ʎá sər-βɛ́-ʃən unz ən-trə-pánz βu-ní-sims i ɔ́-βrən mól dɔ́-rə]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Perfecte! Jo prefereixo un cafè amb llet, i després decidim on dinem.",
+        "es": "¡Perfecto! Yo prefiero un café con leche, y después decidimos dónde comemos.",
+        "pron": "[pər-fɛ́k-tə! ʒɔ́ prə-fə-rɛ́-ʃu uŋ kə-fɛ́ əm ʎét i ðəs-prés də-si-ðím ón di-nɛ́m]"
+      }
+    ],
+    "shadowingTips": "En este diálogo, exagera al principio dos detalles de Barcelona: cierra bien las -o finales de 'arribo, surto, llegeixo, prefereixo' hacia [u], y pronuncia el grupo -eix- ('llegeixes, serveixen, prefereixo') como una [ɛ́ʃ] limpia y sin diptongo. Fíjate también en cómo 'decidim' y 'parlem' no llevan -eix- y marcan la sílaba final.",
+    "ai_prompts": {
+      "roleplay": "Actúa como compañero de trabajo en un coworking del Poblenou (Barcelona) que habla en catalán central claro. Charlemos durante 6-8 turnos sobre nuestra rutina laboral usando verbos regulares (-ar, -er/-re, -ir) e incoativos (servir, preferir, llegir, compartir, decidir). Corrige brevemente en español solo si conjugo mal el presente (por ejemplo si olvido -eix- o lo pongo en nosaltres).",
+      "bilingual_quiz": "Hazme un entrenamiento rápido de 8 verbos en presente de indicativo catalán mezclando 1.ª conjugación (parlar, arribar, començar, pagar), 2.ª (perdre, córrer), 3.ª puros (dormir, obrir, sortir) e incoativos (servir, preferir, llegir, compartir). Dame el infinitivo y la persona de uno en uno, espera mi respuesta y corrige señalando la pronunciación en Barcelona.",
+      "spoken_glossary": "Practiquemos en voz alta estos verbos en presente: treballar, arribar, començar, perdre, córrer, servir, preferir, llegir, compartir, decidir, obrir, sortir. Dime un verbo y un sujeto (jo, tu, ell, nosaltres, ells) cada vez, espera a que yo diga una frase real en catalán y dame feedback corto."
+    }
+  }
+}

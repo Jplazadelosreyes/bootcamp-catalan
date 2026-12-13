@@ -1,0 +1,815 @@
+{
+  "id": "a2-u01",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B1)",
+  "unitNumber": 1,
+  "title": "El Pasado Perifrástico (Vaig + Infinitiu)",
+  "subtitle": "Cómo contar lo que hiciste ayer sin usar el pasado simple del español",
+  "estimatedMinutes": 35,
+  "objective": "Narrar acciones pasadas y terminadas usando el passat perifràstic (vaig/vas/va/vam/vau/van + infinitiu), sus marcadores temporales y la colocación natural de pronombres, sin confundirlo con el futuro del español.",
+  "theory": {
+    "summary": "En catalán cotidiano, el equivalente del pretérito indefinido español (fui, comí, compré) es el passat perifràstic: auxiliar vaig/vas/va/vam/vau/van + infinitivo, sin ninguna preposición en medio. Para un hispanohablante es el cambio de chip más importante del nivel A2 porque 'vaig comprar' significa 'compré' (pasado), nunca 'voy a comprar'. La gran recompensa es que solo memorizas seis auxiliares y evitas memorizar pasados irregulares.",
+    "phoneticFocus": {
+      "title": "El auxiliar átono y el enlace sonoro de 'vaig'",
+      "rule": "En el habla natural de Barcelona, el auxiliar (vaig, vas, va, vam, vau, van) se apoya casi sin acento en el infinitivo, donde recae la fuerza de la voz. Además, la terminación -ig de 'vaig' suena sorda [tʃ] ante consonante sorda ('vaig comprar' [bátʃ kum-prá]) y se sonoriza a [dʒ] ante vocal o consonante sonora ('vaig anar' [bádʒ ə-ná]). Recuerda que la -r final del infinitivo es muda.",
+      "examples": [
+        {
+          "ca": "vaig anar",
+          "pron": "[bádʒ ə-ná]",
+          "es": "fui",
+          "note": "Ante la vocal 'a', -ig se sonoriza a [dʒ] y la -r final de 'anar' no se pronuncia.",
+          "speak": "Ahir vaig anar al mercat."
+        },
+        {
+          "ca": "vaig comprar",
+          "pron": "[bátʃ kum-prá]",
+          "es": "compré",
+          "note": "Ante consonante sorda [k], 'vaig' suena sordo [bátʃ]; la 'o' átona de comprar suena [u].",
+          "speak": "Vaig comprar pa al forn."
+        },
+        {
+          "ca": "vam sopar",
+          "pron": "[bám su-pá]",
+          "es": "cenamos",
+          "note": "En 'sopar', la 'o' átona pasa a [u] y la -r final es muda.",
+          "speak": "Dissabte vam sopar a Gràcia."
+        },
+        {
+          "ca": "van arribar",
+          "pron": "[bán ə-ri-βá]",
+          "es": "llegaron",
+          "note": "La 'a' inicial átona de 'arribar' es neutra [ə] y la -r final cae.",
+          "speak": "Els meus amics van arribar tard."
+        },
+        {
+          "ca": "ahir",
+          "pron": "[ə-í]",
+          "es": "ayer",
+          "note": "La 'a' inicial es neutra [ə], la 'h' es muda y la -r final tampoco suena en Barcelona.",
+          "speak": "Ahir vaig treballar des de casa."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u01-t1",
+        "title": "Conjugación del Passat Perifràstic (Auxiliar + Infinitiu)",
+        "headers": ["Persona", "Auxiliar habitual", "Forma formal", "Ejemplo con infinitivo"],
+        "rows": [
+          {
+            "cells": ["jo", "vaig", "vaig", "vaig anar / vaig fer"],
+            "pron": "[bádʒ ə-ná] / [bátʃ fé]",
+            "es": "fui / hice",
+            "speak": "Ahir jo vaig anar a l'oficina i vaig fer dues reunions."
+          },
+          {
+            "cells": ["tu", "vas", "vas (vares)", "vas menjar / vas dir"],
+            "pron": "[báz mən-ʒá] / [báz dí]",
+            "es": "comiste / dijiste",
+            "speak": "Què vas menjar ahir al migdia?"
+          },
+          {
+            "cells": ["ell / ella / vostè", "va", "va", "va arribar / va sortir"],
+            "pron": "[bá ə-ri-βá] / [bá sur-tí]",
+            "es": "llegó / salió",
+            "speak": "La Marta va arribar amb el metro."
+          },
+          {
+            "cells": ["nosaltres", "vam", "vàrem", "vam comprar / vam veure"],
+            "pron": "[bám kum-prá] / [bám bɛ́w-rə]",
+            "es": "compramos / vimos",
+            "speak": "Diumenge vam veure una pel·lícula al cinema."
+          },
+          {
+            "cells": ["vosaltres", "vau", "vàreu", "vau treballar / vau venir"],
+            "pron": "[báw trə-βə-ʎá] / [báw bə-ní]",
+            "es": "trabajasteis / vinisteis",
+            "speak": "A quina hora vau venir al sopar?"
+          },
+          {
+            "cells": ["ells / elles / vostès", "van", "varen", "van obrir / van tornar"],
+            "pron": "[bán u-βrí] / [bán tur-ná]",
+            "es": "abrieron / volvieron",
+            "speak": "Els veïns van tornar de vacances ahir."
+          }
+        ]
+      },
+      {
+        "id": "a2-u01-t2",
+        "title": "Marcadores temporales de pasado acabado (piden perifrástico)",
+        "headers": ["Marcador en catalán", "Equivalente en español", "Ejemplo real"],
+        "rows": [
+          {
+            "cells": ["ahir / abans-d'ahir", "ayer / anteayer", "Ahir vaig plegar a les sis."],
+            "pron": "[ə-í] / [ə-βánz ðə-í]",
+            "es": "Ayer salí del trabajo a las seis.",
+            "speak": "Ahir vaig plegar a les sis."
+          },
+          {
+            "cells": ["ahir al vespre / ahir a la nit", "ayer por la tarde-noche / anoche", "Ahir a la nit vam sopar fora."],
+            "pron": "[ə-í əl βɛ́s-prə]",
+            "es": "Anoche cenamos fuera.",
+            "speak": "Ahir a la nit vam sopar fora."
+          },
+          {
+            "cells": ["la setmana passada / el mes passat", "la semana pasada / el mes pasado", "La setmana passada vaig anar al CAP."],
+            "pron": "[lə səm-má-nə pə-sá-ðə]",
+            "es": "La semana pasada fui al ambulatorio.",
+            "speak": "La setmana passada vaig anar al CAP."
+          },
+          {
+            "cells": ["l'any passat / el 2023", "el año pasado / en 2023", "L'any passat ens vam mudar a Sants."],
+            "pron": "[láɲ pə-sát]",
+            "es": "El año pasado nos mudamos a Sants.",
+            "speak": "L'any passat ens vam mudar a Sants."
+          },
+          {
+            "cells": ["fa dos dies / fa tres anys", "hace dos días / hace tres años", "Vaig arribar a Barcelona fa tres anys."],
+            "pron": "[fá ðóz ðí-əs]",
+            "es": "Llegué a Barcelona hace tres años.",
+            "speak": "Vaig arribar a Barcelona fa tres anys."
+          }
+        ]
+      },
+      {
+        "id": "a2-u01-t3",
+        "title": "Colocación de pronombres con el perifrástico",
+        "headers": ["Orden preferido (oral)", "Orden alternativo (detrás del infinitivo)", "Traducción"],
+        "rows": [
+          {
+            "cells": ["Em vaig llevar a les set.", "Vaig llevar-me a les set."],
+            "pron": "[əm bádʒ ʎə-βá ə ləs sɛ́t]",
+            "es": "Me levanté a las siete.",
+            "speak": "Em vaig llevar a les set."
+          },
+          {
+            "cells": ["Ens vam trobar a plaça Catalunya.", "Vam trobar-nos a plaça Catalunya."],
+            "pron": "[ənz βám tru-βá ə plá-sə kə-tə-lú-ɲə]",
+            "es": "Nos encontramos en plaza Catalunya.",
+            "speak": "Ens vam trobar a plaça Catalunya."
+          },
+          {
+            "cells": ["El vaig veure al metro.", "Vaig veure'l al metro."],
+            "pron": "[əl βádʒ bɛ́w-rə əl mɛ́-tru]",
+            "es": "Lo vi en el metro.",
+            "speak": "El vaig veure al metro."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Ahir vaig anar al mercat de Sant Antoni i vaig comprar fruita.",
+        "es": "Ayer fui al mercado de Sant Antoni y compré fruta.",
+        "pron": "[ə-í bádʒ ə-ná əl mər-kát də sán ən-tɔ́-ni i βátʃ kum-prá frúj-tə]",
+        "context": "Compras de barrio",
+        "note": "'vaig anar' es la única forma natural de decir 'fui' en catalán cotidiano.",
+        "speak": "Ahir vaig anar al mercat de Sant Antoni i vaig comprar fruita."
+      },
+      {
+        "ca": "Dissabte passat vam sopar en un restaurant del Born.",
+        "es": "El sábado pasado cenamos en un restaurante del Born.",
+        "pron": "[di-sáp-tə pə-sát bám su-pá ən un rəs-təw-rán dəl bɔ́rn]",
+        "context": "Ocio en Barcelona",
+        "note": "Los días de la semana en pasado suelen ir sin artículo: 'Dissabte passat'.",
+        "speak": "Dissabte passat vam sopar en un restaurant del Born."
+      },
+      {
+        "ca": "A quina hora vas plegar de la feina ahir?",
+        "es": "¿A qué hora saliste del trabajo ayer?",
+        "pron": "[ə kí-nə ɔ́-rə βás plə-ɣá ðə lə fɛ́j-nə ə-í?]",
+        "context": "Oficina",
+        "note": "'plegar' es el verbo más genuino en Cataluña para 'terminar la jornada laboral'.",
+        "speak": "A quina hora vas plegar de la feina ahir?"
+      },
+      {
+        "ca": "La Maria va agafar la línia vermella del metro per arribar a temps.",
+        "es": "Maria cogió la línea roja del metro para llegar a tiempo.",
+        "pron": "[lə mə-rí-ə βá ə-ɣə-fá lə lí-ni-ə βər-mɛ́-ʎə ðəl mɛ́-tru pər ə-ri-βá ə tɛ́ms]",
+        "context": "Transporte (TMB)",
+        "note": "'agafar' equivale a 'coger/tomar' un transporte.",
+        "speak": "La Maria va agafar la línia vermella del metro per arribar a temps."
+      },
+      {
+        "ca": "L'any passat em vaig mudar a un pis més tranquil al Poblenou.",
+        "es": "El año pasado me mudé a un piso más tranquilo en Poblenou.",
+        "pron": "[láɲ pə-sát əm bádʒ mu-ðá ə um pís més trəŋ-kíl əl pɔ-βlə-nɔ́w]",
+        "context": "Vivienda",
+        "note": "El pronombre reflexivo 'em' va delante del auxiliar: 'em vaig mudar'.",
+        "speak": "L'any passat em vaig mudar a un pis més tranquil al Poblenou."
+      },
+      {
+        "ca": "Fa dos anys vam passar unes vacances increïbles a la Costa Brava.",
+        "es": "Hace dos años pasamos unas vacaciones increíbles en la Costa Brava.",
+        "pron": "[fá ðóz áɲs bám pə-sá u-nəs βə-kán-səs iŋ-krə-í-bləs ə lə kɔ́s-tə βrá-βə]",
+        "context": "Viajes",
+        "note": "Fíjate en la diéresis de 'increïbles' para romper el diptongo.",
+        "speak": "Fa dos anys vam passar unes vacances increïbles a la Costa Brava."
+      },
+      {
+        "ca": "Abans-d'ahir vaig perdre les claus, però sortosament les vaig trobar.",
+        "es": "Anteayer perdí las llaves, pero afortunadamente las encontré.",
+        "pron": "[ə-βánz ðə-í bátʃ pɛ́r-drə ləs kláws pə-rɔ́ sur-tu-zə-mén ləz βátʃ tru-βá]",
+        "context": "Vida diaria",
+        "note": "'abans-d'ahir' lleva guion y apóstrofe; 'les' va delante de 'vaig trobar'.",
+        "speak": "Abans-d'ahir vaig perdre les claus, però sortosament les vaig trobar."
+      },
+      {
+        "ca": "Quan vau començar a estudiar català?",
+        "es": "¿Cuándo empezasteis a estudiar catalán?",
+        "pron": "[kwán báw ku-mən-sá ə əs-tu-ðjá kə-tə-lá?]",
+        "context": "CPNL / Clases",
+        "note": "Para la 2.ª persona del plural se usa 'vau' + infinitivo.",
+        "speak": "Quan vau començar a estudiar català?"
+      },
+      {
+        "ca": "Els meus pares van venir a visitar-me per Sant Joan.",
+        "es": "Mis padres vinieron a visitarme por Sant Joan.",
+        "pron": "[əlz mɛ́ws pá-rəs βán bə-ní ə βi-zi-tár-mə pər sán ʒu-án]",
+        "context": "Familia",
+        "note": "Con un segundo infinitivo ('visitar-me'), el pronombre se une con guion al final.",
+        "speak": "Els meus pares van venir a visitar-me per Sant Joan."
+      },
+      {
+        "ca": "Ahir a la tarda va ploure molt i ens vam quedar a casa.",
+        "es": "Ayer por la tarde llovió mucho y nos quedamos en casa.",
+        "pron": "[ə-í ə lə tár-ðə βá plɔ́w-rə mól i ənz βám kə-ðá ə ká-zə]",
+        "context": "El tiempo",
+        "note": "Incluso con verbos impersonales como 'ploure', se usa 'va ploure'.",
+        "speak": "Ahir a la tarda va ploure molt i ens vam quedar a casa."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Pensar que 'vaig comprar' significa 'voy a comprar'",
+        "correct": "vaig comprar = compré (pasado acabado)",
+        "explanation": "Es el falso amigo gramatical número uno. En catalán, vaig/vas/va + infinitivo SIN la preposición 'a' es siempre pasado terminado.",
+        "speak": "Ahir vaig comprar dues entrades."
+      },
+      {
+        "wrong": "Ahir vaig a anar al metge.",
+        "correct": "Ahir vaig anar al metge.",
+        "explanation": "El passat perifràstic NUNCA lleva la preposición 'a' entre el auxiliar y el infinitivo.",
+        "speak": "Ahir vaig anar al metge."
+      },
+      {
+        "wrong": "Evitar 'vaig anar' diciendo *ahir aní o *ahir fui.",
+        "correct": "Ahir vaig anar a l'oficina.",
+        "explanation": "Aunque al principio suena extraño juntar 'vaig' + 'anar', es la forma 100% normal y obligatoria en catalán hablado para 'fui'.",
+        "speak": "Ahir vaig anar a l'oficina."
+      },
+      {
+        "wrong": "Ahir he parlat amb el meu cap.",
+        "correct": "Ahir vaig parlar amb el meu cap.",
+        "explanation": "El marcador 'ahir' indica un período ya cerrado: exige siempre passat perifràstic, nunca perfecto compuesto.",
+        "speak": "Ahir vaig parlar amb el meu cap."
+      },
+      {
+        "wrong": "Nosaltres vam menjàrem pizza.",
+        "correct": "Nosaltres vam menjar pizza.",
+        "explanation": "Después de vaig/vas/va/vam/vau/van, el verbo principal va SIEMPRE en infinitivo puro, nunca conjugado.",
+        "speak": "Nosaltres vam menjar pizza."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "ahir",
+        "pron": "[ə-í]",
+        "translation": "ayer",
+        "pos": "adv.",
+        "example": "Ahir vaig arribar molt cansat de la feina.",
+        "exampleEs": "Ayer llegué muy cansado del trabajo.",
+        "speak": "ahir",
+        "speakExample": "Ahir vaig arribar molt cansat de la feina."
+      },
+      {
+        "term": "abans-d'ahir",
+        "pron": "[ə-βánz ðə-í]",
+        "translation": "anteayer",
+        "pos": "adv.",
+        "example": "Abans-d'ahir vam fer una reunió llarga.",
+        "exampleEs": "Anteayer hicimos una reunión larga.",
+        "speak": "abans-d'ahir",
+        "speakExample": "Abans-d'ahir vam fer una reunió llarga."
+      },
+      {
+        "term": "la setmana passada",
+        "pron": "[lə səm-má-nə pə-sá-ðə]",
+        "translation": "la semana pasada",
+        "pos": "expr.",
+        "example": "La setmana passada vaig començar el curs de català.",
+        "exampleEs": "La semana pasada empecé el curso de catalán.",
+        "speak": "la setmana passada",
+        "speakExample": "La setmana passada vaig començar el curs de català."
+      },
+      {
+        "term": "el cap de setmana passat",
+        "pron": "[əl káp də səm-má-nə pə-sát]",
+        "translation": "el fin de semana pasado",
+        "pos": "expr.",
+        "example": "El cap de setmana passat vam pujar a Montserrat.",
+        "exampleEs": "El fin de semana pasado subimos a Montserrat.",
+        "speak": "el cap de setmana passat",
+        "speakExample": "El cap de setmana passat vam pujar a Montserrat."
+      },
+      {
+        "term": "fa dos anys",
+        "pron": "[fá ðóz áɲs]",
+        "translation": "hace dos años",
+        "pos": "expr.",
+        "example": "Vaig venir a viure a Barcelona fa dos anys.",
+        "exampleEs": "Vine a vivir a Barcelona hace dos años.",
+        "speak": "fa dos anys",
+        "speakExample": "Vaig venir a viure a Barcelona fa dos anys."
+      },
+      {
+        "term": "plegar",
+        "pron": "[plə-ɣá]",
+        "translation": "salir del trabajo / acabar la jornada",
+        "pos": "verb",
+        "example": "Divendres vaig plegar a les tres de la tarda.",
+        "exampleEs": "El viernes salí del trabajo a las tres de la tarde.",
+        "speak": "plegar",
+        "speakExample": "Divendres vaig plegar a les tres de la tarda."
+      },
+      {
+        "term": "agafar",
+        "pron": "[ə-ɣə-fá]",
+        "translation": "coger / tomar (transporte, objetos)",
+        "pos": "verb",
+        "example": "Vam agafar el tren de Rodalies a passeig de Gràcia.",
+        "exampleEs": "Cogimos el tren de Cercanías en passeig de Gràcia.",
+        "speak": "agafar",
+        "speakExample": "Vam agafar el tren de Rodalies a passeig de Gràcia."
+      },
+      {
+        "term": "trobar-se",
+        "pron": "[tru-βár-sə]",
+        "translation": "encontrarse / quedar con alguien",
+        "pos": "verb",
+        "example": "Ens vam trobar davant del Palau de la Música.",
+        "exampleEs": "Nos encontramos delante del Palau de la Música.",
+        "speak": "trobar-se",
+        "speakExample": "Ens vam trobar davant del Palau de la Música."
+      },
+      {
+        "term": "mudar-se",
+        "pron": "[mu-ðár-sə]",
+        "translation": "mudarse",
+        "pos": "verb",
+        "example": "El mes passat es van mudar a l'Eixample.",
+        "exampleEs": "El mes pasado se mudaron al Eixample.",
+        "speak": "mudar-se",
+        "speakExample": "El mes passat es van mudar a l'Eixample."
+      },
+      {
+        "term": "sopar",
+        "pron": "[su-pá]",
+        "translation": "cenar / cena",
+        "pos": "verb / nom m.",
+        "example": "Ahir vam sopar pa amb tomàquet i truita.",
+        "exampleEs": "Ayer cenamos pan con tomate y tortilla.",
+        "speak": "sopar",
+        "speakExample": "Ahir vam sopar pa amb tomàquet i truita."
+      },
+      {
+        "term": "passar-s'ho bé",
+        "pron": "[pə-sár-su βé]",
+        "translation": "pasarlo bien / divertirse",
+        "pos": "expr.",
+        "example": "Al concert ens ho vam passar molt bé.",
+        "exampleEs": "En el concierto nos lo pasamos muy bien.",
+        "speak": "passar-s'ho bé",
+        "speakExample": "Al concert ens ho vam passar molt bé."
+      },
+      {
+        "term": "sortosament",
+        "pron": "[sur-tu-zə-mén]",
+        "translation": "afortunadamente / por suerte",
+        "pos": "adv.",
+        "example": "Vaig arribar just, però sortosament no vaig perdre el tren.",
+        "exampleEs": "Llegué justo, pero por suerte no perdí el tren.",
+        "speak": "sortosament",
+        "speakExample": "Vaig arribar just, però sortosament no vaig perdre el tren."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Un diumenge a Sitges",
+    "context": "Excursión en Rodalies desde Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Diumenge passat em vaig llevar d'hora perquè vaig quedar amb la Núria i en Pol per anar a Sitges. Ens vam trobar a l'estació de passeig de Gràcia a dos quarts de deu i vam agafar el tren de Rodalies. Sortosament, el vagó no anava ple i vam poder seure junts tot el trajecte.",
+        "es": "El domingo pasado me levanté temprano porque quedé con Núria y Pol para ir a Sitges. Nos encontramos en la estación de passeig de Gràcia a las nueve y media y cogimos el tren de Cercanías. Por suerte, el vagón no iba lleno y pudimos sentarnos juntos todo el trayecto.",
+        "speak": "Diumenge passat em vaig llevar d'hora perquè vaig quedar amb la Núria i en Pol per anar a Sitges. Ens vam trobar a l'estació de passeig de Gràcia a dos quarts de deu i vam agafar el tren de Rodalies. Sortosament, el vagó no anava ple i vam poder seure junts tot el trajecte."
+      },
+      {
+        "ca": "Quan vam arribar al poble, va fer un sol magnífic. Primer vam passejar pel nucli antic i vam fer un cafè davant del mar. Cap a les dues vam anar a un restaurant petit del passeig marítim i vam dinar un arròs boníssim.",
+        "es": "Cuando llegamos al pueblo, hizo un sol magnífico. Primero paseamos por el casco antiguo y tomamos un café frente al mar. Hacia las dos fuimos a un restaurante pequeño del paseo marítimo y comimos un arroz buenísimo.",
+        "speak": "Quan vam arribar al poble, va fer un sol magnífic. Primer vam passejar pel nucli antic i vam fer un cafè davant del mar. Cap a les dues vam anar a un restaurant petit del passeig marítim i vam dinar un arròs boníssim."
+      },
+      {
+        "ca": "A la tarda vam caminar fins a la platja de Sant Sebastià i vam comprar un gelat abans de tornar cap a Barcelona. Vam arribar a casa cap a les vuit del vespre, una mica cansats però molt contents: ens ho vam passar d'allò més bé.",
+        "es": "Por la tarde caminamos hasta la playa de Sant Sebastià y compramos un helado antes de volver hacia Barcelona. Llegamos a casa hacia las ocho de la tarde-noche, un poco cansados pero muy contentos: nos lo pasamos de maravilla.",
+        "speak": "A la tarda vam caminar fins a la platja de Sant Sebastià i vam comprar un gelat abans de tornar cap a Barcelona. Vam arribar a casa cap a les vuit del vespre, una mica cansats però molt contents: ens ho vam passar d'allò més bé."
+      }
+    ],
+    "glossary": [
+      { "word": "Diumenge passat", "meaning": "el domingo pasado", "note": "Los días de la semana con 'passat' no necesitan artículo." },
+      { "word": "Ens vam trobar", "meaning": "nos encontramos", "note": "Pronombre 'ens' delante del auxiliar 'vam' + infinitivo." },
+      { "word": "Rodalies", "meaning": "tren de cercanías de Cataluña", "note": "Red ferroviaria que conecta Barcelona con la costa y el área metropolitana." },
+      { "word": "Sortosament", "meaning": "afortunadamente / por suerte", "note": "También se usa mucho 'per sort'." },
+      { "word": "nucli antic", "meaning": "casco antiguo", "note": "Expresión habitual para el centro histórico de un pueblo o ciudad." },
+      { "word": "d'allò més bé", "meaning": "estupendamente / de maravilla", "note": "Modismo muy catalán para intensificar un adjetivo o adverbio." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u01-q1",
+        "question": "On es van trobar els amics per agafar el tren?",
+        "options": ["A l'estació de Sants", "A l'estació de passeig de Gràcia", "A la plaça de Catalunya"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo dice: 'Ens vam trobar a l'estació de passeig de Gràcia a dos quarts de deu'."
+      },
+      {
+        "id": "a2-u01-q2",
+        "question": "Què van dinar al restaurant del passeig marítim?",
+        "options": ["Una pasta i un cafè", "Un gelat i fruita", "Un arròs boníssim"],
+        "correctIndex": 2,
+        "explanation": "En el segundo párrafo: 'vam dinar un arròs boníssim'."
+      },
+      {
+        "id": "a2-u01-q3",
+        "question": "A quina hora van tornar a casa?",
+        "options": ["Cap a les vuit del vespre", "A dos quarts de deu", "Cap a les dues del migdia"],
+        "correctIndex": 0,
+        "explanation": "El tercer párrafo indica: 'Vam arribar a casa cap a les vuit del vespre'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u01-mp1",
+        "instruction": "Distingue el pasado perifrástico (sin 'a') del desplazamiento presente ('vaig a')",
+        "pair": [
+          { "text": "vaig comprar pa", "pron": "[bátʃ kum-prá pá]", "meaning": "compré pan (pasado)", "speak": "Ahir vaig comprar pa" },
+          { "text": "vaig a comprar pa", "pron": "[bádʒ ə kum-prá pá]", "meaning": "voy (ahora mismo) a comprar pan", "speak": "Ara vaig a comprar pa" }
+        ],
+        "targetIndex": 0,
+        "explanation": "Sin la preposición 'a', 'vaig comprar' es pasado acabado ('compré'). Con 'a' ([ə]), indica desplazamiento literal ahora mismo."
+      },
+      {
+        "id": "a2-u01-mp2",
+        "instruction": "Escucha cómo cambia la consonante final de 'vaig' ante sorda [tʃ] vs vocal [dʒ]",
+        "pair": [
+          { "text": "vaig fer", "pron": "[bátʃ fé]", "meaning": "hice (consonante sorda)", "speak": "vaig fer" },
+          { "text": "vaig anar", "pron": "[bádʒ ə-ná]", "meaning": "fui (enlace sonoro ante vocal)", "speak": "vaig anar" }
+        ],
+        "targetIndex": 1,
+        "explanation": "En 'vaig anar', el enlace con la vocal 'a' sonoriza -ig a [dʒ], formando una sola cadena fluida [bádʒəná]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u01-c1",
+        "context": "Dos compañeros de trabajo comentan el fin de semana el lunes por la mañana.",
+        "lines": [
+          {
+            "speaker": "Anna",
+            "gender": "f",
+            "text": "Bon dia, Oriol! Què ___ fer el cap de setmana passat?",
+            "answer": "vas",
+            "accepted": ["vas"],
+            "hint": "Auxiliar de 'tu' en pasado perifrástico"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "Dissabte ___ anar a Girona amb uns amics.",
+            "answer": "vaig",
+            "accepted": ["vaig"],
+            "hint": "Auxiliar de 'jo' + anar = fui"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "f",
+            "text": "Que bé! I diumenge ___ tornar molt tard a Barcelona?",
+            "answer": "vau",
+            "accepted": ["vau", "vàreu"],
+            "hint": "Auxiliar de 'vosaltres' en pasado perifrástico"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "No, ___ agafar el tren de les set i a les vuit ja érem a casa.",
+            "answer": "vam",
+            "accepted": ["vam", "vàrem"],
+            "hint": "Auxiliar de 'nosaltres' en pasado perifrástico"
+          }
+        ]
+      },
+      {
+        "id": "a2-u01-c2",
+        "context": "Hablando sobre una mudanza reciente en Barcelona.",
+        "lines": [
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Quan ___ venir a viure a Barcelona els teus germans?",
+            "answer": "van",
+            "accepted": ["van", "varen"],
+            "hint": "Auxiliar de 'ells' en pasado perifrástico"
+          },
+          {
+            "speaker": "Clara",
+            "gender": "f",
+            "text": "___ arribar fa tres anys, però el mes passat es van mudar a Gràcia.",
+            "answer": "Van",
+            "accepted": ["Van", "Varen"],
+            "hint": "Mismo auxiliar de 'ells' al inicio de frase"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "I la teva germana gran on ___ trobar feina?",
+            "answer": "va",
+            "accepted": ["va"],
+            "hint": "Auxiliar de 'ella' en pasado perifrástico"
+          },
+          {
+            "speaker": "Clara",
+            "gender": "f",
+            "text": "___ començar en un estudi de disseny del Poblenou l'any passat.",
+            "answer": "Va",
+            "accepted": ["Va"],
+            "hint": "Auxiliar de 'ella' al inicio de frase"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u01-wt1",
+        "prompt": "Ayer fui al mercado y compré fruta.",
+        "tiles": ["al mercat", "vaig anar", "Ahir", "fruita.", "i vaig comprar"],
+        "answer": "Ahir vaig anar al mercat i vaig comprar fruita.",
+        "speak": "Ahir vaig anar al mercat i vaig comprar fruita."
+      },
+      {
+        "id": "a2-u01-wt2",
+        "prompt": "El sábado pasado cenamos en un restaurante del Born.",
+        "tiles": ["vam sopar", "passat", "del Born.", "Dissabte", "en un restaurant"],
+        "answer": "Dissabte passat vam sopar en un restaurant del Born.",
+        "speak": "Dissabte passat vam sopar en un restaurant del Born."
+      },
+      {
+        "id": "a2-u01-wt3",
+        "prompt": "El año pasado me mudé al Poblenou.",
+        "tiles": ["mudar", "L'any passat", "al Poblenou.", "em vaig"],
+        "answer": "L'any passat em vaig mudar al Poblenou.",
+        "speak": "L'any passat em vaig mudar al Poblenou."
+      },
+      {
+        "id": "a2-u01-wt4",
+        "prompt": "¿A qué hora saliste del trabajo ayer?",
+        "tiles": ["vas plegar", "A quina hora", "ahir?", "de la feina"],
+        "answer": "A quina hora vas plegar de la feina ahir?",
+        "speak": "A quina hora vas plegar de la feina ahir?"
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u01-es1",
+        "sentence": "Ahir vaig a comprar pa al forn del barri.",
+        "wrongSegment": "vaig a comprar",
+        "correction": "vaig comprar",
+        "accepted": ["vaig comprar"],
+        "explanation": "El pasado perifrástico nunca lleva la preposición 'a' entre el auxiliar y el infinitivo."
+      },
+      {
+        "id": "a2-u01-es2",
+        "sentence": "La setmana passada he anat al metge del CAP.",
+        "wrongSegment": "he anat",
+        "correction": "vaig anar",
+        "accepted": ["vaig anar"],
+        "explanation": "'La setmana passada' es un tiempo acabado: en catalán requiere obligatoriamente passat perifràstic ('vaig anar')."
+      },
+      {
+        "id": "a2-u01-es3",
+        "sentence": "Diumenge passat nosaltres vam dinem un arròs a Sitges.",
+        "wrongSegment": "vam dinem",
+        "correction": "vam dinar",
+        "accepted": ["vam dinar"],
+        "explanation": "Después de 'vam', el verbo principal siempre va en infinitivo ('dinar'), nunca conjugado."
+      },
+      {
+        "id": "a2-u01-es4",
+        "sentence": "Els meus pares van vingueren a Barcelona per Nadal.",
+        "wrongSegment": "van vingueren",
+        "correction": "van venir",
+        "accepted": ["van venir"],
+        "explanation": "Tras 'van' se usa el infinitivo 'venir', nunca una forma conjugada."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u01-tr1",
+        "instruction": "Pasa esta frase del presente al pasado perifrástico sustituyendo 'avui' por 'ahir'",
+        "source": "Avui agafo el metro i arribo d'hora a l'oficina.",
+        "target": "Ahir vaig agafar el metro i vaig arribar d'hora a l'oficina.",
+        "accepted": [
+          "Ahir vaig agafar el metro i vaig arribar d'hora a l'oficina.",
+          "Ahir vaig agafar el metro i vaig arribar d'hora a l'oficina"
+        ],
+        "hint": "vaig agafar ... i vaig arribar",
+        "speak": "Ahir vaig agafar el metro i vaig arribar d'hora a l'oficina."
+      },
+      {
+        "id": "a2-u01-tr2",
+        "instruction": "Pasa al pasado perifrástico con el sujeto 'nosaltres' y añade 'dissabte passat' al inicio",
+        "source": "Sopem a Gràcia i anem al cinema.",
+        "target": "Dissabte passat vam sopar a Gràcia i vam anar al cinema.",
+        "accepted": [
+          "Dissabte passat vam sopar a Gràcia i vam anar al cinema.",
+          "Dissabte passat vam sopar a Gràcia i vam anar al cinema"
+        ],
+        "hint": "Dissabte passat + vam sopar ... i vam anar",
+        "speak": "Dissabte passat vam sopar a Gràcia i vam anar al cinema."
+      },
+      {
+        "id": "a2-u01-tr3",
+        "instruction": "Pasa esta frase reflexiva al pasado perifrástico (con 'ahir')",
+        "source": "Em llevo a les set i em dutxo de seguida.",
+        "target": "Ahir em vaig llevar a les set i em vaig dutxar de seguida.",
+        "accepted": [
+          "Ahir em vaig llevar a les set i em vaig dutxar de seguida.",
+          "Ahir vaig llevar-me a les set i vaig dutxar-me de seguida.",
+          "Ahir em vaig llevar a les set i em vaig dutxar de seguida"
+        ],
+        "hint": "em vaig llevar ... em vaig dutxar",
+        "speak": "Ahir em vaig llevar a les set i em vaig dutxar de seguida."
+      },
+      {
+        "id": "a2-u01-tr4",
+        "instruction": "Transforma a la forma negativa en pasado perifrástico",
+        "source": "La Marta va trobar les claus.",
+        "target": "La Marta no va trobar les claus.",
+        "accepted": ["La Marta no va trobar les claus.", "La Marta no va trobar les claus"],
+        "hint": "El 'no' va justo delante del auxiliar 'va'.",
+        "speak": "La Marta no va trobar les claus."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u01-d1",
+        "audioText": "Ahir vaig anar al mercat de Sant Antoni.",
+        "accepted": ["Ahir vaig anar al mercat de Sant Antoni.", "Ahir vaig anar al mercat de Sant Antoni"],
+        "hint": "Recuerda: 'ahir' con h intercalada y 'vaig anar' sin preposición.",
+        "es": "Ayer fui al mercado de Sant Antoni."
+      },
+      {
+        "id": "a2-u01-d2",
+        "audioText": "Dissabte passat vam sopar fora.",
+        "accepted": ["Dissabte passat vam sopar fora.", "Dissabte passat vam sopar fora"],
+        "hint": "Auxiliar de 'nosaltres': vam + infinitivo.",
+        "es": "El sábado pasado cenamos fuera."
+      },
+      {
+        "id": "a2-u01-d3",
+        "audioText": "Ens vam trobar a plaça Catalunya.",
+        "accepted": ["Ens vam trobar a plaça Catalunya.", "Ens vam trobar a plaça Catalunya"],
+        "hint": "Pronombre 'ens' delante de 'vam trobar'.",
+        "es": "Nos encontramos en plaza Catalunya."
+      },
+      {
+        "id": "a2-u01-d4",
+        "audioText": "Vaig arribar a Barcelona fa tres anys.",
+        "accepted": ["Vaig arribar a Barcelona fa tres anys.", "Vaig arribar a Barcelona fa tres anys"],
+        "hint": "Marcador 'fa tres anys' = hace tres años.",
+        "es": "Llegué a Barcelona hace tres años."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u01-rt1",
+        "es": "Ayer fui a la oficina en metro.",
+        "accepted": [
+          "Ahir vaig anar a l'oficina en metro.",
+          "Ahir vaig anar a l'oficina amb metro.",
+          "Ahir vaig anar a l'oficina en metro"
+        ],
+        "hint": "vaig anar + a l'oficina",
+        "speak": "Ahir vaig anar a l'oficina en metro."
+      },
+      {
+        "id": "a2-u01-rt2",
+        "es": "¿Qué hiciste el fin de semana pasado?",
+        "accepted": [
+          "Què vas fer el cap de setmana passat?",
+          "Què vas fer el cap de setmana passat"
+        ],
+        "hint": "Què (con acento diacrítico) + vas fer",
+        "speak": "Què vas fer el cap de setmana passat?"
+      },
+      {
+        "id": "a2-u01-rt3",
+        "es": "La semana pasada nos encontramos en Gràcia.",
+        "accepted": [
+          "La setmana passada ens vam trobar a Gràcia.",
+          "La setmana passada vam trobar-nos a Gràcia.",
+          "La setmana passada ens vam trobar a Gràcia"
+        ],
+        "hint": "ens vam trobar a Gràcia",
+        "speak": "La setmana passada ens vam trobar a Gràcia."
+      },
+      {
+        "id": "a2-u01-rt4",
+        "es": "Anoche llovió mucho y nos quedamos en casa.",
+        "accepted": [
+          "Ahir a la nit va ploure molt i ens vam quedar a casa.",
+          "Ahir al vespre va ploure molt i ens vam quedar a casa.",
+          "Ahir a la nit va ploure molt i vam quedar-nos a casa."
+        ],
+        "hint": "va ploure + ens vam quedar",
+        "speak": "Ahir a la nit va ploure molt i ens vam quedar a casa."
+      },
+      {
+        "id": "a2-u01-rt5",
+        "es": "Mis padres vinieron a visitarme hace dos años.",
+        "accepted": [
+          "Els meus pares van venir a visitar-me fa dos anys.",
+          "Fa dos anys els meus pares van venir a visitar-me.",
+          "Els meus pares van venir a visitar-me fa dos anys"
+        ],
+        "hint": "Els meus pares van venir a visitar-me...",
+        "speak": "Els meus pares van venir a visitar-me fa dos anys."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Júlia",
+        "gender": "f",
+        "text": "Ei, Pau! Què tal el cap de setmana? Què vas fer?",
+        "es": "¡Ey, Pau! ¿Qué tal el fin de semana? ¿Qué hiciste?",
+        "pron": "[éj páw! kɛ́ tál əl káp də səm-má-nə? kɛ́ βás fé?]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Molt bé! Dissabte vaig anar a sopar amb uns amics a l'Eixample.",
+        "es": "¡Muy bien! El sábado fui a cenar con unos amigos al Eixample.",
+        "pron": "[mól bé! di-sáp-tə βádʒ ə-ná ə su-pá əm úns ə-míks ə lə-ʃám-plə]"
+      },
+      {
+        "speaker": "Júlia",
+        "gender": "f",
+        "text": "Ah, sí? I on vau anar exactament?",
+        "es": "¿Ah, sí? ¿Y adónde fuisteis exactamente?",
+        "pron": "[á sí? i ón báw ə-ná əg-zək-tə-mén?]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Vam provar una taverna nova al carrer d'Enric Granados. Ens ho vam passar genial!",
+        "es": "Probamos una taberna nueva en la calle de Enric Granados. ¡Nos lo pasamos genial!",
+        "pron": "[bám pru-βá u-nə tə-βɛ́r-nə nɔ́-βə əl kə-ré ðən-rík grə-ná-ðus. ən-zu βám pə-sá ʒə-njál]"
+      },
+      {
+        "speaker": "Júlia",
+        "gender": "f",
+        "text": "Que guai! I diumenge vas descansar o vas sortir de Barcelona?",
+        "es": "¡Qué guay! ¿Y el domingo descansaste o saliste de Barcelona?",
+        "pron": "[kə ɣwáj! i ðiw-mén-ʒə βáz dəs-kən-sá u βás sur-tí ðə βər-sə-ló-nə?]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Em vaig llevar tard, vaig baixar al forn i a la tarda vaig veure una pel·lícula a casa.",
+        "es": "Me levanté tarde, bajé a la panadería y por la tarde vi una película en casa.",
+        "pron": "[əm bádʒ ʎə-βá tárt bátʃ bə-ʃá əl fórn i ə lə tár-ðə βádʒ bɛ́w-rə u-nə pəl-lí-ku-lə ə ká-zə]"
+      },
+      {
+        "speaker": "Júlia",
+        "gender": "f",
+        "text": "Doncs jo vaig agafar el tren fins a Sitges i vaig caminar tota la tarda per la platja.",
+        "es": "Pues yo cogí el tren hasta Sitges y caminé toda la tarde por la playa.",
+        "pron": "[dóŋs ʒɔ́ βádʒ ə-ɣə-fá əl trɛ́n fínz ə síd-ʒəs i βátʃ kə-mi-ná tó-tə lə tár-ðə pər lə plád-ʒə]"
+      },
+      {
+        "speaker": "Pau",
+        "gender": "m",
+        "text": "Ostres, quin bon pla! La pròxima vegada m'avises i hi anem junts.",
+        "es": "¡Ostras, qué buen plan! La próxima vez me avisas y vamos juntos.",
+        "pron": "[ɔ́s-trəs kím bɔ́m plá! lə prɔ́k-si-mə βə-ɣá-ðə mə-βí-zəs i jə-nɛ́m ʒúns]"
+      }
+    ],
+    "shadowingTips": "Escucha el diálogo a velocidad 80% y fíjate en que 'vaig', 'vas', 'vam' y 'vau' casi no se separan del infinitivo: di 'vaig-anar' [bádʒəná] y 'vam-sopar' [bámsupá] de un solo golpe de voz, sin pronunciar la -r final.",
+    "ai_prompts": {
+      "roleplay": "Actúa como un compañero de oficina en Barcelona un lunes por la mañana. Hazme preguntas en catalán central sobre qué hice ayer y el fin de semana pasado (dónde comí, con quién quedé, a qué hora volví). Exígeme usar el passat perifràstic (vaig + infinitiu) y corrige enseguida si pongo 'a' en medio o uso perfecto compuesto con 'ahir'.",
+      "bilingual_quiz": "Hazme un quiz rápido de 8 frases en español con pasado terminado (fui, cenamos, se mudaron, llovió, me levanté, etc.) para que yo las traduzca en voz alta al passat perifràstic catalán. Dame una frase a la vez y espera mi respuesta antes de corregir.",
+      "spoken_glossary": "Practiquemos en voz alta estos marcadores y verbos de pasado: ahir, abans-d'ahir, la setmana passada, fa dos anys, plegar, agafar, trobar-se, mudar-se, passar-s'ho bé, sortosament. Dime uno cada vez y pídemelo dentro de una frase real en passat perifràstic."
+    }
+  }
+}

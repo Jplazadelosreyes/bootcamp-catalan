@@ -1,0 +1,340 @@
+{
+  "items": [
+    {
+      "ca": "adreça",
+      "looksLike": "aderezo",
+      "realMeaning": "dirección postal o de correo electrónico",
+      "sayInstead": "amaniment (y para dirección postal, nunca *direcció)",
+      "example": "Em pots enviar la teva adreça electrònica per passar-te la factura?"
+    },
+    {
+      "ca": "amanida",
+      "looksLike": "amañada / manida",
+      "realMeaning": "ensalada (derivado de «amanir», aliñar)",
+      "sayInstead": "manipulada / gastada (y para ensalada, nunca *ensalada)",
+      "example": "De primer plat prendré una amanida verda amb formatge de cabra."
+    },
+    {
+      "ca": "cama",
+      "looksLike": "cama (mueble para dormir)",
+      "realMeaning": "pierna",
+      "sayInstead": "llit",
+      "example": "Després de pujar a peu fins a Montjuïc em fan mal les cames."
+    },
+    {
+      "ca": "taronja",
+      "looksLike": "toronja (pomelo)",
+      "realMeaning": "naranja (la fruta y el color)",
+      "sayInstead": "aranja",
+      "example": "Em posa un suc de taronja natural acabat d'esprémer, si us plau?"
+    },
+    {
+      "ca": "gos",
+      "looksLike": "gozo",
+      "realMeaning": "perro (femenino: gossa)",
+      "sayInstead": "goig / alegria",
+      "example": "Cada matí trec a passejar el gos pel parc abans d'anar a treballar."
+    },
+    {
+      "ca": "samarreta",
+      "looksLike": "zamarra (chaqueta gruesa)",
+      "realMeaning": "camiseta / polera (ropa ligera)",
+      "sayInstead": "jaqueta gruixuda (y para camiseta, nunca *camiseta)",
+      "example": "Fa tanta calor avui a Barcelona que es pot anar en samarreta."
+    },
+    {
+      "ca": "treure",
+      "looksLike": "traer",
+      "realMeaning": "sacar o quitar (dinero, basura, fotos, ropa)",
+      "sayInstead": "portar / dur",
+      "example": "He de treure diners del caixer abans de baixar al mercat."
+    },
+    {
+      "ca": "sortir",
+      "looksLike": "surtir (abastecer)",
+      "realMeaning": "salir (de un lugar, con amigos o un tren)",
+      "sayInstead": "abastir / proveir",
+      "example": "El tren cap a Sitges surt de la via sis d'aquí a cinc minuts."
+    },
+    {
+      "ca": "cercar",
+      "looksLike": "cercar (rodear con valla)",
+      "realMeaning": "buscar (sinónimo más formal de «buscar», muy usado en webs y trámites)",
+      "sayInstead": "envoltar / tancar amb una tanca",
+      "example": "Estic cercant un pis tranquil a prop d'una parada de la línia verda."
+    },
+    {
+      "ca": "recordar-se",
+      "looksLike": "recordar (sin preposición)",
+      "realMeaning": "acordarse (exige «de» y pronombre «en»: me'n recordo; sin pronombre es «recordar una cosa»)",
+      "sayInstead": "recordar alguna cosa (sin «de»)",
+      "example": "Recordo molt bé aquella reunió, i tu també te'n recordes?"
+    },
+    {
+      "ca": "quedar-se",
+      "looksLike": "quedar con alguien (citarse)",
+      "realMeaning": "permanecer en un sitio (para citarse se dice «quedar amb algú» o «trobar-se»)",
+      "sayInstead": "quedar amb algú / trobar-se",
+      "example": "Avui em quedo a casa descansant, però demà podem quedar per fer un cafè."
+    },
+    {
+      "ca": "tastar",
+      "looksLike": "tostar (pan)",
+      "realMeaning": "probar (una comida o bebida)",
+      "sayInstead": "torrar",
+      "example": "Has tastat mai l'escalivada amb pa torrat i oli d'oliva?"
+    },
+    {
+      "ca": "xerrar",
+      "looksLike": "cerrar",
+      "realMeaning": "charlar, conversar animadamente",
+      "sayInstead": "tancar",
+      "example": "Vam estar xerrant dues hores a la terrassa de la plaça del Sol."
+    },
+    {
+      "ca": "mirar de",
+      "looksLike": "mirar (con los ojos)",
+      "realMeaning": "intentar, procurar (cuando va seguido de infinitivo: «mirar de + infinitiu»)",
+      "sayInstead": "mirar / observar (sin «de» + infinitivo)",
+      "example": "Miraré d'arribar abans de dos quarts de vuit al restaurant."
+    },
+    {
+      "ca": "plegar",
+      "looksLike": "solo doblar",
+      "realMeaning": "terminar la jornada laboral, salir del trabajo (además de doblar)",
+      "sayInstead": "doblegar (para evitar ambigüedad con doblar)",
+      "example": "Els divendres plego de l'oficina a les tres de la tarda."
+    },
+    {
+      "ca": "engegar",
+      "looksLike": "enganchar / encargar",
+      "realMeaning": "encender o poner en marcha (un motor, ordenador, calefacción o proyecto)",
+      "sayInstead": "enganxar (enganchar) / encarregar (encargar)",
+      "example": "Pots engegar l'ordinador i obrir la presentació mentre preparo el cafè?"
+    },
+    {
+      "ca": "aturar",
+      "looksLike": "atorar / obstruir",
+      "realMeaning": "parar, detener (un autobús, un coche, una máquina o una actividad)",
+      "sayInstead": "encallar / obstruir",
+      "example": "L'autobús s'atura just davant de l'entrada principal del CAP."
+    },
+    {
+      "ca": "esmorzar",
+      "looksLike": "almorzar al mediodía",
+      "realMeaning": "desayunar (primera comida del día o a media mañana)",
+      "sayInstead": "dinar",
+      "example": "Cada matí esmorzo un cafè amb llet i una torrada amb tomàquet."
+    },
+    {
+      "ca": "dinar",
+      "looksLike": "cenar (ing. dinner) / dinero",
+      "realMeaning": "almorzar, comer al mediodía (comida principal)",
+      "sayInstead": "sopar (cenar) / diners (dinero)",
+      "example": "A quina hora dines normalment els dies que treballes a l'oficina?"
+    },
+    {
+      "ca": "berenar",
+      "looksLike": "veranear",
+      "realMeaning": "merendar (a media tarde)",
+      "sayInstead": "estiuejar",
+      "example": "A les cinc sempre bereno una peça de fruita i un grapat de nous."
+    },
+    {
+      "ca": "sopar",
+      "looksLike": "sopa (plato de caldo)",
+      "realMeaning": "cenar (verbo) o la cena (sustantivo)",
+      "sayInstead": "sopa (el plato líquido)",
+      "example": "Aquesta nit soparem d'hora perquè demà ens hem de llevar a les sis."
+    },
+    {
+      "ca": "aixeta",
+      "looksLike": "hacha / hachita",
+      "realMeaning": "grifo / llave de agua",
+      "sayInstead": "destral",
+      "example": "L'aixeta de la cuina degota des d'ahir i haurem de trucar al lampista."
+    },
+    {
+      "ca": "endoll",
+      "looksLike": "enredo / rollo",
+      "realMeaning": "enchufe eléctrico (y figuradamente «enchufe» o contacto)",
+      "sayInstead": "embolic / rotllo",
+      "example": "Perdona, hi ha algun endoll lliure prop d'aquesta taula per carregar el portàtil?"
+    },
+    {
+      "ca": "escombra",
+      "looksLike": "escombro (restos de obra)",
+      "realMeaning": "escoba (para barrer el suelo)",
+      "sayInstead": "runa / enderrocs",
+      "example": "Passa'm l'escombra i el recollidor, si us plau, que ha caigut sucre a terra."
+    },
+    {
+      "ca": "tovalló",
+      "looksLike": "toallón (toalla grande de ducha)",
+      "realMeaning": "servilleta (de papel o tela, en la mesa)",
+      "sayInstead": "tovallola",
+      "example": "Em podria portar un parell de tovallons de paper, si us plau?"
+    },
+    {
+      "ca": "finestra",
+      "looksLike": "siniestra",
+      "realMeaning": "ventana (de una casa o de un programa informático)",
+      "sayInstead": "sinistra / tètrica",
+      "example": "Obre la finestra del menjador una estona perquè corri l'aire."
+    },
+    {
+      "ca": "llit",
+      "looksLike": "litro",
+      "realMeaning": "cama (mueble para dormir; recuerda que «cama» es pierna)",
+      "sayInstead": "litre",
+      "example": "Estic tan cansat que avui me n'aniré al llit abans de les onze."
+    },
+    {
+      "ca": "got",
+      "looksLike": "gota",
+      "realMeaning": "vaso para beber (en catalán «vas» es recipiente técnico o vaso sanguíneo)",
+      "sayInstead": "gota (y para vaso de beber, siempre «got»)",
+      "example": "Em posa un got d'aigua freda sense gas, si us plau?"
+    },
+    {
+      "ca": "pis",
+      "looksLike": "suelo (piso en Latinoamérica)",
+      "realMeaning": "apartamento o vivienda (y planta de un edificio)",
+      "sayInstead": "terra",
+      "example": "Busquem un pis de dues habitacions amb terra de parquet a Sants."
+    },
+    {
+      "ca": "lloguer",
+      "looksLike": "lugar",
+      "realMeaning": "alquiler / arriendo (de piso, local o coche)",
+      "sayInstead": "lloc",
+      "example": "El preu del lloguer a l'Eixample ha pujat molt els últims anys."
+    },
+    {
+      "ca": "feina",
+      "looksLike": "faena (mala jugada)",
+      "realMeaning": "trabajo, empleo (palabra completamente neutra y cotidiana)",
+      "sayInstead": "mala passada",
+      "example": "Aquesta setmana tinc molta feina, però divendres ja estaré més lliure."
+    },
+    {
+      "ca": "vacances",
+      "looksLike": "vacantes (puestos libres)",
+      "realMeaning": "vacaciones (siempre femenino plural)",
+      "sayInstead": "vacants",
+      "example": "Aquest agost farem dues setmanes de vacances a la Costa Brava."
+    },
+    {
+      "ca": "avisar",
+      "looksLike": "avisar con «li» (*li aviso)",
+      "realMeaning": "avisar (en catalán es transitivo directo: «l'aviso / la vaig avisar», nunca *li aviso)",
+      "sayInstead": "avisar algú → l'aviso / els aviso",
+      "example": "Quan surtis de la feina, avisa'm; si veus la Núria, avisa-la també."
+    },
+    {
+      "ca": "enganyar-se",
+      "looksLike": "autoengañarse",
+      "realMeaning": "equivocarse, cometer un error involuntario",
+      "sayInstead": "fer-se il·lusions / autoenganyar-se",
+      "example": "Perdona, m'he enganyat de número i he trucat al pis equivocat."
+    },
+    {
+      "ca": "ferir",
+      "looksLike": "hervir / referir",
+      "realMeaning": "herir (física o emocionalmente)",
+      "sayInstead": "bullir (hervir) / referir",
+      "example": "No volia ferir-te amb aquell comentari; només volia ajudar."
+    },
+    {
+      "ca": "estimar",
+      "looksLike": "estimar (calcular o apreciar sin amor)",
+      "realMeaning": "querer, amar a una persona (nunca se usa «voler» para amar)",
+      "sayInstead": "calcular / valorar",
+      "example": "S'estimen molt i fa més de deu anys que viuen junts a Girona."
+    },
+    {
+      "ca": "enyorar",
+      "looksLike": "ignorar",
+      "realMeaning": "echar de menos, extrañar",
+      "sayInstead": "ignorar",
+      "example": "Quan passo gaires mesos fora, enyoro molt el mar i els amics d'aquí."
+    },
+    {
+      "ca": "dubtar",
+      "looksLike": "debutar",
+      "realMeaning": "dudar",
+      "sayInstead": "debutar / estrenar-se",
+      "example": "Si dubtes entre els dos horaris, tria el que et vagi millor per combinar amb el metro."
+    },
+    {
+      "ca": "aconseguir",
+      "looksLike": "aconsejar",
+      "realMeaning": "conseguir, lograr",
+      "sayInstead": "aconsellar",
+      "example": "Al final hem aconseguit entrades per al concert del Palau de la Música."
+    },
+    {
+      "ca": "estalviar",
+      "looksLike": "estallar / salvar",
+      "realMeaning": "ahorrar (dinero, tiempo o energía)",
+      "sayInstead": "esclatar (estallar) / salvar",
+      "example": "Si agafes la T-Usual, t'estalvies força diners cada mes en transport."
+    },
+    {
+      "ca": "gastar",
+      "looksLike": "solo gastar dinero",
+      "realMeaning": "gastar dinero, desgastar y también «usar habitualmente» (ej. gastar ulleres)",
+      "sayInstead": "malgastar (derrochar) / fer servir (usar)",
+      "example": "Aquest mes no vull gastar gaire perquè estic estalviant per a un viatge."
+    },
+    {
+      "ca": "deixar",
+      "looksLike": "solo abandonar o permitir",
+      "realMeaning": "prestar un objeto o dinero (en catalán cotidiano se dice «deixar», no *prestar)",
+      "sayInstead": "abandonar / permetre (y para prestar, siempre «deixar»)",
+      "example": "Em pots deixar un bolígraf un moment per signar aquest paper?"
+    },
+    {
+      "ca": "demanar",
+      "looksLike": "demandar (en un juicio)",
+      "realMeaning": "pedir (un café, ayuda, un favor o cita médica)",
+      "sayInstead": "denunciar / posar una demanda",
+      "example": "He demanat hora al metge de capçalera per a dijous al matí."
+    },
+    {
+      "ca": "preguntar",
+      "looksLike": "pedir algo (confusión con «demanar»)",
+      "realMeaning": "hacer una pregunta para obtener información (nunca pedir objetos ni favores)",
+      "sayInstead": "demanar",
+      "example": "He preguntat a quina hora passa el bus i he demanat un bitllet senzill."
+    },
+    {
+      "ca": "portar",
+      "looksLike": "solo comportarse o cargar",
+      "realMeaning": "llevar Y también traer (cubre los dos sentidos según el contexto)",
+      "sayInstead": "comportar-se (o «portar-se bé»)",
+      "example": "Demà et porto el llibre que em vas deixar i porto unes galetes per esmorzar."
+    },
+    {
+      "ca": "dur",
+      "looksLike": "duro (solo adjetivo)",
+      "realMeaning": "llevar / traer (verbo sinónimo de «portar»: duc, duus, duu), además del adjetivo «duro»",
+      "sayInstead": "dur / dura (como adjetivo, pero «duc» es el verbo llevar)",
+      "example": "Sempre duc un paraigua plegable dins la motxilla per si plou."
+    },
+    {
+      "ca": "marxar",
+      "looksLike": "desfilar / funcionar",
+      "realMeaning": "irse, salir de un lugar (uso diario completamente estándar)",
+      "sayInstead": "desfilar / funcionar",
+      "example": "Perdona, he de marxar ara mateix si no vull perdre l'últim tren."
+    },
+    {
+      "ca": "tornar",
+      "looksLike": "tornear",
+      "realMeaning": "volver, regresar (y también devolver: «tornar un llibre»)",
+      "sayInstead": "tornejar",
+      "example": "Diumenge al vespre tornarem a Barcelona després del cap de setmana a la muntanya."
+    }
+  ]
+}

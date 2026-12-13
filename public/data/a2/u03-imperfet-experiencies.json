@@ -1,0 +1,836 @@
+{
+  "id": "a2-u03",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B1)",
+  "unitNumber": 3,
+  "title": "El Imperfecto y Contar Experiencias",
+  "subtitle": "Descripciones del pasado, hábitos antiguos y contraste con el perifrástico",
+  "estimatedMinutes": 35,
+  "objective": "Describir escenarios, rutinas antiguas y recuerdos usando el pretèrit imperfet (-ava, -ia, era, feia, deia, veia) y combinarlo con el pasado perifrástico para relatar experiencias y anécdotas reales.",
+  "theory": {
+    "summary": "El pretèrit imperfet catalán cumple las mismas funciones que en español: describir cómo eran personas o lugares, hablar de costumbres pasadas y crear el telón de fondo cuando una acción puntual irrumpe en pasado perifrástico. Para hispanohablantes hay cuatro claves de oro: la 1.ª conjugación lleva siempre 'v' (-ava, nunca -aba), el verbo 'anar' es 100% regular (anava, nunca *iba), los imperfectos en -ia NO llevan tilde en singular (vivia, tenia) y cuatro verbos muy usados son irregulares (era, feia, deia, veia).",
+    "phoneticFocus": {
+      "title": "Vocal neutra en -ava/-ia y la 'è' abierta de feia, deia y veia",
+      "rule": "En Barcelona, tanto la 'a' como la 'e' átonas finales de los imperfectos se pronuncian con vocal neutra [ə]: 'parlava' [pər-lá-βə], 'parlaves' [pər-lá-βəs], 'vivia' [bi-βí-ə], 'vivien' [bi-βí-ən]. Además, las formas 'feia', 'deia' y 'veia' llevan e abierta [ɛ́] ([fɛ́-jə], [dɛ́-jə], [bɛ́-jə]), mientras que 'era' lleva e cerrada [é-rə].",
+      "examples": [
+        {
+          "ca": "treballava",
+          "pron": "[trə-βə-ʎá-βə]",
+          "es": "trabajaba",
+          "note": "Todas las 'a' y 'e' átonas se reducen a [ə]; solo la sílaba -lla- lleva acento pleno.",
+          "speak": "Abans treballava al centre."
+        },
+        {
+          "ca": "vivia",
+          "pron": "[bi-βí-ə]",
+          "es": "vivía",
+          "note": "En catalán se escribe sin tilde, aunque el acento oral recae en la 'i'.",
+          "speak": "Quan era estudiant vivia a Sants."
+        },
+        {
+          "ca": "era",
+          "pron": "[é-rə]",
+          "es": "era",
+          "note": "Lleva e tónica cerrada [é], igual que 'érem' y 'éreu' (que llevan acento agudo).",
+          "speak": "El meu primer pis era molt petit."
+        },
+        {
+          "ca": "feia",
+          "pron": "[fɛ́-jə]",
+          "es": "hacía",
+          "note": "E tónica abierta [ɛ́]; en 'nosaltres' lleva tilde grave: 'fèiem'.",
+          "speak": "Feia molt bon temps aquell diumenge."
+        },
+        {
+          "ca": "veia / deia",
+          "pron": "[bɛ́-jə] / [dɛ́-jə]",
+          "es": "veía / decía",
+          "note": "Siguen el mismo patrón vocálico abierto que 'feia'.",
+          "speak": "Des del balcó veia el mar i sempre deia que era un luxe."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u03-t1",
+        "title": "Imperfecto regular: 1.ª conj. (-ava) y 2.ª / 3.ª conj. (-ia)",
+        "headers": ["Persona", "1.ª conj. (parlar / anar)", "2.ª conj. (tenir / perdre)", "3.ª conj. (viure / dormir)"],
+        "rows": [
+          {
+            "cells": ["jo", "parlava / anava", "tenia / perdia", "vivia / dormia"],
+            "pron": "[pər-lá-βə] / [tə-ní-ə] / [bi-βí-ə]",
+            "es": "hablaba / iba / tenía / vivía",
+            "speak": "Abans anava a la feina a peu perquè vivia a prop."
+          },
+          {
+            "cells": ["tu", "parlaves / anaves", "tenies / perdies", "vivies / dormies"],
+            "pron": "[pər-lá-βəs] / [tə-ní-əs]",
+            "es": "hablabas / ibas / tenías / vivías",
+            "speak": "On vivies abans de venir a Barcelona?"
+          },
+          {
+            "cells": ["ell / ella / vostè", "parlava / anava", "tenia / perdia", "vivia / dormia"],
+            "pron": "[ə-ná-βə] / [dur-mí-ə]",
+            "es": "hablaba / iba / tenía / dormía",
+            "speak": "El meu avi sempre dormia una migdiada curta."
+          },
+          {
+            "cells": ["nosaltres", "parlàvem / anàvem", "teníem / perdíem", "vivíem / dormíem"],
+            "pron": "[pər-lá-βəm] / [tə-ní-əm]",
+            "es": "hablábamos / íbamos / teníamos / vivíamos",
+            "speak": "De petits anàvem cada estiu a la Costa Brava."
+          },
+          {
+            "cells": ["vosaltres", "parlàveu / anàveu", "teníeu / perdíeu", "vivíeu / dormíeu"],
+            "pron": "[pər-lá-βəw] / [bi-βí-əw]",
+            "es": "hablabais / ibais / teníais / vivíais",
+            "speak": "A quina escola anàveu quan vivíeu a Girona?"
+          },
+          {
+            "cells": ["ells / elles / vostès", "parlaven / anaven", "tenien / perdien", "vivien / dormien"],
+            "pron": "[pər-lá-βən] / [bi-βí-ən]",
+            "es": "hablaban / iban / tenían / vivían",
+            "speak": "Els nostres veïns tenien un gos molt tranquil."
+          }
+        ]
+      },
+      {
+        "id": "a2-u03-t2",
+        "title": "Imperfectos irregulares clave (ser, fer, dir, veure)",
+        "headers": ["Persona", "ser", "fer", "dir", "veure"],
+        "rows": [
+          {
+            "cells": ["jo", "era", "feia", "deia", "veia"],
+            "pron": "[é-rə] / [fɛ́-jə] / [dɛ́-jə] / [bɛ́-jə]",
+            "es": "era / hacía / decía / veía",
+            "speak": "Quan era petit, sempre feia esport després d'escola."
+          },
+          {
+            "cells": ["tu", "eres", "feies", "deies", "veies"],
+            "pron": "[é-rəs] / [fɛ́-jəs] / [dɛ́-jəs]",
+            "es": "eras / hacías / decías / veías",
+            "speak": "Què deies quan veies aquella sèrie?"
+          },
+          {
+            "cells": ["ell / ella / vostè", "era", "feia", "deia", "veia"],
+            "pron": "[é-rə] / [fɛ́-jə]",
+            "es": "era / hacía / decía / veía",
+            "speak": "La meva àvia feia unes croquetes boníssimes."
+          },
+          {
+            "cells": ["nosaltres", "érem", "fèiem", "dèiem", "vèiem"],
+            "pron": "[é-rəm] / [fɛ́-jəm] / [dɛ́-jəm] / [bɛ́-jəm]",
+            "es": "éramos / hacíamos / decíamos / veíamos",
+            "speak": "Aleshores érem pocs a l'equip i ho fèiem tot junts."
+          },
+          {
+            "cells": ["vosaltres", "éreu", "fèieu", "dèieu", "vèieu"],
+            "pron": "[é-rəw] / [fɛ́-jəw]",
+            "es": "erais / hacíais / decíais / veíais",
+            "speak": "Vosaltres ja vèieu els amics cada divendres."
+          },
+          {
+            "cells": ["ells / elles / vostès", "eren", "feien", "deien", "veien"],
+            "pron": "[é-rən] / [fɛ́-jən] / [dɛ́-jən]",
+            "es": "eran / hacían / decían / veían",
+            "speak": "Abans els carrers eren més tranquils i no feien tant soroll."
+          }
+        ]
+      },
+      {
+        "id": "a2-u03-t3",
+        "title": "Imperfecto (fondo/hábito) vs. Perifrástico (acción puntual)",
+        "headers": ["Función narrativa", "Tiempo", "Ejemplo en contexto"],
+        "rows": [
+          {
+            "cells": ["Escenario + interrupción", "Imperfet + Perifràstic", "Mentre caminava per la Rambla, va començar a ploure."],
+            "pron": "[mén-trə kə-mi-ná-βə ... bá ku-mən-sá ə plɔ́w-rə]",
+            "es": "Mientras caminaba por la Rambla, empezó a llover.",
+            "speak": "Mentre caminava per la Rambla, va començar a ploure."
+          },
+          {
+            "cells": ["Hábito pasado vs. hecho único", "Imperfet vs. Perifràstic", "Abans anava al gimnàs cada dia, però ahir no hi vaig anar."],
+            "pron": "[ə-βánz ə-ná-βə ... pə-rɔ́ ə-í nó j βádʒ ə-ná]",
+            "es": "Antes iba al gimnasio cada día, pero ayer no fui.",
+            "speak": "Abans anava al gimnàs cada dia, però ahir no hi vaig anar."
+          },
+          {
+            "cells": ["Descripción + decisión", "Imperfet + Perifràstic", "El pis era lluminós i tenia balcó, així que el vam llogar."],
+            "pron": "[əl pís é-rə ʎu-mi-nós i tə-ní-ə βəl-kó]",
+            "es": "El piso era luminoso y tenía balcón, así que lo alquilamos.",
+            "speak": "El pis era lluminós i tenia balcó, així que el vam llogar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Quan era petit, estiuejava cada agost amb els meus cosins a Cambrils.",
+        "es": "Cuando era pequeño, veraneaba cada agosto con mis primos en Cambrils.",
+        "pron": "[kwán é-rə pə-tít əs-ti-wə-ʒá-βə ká-ðə ə-ɣóst əmz mɛ́ws ku-zíns ə kəm-bríls]",
+        "context": "Recuerdos de infancia",
+        "note": "Hábito repetido en el pasado: 'era' y 'estiuejava' en imperfecto.",
+        "speak": "Quan era petit, estiuejava cada agost amb els meus cosins a Cambrils."
+      },
+      {
+        "ca": "Abans vivia a Sants i anava a la feina amb la línia verda del metro.",
+        "es": "Antes vivía en Sants e iba al trabajo con la línea verde del metro.",
+        "pron": "[ə-βánz βi-βí-ə ə sáns i ə-ná-βə ə lə fɛ́j-nə əm lə lí-ni-ə βɛ́r-ðə ðəl mɛ́-tru]",
+        "context": "Rutina anterior",
+        "note": "Fíjate: 'vivia' sin tilde y 'anava' regular con 'v'.",
+        "speak": "Abans vivia a Sants i anava a la feina amb la línia verda del metro."
+      },
+      {
+        "ca": "Mentre esperava l'autobús a la Diagonal, vaig veure una antiga companya.",
+        "es": "Mientras esperaba el autobús en la Diagonal, vi a una antigua compañera.",
+        "pron": "[mén-trə əs-pə-rá-βə ləw-tu-βúz ə lə ði-ə-ɣu-nál bádʒ bɛ́w-rə u-nə ən-tí-ɣə kum-pá-ɲə]",
+        "context": "Encuentro casual",
+        "note": "Acción en progreso ('esperava') interrumpida por un hecho puntual ('vaig veure').",
+        "speak": "Mentre esperava l'autobús a la Diagonal, vaig veure una antiga companya."
+      },
+      {
+        "ca": "Aquell dia feia molta calor i no teníem aire condicionat a l'oficina.",
+        "es": "Aquel día hacía mucho calor y no teníamos aire acondicionado en la oficina.",
+        "pron": "[ə-kɛ́ʎ dí-ə fɛ́-jə mól-tə kə-ló i nó tə-ní-əm áj-rə kun-di-sju-nát ə lu-fi-sí-nə]",
+        "context": "Descripción del clima",
+        "note": "'calor' es femenino en catalán ('molta calor'); 'teníem' lleva tilde aguda en la í.",
+        "speak": "Aquell dia feia molta calor i no teníem aire condicionat a l'oficina."
+      },
+      {
+        "ca": "El meu avi sempre deia que a poc a poc s'arriba lluny.",
+        "es": "Mi abuelo siempre decía que despacio se llega lejos.",
+        "pron": "[əl mɛ́w á-βi sɛ́m-prə ðɛ́-jə kə ə pɔ́k ə pɔ́k sə-rí-βə ʎúɲ]",
+        "context": "Familia",
+        "note": "Imperfecto irregular de 'dir': 'deia'.",
+        "speak": "El meu avi sempre deia que a poc a poc s'arriba lluny."
+      },
+      {
+        "ca": "Des de la finestra del pis vell vèiem el Tibidabo cada matí.",
+        "es": "Desde la ventana del piso viejo veíamos el Tibidabo cada mañana.",
+        "pron": "[dɛ́z ðə lə fi-nɛ́s-trə ðəl píz βɛ́ʎ bɛ́-jəm əl ti-βi-ðá-βu ká-ðə mə-tí]",
+        "context": "Vivienda",
+        "note": "Observa la tilde grave en 'vèiem' (nosaltres de 'veure').",
+        "speak": "Des de la finestra del pis vell vèiem el Tibidabo cada matí."
+      },
+      {
+        "ca": "Quan érem estudiants fèiem sopars al pis gairebé tots els divendres.",
+        "es": "Cuando éramos estudiantes hacíamos cenas en el piso casi todos los viernes.",
+        "pron": "[kwán é-rəm əs-tu-ðjáns fɛ́-jəm su-párz əl píz ɣəj-rə-βé tóts əlz ði-βɛ́n-drəs]",
+        "context": "Universidad",
+        "note": "Contraste ortográfico clave: 'érem' (aguda, e cerrada) vs 'fèiem' (grave, e abierta).",
+        "speak": "Quan érem estudiants fèiem sopars al pis gairebé tots els divendres."
+      },
+      {
+        "ca": "El restaurant estava ple de gent, així que vam decidir anar a un altre bar.",
+        "es": "El restaurante estaba lleno de gente, así que decidimos ir a otro bar.",
+        "pron": "[əl rəs-təw-rán əs-tá-βə plɛ́ ðə ʒén ə-ʃí kə βám də-si-ðí ə-ná ə un ál-trə βár]",
+        "context": "Ocio",
+        "note": "Situación de fondo en imperfecto ('estava') + decisión en perifrástico ('vam decidir').",
+        "speak": "El restaurant estava ple de gent, així que vam decidir anar a un altre bar."
+      },
+      {
+        "ca": "Al principi no entenia gaire bé quan parlaven ràpid, però ara ja m'hi he acostumat.",
+        "es": "Al principio no entendía muy bien cuando hablaban rápido, pero ahora ya me he acostumbrado.",
+        "pron": "[əl prin-sí-pi nó ən-tə-ní-ə ɣáj-rə βé kwám pər-lá-βən rá-pit]",
+        "context": "Aprendizaje",
+        "note": "'entenia' y 'parlaven' describen una etapa pasada continua.",
+        "speak": "Al principi no entenia gaire bé quan parlaven ràpid, però ara ja m'hi he acostumat."
+      },
+      {
+        "ca": "Mentre dinàvem a la terrassa, un ocell va baixar a agafar una engruna de pa.",
+        "es": "Mientras comíamos en la terraza, un pájaro bajó a coger una miga de pan.",
+        "pron": "[mén-trə ði-ná-βəm ə lə tə-rá-sə un u-sɛ́ʎ bá βə-ʃá ə ə-ɣə-fá u-nə əŋ-grú-nə ðə pá]",
+        "context": "Anécdota",
+        "note": "En 1.ª persona plural de 1.ª conj. lleva siempre acento grave: 'dinàvem'.",
+        "speak": "Mentre dinàvem a la terrassa, un ocell va baixar a agafar una engruna de pa."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Abans treballaba a l'Eixample i anaba en bicicleta.",
+        "correct": "Abans treballava a l'Eixample i anava en bicicleta.",
+        "explanation": "La desinencia de imperfecto de 1.ª conjugación lleva SIEMPRE 'v' (-ava, -aves, -ava, -àvem, -àveu, -aven), nunca 'b'.",
+        "speak": "Abans treballava a l'Eixample i anava en bicicleta."
+      },
+      {
+        "wrong": "Quan vivía a Madrid tenía un cotxe petit.",
+        "correct": "Quan vivia a Madrid tenia un cotxe petit.",
+        "explanation": "En catalán, 'vivia, vivies, vivien' NO llevan tilde. Solo llevan acento gráfico 'nosaltres' y 'vosaltres' ('vivíem, vivíeu').",
+        "speak": "Quan vivia a Madrid tenia un cotxe petit."
+      },
+      {
+        "wrong": "De petit sempre iba a casa dels avis el diumenge.",
+        "correct": "De petit sempre anava a casa dels avis el diumenge.",
+        "explanation": "El verbo 'anar' es totalmente regular en imperfecto: anava, anaves, anava, anàvem, anàveu, anaven.",
+        "speak": "De petit sempre anava a casa dels avis el diumenge."
+      },
+      {
+        "wrong": "Aleshores feiam moltes excursions i deiam que volíem viure a la muntanya.",
+        "correct": "Aleshores fèiem moltes excursions i dèiem que volíem viure a la muntanya.",
+        "explanation": "Las formas de 'nosaltres' y 'vosaltres' de fer, dir y veure se escriben con -em/-eu y acento grave: fèiem, fèieu, dèiem, dèieu, vèiem, vèieu.",
+        "speak": "Aleshores fèiem moltes excursions i dèiem que volíem viure a la muntanya."
+      },
+      {
+        "wrong": "Ahir a les vuit arribava el tren i baixava tothom de cop.",
+        "correct": "Ahir a les vuit va arribar el tren i va baixar tothom de cop.",
+        "explanation": "Para acciones puntuales y acabadas en un momento concreto ('ahir a les vuit'), usa el pasado perifrástico, no el imperfecto.",
+        "speak": "Ahir a les vuit va arribar el tren i va baixar tothom de cop."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "abans",
+        "pron": "[ə-βáns]",
+        "translation": "antes",
+        "pos": "adv.",
+        "example": "Abans no bevia cafè, però ara en prenc cada matí.",
+        "exampleEs": "Antes no bebía café, pero ahora tomo cada mañana.",
+        "speak": "abans",
+        "speakExample": "Abans no bevia cafè, però ara en prenc cada matí."
+      },
+      {
+        "term": "mentre",
+        "pron": "[mén-trə]",
+        "translation": "mientras",
+        "pos": "conj.",
+        "example": "Mentre estudiava a la biblioteca, va començar una tempesta.",
+        "exampleEs": "Mientras estudiaba en la biblioteca, empezó una tormenta.",
+        "speak": "mentre",
+        "speakExample": "Mentre estudiava a la biblioteca, va començar una tempesta."
+      },
+      {
+        "term": "aleshores",
+        "pron": "[ə-lə-zɔ́-rəs]",
+        "translation": "entonces / en aquella época",
+        "pos": "adv.",
+        "example": "Aleshores encara no existia la línia nova del metro.",
+        "exampleEs": "Entonces todavía no existía la línea nueva del metro.",
+        "speak": "aleshores",
+        "speakExample": "Aleshores encara no existia la línia nova del metro."
+      },
+      {
+        "term": "de petit / de petita",
+        "pron": "[də pə-tít]",
+        "translation": "de pequeño / de pequeña",
+        "pos": "expr.",
+        "example": "De petit anava a escola caminant amb els veïns.",
+        "exampleEs": "De pequeño iba al colegio caminando con los vecinos.",
+        "speak": "de petit",
+        "speakExample": "De petit anava a escola caminant amb els veïns."
+      },
+      {
+        "term": "estiuejar",
+        "pron": "[əs-ti-wə-ʒá]",
+        "translation": "veranear",
+        "pos": "verb",
+        "example": "Els meus pares estiuejaven a un poble de l'Empordà.",
+        "exampleEs": "Mis padres veraneaban en un pueblo del Empordà.",
+        "speak": "estiuejar",
+        "speakExample": "Els meus pares estiuejaven a un poble de l'Empordà."
+      },
+      {
+        "term": "llogar",
+        "pron": "[ʎu-ɣá]",
+        "translation": "alquilar",
+        "pos": "verb",
+        "example": "Quan vaig arribar a Barcelona, vaig llogar una habitació a Gràcia.",
+        "exampleEs": "Cuando llegué a Barcelona, alquilé una habitación en Gràcia.",
+        "speak": "llogar",
+        "speakExample": "Quan vaig arribar a Barcelona, vaig llogar una habitació a Gràcia."
+      },
+      {
+        "term": "anava",
+        "pron": "[ə-ná-βə]",
+        "translation": "iba (imperfecto de anar)",
+        "pos": "verb",
+        "example": "Cada dissabte anava al mercat amb la meva àvia.",
+        "exampleEs": "Cada sábado iba al mercado con mi abuela.",
+        "speak": "anava",
+        "speakExample": "Cada dissabte anava al mercat amb la meva àvia."
+      },
+      {
+        "term": "feia",
+        "pron": "[fɛ́-jə]",
+        "translation": "hacía (imperfecto de fer)",
+        "pos": "verb",
+        "example": "Feia un vent gelat aquell matí de gener.",
+        "exampleEs": "Hacía un viento helado aquella mañana de enero.",
+        "speak": "feia",
+        "speakExample": "Feia un vent gelat aquell matí de gener."
+      },
+      {
+        "term": "deia",
+        "pron": "[dɛ́-jə]",
+        "translation": "decía (imperfecto de dir)",
+        "pos": "verb",
+        "example": "La professora sempre deia que havíem d'escoltar ràdio en català.",
+        "exampleEs": "La profesora siempre decía que teníamos que escuchar radio en catalán.",
+        "speak": "deia",
+        "speakExample": "La professora sempre deia que havíem d'escoltar ràdio en català."
+      },
+      {
+        "term": "veia",
+        "pron": "[bɛ́-jə]",
+        "translation": "veía (imperfecto de veure)",
+        "pos": "verb",
+        "example": "Abans veia menys els meus amics perquè treballava de nit.",
+        "exampleEs": "Antes veía menos a mis amigos porque trabajaba de noche.",
+        "speak": "veia",
+        "speakExample": "Abans veia menys els meus amics perquè treballava de nit."
+      },
+      {
+        "term": "lluminós / lluminosa",
+        "pron": "[ʎu-mi-nós]",
+        "translation": "luminoso / luminosa",
+        "pos": "adj.",
+        "example": "El pis nou és molt més lluminós que el d'abans.",
+        "exampleEs": "El piso nuevo es mucho más luminoso que el de antes.",
+        "speak": "lluminós",
+        "speakExample": "El pis nou és molt més lluminós que el d'abans."
+      },
+      {
+        "term": "acostumar-se",
+        "pron": "[ə-kus-tu-már-sə]",
+        "translation": "acostumbrarse",
+        "pos": "verb",
+        "example": "Al principi em costava el ritme, però aviat m'hi vaig acostumar.",
+        "exampleEs": "Al principio me costaba el ritmo, pero pronto me acostumbré.",
+        "speak": "acostumar-se",
+        "speakExample": "Al principi em costava el ritme, però aviat m'hi vaig acostumar."
+      }
+    ]
+  },
+  "reading": {
+    "title": "El meu primer any a Barcelona",
+    "context": "Recuerdos de la llegada a la ciudad y cambio de barrio",
+    "paragraphs": [
+      {
+        "ca": "Quan vaig arribar a Barcelona fa quatre anys, tot era nou per a mi. Aleshores vivia en un pis compartit al barri de Sants que tenia unes finestres molt grans i era força lluminós. Cada matí anava al forn de la plaça d'Osca i practicava les meves primeres frases en català amb la dependenta.",
+        "es": "Cuando llegué a Barcelona hace cuatro años, todo era nuevo para mí. Entonces vivía en un piso compartido en el barrio de Sants que tenía unas ventanas muy grandes y era bastante luminoso. Cada mañana iba a la panadería de la plaça d'Osca y practicaba mis primeras frases en catalán con la dependienta.",
+        "speak": "Quan vaig arribar a Barcelona fa quatre anys, tot era nou per a mi. Aleshores vivia en un pis compartit al barri de Sants que tenia unes finestres molt grans i era força lluminós. Cada matí anava al forn de la plaça d'Osca i practicava les meves primeres frases en català amb la dependenta."
+      },
+      {
+        "ca": "Al principi treballava en una oficina petita prop de la plaça d'Espanya. Érem un equip de sis persones i fèiem el cafè junts a mig matí. Els companys sempre em deien que parlés català sense por, i mentre dinàvem m'explicaven costums i festes del barri.",
+        "es": "Al principio trabajaba en una oficina pequeña cerca de la plaça d'Espanya. Éramos un equipo de seis personas y tomábamos el café juntos a media mañana. Los compañeros siempre me decían que hablara catalán sin miedo, y mientras comíamos me explicaban costumbres y fiestas del barrio.",
+        "speak": "Al principi treballava en una oficina petita prop de la plaça d'Espanya. Érem un equip de sis persones i fèiem el cafè junts a mig matí. Els companys sempre em deien que parlés català sense por, i mentre dinàvem m'explicaven costums i festes del barri."
+      },
+      {
+        "ca": "Un dissabte de primavera, mentre passejava pel Poblenou buscant una llibreria, vaig veure un cartell d'un estudi de lloguer prop del mar. Feia molt bon dia, el carrer era tranquil i vaig trucar al propietari de seguida. Dues setmanes després m'hi vaig mudar, i encara hi visc molt feliç.",
+        "es": "Un sábado de primavera, mientras paseaba por Poblenou buscando una librería, vi un cartel de un estudio de alquiler cerca del mar. Hacía muy buen día, la calle era tranquila y llamé al propietario enseguida. Dos semanas después me mudé allí, y todavía vivo muy feliz.",
+        "speak": "Un dissabte de primavera, mentre passejava pel Poblenou buscant una llibreria, vaig veure un cartell d'un estudi de lloguer prop del mar. Feia molt bon dia, el carrer era tranquil i vaig trucar al propietari de seguida. Dues setmanes després m'hi vaig mudar, i encara hi visc molt feliç."
+      }
+    ],
+    "glossary": [
+      { "word": "Aleshores", "meaning": "entonces / en aquella época", "note": "Conector muy elegante para situar recuerdos en el pasado." },
+      { "word": "lluminós", "meaning": "luminoso", "note": "Adjetivo muy frecuente al describir pisos en Barcelona." },
+      { "word": "Érem", "meaning": "éramos (imperfecto de ser)", "note": "Lleva acento agudo porque la e es cerrada [é-rəm]." },
+      { "word": "fèiem", "meaning": "hacíamos (imperfecto de fer)", "note": "Lleva acento grave porque la e es abierta [fɛ́-jəm]." },
+      { "word": "mentre passejava", "meaning": "mientras paseaba", "note": "Escenario en curso que enmarca la acción puntual 'vaig veure'." },
+      { "word": "de seguida", "meaning": "enseguida / inmediatamente", "note": "En catalán se escribe separado en dos palabras." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u03-q1",
+        "question": "On vivia el narrador quan va arribar a Barcelona?",
+        "options": ["En un estudi del Poblenou", "En un pis compartit a Sants", "Prop de la plaça de Catalunya"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo señala: 'Aleshores vivia en un pis compartit al barri de Sants'."
+      },
+      {
+        "id": "a2-u03-q2",
+        "question": "Què feien els companys d'oficina a mig matí?",
+        "options": ["Anaven a comprar al forn de Sants", "Feien el cafè junts", "Buscaven pisos de lloguer"],
+        "correctIndex": 1,
+        "explanation": "En el segundo párrafo: 'Érem un equip de sis persones i fèiem el cafè junts a mig matí'."
+      },
+      {
+        "id": "a2-u03-q3",
+        "question": "Com va trobar l'estudi del Poblenou?",
+        "options": ["Mentre passejava pel barri buscant una llibreria", "Gràcies a un company de Sants", "En una pàgina web a la nit"],
+        "correctIndex": 0,
+        "explanation": "El tercer párrafo cuenta: 'mentre passejava pel Poblenou buscant una llibreria, vaig veure un cartell d'un estudi de lloguer'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u03-mp1",
+        "instruction": "Escucha el contraste entre la e cerrada de 'era' y la e abierta de 'feia'",
+        "pair": [
+          { "text": "era", "pron": "[é-rə]", "meaning": "era (e cerrada)", "speak": "El pis era gran" },
+          { "text": "feia", "pron": "[fɛ́-jə]", "meaning": "hacía (e abierta)", "speak": "Feia molt bon dia" }
+        ],
+        "targetIndex": 1,
+        "explanation": "En catalán central, 'era/érem' llevan vocal cerrada [e], mientras 'feia/fèiem', 'deia/dèiem' y 'veia/vèiem' llevan vocal abierta [ɛ]."
+      },
+      {
+        "id": "a2-u03-mp2",
+        "instruction": "Distingue la terminación singular (-a) de la de primera persona plural (-em)",
+        "pair": [
+          { "text": "vivia", "pron": "[bi-βí-ə]", "meaning": "vivía (jo / ell / ella)", "speak": "Abans vivia a Sants" },
+          { "text": "vivíem", "pron": "[bi-βí-əm]", "meaning": "vivíamos (nosaltres)", "speak": "Abans vivíem a Sants" }
+        ],
+        "targetIndex": 1,
+        "explanation": "'vivíem' añade la nasal [m] al final y exige acento gráfico agudo en la í."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u03-c1",
+        "context": "Dos amigos recuerdan cómo eran los veranos de su infancia.",
+        "lines": [
+          {
+            "speaker": "Carla",
+            "gender": "f",
+            "text": "On ___ quan eres petit, Pol?",
+            "answer": "estiuejaves",
+            "accepted": ["estiuejaves", "anaves"],
+            "hint": "Imperfecto de 'estiuejar' (o 'anar') para 'tu'"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "Cada estiu ___ a casa dels meus avis a un poble de Tarragona.",
+            "answer": "anava",
+            "accepted": ["anava"],
+            "hint": "Imperfecto regular de 'anar' para 'jo'"
+          },
+          {
+            "speaker": "Carla",
+            "gender": "f",
+            "text": "Que bonic! I què ___ allà amb els teus cosins?",
+            "answer": "fèieu",
+            "accepted": ["fèieu"],
+            "hint": "Imperfecto irregular de 'fer' para 'vosaltres' (con tilde grave)"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "___ en bicicleta tot el dia i a la tarda baixàvem a la platja.",
+            "answer": "Anàvem",
+            "accepted": ["Anàvem"],
+            "hint": "Imperfecto de 'anar' para 'nosaltres' (con tilde grave en la à)"
+          }
+        ]
+      },
+      {
+        "id": "a2-u03-c2",
+        "context": "Contando una anécdota de lluvia en Barcelona (imperfecto + perifrástico).",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "gender": "f",
+            "text": "Ahir mentre ___ cap a casa, em va enganxar la tempesta!",
+            "answer": "caminava",
+            "accepted": ["caminava", "tornava", "anava"],
+            "hint": "Imperfecto de 'caminar' para 'jo'"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "No portaves paraigua? Al matí ja ___ núvol!",
+            "answer": "estava",
+            "accepted": ["estava", "era"],
+            "hint": "Imperfecto de 'estar' para describir el cielo"
+          },
+          {
+            "speaker": "Elena",
+            "gender": "f",
+            "text": "És que quan vaig sortir de casa ___ sol i no hi vaig pensar.",
+            "answer": "feia",
+            "accepted": ["feia"],
+            "hint": "Imperfecto irregular de 'fer' (hacia sol)"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "I què ___ fer? Et vas mullar molt?",
+            "answer": "vas",
+            "accepted": ["vas"],
+            "hint": "Auxiliar del pasado perifrástico para 'tu'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u03-wt1",
+        "prompt": "Antes vivía en Sants e iba al trabajo en metro.",
+        "tiles": ["a Sants", "en metro.", "Abans vivia", "a la feina", "i anava"],
+        "answer": "Abans vivia a Sants i anava a la feina en metro.",
+        "speak": "Abans vivia a Sants i anava a la feina en metro."
+      },
+      {
+        "id": "a2-u03-wt2",
+        "prompt": "Mientras caminaba por el barrio, empezó a llover.",
+        "tiles": ["pel barri,", "va començar", "Mentre caminava", "a ploure."],
+        "answer": "Mentre caminava pel barri, va començar a ploure.",
+        "speak": "Mentre caminava pel barri, va començar a ploure."
+      },
+      {
+        "id": "a2-u03-wt3",
+        "prompt": "Cuando éramos estudiantes hacíamos cenas cada viernes.",
+        "tiles": ["estudiants", "cada divendres.", "Quan érem", "fèiem sopars"],
+        "answer": "Quan érem estudiants fèiem sopars cada divendres.",
+        "speak": "Quan érem estudiants fèiem sopars cada divendres."
+      },
+      {
+        "id": "a2-u03-wt4",
+        "prompt": "El piso antiguo era pequeño, pero tenía mucha luz.",
+        "tiles": ["però tenia", "era petit,", "molta llum.", "El pis antic"],
+        "answer": "El pis antic era petit, però tenia molta llum.",
+        "speak": "El pis antic era petit, però tenia molta llum."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u03-es1",
+        "sentence": "Abans treballaba en una botiga del centre.",
+        "wrongSegment": "treballaba",
+        "correction": "treballava",
+        "accepted": ["treballava"],
+        "explanation": "El imperfecto de los verbos en -ar se escribe siempre con 'v' (-ava), nunca con 'b'."
+      },
+      {
+        "id": "a2-u03-es2",
+        "sentence": "Quan vivía a Girona anava al riu cada tarda.",
+        "wrongSegment": "vivía",
+        "correction": "vivia",
+        "accepted": ["vivia"],
+        "explanation": "En catalán, las formas 'vivia, vivies, vivien' no llevan tilde (solo 'vivíem' y 'vivíeu')."
+      },
+      {
+        "id": "a2-u03-es3",
+        "sentence": "De petit sempre iba a l'escola amb els meus cosins.",
+        "wrongSegment": "iba",
+        "correction": "anava",
+        "accepted": ["anava"],
+        "explanation": "'anar' es completamente regular en imperfecto: anava, anaves, anava, anàvem, anàveu, anaven."
+      },
+      {
+        "id": "a2-u03-es4",
+        "sentence": "Aleshores feiam el cafè junts abans de començar la reunió.",
+        "wrongSegment": "feiam",
+        "correction": "fèiem",
+        "accepted": ["fèiem"],
+        "explanation": "La 1.ª persona plural del imperfecto de 'fer' es 'fèiem' (con -em y acento grave)."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u03-tr1",
+        "instruction": "Pasa esta rutina del presente al imperfecto sustituyendo 'Ara' por 'Abans'",
+        "source": "Ara visc a Gràcia i vaig a peu a l'oficina.",
+        "target": "Abans vivia a Gràcia i anava a peu a l'oficina.",
+        "accepted": [
+          "Abans vivia a Gràcia i anava a peu a l'oficina.",
+          "Abans vivia a Gràcia i anava a peu a l'oficina"
+        ],
+        "hint": "viure -> vivia; anar -> anava",
+        "speak": "Abans vivia a Gràcia i anava a peu a l'oficina."
+      },
+      {
+        "id": "a2-u03-tr2",
+        "instruction": "Pasa la frase del singular ('jo') al plural ('nosaltres') cuidando las tildes",
+        "source": "Quan era jove feia esport i veia els amics cada tarda.",
+        "target": "Quan érem joves fèiem esport i vèiem els amics cada tarda.",
+        "accepted": [
+          "Quan érem joves fèiem esport i vèiem els amics cada tarda.",
+          "Quan érem joves fèiem esport i vèiem els amics cada tarda"
+        ],
+        "hint": "érem (aguda), fèiem (grave), vèiem (grave)",
+        "speak": "Quan érem joves fèiem esport i vèiem els amics cada tarda."
+      },
+      {
+        "id": "a2-u03-tr3",
+        "instruction": "Une las dos ideas con 'Mentre' poniendo la acción de fondo en imperfecto y la puntual en perifrástico",
+        "source": "Espero el metro. Truca la meva mare.",
+        "target": "Mentre esperava el metro, va trucar la meva mare.",
+        "accepted": [
+          "Mentre esperava el metro, va trucar la meva mare.",
+          "Mentre esperava el metro va trucar la meva mare.",
+          "Mentre esperava el metro, va trucar la meva mare"
+        ],
+        "hint": "Mentre esperava..., va trucar...",
+        "speak": "Mentre esperava el metro, va trucar la meva mare."
+      },
+      {
+        "id": "a2-u03-tr4",
+        "instruction": "Pasa esta descripción del presente al imperfecto añadiendo 'Aquell dia' al inicio",
+        "source": "Fa sol, el carrer és tranquil i el bar està buit.",
+        "target": "Aquell dia feia sol, el carrer era tranquil i el bar estava buit.",
+        "accepted": [
+          "Aquell dia feia sol, el carrer era tranquil i el bar estava buit.",
+          "Aquell dia feia sol, el carrer era tranquil i el bar estava buit"
+        ],
+        "hint": "feia sol ... era tranquil ... estava buit",
+        "speak": "Aquell dia feia sol, el carrer era tranquil i el bar estava buit."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u03-d1",
+        "audioText": "Quan era petit anava a la platja cada estiu.",
+        "accepted": [
+          "Quan era petit anava a la platja cada estiu.",
+          "Quan era petit anava a la platja cada estiu"
+        ],
+        "hint": "'anava' se escribe con v.",
+        "es": "Cuando era pequeño iba a la playa cada verano."
+      },
+      {
+        "id": "a2-u03-d2",
+        "audioText": "Aleshores érem pocs i fèiem molta pinya.",
+        "accepted": [
+          "Aleshores érem pocs i fèiem molta pinya.",
+          "Aleshores érem pocs i fèiem molta pinya"
+        ],
+        "hint": "Atención a las tildes: 'érem' (aguda) y 'fèiem' (grave).",
+        "es": "Entonces éramos pocos y hacíamos mucha piña."
+      },
+      {
+        "id": "a2-u03-d3",
+        "audioText": "Mentre dinàvem va començar a ploure.",
+        "accepted": [
+          "Mentre dinàvem va començar a ploure.",
+          "Mentre dinàvem, va començar a ploure.",
+          "Mentre dinàvem va començar a ploure"
+        ],
+        "hint": "Acento grave en 'dinàvem'.",
+        "es": "Mientras comíamos empezó a llover."
+      },
+      {
+        "id": "a2-u03-d4",
+        "audioText": "El meu avi sempre deia que calia tenir paciència.",
+        "accepted": [
+          "El meu avi sempre deia que calia tenir paciència.",
+          "El meu avi sempre deia que calia tenir paciència"
+        ],
+        "hint": "'deia' y 'calia' van sin tilde; 'paciència' lleva acento grave.",
+        "es": "Mi abuelo siempre decía que hacía falta tener paciencia."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u03-rt1",
+        "es": "Antes vivía en un piso pequeño, pero era muy luminoso.",
+        "accepted": [
+          "Abans vivia en un pis petit, però era molt lluminós.",
+          "Abans vivia a un pis petit, però era molt lluminós.",
+          "Abans vivia en un pis petit, però era molt lluminós"
+        ],
+        "hint": "vivia (sin tilde) ... però era molt lluminós",
+        "speak": "Abans vivia en un pis petit, però era molt lluminós."
+      },
+      {
+        "id": "a2-u03-rt2",
+        "es": "Mientras esperaba el autobús, vi a un amigo del curso.",
+        "accepted": [
+          "Mentre esperava l'autobús, vaig veure un amic del curs.",
+          "Mentre esperava l'autobús vaig veure un amic del curs.",
+          "Mentre esperava l'autobús, vaig veure un amic del curs"
+        ],
+        "hint": "Mentre esperava ... vaig veure (sin 'a' delante de 'un amic')",
+        "speak": "Mentre esperava l'autobús, vaig veure un amic del curs."
+      },
+      {
+        "id": "a2-u03-rt3",
+        "es": "Aquel día hacía mucho calor y no teníamos agua.",
+        "accepted": [
+          "Aquell dia feia molta calor i no teníem aigua.",
+          "Aquell dia feia molta calor i no teníem aigua"
+        ],
+        "hint": "calor es femenino (molta calor); teníem lleva tilde.",
+        "speak": "Aquell dia feia molta calor i no teníem aigua."
+      },
+      {
+        "id": "a2-u03-rt4",
+        "es": "De pequeños íbamos a veranear a la Costa Brava.",
+        "accepted": [
+          "De petits anàvem a estiuejar a la Costa Brava.",
+          "Quan érem petits anàvem a estiuejar a la Costa Brava.",
+          "De petits anàvem a estiuejar a la Costa Brava"
+        ],
+        "hint": "anàvem a estiuejar",
+        "speak": "De petits anàvem a estiuejar a la Costa Brava."
+      },
+      {
+        "id": "a2-u03-rt5",
+        "es": "Desde el balcón veíamos el mar cada mañana.",
+        "accepted": [
+          "Des del balcó vèiem el mar cada matí.",
+          "Des del balcó vèiem el mar cada matí"
+        ],
+        "hint": "Des del balcó + vèiem (con tilde grave)",
+        "speak": "Des del balcó vèiem el mar cada matí."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Com ha canviat el Poblenou! Tu ja hi vivies fa deu anys?",
+        "es": "¡Cómo ha cambiado el Poblenou! ¿Tú ya vivías allí hace diez años?",
+        "pron": "[kɔ́m á kəm-bját əl pɔ-βlə-nɔ́w! tú ʒá ji βi-βí-əs fá ðɛ́w áɲs?]"
+      },
+      {
+        "speaker": "Arnau",
+        "gender": "m",
+        "text": "No, aleshores vivia a Sants, però hi venia sovint perquè hi treballava el meu germà.",
+        "es": "No, entonces vivía en Sants, pero venía a menudo porque trabajaba allí mi hermano.",
+        "pron": "[nó ə-lə-zɔ́-rəz βi-βí-ə ə sáns pə-rɔ́ ji βə-ní-ə su-βín pər-kɛ́ ji trə-βə-ʎá-βə əl mɛ́w ʒər-má]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "I com era el barri en aquella època? Era tan animat com ara?",
+        "es": "¿Y cómo era el barrio en aquella época? ¿Era tan animado como ahora?",
+        "pron": "[i kɔ́m é-rə əl βá-ri ən ə-kɛ́-ʎə ɛ́-pu-kə? é-rə tán ə-ni-mát kɔ́m á-rə?]"
+      },
+      {
+        "speaker": "Arnau",
+        "gender": "m",
+        "text": "Era molt més tranquil! Hi havia antigues fàbriques i no feien tants edificis d'oficines.",
+        "es": "¡Era mucho más tranquilo! Había antiguas fábricas y no hacían tantos edificios de oficinas.",
+        "pron": "[é-rə mól més trəŋ-kíl! jə-βí-ə ən-tí-ɣəs fá-βri-kəs i nó fɛ́-jən tánz ə-ði-fí-siz ðu-fi-sí-nəs]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "M'ho imagino! I quan vas decidir mudar-te cap aquí?",
+        "es": "¡Me lo imagino! ¿Y cuándo decidiste mudarte hacia aquí?",
+        "pron": "[mu i-mə-ʒí-nu! i kwám báz də-si-ðí mu-ðár-tə káp ə-kí?]"
+      },
+      {
+        "speaker": "Arnau",
+        "gender": "m",
+        "text": "Fa tres anys. Un dia, mentre prenia un cafè a la rambla del Poblenou, un amic em va dir que deixava el seu pis.",
+        "es": "Hace tres años. Un día, mientras tomaba un café en la rambla del Poblenou, un amigo me dijo que dejaba su piso.",
+        "pron": "[fá trɛ́z áɲs. un dí-ə mén-trə prə-ní-ə uŋ kə-fɛ́ ə lə rám-blə ðəl pɔ-βlə-nɔ́w un ə-mík əm bá ðí kə ðə-ʃá-βə əl sɛ́w pís]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Quina sort! Els pisos a prop del mar ja eren difícils de trobar aleshores.",
+        "es": "¡Qué suerte! Los pisos cerca del mar ya eran difíciles de encontrar entonces.",
+        "pron": "[kí-nə sɔ́rt! əls pí-zuz ə prɔ́p dəl már ʒá é-rən di-fí-silz ðə tru-βá ə-lə-zɔ́-rəs]"
+      },
+      {
+        "speaker": "Arnau",
+        "gender": "m",
+        "text": "Sí, el vaig anar a veure aquella mateixa tarda, em va encantar i el vaig llogar de seguida.",
+        "es": "Sí, lo fui a ver aquella misma tarde, me encantó y lo alquilé enseguida.",
+        "pron": "[sí əl βádʒ ə-ná ə βɛ́w-rə ə-kɛ́-ʎə mə-tɛ́-ʃə tár-ðə əm bá əŋ-kən-tá i əl βádʒ ʎu-ɣá ðə sə-ɣí-ðə]"
+      }
+    ],
+    "shadowingTips": "Escucha cómo cambia el ritmo narrativo entre las descripciones suaves en imperfecto ('vivia', 'era', 'prenia', 'feien') y los golpes rápidos de acción en perifrástico ('va dir', 'vaig anar', 'vaig llogar'). Practica primero al 80% cuidando que la -a final de 'treballava' y 'deixava' suene neutra [ə].",
+    "ai_prompts": {
+      "roleplay": "Actúa como un amigo catalán tomando algo en una terraza del Poblenou. Pregúntame cómo era mi vida hace cinco años (dónde vivía, qué hacía, cómo iba a trabajar) y pídeme que te cuente una anécdota concreta combinando imperfecto y passat perifràstic. Corrige si digo '*iba', '*treballaba' o si confundo los dos tiempos.",
+      "bilingual_quiz": "Hazme un quiz de 8 frases donde debo elegir entre imperfecto y passat perifràstic en catalán (por ejemplo: 'Mientras estudiaba, llamó mi hermana' o 'Cuando éramos pequeños hacíamos excursiones'). Dime una frase en español cada vez y revisa sobre todo las formas irregulares (érem, fèiem, dèiem, vèiem) y 'anava'.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario de recuerdos y relatos: abans, mentre, aleshores, de petit, estiuejar, llogar, anava, feia, deia, veia, lluminós, acostumar-se. Lánzame un término cada vez para que cree una frase en imperfecto."
+    }
+  }
+}

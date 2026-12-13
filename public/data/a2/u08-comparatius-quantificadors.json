@@ -1,0 +1,774 @@
+{
+  "id": "a2-u08",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B2)",
+  "unitNumber": 8,
+  "title": "Comparativos y Cuantificadores Catalanes",
+  "subtitle": "Força, gaire, gens, massa, prou, tan/tant y comparaciones naturales",
+  "estimatedMinutes": 30,
+  "objective": "Construir comparaciones de superioridad, inferioridad e igualdad (més/menys... que, tan/tant... com) y dominar los cuantificadores propios del catalán (força, bastant, gaire, gens, massa, prou) respetando su invariabilidad y polaridad.",
+  "theory": {
+    "summary": "En las comparaciones de igualdad, el español usa 'tan/tanto... como' y el catalán exige siempre 'com' ('tan alt com tu', nunca '*que'). En cuanto a los cuantificadores, el catalán cuenta con palabras muy vivas sin equivalente exacto uno a uno en español: 'força' (bastante/mucho, invariable), 'massa' y 'prou' (siempre invariables, nunca en plural), 'gaire/gaires' (exclusivo de frases negativas, interrogativas y condicionales) y 'gens' (nada de / en absoluto, con 'de' delante de sustantivo).",
+    "phoneticFocus": {
+      "title": "Sonidos clave de los cuantificadores catalanes",
+      "rule": "Presta atención a las vocales tónicas abiertas en 'força' [ɔ], 'prou' [ɔ] y 'gens' [ɛ], a la 'g' palatal sonora [ʒ] en 'gens' (nunca como la 'j' española), y a la '-r' muda en 'millor' y 'pitjor'.",
+      "examples": [
+        {
+          "ca": "força",
+          "pron": "[fɔ́r-sə]",
+          "es": "bastante / mucho",
+          "note": "O abierta [ɔ], ç sorda [s] y a final neutra [ə].",
+          "speak": "Avui fa força calor a Barcelona."
+        },
+        {
+          "ca": "gens",
+          "pron": "[ʒɛ́ns]",
+          "es": "nada (de) / en absoluto",
+          "note": "La 'g' inicial es sonora y vibrante [ʒ], igual que en 'gent'; la 'e' es abierta [ɛ].",
+          "speak": "No tinc gens de fred."
+        },
+        {
+          "ca": "prou",
+          "pron": "[prɔ́w]",
+          "es": "suficiente / bastante",
+          "note": "Diptongo decreciente con o abierta [ɔw].",
+          "speak": "Tenim prou temps per arribar al tren."
+        },
+        {
+          "ca": "massa",
+          "pron": "[má-sə]",
+          "es": "demasiado/a/os/as",
+          "note": "Doble 'ss' siempre sorda [s] y vocal neutra final [ə].",
+          "speak": "Aquest barri té massa soroll a la nit."
+        },
+        {
+          "ca": "millor / pitjor",
+          "pron": "[mi-ʎó] / [pi-dʒó]",
+          "es": "mejor / peor",
+          "note": "La -r final es muda en catalán central; 'tj' suena africada sonora [dʒ].",
+          "speak": "El metro és millor que el cotxe al centre."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u08-t1",
+        "title": "Comparativos de superioridad, inferioridad e igualdad",
+        "headers": ["Tipo", "Estructura catalana", "Ejemplo", "Nota ES→CA"],
+        "rows": [
+          {
+            "cells": ["Superioridad", "més + adj/adv/nom + que", "Aquest pis és més lluminós que l'altre.", "Ante números: 'més de' ('més de deu minuts')."],
+            "pron": "[més ʎu-mi-nós kə lál-trə]",
+            "es": "Este piso es más luminoso que el otro.",
+            "speak": "Aquest pis és més lluminós que l'altre."
+          },
+          {
+            "cells": ["Inferioridad", "menys + adj/adv/nom + que", "Sants és menys turístic que el Gòtic.", "Ante números: 'menys de' ('menys de mil euros')."],
+            "pron": "[mɛ́ɲs tu-rís-tik kə əl ɣɔ́-tik]",
+            "es": "Sants es menos turístico que el Gótico.",
+            "speak": "Sants és menys turístic que el Gòtic."
+          },
+          {
+            "cells": ["Igualdad (adj/adv)", "tan + adj/adv + com", "El tren és tan ràpid com el cotxe.", "'tan' (sin -t) siempre emparejado con 'com'."],
+            "pron": "[tán rá-pit kɔ́m əl kó-tʃə]",
+            "es": "El tren es tan rápido como el coche.",
+            "speak": "El tren és tan ràpid com el cotxe."
+          },
+          {
+            "cells": ["Igualdad (nom/verb)", "tant/tanta/tants/tantes ... com", "Tinc tanta feina com tu; estudio tant com puc.", "Concuerda con sustantivos; invariable 'tant' tras verbo."],
+            "pron": "[tán-tə fɛ́j-nə kɔ́m tú]",
+            "es": "Tengo tanto trabajo como tú; estudio tanto como puedo.",
+            "speak": "Tinc tanta feina com tu."
+          },
+          {
+            "cells": ["Irregulares", "millor / pitjor", "Avui parles català molt millor que abans.", "Nunca '*més millor' ni '*més pitjor'."],
+            "pron": "[mól mi-ʎó kə ə-βáns]",
+            "es": "Hoy hablas catalán mucho mejor que antes.",
+            "speak": "Avui parles català molt millor que abans."
+          }
+        ]
+      },
+      {
+        "id": "a2-u08-t2",
+        "title": "Cuantificadores afirmativos e invariables clave",
+        "headers": ["Cuantificador", "Flexión", "Significado", "Ejemplo"],
+        "rows": [
+          {
+            "cells": ["força", "Invariable", "bastante / mucho", "Hi ha força gent al mercat; és força barat."],
+            "pron": "[i á fɔ́r-sə ʒɛ́n]",
+            "es": "Hay bastante gente en el mercado; es bastante barato.",
+            "speak": "Hi ha força gent al mercat."
+          },
+          {
+            "cells": ["bastant / bastants", "Variable con nombres (invariable ante adj/adv)", "bastante/s", "Tinc bastants llibres i estic bastant content."],
+            "pron": "[tíŋ bəs-táns ʎí-βrəs]",
+            "es": "Tengo bastantes libros y estoy bastante contento.",
+            "speak": "Tinc bastants llibres i estic bastant content."
+          },
+          {
+            "cells": ["massa", "Siempre invariable", "demasiado/a/os/as", "Fa massa calor i hi ha massa cotxes."],
+            "pron": "[fá má-sə kə-ló]",
+            "es": "Hace demasiado calor y hay demasiados coches.",
+            "speak": "Fa massa calor i hi ha massa cotxes."
+          },
+          {
+            "cells": ["prou", "Siempre invariable", "suficiente / bastante", "Tinc prou diners i la sala és prou gran."],
+            "pron": "[tíŋ prɔ́w ði-nés]",
+            "es": "Tengo suficiente dinero y la sala es suficientemente grande.",
+            "speak": "Tinc prou diners i la sala és prou gran."
+          }
+        ]
+      },
+      {
+        "id": "a2-u08-t3",
+        "title": "Cuantificadores de polaridad negativa e interrogativa (gaire y gens)",
+        "headers": ["Cuantificador", "Cuándo se usa", "Con sustantivo vs adjetivo", "Ejemplo"],
+        "rows": [
+          {
+            "cells": ["gaire / gaires", "Negativas, preguntas y condicionales", "Singular 'gaire', plural 'gaires'; invariable ante adj/adv", "No tinc gaire temps. Tens gaires dubtes?"],
+            "pron": "[nó tíŋ ɣáj-rə tɛ́ms]",
+            "es": "No tengo mucho tiempo. ¿Tienes muchas dudas?",
+            "speak": "No tinc gaire temps i no tinc gaires dubtes."
+          },
+          {
+            "cells": ["gens de + nom", "Negativas, preguntas y condicionales", "Exige 'de' delante de sustantivo incontable", "No tinc gens de gana ni gens de fred."],
+            "pron": "[nó tíŋ ʒɛ́nz də ɣá-nə]",
+            "es": "No tengo nada de hambre ni nada de frío.",
+            "speak": "No tinc gens de gana ni gens de fred."
+          },
+          {
+            "cells": ["gens + adj/adv", "Negativas, preguntas y condicionales", "Sin 'de' delante de adjetivo o adverbio", "Aquest examen no és gens difícil."],
+            "pron": "[nó éz ʒɛ́nz di-fí-sil]",
+            "es": "Este examen no es nada difícil.",
+            "speak": "Aquest examen no és gens difícil."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "El pis de Sants és més gran i menys car que el de l'Eixample.",
+        "es": "El piso de Sants es más grande y menos caro que el del Eixample.",
+        "pron": "[əl píz də sánz éz méz ɣrán i mɛ́ɲs kár kə əl də lə-ʃám-plə]",
+        "context": "Vivienda",
+        "note": "Estructura paralela con 'més... que' y 'menys... que'.",
+        "speak": "El pis de Sants és més gran i menys car que el de l'Eixample."
+      },
+      {
+        "ca": "La línia vermella del metro és tan ràpida com la verda.",
+        "es": "La línea roja del metro es tan rápida como la verde.",
+        "pron": "[lə lí-ni-ə βər-mɛ́-ʎə ðəl mɛ́-tru és tán rá-pi-ðə kɔ́m lə βɛ́r-ðə]",
+        "context": "Transporte (TMB)",
+        "note": "Delante de adjetivo: 'tan' (sin -t) + 'com'.",
+        "speak": "La línia vermella del metro és tan ràpida com la verda."
+      },
+      {
+        "ca": "Aquest trimestre no tinc tanta feina com l'any passat.",
+        "es": "Este trimestre no tengo tanto trabajo como el año pasado.",
+        "pron": "[ə-kɛ́t tri-mɛ́s-trə nó tíŋ tán-tə fɛ́j-nə kɔ́m láɲ pə-sát]",
+        "context": "Trabajo",
+        "note": "Delante de sustantivo femenino singular ('feina'): 'tanta ... com'.",
+        "speak": "Aquest trimestre no tinc tanta feina com l'any passat."
+      },
+      {
+        "ca": "Avui fa força vent a la platja, però no fa gaire fred.",
+        "es": "Hoy hace bastante viento en la playa, pero no hace mucho frío.",
+        "pron": "[ə-βúj fá fɔ́r-sə βɛ́n ə lə plá-dʒə pə-rɔ́ nó fá ɣáj-rə frɛ́t]",
+        "context": "El tiempo",
+        "note": "Contraste perfecto: 'força' en afirmativa vs 'gaire' en negativa.",
+        "speak": "Avui fa força vent a la platja, però no fa gaire fred."
+      },
+      {
+        "ca": "No queden gaires entrades per al concert de dissabte.",
+        "es": "No quedan muchas entradas para el concierto del sábado.",
+        "pron": "[nó kɛ́-ðəŋ ɣáj-rəz ən-trá-ðəs pə-rəl kun-sɛ́rt də ði-sáp-tə]",
+        "context": "Ocio",
+        "note": "Con sustantivo plural contable ('entrades'), usamos 'gaires'.",
+        "speak": "No queden gaires entrades per al concert de dissabte."
+      },
+      {
+        "ca": "No tinc gens de gana perquè he esmorzat molt tard.",
+        "es": "No tengo nada de hambre porque he desayunado muy tarde.",
+        "pron": "[nó tíŋ ʒɛ́nz də ɣá-nə pər-kɛ́ é əz-mur-zát mól tárt]",
+        "context": "Comida",
+        "note": "Delante de sustantivo ('gana'), 'gens' siempre lleva 'de'.",
+        "speak": "No tinc gens de gana perquè he esmorzat molt tard."
+      },
+      {
+        "ca": "Aquest exercici no és gens complicat si llegeixes bé la regla.",
+        "es": "Este ejercicio no es nada complicado si lees bien la regla.",
+        "pron": "[ə-kɛ́t əg-zər-sí-si nó éz ʒɛ́ns kum-pli-kát si ʎə-ʒɛ́-ʃəz βé lə rɛ́g-lə]",
+        "context": "Estudio",
+        "note": "Delante de adjetivo ('complicat'), 'gens' va SIN 'de'.",
+        "speak": "Aquest exercici no és gens complicat si llegeixes bé la regla."
+      },
+      {
+        "ca": "Aquí hi ha massa soroll i massa cotxes; busquem un carrer més tranquil.",
+        "es": "Aquí hay demasiado ruido y demasiados coches; busquemos una calle más tranquila.",
+        "pron": "[ə-kí i á má-sə su-róʎ i má-sə kó-tʃəs bus-kɛ́m uŋ kə-ré més trəŋ-kíl]",
+        "context": "Barcelona",
+        "note": "'massa' nunca toma plural: 'massa soroll', 'massa cotxes'.",
+        "speak": "Aquí hi ha massa soroll i massa cotxes; busquem un carrer més tranquil."
+      },
+      {
+        "ca": "Tenim prou cadires per a tothom, no cal que en portis més.",
+        "es": "Tenemos suficientes sillas para todos, no hace falta que traigas más.",
+        "pron": "[tə-ním prɔ́w kə-ðí-rəs pə-rə tu-tɔ́m nó kál kə əm pɔ́r-tiz més]",
+        "context": "Cena en casa",
+        "note": "'prou' es invariable: 'prou cadires', nunca '*prous cadires'.",
+        "speak": "Tenim prou cadires per a tothom, no cal que en portis més."
+      },
+      {
+        "ca": "El menú d'avui està bastant bé i és molt millor que el d'ahir.",
+        "es": "El menú de hoy está bastante bien y es mucho mejor que el de ayer.",
+        "pron": "[əl mə-nú ðə-βúj əs-tá βəs-tán bé i éz mól mi-ʎó kə əl də-í]",
+        "context": "Restaurante",
+        "note": "Comparativo irregular 'millor' precedido de 'molt'.",
+        "speak": "El menú d'avui està bastant bé i és molt millor que el d'ahir."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "El meu germà és tan alt que el meu pare.",
+        "correct": "El meu germà és tan alt com el meu pare.",
+        "explanation": "En catalán, la comparación de igualdad siempre se cierra con 'com', nunca con 'que'.",
+        "speak": "El meu germà és tan alt com el meu pare."
+      },
+      {
+        "wrong": "Avui tinc gaire feina a l'oficina.",
+        "correct": "Avui tinc força feina a l'oficina.",
+        "explanation": "'gaire / gaires' solo se puede usar en frases negativas, interrogativas o condicionales ('No tinc gaire feina', 'Tens gaire feina?'). En afirmativas usa 'força', 'molta' o 'bastanta'.",
+        "speak": "Avui tinc força feina a l'oficina."
+      },
+      {
+        "wrong": "Hi ha masses persones a la sala i no tenim prous taules.",
+        "correct": "Hi ha massa persones a la sala i no tenim prou taules.",
+        "explanation": "Tanto 'massa' como 'prou' son estrictamente invariables en catalán estándar: nunca añaden '-s' ni cambian de género.",
+        "speak": "Hi ha massa persones a la sala i no tenim prou taules."
+      },
+      {
+        "wrong": "No tinc gens gana i no fa gens fred.",
+        "correct": "No tinc gens de gana i no fa gens de fred.",
+        "explanation": "Delante de un sustantivo incontable ('gana', 'fred', 'son', 'pressa', 'sort'), 'gens' exige la preposición 'de'. Solo va sin 'de' ante adjetivos o adverbios ('no estic gens cansat').",
+        "speak": "No tinc gens de gana i no fa gens de fred."
+      },
+      {
+        "wrong": "Aquesta pel·lícula és tant interessant com el llibre.",
+        "correct": "Aquesta pel·lícula és tan interessant com el llibre.",
+        "explanation": "Ante adjetivos y adverbios se usa 'tan' (sin '-t' final). Reserva 'tant / tanta / tants / tantes' para sustantivos y verbos ('tanta gent', 'treballa tant').",
+        "speak": "Aquesta pel·lícula és tan interessant com el llibre."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "força",
+        "pron": "[fɔ́r-sə]",
+        "translation": "bastante / mucho (invariable)",
+        "pos": "quant.",
+        "example": "Aquest barri ha canviat força els últims anys.",
+        "exampleEs": "Este barrio ha cambiado bastante en los últimos años.",
+        "speak": "força",
+        "speakExample": "Aquest barri ha canviat força els últims anys."
+      },
+      {
+        "term": "gaire / gaires",
+        "pron": "[ɣáj-rə] / [ɣáj-rəs]",
+        "translation": "mucho/a/os/as (en neg./int.)",
+        "pos": "quant.",
+        "example": "No queda gaire llet ni queden gaires ous.",
+        "exampleEs": "No queda mucha leche ni quedan muchos huevos.",
+        "speak": "gaire",
+        "speakExample": "No queda gaire llet ni queden gaires ous."
+      },
+      {
+        "term": "gens (de)",
+        "pron": "[ʒɛ́ns]",
+        "translation": "nada (de) / en absoluto",
+        "pos": "quant.",
+        "example": "No em fa gens de mandra anar al gimnàs avui.",
+        "exampleEs": "No me da nada de pereza ir al gimnasio hoy.",
+        "speak": "gens",
+        "speakExample": "No em fa gens de mandra anar al gimnàs avui."
+      },
+      {
+        "term": "massa",
+        "pron": "[má-sə]",
+        "translation": "demasiado/a/os/as (invariable)",
+        "pos": "quant.",
+        "example": "Hem comprat massa menjar per a quatre persones.",
+        "exampleEs": "Hemos comprado demasiada comida para cuatro personas.",
+        "speak": "massa",
+        "speakExample": "Hem comprat massa menjar per a quatre persones."
+      },
+      {
+        "term": "prou",
+        "pron": "[prɔ́w]",
+        "translation": "suficiente / bastante (invariable)",
+        "pos": "quant.",
+        "example": "El pis és prou còmode per a una parella.",
+        "exampleEs": "El piso es suficientemente cómodo para una pareja.",
+        "speak": "prou",
+        "speakExample": "El pis és prou còmode per a una parella."
+      },
+      {
+        "term": "bastant",
+        "pron": "[bəs-tán]",
+        "translation": "bastante",
+        "pos": "quant.",
+        "example": "El curs d'aquest any és bastant pràctic.",
+        "exampleEs": "El curso de este año es bastante práctico.",
+        "speak": "bastant",
+        "speakExample": "El curs d'aquest any és bastant pràctic."
+      },
+      {
+        "term": "millor",
+        "pron": "[mi-ʎó]",
+        "translation": "mejor",
+        "pos": "adj./adv.",
+        "example": "Aquesta opció és molt millor per a tothom.",
+        "exampleEs": "Esta opción es mucho mejor para todos.",
+        "speak": "millor",
+        "speakExample": "Aquesta opció és molt millor per a tothom."
+      },
+      {
+        "term": "pitjor",
+        "pron": "[pi-dʒó]",
+        "translation": "peor",
+        "pos": "adj./adv.",
+        "example": "El trànsit dels divendres és pitjor que el dels dilluns.",
+        "exampleEs": "El tráfico de los viernes es peor que el de los lunes.",
+        "speak": "pitjor",
+        "speakExample": "El trànsit dels divendres és pitjor que el dels dilluns."
+      },
+      {
+        "term": "menys",
+        "pron": "[mɛ́ɲs]",
+        "translation": "menos",
+        "pos": "adv.",
+        "example": "A l'hivern hi ha menys turistes a la platja.",
+        "exampleEs": "En invierno hay menos turistas en la playa.",
+        "speak": "menys",
+        "speakExample": "A l'hivern hi ha menys turistes a la platja."
+      },
+      {
+        "term": "tan ... com",
+        "pron": "[tán ... kɔ́m]",
+        "translation": "tan ... como",
+        "pos": "loc. conj.",
+        "example": "Parlar català no és tan difícil com sembla.",
+        "exampleEs": "Hablar catalán no es tan difícil como parece.",
+        "speak": "tan difícil com",
+        "speakExample": "Parlar català no és tan difícil com sembla."
+      },
+      {
+        "term": "tant ... com",
+        "pron": "[tán ... kɔ́m]",
+        "translation": "tanto ... como",
+        "pos": "loc. conj.",
+        "example": "No cal que gastis tants diners en el regal.",
+        "exampleEs": "No hace falta que gastes tanto dinero en el regalo.",
+        "speak": "tant com",
+        "speakExample": "No cal que gastis tants diners en el regal."
+      },
+      {
+        "term": "gairebé",
+        "pron": "[ɣəj-rə-βé]",
+        "translation": "casi",
+        "pos": "adv.",
+        "example": "Ja som gairebé al final de la setmana.",
+        "exampleEs": "Ya estamos casi al final de la semana.",
+        "speak": "gairebé",
+        "speakExample": "Ja som gairebé al final de la setmana."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Buscant pis entre Gràcia i Sants",
+    "context": "Búsqueda de vivienda · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Aquesta setmana he visitat dos pisos de lloguer a Barcelona i tots dos tenen avantatges i inconvenients. El primer és a Gràcia, en un carrer amb força vida, però el preu em sembla massa car per als metres que té. A més, el saló no és tan tranquil com m'imaginava perquè dona a una plaça molt animada.",
+        "es": "Esta semana he visitado dos pisos de alquiler en Barcelona y los dos tienen ventajas e inconvenientes. El primero está en Gràcia, en una calle con bastante vida, pero el precio me parece demasiado caro para los metros que tiene. Además, el salón no es tan tranquilo como me imaginaba porque da a una plaza muy animada.",
+        "speak": "Aquesta setmana he visitat dos pisos de lloguer a Barcelona i tots dos tenen avantatges i inconvenients. El primer és a Gràcia, en un carrer amb força vida, però el preu em sembla massa car per als metres que té. A més, el saló no és tan tranquil com m'imaginava perquè dona a una plaça molt animada."
+      },
+      {
+        "ca": "El segon pis és a Sants, a cinc minuts de l'estació. És més gran que el de Gràcia i menys sorollós, i la cuina és prou gran per posar-hi una taula per a quatre persones. Tot i que el barri no té tants bars moderns com Gràcia, les botigues de tota la vida són bastant més econòmiques.",
+        "es": "El segundo piso está en Sants, a cinco minutos de la estación. Es más grande que el de Gràcia y menos ruidoso, y la cocina es suficientemente grande para poner una mesa para cuatro personas. Aunque el barrio no tiene tantos bares modernos como Gràcia, las tiendas de toda la vida son bastante más económicas.",
+        "speak": "El segon pis és a Sants, a cinc minuts de l'estació. És més gran que el de Gràcia i menys sorollós, i la cuina és prou gran per posar-hi una taula per a quatre persones. Tot i que el barri no té tants bars moderns com Gràcia, les botigues de tota la vida són bastant més econòmiques."
+      },
+      {
+        "ca": "Al principi no tenia gaire clar quin triar, però ara no tinc gens de dubtes. Prefereixo viure en un pis més lluminós i tranquil, encara que hagi d'agafar el metro deu minuts més cada matí. En definitiva, el de Sants és una opció molt millor per al meu pressupost.",
+        "es": "Al principio no tenía muy claro cuál elegir, pero ahora no tengo ninguna duda. Prefiero vivir en un piso más luminoso y tranquilo, aunque tenga que coger el metro diez minutos más cada mañana. En definitiva, el de Sants es una opción mucho mejor para mi presupuesto.",
+        "speak": "Al principi no tenia gaire clar quin triar, però ara no tinc gens de dubtes. Prefereixo viure en un pis més lluminós i tranquil, encara que hagi d'agafar el metro deu minuts més cada matí. En definitiva, el de Sants és una opció molt millor per al meu pressupost."
+      }
+    ],
+    "glossary": [
+      { "word": "força", "meaning": "bastante / mucha", "note": "Cuantificador invariable muy habitual en afirmativas." },
+      { "word": "massa car", "meaning": "demasiado caro", "note": "'massa' nunca cambia de género ni de número." },
+      { "word": "tan tranquil com", "meaning": "tan tranquilo como", "note": "Igualdad con adjetivo: 'tan' (sin -t) + 'com'." },
+      { "word": "prou gran", "meaning": "suficientemente grande", "note": "'prou' es siempre invariable." },
+      { "word": "gaire", "meaning": "muy / mucho (en negativa)", "note": "Aquí aparece en 'no tenia gaire clar', uso típico en oración negativa." },
+      { "word": "gens de", "meaning": "nada de / ningún", "note": "Lleva 'de' delante del sustantivo ('gens de dubtes')." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u08-q1",
+        "question": "Per què no convenç el pis de Gràcia al protagonista?",
+        "options": ["Perquè és massa lluny del metro", "Perquè és massa car i dona a una plaça molt animada", "Perquè no té cuina equipada"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo explica que el precio es 'massa car' y el salón no es tan tranquilo porque da a una plaza muy animada."
+      },
+      {
+        "id": "a2-u08-q2",
+        "question": "Quin avantatge té el pis de Sants respecte al de Gràcia?",
+        "options": ["Té més bars moderns al carrer", "És més gran, menys sorollós i té botigues més econòmiques a prop", "Està més a prop de la feina"],
+        "correctIndex": 1,
+        "explanation": "En el segundo párrafo: 'És més gran que el de Gràcia i menys sorollós... les botigues de tota la vida són bastant més econòmiques'."
+      },
+      {
+        "id": "a2-u08-q3",
+        "question": "Quina decisió pren finalment el protagonista?",
+        "options": ["Triar el pis de Sants perquè s'ajusta millor al seu pressupost", "Continuar buscant un pis a l'Eixample", "Llogar el pis de Gràcia amb un amic"],
+        "correctIndex": 0,
+        "explanation": "El último párrafo concluye: 'ara no tinc gens de dubtes... el de Sants és una opció molt millor per al meu pressupost'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u08-mp1",
+        "instruction": "Distingue la '-s' final de 'gens' frente a 'gent' (la -t tras -n enmudece en catalán central)",
+        "pair": [
+          { "text": "gens", "pron": "[ʒɛ́ns]", "meaning": "nada / en absoluto", "speak": "No tinc gens de pressa." },
+          { "text": "gent", "pron": "[ʒɛ́n]", "meaning": "gente", "speak": "Avui hi ha molta gent." }
+        ],
+        "targetIndex": 0,
+        "explanation": "Ambas empiezan por [ʒɛ́n], pero 'gens' cierra claramente con [s] sorda, mientras en 'gent' la -t final es muda en Barcelona."
+      },
+      {
+        "id": "a2-u08-mp2",
+        "instruction": "Escucha el contraste de vocal tónica abierta [ɔ] en 'prou' frente a cerrada [o] en 'pou'",
+        "pair": [
+          { "text": "prou", "pron": "[prɔ́w]", "meaning": "suficiente / bastante", "speak": "Ja n'hi ha prou." },
+          { "text": "pou", "pron": "[pów]", "meaning": "pozo", "speak": "Un pou d'aigua." }
+        ],
+        "targetIndex": 0,
+        "explanation": "'prou' tiene o abierta [ɔw] y el grupo 'pr-' inicial; es uno de los cuantificadores más usados en Cataluña."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u08-c1",
+        "context": "Dos amigos comparan el alquiler de sus pisos en Barcelona.",
+        "lines": [
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "El teu pis nou és ___ gran com el de Gràcia?",
+            "answer": "tan",
+            "accepted": ["tan"],
+            "hint": "Delante de adjetivo ('gran'), sin -t final"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "És una mica més petit, però molt ___ tranquil i lluminós.",
+            "answer": "més",
+            "accepted": ["més"],
+            "hint": "Comparativo de superioridad (con acento diacrítico agudo)"
+          },
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "I pagues ___ diners cada mes o és més econòmic?",
+            "answer": "massa",
+            "accepted": ["massa", "molts", "força"],
+            "hint": "Cuantificador invariable que significa 'demasiado/s'"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "Per sort és bastant més barat que abans: ja tinc ___ espai per a mi sol.",
+            "answer": "prou",
+            "accepted": ["prou"],
+            "hint": "Cuantificador invariable que significa 'suficiente'"
+          }
+        ]
+      },
+      {
+        "id": "a2-u08-c2",
+        "context": "En un bar de tapas de Sants después del trabajo.",
+        "lines": [
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "Demanem unes braves? Tens ___ gana?",
+            "answer": "gaire",
+            "accepted": ["gaire", "molta"],
+            "hint": "Cuantificador catalán típico de preguntas y negativas ('mucho/a')"
+          },
+          {
+            "speaker": "Sílvia",
+            "gender": "f",
+            "text": "La veritat és que no tinc ___ de gana, he dinat molt tard.",
+            "answer": "gens",
+            "accepted": ["gens"],
+            "hint": "'Nada de' en catalán (va seguido de 'de')"
+          },
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "D'acord! Doncs prenem només una aigua, tampoc no tenim ___ temps.",
+            "answer": "gaire",
+            "accepted": ["gaire"],
+            "hint": "'Mucho' en frase negativa (singular)"
+          },
+          {
+            "speaker": "Sílvia",
+            "gender": "f",
+            "text": "Sí, que el restaurant està ___ ple i trigaran a servir-nos.",
+            "answer": "força",
+            "accepted": ["força", "bastant", "molt"],
+            "hint": "Cuantificador catalán invariable muy común en afirmativas ('bastante/muy')"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u08-wt1",
+        "prompt": "Este piso es tan luminoso como el tuyo.",
+        "tiles": ["tan", "el teu.", "Aquest pis", "lluminós com", "és"],
+        "answer": "Aquest pis és tan lluminós com el teu.",
+        "speak": "Aquest pis és tan lluminós com el teu."
+      },
+      {
+        "id": "a2-u08-wt2",
+        "prompt": "Hoy no tengo mucho tiempo libre.",
+        "tiles": ["tinc", "lliure.", "Avui", "gaire temps", "no"],
+        "answer": "Avui no tinc gaire temps lliure.",
+        "speak": "Avui no tinc gaire temps lliure."
+      },
+      {
+        "id": "a2-u08-wt3",
+        "prompt": "No tengo nada de frío esta mañana.",
+        "tiles": ["de fred", "No tinc", "matí.", "gens", "aquest"],
+        "answer": "No tinc gens de fred aquest matí.",
+        "speak": "No tinc gens de fred aquest matí."
+      },
+      {
+        "id": "a2-u08-wt4",
+        "prompt": "Hay demasiada gente en el metro.",
+        "tiles": ["al metro.", "Hi ha", "gent", "massa"],
+        "answer": "Hi ha massa gent al metro.",
+        "speak": "Hi ha massa gent al metro."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u08-es1",
+        "sentence": "La meva germana parla català tan bé que una nativa.",
+        "wrongSegment": "que una nativa",
+        "correction": "com una nativa",
+        "accepted": ["com una nativa", "com"],
+        "explanation": "La comparación de igualdad ('tan... com') se cierra siempre con 'com', nunca con 'que'."
+      },
+      {
+        "id": "a2-u08-es2",
+        "sentence": "Aquesta setmana tinc gaire feina i arribo tard a casa.",
+        "wrongSegment": "gaire feina",
+        "correction": "força feina",
+        "accepted": ["força feina", "molta feina", "bastanta feina"],
+        "explanation": "'gaire' no puede usarse en frases afirmativas; usa 'força', 'molta' o 'bastanta'."
+      },
+      {
+        "id": "a2-u08-es3",
+        "sentence": "Hem convidat masses amics i no tenim prou plats.",
+        "wrongSegment": "masses amics",
+        "correction": "massa amics",
+        "accepted": ["massa amics", "massa"],
+        "explanation": "'massa' es estrictamente invariable en catalán estándar: nunca lleva '-s' en plural (igual que 'prou')."
+      },
+      {
+        "id": "a2-u08-es4",
+        "sentence": "Avui no tinc gens son perquè he dormit vuit hores.",
+        "wrongSegment": "gens son",
+        "correction": "gens de son",
+        "accepted": ["gens de son"],
+        "explanation": "Delante de un sustantivo ('son', 'gana', 'fred'), 'gens' requiere siempre la preposición 'de'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u08-tr1",
+        "instruction": "Pasa la frase a negativa cambiando 'força' por 'gaire'",
+        "source": "Avui fa força calor a la platja.",
+        "target": "Avui no fa gaire calor a la platja.",
+        "accepted": ["Avui no fa gaire calor a la platja.", "Avui no fa gaire calor a la platja"],
+        "hint": "Añade 'no' antes del verbo y cambia 'força' por 'gaire'.",
+        "speak": "Avui no fa gaire calor a la platja."
+      },
+      {
+        "id": "a2-u08-tr2",
+        "instruction": "Convierte la comparación de superioridad en una de igualdad (tan ... com)",
+        "source": "El tren és més còmode que l'autobús.",
+        "target": "El tren és tan còmode com l'autobús.",
+        "accepted": ["El tren és tan còmode com l'autobús.", "El tren és tan còmode com l'autobús"],
+        "hint": "Sustituye 'més ... que' por 'tan ... com'.",
+        "speak": "El tren és tan còmode com l'autobús."
+      },
+      {
+        "id": "a2-u08-tr3",
+        "instruction": "Intensifica la negación usando 'gens de' en lugar de 'gaire'",
+        "source": "No tinc gaire pressa avui.",
+        "target": "No tinc gens de pressa avui.",
+        "accepted": ["No tinc gens de pressa avui.", "No tinc gens de pressa avui"],
+        "hint": "Con sustantivo ('pressa'), recuerda poner 'gens de'.",
+        "speak": "No tinc gens de pressa avui."
+      },
+      {
+        "id": "a2-u08-tr4",
+        "instruction": "Cambia el singular 'un llibre' a plural 'llibres' manteniendo 'gaire' en plural ('gaires')",
+        "source": "No he llegit gaire text aquesta setmana.",
+        "target": "No he llegit gaires llibres aquesta setmana.",
+        "accepted": ["No he llegit gaires llibres aquesta setmana.", "No he llegit gaires llibres aquesta setmana"],
+        "hint": "En plural contable, 'gaire' añade -s: 'gaires llibres'.",
+        "speak": "No he llegit gaires llibres aquesta setmana."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u08-d1",
+        "audioText": "Aquest barri és força tranquil i molt millor que abans.",
+        "accepted": ["Aquest barri és força tranquil i molt millor que abans.", "Aquest barri és força tranquil i molt millor que abans"],
+        "hint": "Fíjate en la ç de 'força' y el comparativo irregular 'millor'.",
+        "es": "Este barrio es bastante tranquilo y mucho mejor que antes."
+      },
+      {
+        "id": "a2-u08-d2",
+        "audioText": "No tinc gens de gana ni gaire temps.",
+        "accepted": ["No tinc gens de gana ni gaire temps.", "No tinc gens de gana ni gaire temps"],
+        "hint": "gens de gana / gaire temps.",
+        "es": "No tengo nada de hambre ni mucho tiempo."
+      },
+      {
+        "id": "a2-u08-d3",
+        "audioText": "Hi ha massa soroll, però la sala és prou gran.",
+        "accepted": ["Hi ha massa soroll, però la sala és prou gran.", "Hi ha massa soroll, però la sala és prou gran", "Hi ha massa soroll però la sala és prou gran"],
+        "hint": "massa (doble s) y prou (invariables).",
+        "es": "Hay demasiado ruido, pero la sala es suficientemente grande."
+      },
+      {
+        "id": "a2-u08-d4",
+        "audioText": "No parlo tan ràpid com tu, però t'entenc molt bé.",
+        "accepted": ["No parlo tan ràpid com tu, però t'entenc molt bé.", "No parlo tan ràpid com tu, però t'entenc molt bé"],
+        "hint": "tan ràpid com / t'entenc / bé.",
+        "es": "No hablo tan rápido como tú, pero te entiendo muy bien."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u08-rt1",
+        "es": "Hoy hace bastante viento, pero no hace mucho frío.",
+        "accepted": ["Avui fa força vent, però no fa gaire fred.", "Avui fa força vent, però no fa gaire fred", "Avui fa bastant vent, però no fa gaire fred."],
+        "hint": "força vent / no fa gaire fred",
+        "speak": "Avui fa força vent, però no fa gaire fred."
+      },
+      {
+        "id": "a2-u08-rt2",
+        "es": "Este piso es tan grande como el tuyo.",
+        "accepted": ["Aquest pis és tan gran com el teu.", "Aquest pis és tan gran com el teu"],
+        "hint": "tan gran com el teu",
+        "speak": "Aquest pis és tan gran com el teu."
+      },
+      {
+        "id": "a2-u08-rt3",
+        "es": "No tengo nada de hambre, gracias.",
+        "accepted": ["No tinc gens de gana, gràcies.", "No tinc gens de gana, gràcies", "No tinc gens de gana gràcies."],
+        "hint": "gens de + gana",
+        "speak": "No tinc gens de gana, gràcies."
+      },
+      {
+        "id": "a2-u08-rt4",
+        "es": "Tenemos suficientes sillas, pero hay demasiados coches en la calle.",
+        "accepted": ["Tenim prou cadires, però hi ha massa cotxes al carrer.", "Tenim prou cadires, però hi ha massa cotxes al carrer"],
+        "hint": "prou cadires / massa cotxes (ambos invariables)",
+        "speak": "Tenim prou cadires, però hi ha massa cotxes al carrer."
+      },
+      {
+        "id": "a2-u08-rt5",
+        "es": "¿Tienes muchas dudas sobre el examen? — No, no es nada difícil.",
+        "accepted": ["Tens gaires dubtes sobre l'examen? No, no és gens difícil.", "Tens gaires dubtes sobre l'examen? — No, no és gens difícil.", "Tens gaires dubtes de l'examen? No, no és gens difícil."],
+        "hint": "gaires dubtes (plural) / no és gens difícil (sin 'de' ante adjetivo)",
+        "speak": "Tens gaires dubtes sobre l'examen? No, no és gens difícil."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Ei, Marc! Al final has anat a veure els dos pisos de lloguer?",
+        "es": "¡Ey, Marc! ¿Al final has ido a ver los dos pisos de alquiler?",
+        "pron": "[ɛ́j márk! əl fi-nál áz ə-nát ə βɛ́w-rə əlz ðós pí-zuz də ʎu-ɣé?]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "Sí! El de l'Eixample és força bonic, però em sembla massa car.",
+        "es": "¡Sí! El del Eixample es bastante bonito, pero me parece demasiado caro.",
+        "pron": "[sí! əl də lə-ʃám-plə és fɔ́r-sə βu-ník pə-rɔ́ əm sɛ́m-blə má-sə kár]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "I el de Sants? És tan lluminós com el de l'Eixample?",
+        "es": "¿Y el de Sants? ¿Es tan luminoso como el del Eixample?",
+        "pron": "[i əl də sáns? és tán ʎu-mi-nós kɔ́m əl də lə-ʃám-plə?]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "Encara més! Té un balcó prou gran i el carrer és molt menys sorollós.",
+        "es": "¡Todavía más! Tiene un balcón suficientemente grande y la calle es mucho menos ruidosa.",
+        "pron": "[əŋ-ká-rə més! té um bəl-kó prɔ́w ɣrán i əl kə-ré éz mól mɛ́ɲs su-ru-ʎós]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Doncs sona genial! No tens gaires dubtes, oi?",
+        "es": "¡Pues suena genial! No tienes muchas dudas, ¿verdad?",
+        "pron": "[dɔ́ns sɔ́-nə ʒə-ni-ál! nó tɛ́nz ɣáj-rəz ðúp-təs ɔ́j?]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "No, no tinc gens de dubtes. El de Sants és una opció molt millor.",
+        "es": "No, no tengo ninguna duda. El de Sants es una opción mucho mejor.",
+        "pron": "[nó nó tíŋ ʒɛ́nz də ðúp-təs. əl də sánz éz u-nə up-sjó mól mi-ʎó]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "I no et queda gaire lluny de l'oficina?",
+        "es": "¿Y no te queda muy lejos de la oficina?",
+        "pron": "[i nó ət kɛ́-ðə ɣáj-rə ʎúɲ də lu-fi-sí-nə?]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "Gens! En metro hi arribo en quinze minuts, tan ràpid com abans.",
+        "es": "¡Nada! En metro llego en quince minutos, tan rápido como antes.",
+        "pron": "[ʒɛ́ns! əm mɛ́-tru i ə-rí-βu əŋ kín-zə mi-núts tán rá-pit kɔ́m ə-βáns]"
+      }
+    ],
+    "shadowingTips": "Marca con nitidez las vocales abiertas de 'força' [fɔ́rsə], 'prou' [prɔ́w] y 'gens' [ʒɛ́ns], y practica el enlace rápido en 'no tinc gens de dubtes' [nó tíŋ ʒɛ́nz də ðúp-təs].",
+    "ai_prompts": {
+      "roleplay": "Actúa como un amigo de Barcelona que me ayuda a comparar dos barrios (Gràcia y Sants) y dos restaurantes. Háblame en catalán natural usando comparativos y cuantificadores, y anímame a responder usando força, gaire, gens, massa, prou y tan... com. Corrige brevemente en español si uso 'gaire' en afirmativa o pluralizo 'massa/prou'.",
+      "bilingual_quiz": "Hazme un quiz rápido de 8 preguntas donde me des una frase en español con cuantificadores (bastante, mucho en negativa, nada de, demasiado, suficiente, tan... como) y yo tenga que producirla en catalán. Evalúa cada respuesta una por una.",
+      "spoken_glossary": "Practiquemos en voz alta estos cuantificadores y comparativos: força, gaire, gaires, gens de, massa, prou, bastant, millor, pitjor, menys, tan... com, gairebé. Dime uno cada vez y pídeme una frase cotidiana sobre mi vida en Barcelona."
+    }
+  }
+}

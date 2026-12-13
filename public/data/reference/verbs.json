@@ -1,0 +1,604 @@
+{
+  "verbs": [
+    {
+      "infinitive": "parlar",
+      "es": "hablar",
+      "group": "1a conjugació (-ar) · Regular",
+      "participle": "parlat / parlada",
+      "gerund": "parlant",
+      "note": "Modelo regular de la 1a conjugació. En catalán central la -a y la -e átonas de las terminaciones (-es, -a, -en) se pronuncian como vocal neutra [ə], y la -r del infinitivo es muda.",
+      "example": "A la feina parlem català cada dia amb els companys de l'equip.",
+      "exampleEs": "En el trabajo hablamos catalán cada día con los compañeros del equipo.",
+      "tenses": {
+        "Present": ["parlo", "parles", "parla", "parlem", "parleu", "parlen"],
+        "Passat perifràstic": ["vaig parlar", "vas parlar", "va parlar", "vam parlar", "vau parlar", "van parlar"],
+        "Perfet": ["he parlat", "has parlat", "ha parlat", "hem parlat", "heu parlat", "han parlat"],
+        "Imperfet": ["parlava", "parlaves", "parlava", "parlàvem", "parlàveu", "parlaven"],
+        "Futur": ["parlaré", "parlaràs", "parlarà", "parlarem", "parlareu", "parlaran"],
+        "Condicional": ["parlaria", "parlaries", "parlaria", "parlaríem", "parlaríeu", "parlarien"],
+        "Subjuntiu present": ["parli", "parlis", "parli", "parlem", "parleu", "parlin"],
+        "Imperatiu": ["—", "parla", "parli", "parlem", "parleu", "parlin"]
+      }
+    },
+    {
+      "infinitive": "viure",
+      "es": "vivir",
+      "group": "2a conjugació (-re) · Irregular",
+      "participle": "viscut / viscuda",
+      "gerund": "vivint",
+      "note": "Alterna raíz en -v- (vivim, vivia), -u- (vius, viuré) y velar -sc- en 1a pers. del presente (visc) y todo el subjuntivo (visqui). Ojo: el imperativo de vosaltres es «viviu».",
+      "example": "Visc al barri de Gràcia des de fa tres anys i hi estic molt a gust.",
+      "exampleEs": "Vivo en el barrio de Gràcia desde hace tres años y estoy muy a gusto allí.",
+      "tenses": {
+        "Present": ["visc", "vius", "viu", "vivim", "viviu", "viuen"],
+        "Passat perifràstic": ["vaig viure", "vas viure", "va viure", "vam viure", "vau viure", "van viure"],
+        "Perfet": ["he viscut", "has viscut", "ha viscut", "hem viscut", "heu viscut", "han viscut"],
+        "Imperfet": ["vivia", "vivies", "vivia", "vivíem", "vivíeu", "vivien"],
+        "Futur": ["viuré", "viuràs", "viurà", "viurem", "viureu", "viuran"],
+        "Condicional": ["viuria", "viuries", "viuria", "viuríem", "viuríeu", "viurien"],
+        "Subjuntiu present": ["visqui", "visquis", "visqui", "visquem", "visqueu", "visquin"],
+        "Imperatiu": ["—", "viu", "visqui", "visquem", "viviu", "visquin"]
+      }
+    },
+    {
+      "infinitive": "dormir",
+      "es": "dormir",
+      "group": "3a conjugació (-ir) · Pura (no incoativa)",
+      "participle": "dormit / dormida",
+      "gerund": "dormint",
+      "note": "Verbo puro de la 3a conjugació: NO lleva el incremento -eix- y tampoco diptonga como en español (dormo, dorms, dorm, nunca *duermo).",
+      "example": "Aquesta nit he dormit molt bé perquè no feia gaire calor.",
+      "exampleEs": "Esta noche he dormido muy bien porque no hacía demasiado calor.",
+      "tenses": {
+        "Present": ["dormo", "dorms", "dorm", "dormim", "dormiu", "dormen"],
+        "Passat perifràstic": ["vaig dormir", "vas dormir", "va dormir", "vam dormir", "vau dormir", "van dormir"],
+        "Perfet": ["he dormit", "has dormit", "ha dormit", "hem dormit", "heu dormit", "han dormit"],
+        "Imperfet": ["dormia", "dormies", "dormia", "dormíem", "dormíeu", "dormien"],
+        "Futur": ["dormiré", "dormiràs", "dormirà", "dormirem", "dormireu", "dormiran"],
+        "Condicional": ["dormiria", "dormiries", "dormiria", "dormiríem", "dormiríeu", "dormirien"],
+        "Subjuntiu present": ["dormi", "dormis", "dormi", "dormim", "dormiu", "dormin"],
+        "Imperatiu": ["—", "dorm", "dormi", "dormim", "dormiu", "dormin"]
+      }
+    },
+    {
+      "infinitive": "servir",
+      "es": "servir / utilizar (fer servir)",
+      "group": "3a conjugació (-ir) · Incoativa (-eix-)",
+      "participle": "servit / servida",
+      "gerund": "servint",
+      "note": "Modelo mayoritario de la 3a conjugació: añade -eix- en 1a, 2a, 3a sg. y 3a pl. del presente e imperativo, pero NO en nosaltres ni vosaltres (servim, serviu). En catalán cotidiano «fer servir» equivale a «usar».",
+      "example": "En aquest forn serveixen cafè d'especialitat des de les set del matí.",
+      "exampleEs": "En esta panadería sirven café de especialidad desde las siete de la mañana.",
+      "tenses": {
+        "Present": ["serveixo", "serveixes", "serveix", "servim", "serviu", "serveixen"],
+        "Passat perifràstic": ["vaig servir", "vas servir", "va servir", "vam servir", "vau servir", "van servir"],
+        "Perfet": ["he servit", "has servit", "ha servit", "hem servit", "heu servit", "han servit"],
+        "Imperfet": ["servia", "servies", "servia", "servíem", "servíeu", "servien"],
+        "Futur": ["serviré", "serviràs", "servirà", "servirem", "servireu", "serviran"],
+        "Condicional": ["serviria", "serviries", "serviria", "serviríem", "serviríeu", "servirien"],
+        "Subjuntiu present": ["serveixi", "serveixis", "serveixi", "servim", "serviu", "serveixin"],
+        "Imperatiu": ["—", "serveix", "serveixi", "servim", "serviu", "serveixin"]
+      }
+    },
+    {
+      "infinitive": "ser",
+      "es": "ser (y estar de ubicación)",
+      "group": "2a conjugació · Irregular",
+      "participle": "estat / estada (també sigut)",
+      "gerund": "sent (o essent)",
+      "note": "Normativa IEC post-2016: «soc» se escribe SIN acento diacrítico; «és» y «són» SÍ lo conservan. En catalán también se usa «ser» para ubicar lugares y personas (La farmàcia és a la cantonada; Ja soc a casa).",
+      "example": "Avui soc a l'oficina fins a les sis, però demà treballaré des de casa.",
+      "exampleEs": "Hoy estoy en la oficina hasta las seis, pero mañana trabajaré desde casa.",
+      "tenses": {
+        "Present": ["soc", "ets", "és", "som", "sou", "són"],
+        "Passat perifràstic": ["vaig ser", "vas ser", "va ser", "vam ser", "vau ser", "van ser"],
+        "Perfet": ["he estat", "has estat", "ha estat", "hem estat", "heu estat", "han estat"],
+        "Imperfet": ["era", "eres", "era", "érem", "éreu", "eren"],
+        "Futur": ["seré", "seràs", "serà", "serem", "sereu", "seran"],
+        "Condicional": ["seria", "series", "seria", "seríem", "seríeu", "serien"],
+        "Subjuntiu present": ["sigui", "siguis", "sigui", "siguem", "sigueu", "siguin"],
+        "Imperatiu": ["—", "sigues", "sigui", "siguem", "sigueu", "siguin"]
+      }
+    },
+    {
+      "infinitive": "estar",
+      "es": "estar",
+      "group": "1a conjugació · Irregular",
+      "participle": "estat / estada",
+      "gerund": "estant",
+      "note": "Se usa para estados físicos o emocionales (estic cansat), situaciones temporales y permanencia con duración explícita (hi vaig estar dues hores). Para decir simplemente dónde está un lugar fijo, el catalán prefiere «ser».",
+      "example": "Estic molt content amb el pis nou perquè entra sol tot el matí.",
+      "exampleEs": "Estoy muy contento con el piso nuevo porque entra sol toda la mañana.",
+      "tenses": {
+        "Present": ["estic", "estàs", "està", "estem", "esteu", "estan"],
+        "Passat perifràstic": ["vaig estar", "vas estar", "va estar", "vam estar", "vau estar", "van estar"],
+        "Perfet": ["he estat", "has estat", "ha estat", "hem estat", "heu estat", "han estat"],
+        "Imperfet": ["estava", "estaves", "estava", "estàvem", "estàveu", "estaven"],
+        "Futur": ["estaré", "estaràs", "estarà", "estarem", "estareu", "estaran"],
+        "Condicional": ["estaria", "estaries", "estaria", "estaríem", "estaríeu", "estarien"],
+        "Subjuntiu present": ["estigui", "estiguis", "estigui", "estiguem", "estigueu", "estiguin"],
+        "Imperatiu": ["—", "estigues", "estigui", "estiguem", "estigueu", "estiguin"]
+      }
+    },
+    {
+      "infinitive": "haver",
+      "es": "haber / tener que (haver de)",
+      "group": "2a conjugació · Irregular · Auxiliar",
+      "participle": "hagut / haguda",
+      "gerund": "havent",
+      "note": "Triple función clave: 1) auxiliar de tiempos compuestos (he anat); 2) obligación personal «haver de + infinitiu» (he de marxar, nunca *tenir que); 3) existencia impersonal con «hi» (hi ha, hi havia, hi haurà). No se usa en imperativo.",
+      "example": "Avui hem d'anar al CAP abans de les dotze perquè hi ha molta cua.",
+      "exampleEs": "Hoy tenemos que ir al ambulatorio antes de las doce porque hay mucha cola.",
+      "tenses": {
+        "Present": ["he", "has", "ha", "hem", "heu", "han"],
+        "Passat perifràstic": ["vaig haver", "vas haver", "va haver", "vam haver", "vau haver", "van haver"],
+        "Perfet": ["he hagut", "has hagut", "ha hagut", "hem hagut", "heu hagut", "han hagut"],
+        "Imperfet": ["havia", "havies", "havia", "havíem", "havíeu", "havien"],
+        "Futur": ["hauré", "hauràs", "haurà", "haurem", "haureu", "hauran"],
+        "Condicional": ["hauria", "hauries", "hauria", "hauríem", "hauríeu", "haurien"],
+        "Subjuntiu present": ["hagi", "hagis", "hagi", "hàgim", "hàgiu", "hagin"],
+        "Imperatiu": ["—", "—", "—", "—", "—", "—"]
+      }
+    },
+    {
+      "infinitive": "tenir",
+      "es": "tener",
+      "group": "2a conjugació · Irregular",
+      "participle": "tingut / tinguda",
+      "gerund": "tenint",
+      "note": "Conserva el acento diacrítico oficial en la 3a pers. sg. del presente «té» (frente a «te», infusión o pronombre). Atención: NUNCA se usa «*tenir que» para expresar obligación; en catalán se usa «haver de».",
+      "example": "Aquesta tarda tinc una reunió important, però demà tindré temps lliure.",
+      "exampleEs": "Esta tarde tengo una reunión importante, pero mañana tendré tiempo libre.",
+      "tenses": {
+        "Present": ["tinc", "tens", "té", "tenim", "teniu", "tenen"],
+        "Passat perifràstic": ["vaig tenir", "vas tenir", "va tenir", "vam tenir", "vau tenir", "van tenir"],
+        "Perfet": ["he tingut", "has tingut", "ha tingut", "hem tingut", "heu tingut", "han tingut"],
+        "Imperfet": ["tenia", "tenies", "tenia", "teníem", "teníeu", "tenien"],
+        "Futur": ["tindré", "tindràs", "tindrà", "tindrem", "tindreu", "tindran"],
+        "Condicional": ["tindria", "tindries", "tindria", "tindríem", "tindríeu", "tindrien"],
+        "Subjuntiu present": ["tingui", "tinguis", "tingui", "tinguem", "tingueu", "tinguin"],
+        "Imperatiu": ["—", "tingues", "tingui", "tinguem", "tingueu", "tinguin"]
+      }
+    },
+    {
+      "infinitive": "fer",
+      "es": "hacer",
+      "group": "2a conjugació · Irregular",
+      "participle": "fet / feta",
+      "gerund": "fent",
+      "note": "Muy productivo en locuciones cotidianas que en español usan otros verbos: «fer un cafè» (tomar un café), «fer tard» (llegar tarde), «fer vacances» (estar de vacaciones), «fer calor». Atento a los acentos abiertos de «fèiem, fèieu».",
+      "example": "Vols que fem un cafè ràpid abans que comenci la classe?",
+      "exampleEs": "¿Quieres que tomemos un café rápido antes de que empiece la clase?",
+      "tenses": {
+        "Present": ["faig", "fas", "fa", "fem", "feu", "fan"],
+        "Passat perifràstic": ["vaig fer", "vas fer", "va fer", "vam fer", "vau fer", "van fer"],
+        "Perfet": ["he fet", "has fet", "ha fet", "hem fet", "heu fet", "han fet"],
+        "Imperfet": ["feia", "feies", "feia", "fèiem", "fèieu", "feien"],
+        "Futur": ["faré", "faràs", "farà", "farem", "fareu", "faran"],
+        "Condicional": ["faria", "faries", "faria", "faríem", "faríeu", "farien"],
+        "Subjuntiu present": ["faci", "facis", "faci", "fem", "feu", "facin"],
+        "Imperatiu": ["—", "fes", "faci", "fem", "feu", "facin"]
+      }
+    },
+    {
+      "infinitive": "anar",
+      "es": "ir",
+      "group": "1a conjugació · Irregular",
+      "participle": "anat / anada",
+      "gerund": "anant",
+      "note": "Cuidado doble: 1) «vaig + infinitiu» forma el PASADO perifrástico (vaig parlar = hablé), NO el futuro cercano del español; 2) según la normativa IEC post-2016, el imperativo «ves» se escribe SIN acento diacrítico.",
+      "example": "Dissabte passat vam anar a caminar per Collserola i demà anirem a la platja.",
+      "exampleEs": "El sábado pasado fuimos a caminar por Collserola y mañana iremos a la playa.",
+      "tenses": {
+        "Present": ["vaig", "vas", "va", "anem", "aneu", "van"],
+        "Passat perifràstic": ["vaig anar", "vas anar", "va anar", "vam anar", "vau anar", "van anar"],
+        "Perfet": ["he anat", "has anat", "ha anat", "hem anat", "heu anat", "han anat"],
+        "Imperfet": ["anava", "anaves", "anava", "anàvem", "anàveu", "anaven"],
+        "Futur": ["aniré", "aniràs", "anirà", "anirem", "anireu", "aniran"],
+        "Condicional": ["aniria", "aniries", "aniria", "aniríem", "aniríeu", "anirien"],
+        "Subjuntiu present": ["vagi", "vagis", "vagi", "anem", "aneu", "vagin"],
+        "Imperatiu": ["—", "ves", "vagi", "anem", "aneu", "vagin"]
+      }
+    },
+    {
+      "infinitive": "venir",
+      "es": "venir",
+      "group": "3a conjugació · Irregular",
+      "participle": "vingut / vinguda",
+      "gerund": "venint",
+      "note": "Normativa IEC post-2016: «vens» y «venen» ya NO llevan acento diacrítico. En imperativo, 2a sg. es «vine» y 2a pl. es «veniu». Como en español, «venir» indica movimiento hacia donde está el hablante o su interlocutor.",
+      "example": "Si vens a sopar divendres, porta alguna cosa per picar i jo faré l'amanida.",
+      "exampleEs": "Si vienes a cenar el viernes, trae algo para picar y yo haré la ensalada.",
+      "tenses": {
+        "Present": ["vinc", "vens", "ve", "venim", "veniu", "venen"],
+        "Passat perifràstic": ["vaig venir", "vas venir", "va venir", "vam venir", "vau venir", "van venir"],
+        "Perfet": ["he vingut", "has vingut", "ha vingut", "hem vingut", "heu vingut", "han vingut"],
+        "Imperfet": ["venia", "venies", "venia", "veníem", "veníeu", "venien"],
+        "Futur": ["vindré", "vindràs", "vindrà", "vindrem", "vindreu", "vindran"],
+        "Condicional": ["vindria", "vindries", "vindria", "vindríem", "vindríeu", "vindrien"],
+        "Subjuntiu present": ["vingui", "vinguis", "vingui", "vinguem", "vingueu", "vinguin"],
+        "Imperatiu": ["—", "vine", "vingui", "vinguem", "veniu", "vinguin"]
+      }
+    },
+    {
+      "infinitive": "dir",
+      "es": "decir / llamarse (dir-se)",
+      "group": "2a conjugació (-ir) · Irregular",
+      "participle": "dit / dita",
+      "gerund": "dient",
+      "note": "Además de «decir», su forma pronominal «dir-se» es el verbo estándar para el nombre propio (Em dic Marta, Com es diu aquest carrer?), nunca «*cridar-se». Ojo con el acento grave en «dèiem, dèieu».",
+      "example": "Digues-me a quina hora arribes a Sants i et vindré a buscar.",
+      "exampleEs": "Dime a qué hora llegas a Sants y te vendré a buscar.",
+      "tenses": {
+        "Present": ["dic", "dius", "diu", "diem", "dieu", "diuen"],
+        "Passat perifràstic": ["vaig dir", "vas dir", "va dir", "vam dir", "vau dir", "van dir"],
+        "Perfet": ["he dit", "has dit", "ha dit", "hem dit", "heu dit", "han dit"],
+        "Imperfet": ["deia", "deies", "deia", "dèiem", "dèieu", "deien"],
+        "Futur": ["diré", "diràs", "dirà", "direm", "direu", "diran"],
+        "Condicional": ["diria", "diries", "diria", "diríem", "diríeu", "dirien"],
+        "Subjuntiu present": ["digui", "diguis", "digui", "diguem", "digueu", "diguin"],
+        "Imperatiu": ["—", "digues", "digui", "diguem", "digueu", "diguin"]
+      }
+    },
+    {
+      "infinitive": "voler",
+      "es": "querer (desear)",
+      "group": "2a conjugació · Irregular",
+      "participle": "volgut / volguda",
+      "gerund": "volent",
+      "note": "Trampa ES→CA fundamental: «voler» solo significa «querer / desear una cosa o acción». Para querer o amar a una persona se usa «estimar» (T'estimo, nunca *Et vull). La 1a sg. «vull» termina en palatal [ʎ].",
+      "example": "Voldria una barra de pa de pagès i dos croissants de mantega, si us plau.",
+      "exampleEs": "Querría una barra de pan de payés y dos cruasanes de mantequilla, por favor.",
+      "tenses": {
+        "Present": ["vull", "vols", "vol", "volem", "voleu", "volen"],
+        "Passat perifràstic": ["vaig voler", "vas voler", "va voler", "vam voler", "vau voler", "van voler"],
+        "Perfet": ["he volgut", "has volgut", "ha volgut", "hem volgut", "heu volgut", "han volgut"],
+        "Imperfet": ["volia", "volies", "volia", "volíem", "volíeu", "volien"],
+        "Futur": ["voldré", "voldràs", "voldrà", "voldrem", "voldreu", "voldran"],
+        "Condicional": ["voldria", "voldries", "voldria", "voldríem", "voldríeu", "voldrien"],
+        "Subjuntiu present": ["vulgui", "vulguis", "vulgui", "vulguem", "vulgueu", "vulguin"],
+        "Imperatiu": ["—", "vulgues", "vulgui", "vulguem", "vulgueu", "vulguin"]
+      }
+    },
+    {
+      "infinitive": "poder",
+      "es": "poder",
+      "group": "2a conjugació · Irregular",
+      "participle": "pogut / poguda",
+      "gerund": "podent",
+      "note": "En presente cambia a velar en 1a sg. (puc) y NO diptonga en el resto (pots, pot, podem, podeu, poden). El condicional «podries / podria» es la fórmula reina de cortesía en Cataluña.",
+      "example": "Em podries passar el PDF del contracte quan puguis?",
+      "exampleEs": "¿Me podrías pasar el PDF del contrato cuando puedas?",
+      "tenses": {
+        "Present": ["puc", "pots", "pot", "podem", "podeu", "poden"],
+        "Passat perifràstic": ["vaig poder", "vas poder", "va poder", "vam poder", "vau poder", "van poder"],
+        "Perfet": ["he pogut", "has pogut", "ha pogut", "hem pogut", "heu pogut", "han pogut"],
+        "Imperfet": ["podia", "podies", "podia", "podíem", "podíeu", "podien"],
+        "Futur": ["podré", "podràs", "podrà", "podrem", "podreu", "podran"],
+        "Condicional": ["podria", "podries", "podria", "podríem", "podríeu", "podrien"],
+        "Subjuntiu present": ["pugui", "puguis", "pugui", "puguem", "pugueu", "puguin"],
+        "Imperatiu": ["—", "pugues", "pugui", "puguem", "pugueu", "puguin"]
+      }
+    },
+    {
+      "infinitive": "saber",
+      "es": "saber",
+      "group": "2a conjugació · Irregular",
+      "participle": "sabut / sabuda",
+      "gerund": "sabent",
+      "note": "«sé» conserva el acento diacrítico oficial (frente al pronombre «se»). Atención al subjuntivo esdrújulo y muy irregular: «sàpiga, sàpigues, sàpiga, sapiguem, sapigueu, sàpiguen». Para «no lo sé» se usa el neutro «ho»: «No ho sé».",
+      "example": "No ho sé segur, però quan ho sàpiga t'envio un missatge de seguida.",
+      "exampleEs": "No lo sé seguro, pero cuando lo sepa te envío un mensaje enseguida.",
+      "tenses": {
+        "Present": ["sé", "saps", "sap", "sabem", "sabeu", "saben"],
+        "Passat perifràstic": ["vaig saber", "vas saber", "va saber", "vam saber", "vau saber", "van saber"],
+        "Perfet": ["he sabut", "has sabut", "ha sabut", "hem sabut", "heu sabut", "han sabut"],
+        "Imperfet": ["sabia", "sabies", "sabia", "sabíem", "sabíeu", "sabien"],
+        "Futur": ["sabré", "sabràs", "sabrà", "sabrem", "sabreu", "sabran"],
+        "Condicional": ["sabria", "sabries", "sabria", "sabríem", "sabríeu", "sabrien"],
+        "Subjuntiu present": ["sàpiga", "sàpigues", "sàpiga", "sapiguem", "sapigueu", "sàpiguen"],
+        "Imperatiu": ["—", "sàpigues", "sàpiga", "sapiguem", "sapigueu", "sàpiguen"]
+      }
+    },
+    {
+      "infinitive": "veure",
+      "es": "ver",
+      "group": "2a conjugació · Irregular",
+      "participle": "vist / vista",
+      "gerund": "veient",
+      "note": "Participio irregular «vist / vista». En imperfecto lleva acento grave en «vèiem, vèieu». En catalán cotidiano, «veure-hi» con el pronombre «hi» significa tener capacidad visual (Sense ulleres no hi veig gens).",
+      "example": "Ahir vam veure una pel·lícula en versió original als cinemes Verdi.",
+      "exampleEs": "Ayer vimos una película en versión original en los cines Verdi.",
+      "tenses": {
+        "Present": ["veig", "veus", "veu", "veiem", "veieu", "veuen"],
+        "Passat perifràstic": ["vaig veure", "vas veure", "va veure", "vam veure", "vau veure", "van veure"],
+        "Perfet": ["he vist", "has vist", "ha vist", "hem vist", "heu vist", "han vist"],
+        "Imperfet": ["veia", "veies", "veia", "vèiem", "vèieu", "veien"],
+        "Futur": ["veuré", "veuràs", "veurà", "veurem", "veureu", "veuran"],
+        "Condicional": ["veuria", "veuries", "veuria", "veuríem", "veuríeu", "veurien"],
+        "Subjuntiu present": ["vegi", "vegis", "vegi", "vegem", "vegeu", "vegin"],
+        "Imperatiu": ["—", "veges", "vegi", "vegem", "vegeu", "vegin"]
+      }
+    },
+    {
+      "infinitive": "prendre",
+      "es": "tomar / coger",
+      "group": "2a conjugació · Irregular",
+      "participle": "pres / presa",
+      "gerund": "prenent",
+      "note": "Se usa para bebidas/comidas (prendre un te), decisiones (prendre una decisió) o transporte (també «agafar el metro»). Evita el castellanismo «*tomar». El participio es «pres / presa» y el imperativo plural es «preneu».",
+      "example": "Què prens per esmorzar, un tallat amb llet de civada o una infusió?",
+      "exampleEs": "¿Qué tomas para desayunar, un cortado con leche de avena o una infusión?",
+      "tenses": {
+        "Present": ["prenc", "prens", "pren", "prenem", "preneu", "prenen"],
+        "Passat perifràstic": ["vaig prendre", "vas prendre", "va prendre", "vam prendre", "vau prendre", "van prendre"],
+        "Perfet": ["he pres", "has pres", "ha pres", "hem pres", "heu pres", "han pres"],
+        "Imperfet": ["prenia", "prenies", "prenia", "preníem", "preníeu", "prenien"],
+        "Futur": ["prendré", "prendràs", "prendrà", "prendrem", "prendreu", "prendran"],
+        "Condicional": ["prendria", "prendries", "prendria", "prendríem", "prendríeu", "prendrien"],
+        "Subjuntiu present": ["prengui", "prenguis", "prengui", "prenguem", "prengueu", "prenguin"],
+        "Imperatiu": ["—", "pren", "prengui", "prenguem", "preneu", "prenguin"]
+      }
+    },
+    {
+      "infinitive": "escriure",
+      "es": "escribir",
+      "group": "2a conjugació · Irregular",
+      "participle": "escrit / escrita",
+      "gerund": "escrivint",
+      "note": "Patrón paralelo a «viure» en presente e imperfecto (escric, escrius, escrivim, escrivia), pero con subjuntivo en -g- (escrigui) y participio irregular «escrit / escrita». Imperativo de vosaltres: «escriviu».",
+      "example": "T'escric un correu aquesta tarda amb tots els detalls del pressupost.",
+      "exampleEs": "Te escribo un correo esta tarde con todos los detalles del presupuesto.",
+      "tenses": {
+        "Present": ["escric", "escrius", "escriu", "escrivim", "escriviu", "escriuen"],
+        "Passat perifràstic": ["vaig escriure", "vas escriure", "va escriure", "vam escriure", "vau escriure", "van escriure"],
+        "Perfet": ["he escrit", "has escrit", "ha escrit", "hem escrit", "heu escrit", "han escrit"],
+        "Imperfet": ["escrivia", "escrivies", "escrivia", "escrivíem", "escrivíeu", "escrivien"],
+        "Futur": ["escriuré", "escriuràs", "escriurà", "escriurem", "escriureu", "escriuran"],
+        "Condicional": ["escriuria", "escriuries", "escriuria", "escriuríem", "escriuríeu", "escriurien"],
+        "Subjuntiu present": ["escrigui", "escriguis", "escrigui", "escriguem", "escrigueu", "escriguin"],
+        "Imperatiu": ["—", "escriu", "escrigui", "escriguem", "escriviu", "escriguin"]
+      }
+    },
+    {
+      "infinitive": "obrir",
+      "es": "abrir",
+      "group": "3a conjugació (-ir) · Pura · Participi irregular",
+      "participle": "obert / oberta",
+      "gerund": "obrint",
+      "note": "Verbo puro (sin -eix-) que añade vocal de apoyo -e en 2a y 3a sg. (obres, obre) para pronunciar el grupo br-. En catalán central la o- inicial átona suena [u] (obrim [uˈβɾim]), y el participio es irregular: «obert / oberta».",
+      "example": "La biblioteca del barri obre a les deu i tanca a dos quarts de nou.",
+      "exampleEs": "La biblioteca del barrio abre a las diez y cierra a las ocho y media.",
+      "tenses": {
+        "Present": ["obro", "obres", "obre", "obrim", "obriu", "obren"],
+        "Passat perifràstic": ["vaig obrir", "vas obrir", "va obrir", "vam obrir", "vau obrir", "van obrir"],
+        "Perfet": ["he obert", "has obert", "ha obert", "hem obert", "heu obert", "han obert"],
+        "Imperfet": ["obria", "obries", "obria", "obríem", "obríeu", "obrien"],
+        "Futur": ["obriré", "obriràs", "obrirà", "obrirem", "obrireu", "obriran"],
+        "Condicional": ["obriria", "obriries", "obriria", "obriríem", "obriríeu", "obririen"],
+        "Subjuntiu present": ["obri", "obris", "obri", "obrim", "obriu", "obrin"],
+        "Imperatiu": ["—", "obre", "obri", "obrim", "obriu", "obrin"]
+      }
+    },
+    {
+      "infinitive": "sortir",
+      "es": "salir",
+      "group": "3a conjugació (-ir) · Pura (alternança o/u)",
+      "participle": "sortit / sortida",
+      "gerund": "sortint",
+      "note": "Alterna gráficamente «u» cuando la raíz es tónica (surto, surts, surt, surten, surti) y «o» cuando es átona (sortim, sortiu, sortia, sortiré), aunque en catalán central la o átona ya suena [u]. Nunca digas *salir.",
+      "example": "El tren cap a Girona surt de l'estació de Sants d'aquí a deu minuts.",
+      "exampleEs": "El tren hacia Girona sale de la estación de Sants dentro de diez minutos.",
+      "tenses": {
+        "Present": ["surto", "surts", "surt", "sortim", "sortiu", "surten"],
+        "Passat perifràstic": ["vaig sortir", "vas sortir", "va sortir", "vam sortir", "vau sortir", "van sortir"],
+        "Perfet": ["he sortit", "has sortit", "ha sortit", "hem sortit", "heu sortit", "han sortit"],
+        "Imperfet": ["sortia", "sorties", "sortia", "sortíem", "sortíeu", "sortien"],
+        "Futur": ["sortiré", "sortiràs", "sortirà", "sortirem", "sortireu", "sortiran"],
+        "Condicional": ["sortiria", "sortiries", "sortiria", "sortiríem", "sortiríeu", "sortirien"],
+        "Subjuntiu present": ["surti", "surtis", "surti", "sortim", "sortiu", "surtin"],
+        "Imperatiu": ["—", "surt", "surti", "sortim", "sortiu", "surtin"]
+      }
+    },
+    {
+      "infinitive": "portar",
+      "es": "llevar / traer",
+      "group": "1a conjugació (-ar) · Regular",
+      "participle": "portat / portada",
+      "gerund": "portant",
+      "note": "Cubre tanto «llevar» como «traer» según el contexto (Aquesta tarda et porto els documents; Sempre porto el paraigua). No confundas con «treure» (que significa «sacar», NO «traer»).",
+      "example": "Porta una jaqueta fina perquè al vespre refresca a prop del mar.",
+      "exampleEs": "Lleva una chaqueta fina porque al anochecer refresca cerca del mar.",
+      "tenses": {
+        "Present": ["porto", "portes", "porta", "portem", "porteu", "porten"],
+        "Passat perifràstic": ["vaig portar", "vas portar", "va portar", "vam portar", "vau portar", "van portar"],
+        "Perfet": ["he portat", "has portat", "ha portat", "hem portat", "heu portat", "han portat"],
+        "Imperfet": ["portava", "portaves", "portava", "portàvem", "portàveu", "portaven"],
+        "Futur": ["portaré", "portaràs", "portarà", "portarem", "portareu", "portaran"],
+        "Condicional": ["portaria", "portaries", "portaria", "portaríem", "portaríeu", "portarien"],
+        "Subjuntiu present": ["porti", "portis", "porti", "portem", "porteu", "portin"],
+        "Imperatiu": ["—", "porta", "porti", "portem", "porteu", "portin"]
+      }
+    },
+    {
+      "infinitive": "donar",
+      "es": "dar",
+      "group": "1a conjugació (-ar) · Regular",
+      "participle": "donat / donada",
+      "gerund": "donant",
+      "note": "Normativa IEC post-2016: «dones, dona, donen» se escriben SIN acento diacrítico (se distinguen de «dona» = mujer por contexto). Evita el calco «*donar-se compte»; lo genuino en catalán es «adonar-se'n».",
+      "example": "Em dones el número de telèfon del lampista que em vas recomanar?",
+      "exampleEs": "¿Me das el número de teléfono del fontanero que me recomendaste?",
+      "tenses": {
+        "Present": ["dono", "dones", "dona", "donem", "doneu", "donen"],
+        "Passat perifràstic": ["vaig donar", "vas donar", "va donar", "vam donar", "vau donar", "van donar"],
+        "Perfet": ["he donat", "has donat", "ha donat", "hem donat", "heu donat", "han donat"],
+        "Imperfet": ["donava", "donaves", "donava", "donàvem", "donàveu", "donaven"],
+        "Futur": ["donaré", "donaràs", "donarà", "donarem", "donareu", "donaran"],
+        "Condicional": ["donaria", "donaries", "donaria", "donaríem", "donaríeu", "donarien"],
+        "Subjuntiu present": ["doni", "donis", "doni", "donem", "doneu", "donin"],
+        "Imperatiu": ["—", "dona", "doni", "donem", "doneu", "donin"]
+      }
+    },
+    {
+      "infinitive": "posar",
+      "es": "poner",
+      "group": "1a conjugació (-ar) · Regular",
+      "participle": "posat / posada",
+      "gerund": "posant",
+      "note": "Verbo comodín muy frecuente en tiendas y bares (Em posa un cafè amb llet, si us plau?) y en expresiones cotidianas como «posar-se les piles» o «posar la rentadora». La -s- entre vocales suena sonora [z].",
+      "example": "He posat les claus damunt de la taula de l'entrada perquè no les perdis.",
+      "exampleEs": "He puesto las llaves encima de la mesa de la entrada para que no las pierdas.",
+      "tenses": {
+        "Present": ["poso", "poses", "posa", "posem", "poseu", "posen"],
+        "Passat perifràstic": ["vaig posar", "vas posar", "va posar", "vam posar", "vau posar", "van posar"],
+        "Perfet": ["he posat", "has posat", "ha posat", "hem posat", "heu posat", "han posat"],
+        "Imperfet": ["posava", "posaves", "posava", "posàvem", "posàveu", "posaven"],
+        "Futur": ["posaré", "posaràs", "posarà", "posarem", "posareu", "posaran"],
+        "Condicional": ["posaria", "posaries", "posaria", "posaríem", "posaríeu", "posarien"],
+        "Subjuntiu present": ["posi", "posis", "posi", "posem", "poseu", "posin"],
+        "Imperatiu": ["—", "posa", "posi", "posem", "poseu", "posin"]
+      }
+    },
+    {
+      "infinitive": "trobar",
+      "es": "encontrar / opinar",
+      "group": "1a conjugació (-ar) · Regular",
+      "participle": "trobat / trobada",
+      "gerund": "trobant",
+      "note": "Además de «encontrar», se usa constantemente para opinar (Trobo que aquest bar és molt tranquil) y en forma pronominal para reunirse (Ens trobem a la sortida del metro) o sentirse (Em trobo una mica refredat).",
+      "example": "Ens trobem a les set a la boca del metro de Diagonal?",
+      "exampleEs": "¿Nos encontramos a las siete en la salida del metro de Diagonal?",
+      "tenses": {
+        "Present": ["trobo", "trobes", "troba", "trobem", "trobeu", "troben"],
+        "Passat perifràstic": ["vaig trobar", "vas trobar", "va trobar", "vam trobar", "vau trobar", "van trobar"],
+        "Perfet": ["he trobat", "has trobat", "ha trobat", "hem trobat", "heu trobat", "han trobat"],
+        "Imperfet": ["trobava", "trobaves", "trobava", "trobàvem", "trobàveu", "trobaven"],
+        "Futur": ["trobaré", "trobaràs", "trobarà", "trobarem", "trobareu", "trobaran"],
+        "Condicional": ["trobaria", "trobaries", "trobaria", "trobaríem", "trobaríeu", "trobarien"],
+        "Subjuntiu present": ["trobi", "trobis", "trobi", "trobem", "trobeu", "trobin"],
+        "Imperatiu": ["—", "troba", "trobi", "trobem", "trobeu", "trobin"]
+      }
+    },
+    {
+      "infinitive": "arribar",
+      "es": "llegar",
+      "group": "1a conjugació (-ar) · Regular",
+      "participle": "arribat / arribada",
+      "gerund": "arribant",
+      "note": "Totalmente regular en -ar. Para preguntar cómo llegar a un sitio en Barcelona se usa con «a» o con el pronombre «hi» (Com s'hi arriba amb metro?).",
+      "example": "Si agafem la línia groga, arribarem a la Barceloneta en quinze minuts.",
+      "exampleEs": "Si cogemos la línea amarilla, llegaremos a la Barceloneta en quince minutos.",
+      "tenses": {
+        "Present": ["arribo", "arribes", "arriba", "arribem", "arribeu", "arriben"],
+        "Passat perifràstic": ["vaig arribar", "vas arribar", "va arribar", "vam arribar", "vau arribar", "van arribar"],
+        "Perfet": ["he arribat", "has arribat", "ha arribat", "hem arribat", "heu arribat", "han arribat"],
+        "Imperfet": ["arribava", "arribaves", "arribava", "arribàvem", "arribàveu", "arribaven"],
+        "Futur": ["arribaré", "arribaràs", "arribarà", "arribarem", "arribareu", "arribaran"],
+        "Condicional": ["arribaria", "arribaries", "arribaria", "arribaríem", "arribaríeu", "arribarien"],
+        "Subjuntiu present": ["arribi", "arribis", "arribi", "arribem", "arribeu", "arribin"],
+        "Imperatiu": ["—", "arriba", "arribi", "arribem", "arribeu", "arribin"]
+      }
+    },
+    {
+      "infinitive": "quedar",
+      "es": "quedar / quedarse (quedar-se)",
+      "group": "1a conjugació (-ar) · Regular",
+      "participle": "quedat / quedada",
+      "gerund": "quedant",
+      "note": "Funciona como en español: «quedar amb algú» (citarse), «quedar» (sobrar o estar situado: Encara queda pa) y «quedar-se» (permanecer en un lugar: Em quedo a casa). Ojo con el pronombre «en» cuando falta o sobra algo (No en queda gens).",
+      "example": "Hem quedat amb l'Oriol a dos quarts de vuit davant de la llibreria.",
+      "exampleEs": "Hemos quedado con Oriol a las siete y media delante de la librería.",
+      "tenses": {
+        "Present": ["quedo", "quedes", "queda", "quedem", "quedeu", "queden"],
+        "Passat perifràstic": ["vaig quedar", "vas quedar", "va quedar", "vam quedar", "vau quedar", "van quedar"],
+        "Perfet": ["he quedat", "has quedat", "ha quedat", "hem quedat", "heu quedat", "han quedat"],
+        "Imperfet": ["quedava", "quedaves", "quedava", "quedàvem", "quedàveu", "quedaven"],
+        "Futur": ["quedaré", "quedaràs", "quedarà", "quedarem", "quedareu", "quedaran"],
+        "Condicional": ["quedaria", "quedaries", "quedaria", "quedaríem", "quedaríeu", "quedarien"],
+        "Subjuntiu present": ["quedi", "quedis", "quedi", "quedem", "quedeu", "quedin"],
+        "Imperatiu": ["—", "queda", "quedi", "quedem", "quedeu", "quedin"]
+      }
+    },
+    {
+      "infinitive": "agradar",
+      "es": "gustar",
+      "group": "1a conjugació (-ar) · Regular",
+      "participle": "agradat / agradada",
+      "gerund": "agradant",
+      "note": "Igual que «gustar» en español, en el día a día se usa sobre todo en 3a persona (agrada / agraden) con pronombres de complemento indirecto (m', t', li, ens, us, els). Nunca uses el calco «*gustar».",
+      "example": "M'agrada molt passejar pel parc de la Ciutadella els diumenges al matí.",
+      "exampleEs": "Me gusta mucho pasear por el parque de la Ciutadella los domingos por la mañana.",
+      "tenses": {
+        "Present": ["agrado", "agrades", "agrada", "agradem", "agradeu", "agraden"],
+        "Passat perifràstic": ["vaig agradar", "vas agradar", "va agradar", "vam agradar", "vau agradar", "van agradar"],
+        "Perfet": ["he agradat", "has agradat", "ha agradat", "hem agradat", "heu agradat", "han agradat"],
+        "Imperfet": ["agradava", "agradaves", "agradava", "agradàvem", "agradàveu", "agradaven"],
+        "Futur": ["agradaré", "agradaràs", "agradarà", "agradarem", "agradareu", "agradaran"],
+        "Condicional": ["agradaria", "agradaries", "agradaria", "agradaríem", "agradaríeu", "agradarien"],
+        "Subjuntiu present": ["agradi", "agradis", "agradi", "agradem", "agradeu", "agradin"],
+        "Imperatiu": ["—", "agrada", "agradi", "agradem", "agradeu", "agradin"]
+      }
+    },
+    {
+      "infinitive": "caldre",
+      "es": "hacer falta / ser necesario",
+      "group": "2a conjugació · Irregular · Impersonal (3a pers.)",
+      "participle": "calgut / calguda",
+      "gerund": "calent (rar)",
+      "note": "Verbo defectivo e impersonal: solo se conjuga en 3a persona (singular «cal» y plural «calen») y carece de imperativo. Es la forma más natural de expresar necesidad general o «no hace falta» (No cal que vinguis; Cal portar el DNI).",
+      "example": "No cal que portis res al sopar, però caldrà reservar taula abans de divendres.",
+      "exampleEs": "No hace falta que traigas nada a la cena, pero hará falta reservar mesa antes del viernes.",
+      "tenses": {
+        "Present": ["—", "—", "cal", "—", "—", "calen"],
+        "Passat perifràstic": ["—", "—", "va caldre", "—", "—", "van caldre"],
+        "Perfet": ["—", "—", "ha calgut", "—", "—", "han calgut"],
+        "Imperfet": ["—", "—", "calia", "—", "—", "calien"],
+        "Futur": ["—", "—", "caldrà", "—", "—", "caldran"],
+        "Condicional": ["—", "—", "caldria", "—", "—", "caldrien"],
+        "Subjuntiu present": ["—", "—", "calgui", "—", "—", "calguin"],
+        "Imperatiu": ["—", "—", "—", "—", "—", "—"]
+      }
+    },
+    {
+      "infinitive": "conèixer",
+      "es": "conocer",
+      "group": "2a conjugació · Irregular",
+      "participle": "conegut / coneguda",
+      "gerund": "coneixent",
+      "note": "En catalán central lleva acento grave (conèixer) porque la è es abierta [ɛ]. La -ix- suena [ʃ] (como «sh» inglesa). A diferencia del español, NO lleva «a» ante complemento directo de persona (Conec la Laia, nunca *Conec a la Laia).",
+      "example": "Coneixes algun bon restaurant de cuina catalana prop de l'Eixample?",
+      "exampleEs": "¿Conoces algún buen restaurante de cocina catalana cerca del Eixample?",
+      "tenses": {
+        "Present": ["conec", "coneixes", "coneix", "coneixem", "coneixeu", "coneixen"],
+        "Passat perifràstic": ["vaig conèixer", "vas conèixer", "va conèixer", "vam conèixer", "vau conèixer", "van conèixer"],
+        "Perfet": ["he conegut", "has conegut", "ha conegut", "hem conegut", "heu conegut", "han conegut"],
+        "Imperfet": ["coneixia", "coneixies", "coneixia", "coneixíem", "coneixíeu", "coneixien"],
+        "Futur": ["coneixeré", "coneixeràs", "coneixerà", "coneixerem", "coneixereu", "coneixeran"],
+        "Condicional": ["coneixeria", "coneixeries", "coneixeria", "coneixeríem", "coneixeríeu", "coneixerien"],
+        "Subjuntiu present": ["conegui", "coneguis", "conegui", "coneguem", "conegueu", "coneguin"],
+        "Imperatiu": ["—", "coneix", "conegui", "coneguem", "coneixeu", "coneguin"]
+      }
+    },
+    {
+      "infinitive": "creure",
+      "es": "creer",
+      "group": "2a conjugació · Irregular",
+      "participle": "cregut / creguda",
+      "gerund": "creient",
+      "note": "En forma afirmativa rige indicativo (Crec que vindrà), pero en forma negativa exige subjuntivo (No crec que vingui). Fíjate en el acento grave de «crèiem, crèieu» y en el pronombre neutro en «No m'ho crec».",
+      "example": "Crec que demà plourà, però no crec que suspenguin el concert.",
+      "exampleEs": "Creo que mañana lloverá, pero no creo que suspendan el concierto.",
+      "tenses": {
+        "Present": ["crec", "creus", "creu", "creiem", "creieu", "creuen"],
+        "Passat perifràstic": ["vaig creure", "vas creure", "va creure", "vam creure", "vau creure", "van creure"],
+        "Perfet": ["he cregut", "has cregut", "ha cregut", "hem cregut", "heu cregut", "han cregut"],
+        "Imperfet": ["creia", "creies", "creia", "crèiem", "crèieu", "creien"],
+        "Futur": ["creuré", "creuràs", "creurà", "creurem", "creureu", "creuran"],
+        "Condicional": ["creuria", "creuries", "creuria", "creuríem", "creuríeu", "creurien"],
+        "Subjuntiu present": ["cregui", "creguis", "cregui", "creguem", "cregueu", "creguin"],
+        "Imperatiu": ["—", "creu", "cregui", "creguem", "creieu", "creguin"]
+      }
+    }
+  ]
+}

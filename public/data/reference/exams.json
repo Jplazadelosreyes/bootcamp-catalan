@@ -1,0 +1,858 @@
+{
+  "exams": [
+    {
+      "id": "placement",
+      "shortTitle": "Test Diagnóstico",
+      "title": "Test Diagnóstico de Nivel (M0–B1)",
+      "description": "Evaluación progresiva de 16 preguntas (4 de base M0/A1, 6 de nivel A2 Bàsic y 6 de nivel B1 Elemental) con 4 pistas de audio. Al corregir, el sistema calcula automáticamente tu punto de partida ideal.",
+      "questions": [
+        {
+          "id": "pl-01",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha este pedido en un forn de pa de Barcelona. ¿Qué pide exactamente el cliente?",
+          "audioText": "Bon dia! Em posa dues barres de pa de pagès i un croissant de mantega, si us plau?",
+          "options": [
+            "Una barra de pan integral y dos cruasanes de chocolate",
+            "Dos barras de pan de payés y un cruasán de mantequilla",
+            "Dos cafés con leche y una tostada con mantequilla",
+            "Dos ensaimadas y una barra de pan de payés"
+          ],
+          "correctIndex": 1,
+          "explanation": "El cliente pide «dues barres de pa de pagès» (dos barras de pan de payés) y «un croissant de mantega» (un cruasán de mantequilla)."
+        },
+        {
+          "id": "pl-02",
+          "skill": "Gramática",
+          "question": "¿Cuál de estas frases aplica correctamente las reglas del apóstrofe del artículo definido?",
+          "options": [
+            "L'universitat és a prop de la plaça.",
+            "La hospital és a prop de l'universitat.",
+            "La universitat és a prop de l'hospital.",
+            "L'història de Barcelona és fascinant."
+          ],
+          "correctIndex": 2,
+          "explanation": "El artículo femenino «la» NO se apostrofa ante i-/u- átonas (la universitat, la història), mientras que el masculino «el» siempre se apostrofa ante vocal o h- (l'hospital)."
+        },
+        {
+          "id": "pl-03",
+          "skill": "Vocabulario",
+          "question": "Quedas con un amigo en Diagonal «a tres quarts de set». ¿A qué hora exacta debéis estar allí?",
+          "options": [
+            "A las 6:45",
+            "A las 7:45",
+            "A las 6:15",
+            "A las 7:15"
+          ],
+          "correctIndex": 0,
+          "explanation": "En el sistema catalán de las horas, los cuartos se cuentan hacia la hora siguiente: «tres quarts de set» son tres cuartos de la séptima hora, es decir, las 6:45."
+        },
+        {
+          "id": "pl-04",
+          "skill": "Contrastivo ES→CA",
+          "question": "Completa según la normativa IEC vigente: «Jo ___ de Xile, però la farmàcia ___ al carrer d'enfront.»",
+          "options": [
+            "sóc / està",
+            "estic / hi ha",
+            "soc / hi ha",
+            "soc / és"
+          ],
+          "correctIndex": 3,
+          "explanation": "Desde la reforma ortográfica de 2016 «soc» no lleva acento diacrítico; además, para ubicar lugares fijos el catalán usa «ser» (la farmàcia és al carrer d'enfront)."
+        },
+        {
+          "id": "pl-05",
+          "skill": "Gramática",
+          "question": "Quieres contar que ayer por la tarde fuiste al cine con unos amigos. ¿Qué frase es natural y normativa?",
+          "options": [
+            "Ahir a la tarda vaig a anar al cinema amb uns amics.",
+            "Ahir a la tarda vaig anar al cinema amb uns amics.",
+            "Ahir a la tarda he anat al cinema amb uns amics.",
+            "Ahir a la tarda aniré al cinema amb uns amics."
+          ],
+          "correctIndex": 1,
+          "explanation": "El pasado perifrástico se forma con «vaig + infinitiu» (sin preposición «a»). Con marcadores de pasado cerrado como «ahir» se usa siempre el perifrástico, no el perfecto."
+        },
+        {
+          "id": "pl-06",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha el aviso de megafonía del metro (TMB). ¿Qué información transmite?",
+          "audioText": "Atenció, usuaris de la línia tres del metro. Per una incidència tècnica a l'estació de Passeig de Gràcia, el servei circula amb retards d'uns deu minuts en direcció Trinitat Nova.",
+          "options": [
+            "La línea 3 está cerrada por obras todo el fin de semana.",
+            "El próximo tren hacia Zona Universitària tardará tres minutos.",
+            "Hay retrasos de unos diez minutos hacia Trinitat Nova por una incidencia en Passeig de Gràcia.",
+            "Hay que hacer transbordo obligatorio en Passeig de Gràcia hacia la línea 1."
+          ],
+          "correctIndex": 2,
+          "explanation": "El aviso indica «retards d'uns deu minuts en direcció Trinitat Nova» debido a «una incidència tècnica a l'estació de Passeig de Gràcia»."
+        },
+        {
+          "id": "pl-07",
+          "skill": "Contrastivo ES→CA",
+          "question": "¿Cómo expresas de forma genuina «Tenemos que comprar pan, pero no hace falta comprar leche»?",
+          "options": [
+            "Hem de comprar pa, però no cal comprar llet.",
+            "Tenim que comprar pa, però no fa falta comprar llet.",
+            "Tenim de comprar pa, però no calgui comprar llet.",
+            "Hem que comprar pa, però no necessita comprar llet."
+          ],
+          "correctIndex": 0,
+          "explanation": "La obligación personal se expresa con «haver de + infinitiu» (nunca el castellanismo *tenir que), y la ausencia de necesidad con el verbo impersonal «no cal»."
+        },
+        {
+          "id": "pl-08",
+          "skill": "Pronoms febles",
+          "question": "Completa la respuesta: «—Tens germans? —Sí, ___ tinc dos.»",
+          "options": [
+            "els",
+            "hi",
+            "ho",
+            "en"
+          ],
+          "correctIndex": 3,
+          "explanation": "Cuando un numeral o cuantificador aparece sin repetir el sustantivo, el catalán exige obligatoriamente el pronombre partitivo «en» (en tinc dos)."
+        },
+        {
+          "id": "pl-09",
+          "skill": "Vocabulario",
+          "question": "En un bar de Barcelona dices: «Em podria portar un got d'aigua i un tovalló, si us plau?». ¿Qué estás pidiendo?",
+          "options": [
+            "Una gota de agua y una toalla de baño",
+            "Un vaso de agua y una servilleta",
+            "Una jarra de agua y un mantel",
+            "Un vaso de agua y una cucharilla"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dos falsos amigos clásicos: «got» es vaso de beber (no gota) y «tovalló» es servilleta de mesa (toalla se dice «tovallola»)."
+        },
+        {
+          "id": "pl-10",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha el mensaje de voz de Marta. ¿A qué hora sale del trabajo y dónde propone quedar?",
+          "audioText": "Hola, Jordi! Soc la Marta. Aquesta tarda plego de l'oficina a dos quarts de sis. Si vols, podem quedar davant del mercat de Sant Antoni per fer un cafè.",
+          "options": [
+            "Sale a las 6:30 y propone cenar en Sant Antoni.",
+            "Sale a las 5:15 y propone hacer la compra en el mercado.",
+            "Sale a las 5:30 y propone tomar un café delante del mercado de Sant Antoni.",
+            "Sale a las 6:15 y propone verse en su oficina."
+          ],
+          "correctIndex": 2,
+          "explanation": "«Plegar» es salir del trabajo y «dos quarts de sis» equivale a las 5:30; propone quedar «davant del mercat de Sant Antoni per fer un cafè»."
+        },
+        {
+          "id": "pl-11",
+          "skill": "Gramática",
+          "question": "Completa con la forma verbal correcta: «Quan ___ a l'estació de Sants, truca'm perquè et vingui a buscar.»",
+          "options": [
+            "arribis",
+            "arribes",
+            "arribaràs",
+            "arribessis"
+          ],
+          "correctIndex": 0,
+          "explanation": "Las oraciones temporales con «quan» referidas al futuro exigen presente de subjuntivo en catalán: «quan arribis» (nunca futuro ni presente de indicativo)."
+        },
+        {
+          "id": "pl-12",
+          "skill": "Pronoms febles",
+          "question": "Sustituye «a la directora» y «això» en «Demà explicaré això a la directora». ¿Cuál es la combinación normativa?",
+          "options": [
+            "Demà s'ho explicaré.",
+            "Demà li'l explicaré.",
+            "Demà l'ho explicaré.",
+            "Demà li ho explicaré."
+          ],
+          "correctIndex": 3,
+          "explanation": "En catalán, el pronombre indirecto «li» no cambia a «se» al combinarse con el neutro «ho»: la combinación normativa es siempre «li ho»."
+        },
+        {
+          "id": "pl-13",
+          "skill": "Contrastivo ES→CA",
+          "question": "¿Cuál de estas frases NO contiene ningún error de preposición ni calco del español?",
+          "options": [
+            "Estic segur de que m'adonaré quan arribi.",
+            "Estic segur que me n'adonaré quan arribi.",
+            "Estic segur que em donaré compte quan arribi.",
+            "Estic segur en que me n'adonaré quan arribi."
+          ],
+          "correctIndex": 1,
+          "explanation": "Ante la conjunción «que», la preposición «de» cae (segur que, nunca *segur de que); además, «darse cuenta» en catalán genuino es «adonar-se'n»."
+        },
+        {
+          "id": "pl-14",
+          "skill": "Comprensión lectora",
+          "question": "Lee este aviso comunitario: «Us recordem que demà, de 9 a 13 h, s'aturarà el subministrament d'aigua per reparar una fuita a la canonada general. Tanmateix, l'ascensor funcionarà amb normalitat.» ¿Qué ocurrirá mañana?",
+          "options": [
+            "Se cortará el agua entre las 9 y las 13 h, pero el ascensor seguirá funcionando.",
+            "Se cortarán tanto el agua como el ascensor hasta las 13 h.",
+            "Se reparará el ascensor y habrá poca presión de agua todo el día.",
+            "Solo se cortará el agua en los pisos altos a partir de las 13 h."
+          ],
+          "correctIndex": 0,
+          "explanation": "«S'aturarà» significa se detendrá/cortará y el conector «tanmateix» equivale a «sin embargo / no obstante»."
+        },
+        {
+          "id": "pl-15",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha este fragmento de una reunión laboral. ¿Cuál es la conclusión del hablante?",
+          "audioText": "Mira, no crec que puguem tancar el pressupost avui perquè encara falten les dades del proveïdor. Tot i que hem avançat força feina, caldrà deixar la decisió final per a dijous.",
+          "options": [
+            "El presupuesto ya está cerrado y se enviará al proveedor hoy mismo.",
+            "El proveedor ha cancelado el proyecto y deben buscar otro antes del jueves.",
+            "Aunque han avanzado bastante, tendrán que dejar la decisión final para el jueves porque faltan datos del proveedor.",
+            "Prefieren no avanzar trabajo hasta la reunión del jueves."
+          ],
+          "correctIndex": 2,
+          "explanation": "«Tot i que hem avançat força feina» (aunque hemos avanzado bastante trabajo) contrasta con «caldrà deixar la decisió final per a dijous» por falta de datos del proveedor."
+        },
+        {
+          "id": "pl-16",
+          "skill": "Pronoms febles",
+          "question": "Completa el diálogo: «—Queden cadires lliures a la sala d'actes? —Sí, encara ___ queden dues, però ___ haurem d'afanyar.»",
+          "options": [
+            "en / s'",
+            "hi / ens",
+            "els / ens",
+            "n'hi / ens"
+          ],
+          "correctIndex": 3,
+          "explanation": "«n'hi» combina el partitivo «en» (de cadires) y el locativo «hi» (a la sala d'actes); el reflexivo de 1a persona plural es «ens»."
+        }
+      ]
+    },
+    {
+      "id": "exam-a1",
+      "shortTitle": "Simulacro A1",
+      "title": "Examen Integrador · Nivell Inicial (A1)",
+      "description": "Simulacro completo del nivel Inicial (M0 + A1 CPNL): artículos y apóstrofes, horas catalanas, presente regular/incoativo/irregular, ser/estar/hi ha, compras y rutinas cotidianas en Barcelona.",
+      "questions": [
+        {
+          "id": "a1-01",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha la presentación de Laura. ¿Dónde vive actualmente y dónde trabaja?",
+          "audioText": "Hola! Em dic Laura, soc de Girona però visc a Barcelona, al barri de Sants. Treballo en una llibreria i m'agrada molt llegir.",
+          "options": [
+            "Vive en Girona y trabaja en una biblioteca.",
+            "Vive en el barrio de Sants (Barcelona) y trabaja en una librería.",
+            "Vive en Gràcia y estudia en la universidad.",
+            "Vive en Sants y trabaja en una panadería."
+          ],
+          "correctIndex": 1,
+          "explanation": "Laura explica que es de Girona, pero dice «visc a Barcelona, al barri de Sants» y «treballo en una llibreria»."
+        },
+        {
+          "id": "a1-02",
+          "skill": "Gramática",
+          "question": "Completa con las preposiciones y artículos normativos: «Cada matí vaig ___ metro fins ___ universitat i després passo ___ forn.»",
+          "options": [
+            "amb / a la / pel",
+            "en / a l' / per el",
+            "al / a l' / pel",
+            "amb / a l' / per el"
+          ],
+          "correctIndex": 0,
+          "explanation": "«la» NO se apostrofa ante u- átona (a la universitat) y «per + el» siempre se contrae en «pel» (pel forn)."
+        },
+        {
+          "id": "a1-03",
+          "skill": "Vocabulario",
+          "question": "Tienes cita en el dentista «a un quart de cinc». ¿Qué hora marca el reloj?",
+          "options": [
+            "5:15",
+            "4:45",
+            "4:15",
+            "5:45"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Un quart de cinc» significa que ha pasado un cuarto de la quinta hora: las 4:15."
+        },
+        {
+          "id": "a1-04",
+          "skill": "Gramática",
+          "question": "¿Cuál es la conjugación correcta en presente del verbo incoativo «llegir» (leer) para «jo» y «nosaltres»?",
+          "options": [
+            "llego / llegim",
+            "llegeixo / llegeixem",
+            "llegixo / llegiu",
+            "llegeixo / llegim"
+          ],
+          "correctIndex": 3,
+          "explanation": "Los verbos incoativos de la 3a conjugació añaden -eix- en 1a, 2a, 3a sg. y 3a pl. (llegeixo), pero NO en nosaltres ni vosaltres (llegim, llegiu)."
+        },
+        {
+          "id": "a1-05",
+          "skill": "Contrastivo ES→CA",
+          "question": "Elige la traducción correcta de «En mi calle hay dos panaderías y la estación de metro está muy cerca»:",
+          "options": [
+            "Al meu carrer hi ha dos forns i l'estació de metro és molt a prop.",
+            "Al meu carrer són dos forns i l'estació de metro hi ha molt a prop.",
+            "En el meu carrer està dos forns i l'estació de metro és molt a prop.",
+            "Al meu carrer ha dos forns i l'estació de metro està molt a prop."
+          ],
+          "correctIndex": 0,
+          "explanation": "«Hay» siempre se traduce por «hi ha» (nunca *ha solo), y para la ubicación de lugares fijos el catalán usa «ser» (és molt a prop)."
+        },
+        {
+          "id": "a1-06",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha estas indicaciones por el centro de Barcelona. ¿Qué recorrido debe hacer la persona?",
+          "audioText": "Perdoni, per anar a la plaça de Catalunya? Segueixi tot recte per aquest carrer, giri a la dreta al segon semàfor i la trobarà a cinc minuts a peu.",
+          "options": [
+            "Girar a la izquierda en el primer semáforo y caminar diez minutos.",
+            "Coger el autobús hasta el segundo semáforo.",
+            "Seguir todo recto y girar a la derecha en el segundo semáforo.",
+            "Volver hacia atrás y cruzar la primera plaza."
+          ],
+          "correctIndex": 2,
+          "explanation": "«Segueixi tot recte» (siga todo recto) y «giri a la dreta al segon semàfor» (gire a la derecha en el segundo semáforo)."
+        },
+        {
+          "id": "a1-07",
+          "skill": "Gramática",
+          "question": "¿Cuál es el plural correcto de «una amiga catalana» y «un peix fresc»?",
+          "options": [
+            "unes amigas catalanas / uns peixs frescs",
+            "unes amigues catalanes / uns peixos frescos",
+            "unes amigues catalanas / uns peixos frescs",
+            "unes amigas catalanes / uns peixs frescos"
+          ],
+          "correctIndex": 1,
+          "explanation": "El plural femenino en -a cambia a -es (con adaptación gráfica -ga → -gues: amigues); los masculinos en -x y -sc forman el plural en -os (peixos, frescos)."
+        },
+        {
+          "id": "a1-08",
+          "skill": "Vocabulario",
+          "question": "En el menú del día lees: «Primer plat: amanida de temporada o crema de carbassó.» ¿Entre qué dos primeros platos puedes elegir?",
+          "options": [
+            "Sopa de verduras o carne estofada",
+            "Ensalada de fruta o crema catalana",
+            "Pan con tomate o tortilla de patatas",
+            "Ensalada de temporada o crema de calabacín"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Amanida» es ensalada y «carbassó» es calabacín."
+        },
+        {
+          "id": "a1-09",
+          "skill": "Contrastivo ES→CA",
+          "question": "¿Cómo traduces «Me gustan mucho las playas de la Costa Brava»?",
+          "options": [
+            "M'agraden molt les platges de la Costa Brava.",
+            "M'agrada molt les platges de la Costa Brava.",
+            "Em gusten molt les platges de la Costa Brava.",
+            "M'agrado molt les platges de la Costa Brava."
+          ],
+          "correctIndex": 0,
+          "explanation": "El verbo «agradar» concuerda en plural con el sujeto «les platges» → «m'agraden». Nunca se usa el castellanismo *gustar."
+        },
+        {
+          "id": "a1-10",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha esta compra en el mercado del barrio. ¿Qué cantidad de huevos y de queso pide la clienta?",
+          "audioText": "Bona tarda! Voldria mitja dotzena d'ous, un quilo de pomes vermelles i dos-cents grams de formatge tendre, si us plau. Quant és tot?",
+          "options": [
+            "Una docena de huevos y medio kilo de queso curado.",
+            "Media docena de huevos y doscientos gramos de queso tierno.",
+            "Seis manzanas y trescientos gramos de queso fresco.",
+            "Media docena de huevos y cien gramos de mantequilla."
+          ],
+          "correctIndex": 1,
+          "explanation": "Pide «mitja dotzena d'ous» (media docena de huevos) y «dos-cents grams de formatge tendre» (200 gramos de queso tierno)."
+        },
+        {
+          "id": "a1-11",
+          "skill": "Gramática",
+          "question": "Completa el diálogo: «—Què ___ tu aquest cap de setmana? —Jo ___ a visitar els meus pares i ___ una paella.»",
+          "options": [
+            "feies / vaig / fas",
+            "fets / aneu / faig",
+            "fas / vaig / faig",
+            "fas / vagi / faço"
+          ],
+          "correctIndex": 2,
+          "explanation": "Presente irregular de «fer» (faig, fas) y «anar» (vaig): «Què fas tu?» / «Jo vaig... i faig...»."
+        },
+        {
+          "id": "a1-12",
+          "skill": "Gramática",
+          "question": "Señala la frase completamente correcta sobre posesivos y verbos reflexivos:",
+          "options": [
+            "Meu germà se lleva cada dia a les set.",
+            "El meu germà s'lleva cada dia a les set.",
+            "La meva germà es lleva cada dia a les set.",
+            "El meu germà es lleva cada dia a les set."
+          ],
+          "correctIndex": 3,
+          "explanation": "Los posesivos en catalán llevan artículo (el meu germà) y el pronombre reflexivo ante consonante es «es» (es lleva)."
+        },
+        {
+          "id": "a1-13",
+          "skill": "Comprensión lectora",
+          "question": "Lee el cartel de una tienda: «Horari d'hivern: de dilluns a divendres, de 9.30 a 14 h i de 17 a 20.30 h. Dissabtes, només al matí de 10 a 14 h. Diumenges i festius, tancat.» ¿Cuándo abre los sábados?",
+          "options": [
+            "Solo por la mañana, de 10 a 14 h.",
+            "Todo el día hasta las 20:30 h.",
+            "Solo por la tarde, de 17 a 20:30 h.",
+            "Los sábados está cerrado todo el día."
+          ],
+          "correctIndex": 0,
+          "explanation": "El cartel indica explícitamente «Dissabtes, només al matí de 10 a 14 h» (Sábados, solo por la mañana de 10 a 14 h)."
+        },
+        {
+          "id": "a1-14",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha esta conversación sobre un curso de catalán. ¿Qué horario tiene la clase de los martes?",
+          "audioText": "A quina hora comença la classe de català els dimarts? Comença a dos quarts de set de la tarda i acaba a les vuit del vespre.",
+          "options": [
+            "De 17:30 a 19:00 h",
+            "De 18:30 a 20:00 h",
+            "De 19:30 a 21:00 h",
+            "De 18:15 a 20:00 h"
+          ],
+          "correctIndex": 1,
+          "explanation": "«Dos quarts de set de la tarda» son las 18:30 y «les vuit del vespre» son las 20:00."
+        }
+      ]
+    },
+    {
+      "id": "exam-a2",
+      "shortTitle": "Simulacro A2",
+      "title": "Examen Integrador · Certificat Bàsic (A2)",
+      "description": "Simulacro completo del nivel Bàsic (A2 CPNL): pasado perifrástico, perfecto, imperfecto, futuro, obligación con haver de/caldre, preposiciones, cuantificadores, pronoms febles (el/la/en/hi/ho) e imperativo.",
+      "questions": [
+        {
+          "id": "a2-01",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha esta llamada al CAP (centro de salud). ¿Qué motivo explica la persona y cuándo pide cita?",
+          "audioText": "Bon dia, truco per demanar hora amb la meva metgessa de capçalera perquè fa tres dies que tinc mal de coll i una mica de febre. Tindrien algun forat per a demà al matí?",
+          "options": [
+            "Pide cita urgente para hoy por un dolor de espalda.",
+            "Tiene dolor de garganta y algo de fiebre desde hace tres días, y pide cita para mañana por la mañana.",
+            "Quiere recoger una receta de antibióticos esta misma tarde.",
+            "Cancela la cita que tenía con la médica de cabecera mañana por la mañana."
+          ],
+          "correctIndex": 1,
+          "explanation": "Dice «fa tres dies que tinc mal de coll i una mica de febre» y pregunta por un hueco («forat») «per a demà al matí»."
+        },
+        {
+          "id": "a2-02",
+          "skill": "Gramática",
+          "question": "Completa respetando el contraste temporal: «Ahir ___ massa tard de la feina, però avui ja ___ totes les tasques abans de dinar.»",
+          "options": [
+            "he plegat / vaig acabar",
+            "plegava / vaig acabar",
+            "vaig plegar / he acabat",
+            "vaig plegat / he acabat"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Ahir» (tiempo cerrado) exige pasado perifrástico (vaig plegar); «avui» (tiempo aún abierto) exige pretérito perfecto (he acabat)."
+        },
+        {
+          "id": "a2-03",
+          "skill": "Gramática",
+          "question": "¿En cuál de estas series TODOS los participios irregulares son normativos?",
+          "options": [
+            "obert, escrit, vist, pres",
+            "obrit, escriut, veigut, prendut",
+            "obert, escrivit, vist, prendut",
+            "obrit, escrit, vegut, pres"
+          ],
+          "correctIndex": 0,
+          "explanation": "Los participios irregulares correctos son: obrir → obert, escriure → escrit, veure → vist, prendre → pres."
+        },
+        {
+          "id": "a2-04",
+          "skill": "Gramática",
+          "question": "Completa en imperfecto con la ortografía correcta: «Quan érem petits, sempre ___ els estius al poble i ___ molts amics allà.»",
+          "options": [
+            "passavem / teniem",
+            "passàvam / teníam",
+            "vam passar / teníem",
+            "passàvem / teníem"
+          ],
+          "correctIndex": 3,
+          "explanation": "La 1a y 2a persona del plural del imperfecto siempre llevan acento gráfico: «passàvem» (1a conj.) y «teníem» (2a/3a conj.)."
+        },
+        {
+          "id": "a2-05",
+          "skill": "Contrastivo ES→CA",
+          "question": "Elige la forma más natural en catalán para «Este fin de semana voy a descansar y mañana llamaré a mis padres»:",
+          "options": [
+            "Aquest cap de setmana vaig a descansar i demà vaig a trucar els meus pares.",
+            "Aquest cap de setmana descansaré i demà trucaré als meus pares.",
+            "Aquest cap de setmana vaig descansar i demà trucava als meus pares.",
+            "Aquest cap de setmana descansaria i demà truco els meus pares."
+          ],
+          "correctIndex": 1,
+          "explanation": "El catalán evita abusar de «vaig a + inf.» para planes (se usa el futuro simple: descansaré) y el verbo «trucar» rige «a» (trucar als meus pares)."
+        },
+        {
+          "id": "a2-06",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha este mensaje sobre un piso en alquiler. ¿Qué características busca el interesado?",
+          "audioText": "Hola, et truco per l'anunci del pis de lloguer al carrer de Balmes. Encara està disponible? És que busco un pis moblat amb dues habitacions i balcó, i m'agradaria venir-lo a veure aquesta setmana.",
+          "options": [
+            "Un estudio vacío con terraza en el barrio de Gràcia.",
+            "Un piso para compartir cerca de la universidad.",
+            "Un piso amueblado con dos habitaciones y balcón en la calle Balmes.",
+            "Un local comercial en la calle Balmes para alquilar el mes que viene."
+          ],
+          "correctIndex": 2,
+          "explanation": "Menciona el «pis de lloguer al carrer de Balmes» y detalla que busca «un pis moblat amb dues habitacions i balcó»."
+        },
+        {
+          "id": "a2-07",
+          "skill": "Contrastivo ES→CA",
+          "question": "¿Cuál de estas frases traduce correctamente «No hace falta que imprimas el billete; solo tienes que enseñarlo en el móvil»?",
+          "options": [
+            "No cal que imprimeixis el bitllet; només l'has d'ensenyar al mòbil.",
+            "No fa falta imprimir el bitllet; només tens que ensenyar-lo al mòbil.",
+            "No necessita imprimir el bitllet; només has que ensenyar-lo al mòbil.",
+            "No caldrà imprimir el bitllet; només tens d'ensenyar-lo al mòbil."
+          ],
+          "correctIndex": 0,
+          "explanation": "«No hace falta que...» se traduce con «no cal que + subjuntiu» y «tener que» con «haver de + infinitiu» (nunca *tenir que)."
+        },
+        {
+          "id": "a2-08",
+          "skill": "Gramática",
+          "question": "Completa con las preposiciones normativas: «Aquest regal és ___ la meva mare; el vaig comprar ahir ___ Internet.»",
+          "options": [
+            "per / per a",
+            "per a / a",
+            "a / per",
+            "per a / per"
+          ],
+          "correctIndex": 3,
+          "explanation": "Se usa «per a» para indicar destinatario (per a la meva mare) y «per» para indicar medio o canal (per Internet)."
+        },
+        {
+          "id": "a2-09",
+          "skill": "Vocabulario",
+          "question": "Completa con los cuantificadores genuinos del catalán: «Avui no fa ___ fred i no tinc ___ de gana, però ja hem caminat ___.»",
+          "options": [
+            "molt / res / bastant",
+            "gaire / gens / prou",
+            "gens / gaire / massa",
+            "prou / gaire / gens"
+          ],
+          "correctIndex": 1,
+          "explanation": "En oraciones negativas el catalán prefiere «gaire» (no mucho) y «gens» (nada); «prou» expresa cantidad suficiente o bastante."
+        },
+        {
+          "id": "a2-10",
+          "skill": "Pronoms febles",
+          "question": "Completa con el pronombre adecuado: «—Queda sucre al pot? —No, no ___ queda gens; demà ___ compraré un paquet.»",
+          "options": [
+            "el / el",
+            "ho / ho",
+            "en / en",
+            "hi / en"
+          ],
+          "correctIndex": 2,
+          "explanation": "Con sustantivos incontables sin artículo (sucre) acompañados de cuantificador (gens, un paquet), el pronombre obligatorio es el partitivo «en»."
+        },
+        {
+          "id": "a2-11",
+          "skill": "Pronoms febles",
+          "question": "Contraste locativo vs procedencia: «—Has anat mai a Girona? —Sí, ___ vaig anar l'any passat i ___ vaig tornar encantat.»",
+          "options": [
+            "hi / en",
+            "en / hi",
+            "hi / hi",
+            "ho / en"
+          ],
+          "correctIndex": 0,
+          "explanation": "El destino «a Girona» se sustituye con «hi» (hi vaig anar), mientras que la procedencia con «de» («de Girona») exige «en» (en vaig tornar)."
+        },
+        {
+          "id": "a2-12",
+          "skill": "Pronoms febles",
+          "question": "Completa el contraste CD determinat vs neutre: «—Has vist la nova exposició del MACBA? —No, encara no ___ he vista, però tothom diu que val la pena; ja ___ sabia.»",
+          "options": [
+            "ho / l'",
+            "la / el",
+            "l' / el",
+            "l' / ho"
+          ],
+          "correctIndex": 3,
+          "explanation": "«La nova exposició» (femenino singular determinado ante vocal) se sustituye por «l'», mientras que la idea entera «que val la pena» exige el neutro «ho»."
+        },
+        {
+          "id": "a2-13",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha este recuerdo de vacaciones. ¿Cómo describe el hablante su estancia en la Vall d'Aran?",
+          "audioText": "Aquest estiu vam passar una setmana a la Vall d'Aran. Cada matí esmorzàvem ben fort i sortíem a caminar per la muntanya; com que no feia gaire calor, s'hi estava de meravella.",
+          "options": [
+            "Hacía demasiado calor para caminar y se quedaron casi todo el día en el hotel.",
+            "Desayunaban fuerte cada mañana, salían a caminar por la montaña y se estaba muy bien porque no hacía mucho calor.",
+            "Fueron en invierno a esquiar durante dos semanas con unos amigos.",
+            "Llovió casi todos los días y tuvieron que volver antes de tiempo."
+          ],
+          "correctIndex": 1,
+          "explanation": "«Esmorzàvem ben fort» (desayunábamos fuerte), «sortíem a caminar per la muntanya» y «no feia gaire calor, s'hi estava de meravella»."
+        },
+        {
+          "id": "a2-14",
+          "skill": "Gramática",
+          "question": "¿Cuál es el contraste normativo entre el imperativo afirmativo y el negativo (2a persona singular) del verbo «obrir»?",
+          "options": [
+            "Obre la finestra! / No obre la finestra!",
+            "Obri la finestra! / No obres la finestra!",
+            "Obre la finestra! / No obris la finestra!",
+            "Obres la finestra! / No obris la finestra!"
+          ],
+          "correctIndex": 2,
+          "explanation": "El imperativo afirmativo de «obrir» en 2a sg. es «obre», pero el imperativo negativo usa siempre el presente de subjuntivo: «no obris»."
+        },
+        {
+          "id": "a2-15",
+          "skill": "Comprensión lectora",
+          "question": "Lee este correo de una inmobiliaria: «Benvolgut client, li confirmem la visita al pis del carrer de Sants per a dijous a les 18 h. Recordi portar una fotocòpia del contracte de treball i les dues últimes nòmines per si decideix reservar-lo.» ¿Qué debe llevar el cliente?",
+          "options": [
+            "Una fotocopia del contrato de trabajo y las dos últimas nóminas.",
+            "El pago del primer mes en efectivo y el pasaporte original.",
+            "Una carta de recomendación del antiguo propietario.",
+            "No hace falta llevar ningún documento a la primera visita."
+          ],
+          "correctIndex": 0,
+          "explanation": "El correo pide llevar «una fotocòpia del contracte de treball i les dues últimes nòmines» por si decide reservar el piso."
+        },
+        {
+          "id": "a2-16",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha el mensaje de un amigo antes de la comida del domingo. ¿Qué te pide que lleves y qué no?",
+          "audioText": "Si vens a dinar diumenge a casa, no portis postres perquè ja he comprat un pastís al forn del barri. Porta només una ampolla de vi blanc, si et va bé.",
+          "options": [
+            "Que lleves un pastel de la panadería y no lleves vino.",
+            "Que no lleves nada porque ya ha comprado comida y bebida.",
+            "Que lleves una botella de vino tinto y el postre.",
+            "Que no lleves postre porque ya ha comprado un pastel, y que lleves solo una botella de vino blanco."
+          ],
+          "correctIndex": 3,
+          "explanation": "Dice «no portis postres perquè ja he comprat un pastís» y «porta només una ampolla de vi blanc»."
+        }
+      ]
+    },
+    {
+      "id": "exam-b1",
+      "shortTitle": "Simulacro B1",
+      "title": "Examen Integrador · Certificat Elemental (B1)",
+      "description": "Simulacro completo del nivel Elemental (B1 CPNL): contraste de pasados, condicional, subjuntivo presente, combinaciones binarias de pronoms febles, relativos, conectores argumentativos, régimen verbal y registro profesional.",
+      "questions": [
+        {
+          "id": "b1-01",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha este mensaje de voz profesional. ¿Por qué pide la hablante cambiar la reunión y para cuándo la propone?",
+          "audioText": "Bona tarda, senyor Puig. Li deixo aquest missatge de veu perquè, tot i que havíem previst signar el contracte demà al matí, el departament jurídic ha demanat revisar una clàusula. Li aniria bé ajornar la reunió fins divendres a les onze?",
+          "options": [
+            "Porque el señor Puig está de viaje y propone pasar la firma al lunes.",
+            "Porque el departamento jurídico quiere revisar una cláusula del contrato, y propone aplazar la reunión al viernes a las 11 h.",
+            "Porque ya han firmado el contrato y solo quieren confirmar la hora de la comida del viernes.",
+            "Porque han cancelado el contrato de forma definitiva."
+          ],
+          "correctIndex": 1,
+          "explanation": "Explica que «el departament jurídic ha demanat revisar una clàusula» y pregunta si le iría bien «ajornar la reunió fins divendres a les onze» (aplazarla hasta el viernes a las 11 h)."
+        },
+        {
+          "id": "b1-02",
+          "skill": "Gramática",
+          "question": "Completa con coherencia temporal: «Quan vam arribar a l'estació, el tren cap a Girona ja ___ i ens vam haver d'esperar al següent.»",
+          "options": [
+            "va marxar",
+            "ha marxat",
+            "havia marxat",
+            "marxava"
+          ],
+          "correctIndex": 2,
+          "explanation": "Para expresar una acción anterior a otro momento del pasado (vam arribar), se usa el pluscuamperfecto: «havia marxat»."
+        },
+        {
+          "id": "b1-03",
+          "skill": "Contrastivo ES→CA",
+          "question": "¿Cuál es la fórmula más cortés y coherente en un correo laboral con trato de «vostè»?",
+          "options": [
+            "Li agrairia molt que m'enviï l'informe abans de dijous.",
+            "Vull que m'enviï l'informe ara mateix.",
+            "Em pots enviar l'informe quan tu vulguis.",
+            "Hauries d'enviar-me l'informe abans de dijous."
+          ],
+          "correctIndex": 0,
+          "explanation": "Combina el condicional de cortesía (Li agrairia molt) con el trato coherente de «vostè» en 3a persona (li / enviï)."
+        },
+        {
+          "id": "b1-04",
+          "skill": "Gramática",
+          "question": "Completa con las formas irregulares del presente de subjuntivo: «Espero que el meu company ___ temps d'acabar la presentació i que la clienta ___ totes les condicions.»",
+          "options": [
+            "té / sap",
+            "tinga / sapi",
+            "tindrà / sabrà",
+            "tingui / sàpiga"
+          ],
+          "correctIndex": 3,
+          "explanation": "«Esperar que» rige subjuntivo: en catalán central normativo, 3a sg. de «tenir» es «tingui» y de «saber» es «sàpiga»."
+        },
+        {
+          "id": "b1-05",
+          "skill": "Gramática",
+          "question": "¿Cuál de estas frases aplica correctamente el contraste indicativo/subjuntivo con «creure»?",
+          "options": [
+            "Crec que vingui demà, però no crec que porta els documents.",
+            "Crec que vindrà demà, però no crec que porti els documents.",
+            "Crec que vindrà demà, però no crec que portarà els documents.",
+            "No crec que vindrà demà perquè crec que estigui malalt."
+          ],
+          "correctIndex": 1,
+          "explanation": "«Crec que» (afirmativo) rige indicativo (vindrà), mientras que «no crec que» (negativo) exige subjuntivo (porti)."
+        },
+        {
+          "id": "b1-06",
+          "skill": "Pronoms febles",
+          "question": "Completa el diálogo: «—Ja has dit als companys de l'equip que demà canviem d'horari? —Sí, aquest matí ___ he comunicat per correu.»",
+          "options": [
+            "s'ho",
+            "els hi",
+            "els ho",
+            "li ho"
+          ],
+          "correctIndex": 2,
+          "explanation": "CI plural «els» (als companys) + CD neutro «ho» (la proposición entera «que demà canviem d'horari») = «els ho». Nunca *s'ho ni el coloquialismo *els hi."
+        },
+        {
+          "id": "b1-07",
+          "skill": "Pronoms febles",
+          "question": "Completa respetando la regla de apostrofación (el apóstrofe va lo más a la derecha posible): «El soroll era tan fluix que jo no ___ vaig adonar, i ella ___ va anar abans d'acabar.»",
+          "options": [
+            "me'n / se'n",
+            "m'en / s'en",
+            "me n' / se n'",
+            "em en / es en"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ante verbos que empiezan por consonante (vaig, va), las combinaciones de «em/es + en» colocan el apóstrofe a la derecha: «me'n» y «se'n»."
+        },
+        {
+          "id": "b1-08",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha este audio de un compañero de trabajo. ¿Qué significan «anem de bòlit» y «faré un cop d'ull»?",
+          "audioText": "Aquesta setmana anem de bòlit a l'oficina perquè tanquem el trimestre. Però no pateixis: aquest vespre faré un cop d'ull a la teva proposta i demà a primera hora et dic alguna cosa.",
+          "options": [
+            "Que tienen muy poco trabajo y que redactará la propuesta desde cero.",
+            "Que están de vacaciones esta semana y que revisarán la propuesta la semana próxima.",
+            "Que se han equivocado en el cierre trimestral y necesitan tu ayuda urgente.",
+            "Que van muy saturados de trabajo, pero que esta noche echará un vistazo a tu propuesta."
+          ],
+          "correctIndex": 3,
+          "explanation": "Dos modismos esenciales de Cataluña: «anar de bòlit» significa ir muy atareado o desbordado, y «fer un cop d'ull» es echar un vistazo."
+        },
+        {
+          "id": "b1-09",
+          "skill": "Gramática",
+          "question": "Elige la traducción normativa de «Lo que más me preocupa es la persona con quien tengo que negociar»:",
+          "options": [
+            "Lo que més em preocupa és la persona amb que he de negociar.",
+            "El que més em preocupa és la persona amb qui he de negociar.",
+            "Lo qual més em preocupa és la persona amb la qual he de negociar.",
+            "Allò qui més em preocupa és la persona amb què he de negociar."
+          ],
+          "correctIndex": 1,
+          "explanation": "En catalán estándar se evita el artículo neutro «*lo» (se usa «el que» o «allò que»), y tras preposición para personas se emplea el relativo «qui» (amb qui)."
+        },
+        {
+          "id": "b1-10",
+          "skill": "Gramática",
+          "question": "Completa con los conectores adecuados: «___ la pluja intensa, vam decidir mantenir l'excursió; no vam pujar al cim, ___ que vam fer la ruta curta del bosc.»",
+          "options": [
+            "Tot i que / si no",
+            "Encara que / sinó",
+            "Malgrat / sinó",
+            "Malgrat que / si no"
+          ],
+          "correctIndex": 2,
+          "explanation": "«Malgrat» (sin «que») introduce un sustantivo (la pluja intensa), mientras que «sinó que» se escribe junto cuando contrapone una afirmación a una negación previa."
+        },
+        {
+          "id": "b1-11",
+          "skill": "Contrastivo ES→CA",
+          "question": "¿Cuál de estas frases está completamente libre de calcos sintácticos del español?",
+          "options": [
+            "Pots comptar amb nosaltres; estem convençuts que el projecte sortirà bé.",
+            "Ens alegrem de que puguis venir a la inauguració.",
+            "Vaig avisar al meu cap de que arribaria deu minuts tard.",
+            "No m'he donat compte de que havies canviat d'adreça."
+          ],
+          "correctIndex": 0,
+          "explanation": "Es normativa porque «comptar amb» rige «amb» y «convençuts que» aplica la caída de «de» ante «que». Las otras contienen *de que, *avisar al (CD con «a») o *donar-se compte."
+        },
+        {
+          "id": "b1-12",
+          "skill": "Pronoms febles",
+          "question": "Completa con la combinación binaria correcta: «—Si compres taronges al mercat, en portaràs a l'àvia? —Sí, ___ portaré dos quilos.»",
+          "options": [
+            "se'n",
+            "li en",
+            "els en",
+            "li'n"
+          ],
+          "correctIndex": 3,
+          "explanation": "CI singular «li» (a l'àvia) + partitivo «en» (de taronges) ante verbo iniciado en consonante (portaré) se combina como «li'n»."
+        },
+        {
+          "id": "b1-13",
+          "skill": "Comprensión lectora",
+          "question": "Lee este fragmento de prensa: «L'Ajuntament ha anunciat que ampliarà la xarxa de carrils bici en quinze quilòmetres abans d'acabar l'any. Segons l'informe tècnic, els desplaçaments en bicicleta han crescut un vint per cent; tanmateix, diverses associacions veïnals reclamen millorar la senyalització a les cruïlles més transitades.» ¿Qué reclaman las asociaciones vecinales?",
+          "options": [
+            "Se oponen por completo a construir nuevos carriles bici.",
+            "Piden mejorar la señalización en los cruces más transitados pese al crecimiento de ciclistas.",
+            "Afirman que el uso de la bicicleta ha bajado un veinte por ciento.",
+            "Solicitan restringir los carriles bici únicamente a los fines de semana."
+          ],
+          "correctIndex": 1,
+          "explanation": "El texto señala «tanmateix, diverses associacions veïnals reclamen millorar la senyalització a les cruïlles més transitades» («cruïlles» = cruces)."
+        },
+        {
+          "id": "b1-14",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha esta opinión sobre el teletrabajo. ¿Qué modelo laboral prefiere el hablante y por qué?",
+          "audioText": "A veure, jo trobo que el teletreball té molts avantatges perquè t'estalvies gairebé dues hores diàries de transport públic. Ara bé, si no vas cap dia a l'oficina, costa més mantenir la cohesió d'equip; per això prefereixo un model híbrid.",
+          "options": [
+            "Prefiere trabajar 100 % en remoto para no tener reuniones presenciales.",
+            "Prefiere ir a la oficina todos los días porque vive muy cerca del trabajo.",
+            "Prefiere un modelo híbrido: ahorra casi dos horas de transporte, pero ir algunos días ayuda a mantener la cohesión de equipo.",
+            "Rechaza el teletrabajo porque considera que reduce la productividad diaria."
+          ],
+          "correctIndex": 2,
+          "explanation": "Destaca que «t'estalvies gairebé dues hores diàries de transport públic», pero introduce un matiz con «ara bé» sobre la cohesión de equipo y concluye «per això prefereixo un model híbrid»."
+        },
+        {
+          "id": "b1-15",
+          "skill": "Vocabulario",
+          "question": "Lee la frase: «Perdona, m'he enganyat de sala; miraré de trobar la bona de seguida.» ¿Qué significa exactamente?",
+          "options": [
+            "Perdona, me he equivocado de sala; intentaré encontrar la correcta enseguida.",
+            "Perdona, me he engañado a mí mismo con la sala; observaré la buena enseguida.",
+            "Perdona, he alquilado la sala equivocada; buscaré otra mañana.",
+            "Perdona, he cerrado la sala por error; la abriré enseguida."
+          ],
+          "correctIndex": 0,
+          "explanation": "«Enganyar-se» equivale a «equivocarse» y la locución «mirar de + infinitiu» significa «intentar / procurar»."
+        },
+        {
+          "id": "b1-16",
+          "skill": "Comprensión auditiva",
+          "question": "Escucha el menú telefónico automático. ¿Qué opción debes marcar si necesitas cambiar la dirección de entrega de un pedido?",
+          "audioText": "Gràcies per contactar amb el servei d'atenció al client. Per consultar l'estat d'una comanda, premi l'u; per modificar una adreça de lliurament, premi el dos; si vol parlar amb un agent, mantingui's a l'espera i l'atendrem tan aviat com sigui possible.",
+          "options": [
+            "Pulsar el 1",
+            "Colgar y escribir un correo electrónico",
+            "Esperar en línea sin pulsar nada",
+            "Pulsar el 2"
+          ],
+          "correctIndex": 3,
+          "explanation": "El aviso indica «per modificar una adreça de lliurament, premi el dos» («adreça de lliurament» = dirección de entrega)."
+        }
+      ]
+    }
+  ]
+}

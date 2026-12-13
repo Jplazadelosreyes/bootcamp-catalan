@@ -1,0 +1,780 @@
+{
+  "id": "a2-u07",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B2)",
+  "unitNumber": 7,
+  "title": "Preposiciones Clave (a/en, per/per a) y Caída Preposicional",
+  "subtitle": "Evitar 'a + infinitiu' erróneo, distinguir per/per a y cuándo cae a/de/en ante que",
+  "estimatedMinutes": 35,
+  "objective": "Elegir con naturalidad entre a y en (lugar y transporte), distinguir per (causa, medio, finalidad verbal) de per a (destinatario, plazo), evitar el calco 'a + infinitiu' y aplicar la caída de preposiciones átonas ante la conjunción que.",
+  "theory": {
+    "summary": "En español usamos 'en' para casi cualquier ubicación y mantenemos preposiciones antes de 'que' ('seguro de que'). En catalán, el lugar determinado con ciudad, casa o artículo definido lleva 'a' ('Visc a Barcelona', 'Soc a casa', 'Treballo al centre'), mientras 'en' aparece ante un/una, demostrativos, indefinidos y transportes ('en un pis', 'en metro'). Además, las preposiciones débiles (a, de, en, amb) desaparecen delante de la conjunción 'que' ('Estic segur que vindrà') y distinguimos claramente 'per' (causa, medio, infinitivo) de 'per a' (destinatario y plazo).",
+    "phoneticFocus": {
+      "title": "Enlace real de preposiciones en catalán central",
+      "rule": "Las preposiciones átonas 'a', 'de', 'en', 'amb', 'per' nunca llevan golpe de voz: 'a' y 'e' se pronuncian [ə]. Atención a 'amb': ante consonante la 'b' enmudece [əm], pero ante vocal suena clara [əmb].",
+      "examples": [
+        {
+          "ca": "a Barcelona",
+          "pron": "[ə βər-sə-ló-nə]",
+          "es": "en Barcelona",
+          "note": "La preposición 'a' suena vocal neutra [ə] enlazada con la consonante siguiente.",
+          "speak": "Visc a Barcelona des de fa tres anys."
+        },
+        {
+          "ca": "amb pressa",
+          "pron": "[əm prɛ́-sə]",
+          "es": "con prisa",
+          "note": "Delante de consonante, 'amb' se pronuncia simplemente [əm] (sin la -b).",
+          "speak": "Avui vaig amb pressa al metro."
+        },
+        {
+          "ca": "amb els amics",
+          "pron": "[əmb əlz ə-míks]",
+          "es": "con los amigos",
+          "note": "Delante de vocal, 'amb' recupera la [b] y enlaza con 'els': [əmb əlz].",
+          "speak": "Aquest vespre sopo amb els amics."
+        },
+        {
+          "ca": "per a tu",
+          "pron": "[pə-rə tú]",
+          "es": "para ti",
+          "note": "En habla natural de Barcelona, 'per a' suena [pə-rə] en un solo bloque fluido.",
+          "speak": "He portat aquest llibre per a tu."
+        },
+        {
+          "ca": "en un pis",
+          "pron": "[ən um pís]",
+          "es": "en un piso",
+          "note": "La 'n' de 'un' se asimila a [m] delante de la 'p' de 'pis'.",
+          "speak": "Visc en un pis petit a Sants."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u07-t1",
+        "title": "Contraste a vs. en (Lugar y transporte)",
+        "headers": ["Preposición", "Cuándo se usa", "Ejemplo en catalán", "Traducción"],
+        "rows": [
+          {
+            "cells": ["a", "Ciudades, pueblos, barrios y 'casa'", "Visc a Barcelona, a Gràcia; soc a casa.", "Vivo en Barcelona, en Gràcia; estoy en casa."],
+            "pron": "[bísk ə βər-sə-ló-nə]",
+            "es": "En español siempre es 'en'",
+            "speak": "Visc a Barcelona i ara soc a casa."
+          },
+          {
+            "cells": ["a / al / a la / a l'", "Lugar con artículo definido (estándar)", "Treballo al centre i dino a la plaça.", "Trabajo en el centro y como en la plaza."],
+            "pron": "[trə-βá-ʎu əl sɛ́n-trə]",
+            "es": "Fusión obligatoria a + el = al",
+            "speak": "Treballo al centre i dino a la plaça."
+          },
+          {
+            "cells": ["en", "Ante un/una, aquest/aquell, algun, cap, cada", "Visc en un pis nou en aquest carrer.", "Vivo en un piso nuevo en esta calle."],
+            "pron": "[bísk ən um pís nɔ́w]",
+            "es": "Evita el choque vocálico 'a un / a aquest'",
+            "speak": "Visc en un pis nou en aquest carrer."
+          },
+          {
+            "cells": ["en / a", "Medios de transporte y desplazamiento", "Vaig en metro o en bicicleta, però torno a peu.", "Voy en metro o en bici, pero vuelvo a pie."],
+            "pron": "[bátʃ əm mɛ́-tru]",
+            "es": "Transporte: en metro, en tren, en bus, en cotxe; a peu",
+            "speak": "Vaig en metro o en bicicleta, però torno a peu."
+          }
+        ]
+      },
+      {
+        "id": "a2-u07-t2",
+        "title": "Contraste per vs. per a",
+        "headers": ["Preposición", "Función principal", "Ejemplo en catalán", "Nota ES→CA"],
+        "rows": [
+          {
+            "cells": ["per", "Causa o motivo", "Arribo tard per la pluja i pel trànsit.", "Igual que 'por' (per + el = pel)."],
+            "pron": "[ə-rí-βu tárt pər lə plú-ʒə]",
+            "es": "Llego tarde por la lluvia y por el tráfico.",
+            "speak": "Arribo tard per la pluja i pel trànsit."
+          },
+          {
+            "cells": ["per", "Medio, canal o lugar de paso", "T'envio l'informe per correu; passo pel parc.", "También para precio y agente pasivo."],
+            "pron": "[təm-bí-u liŋ-fór-mə pər ku-rɛ́w]",
+            "es": "Te envío el informe por correo; paso por el parque.",
+            "speak": "T'envio l'informe per correu."
+          },
+          {
+            "cells": ["per + infinitiu", "Finalidad de una acción verbal", "Estudio català per treballar a Barcelona.", "Ante verbo en infinitivo, en CPNL se prefiere 'per'."],
+            "pron": "[əs-tu-ðí-u kə-tə-lá pər trə-βə-ʎá]",
+            "es": "Estudio catalán para trabajar en Barcelona.",
+            "speak": "Estudio català per treballar a Barcelona."
+          },
+          {
+            "cells": ["per a", "Destinatario o beneficiario", "Aquest regal és per a la meva mare.", "Ante persona o pronombre: per a tu, per a mi."],
+            "pron": "[ə-kɛ́t rə-ɣál és pə-rə lə mɛ́-βə má-rə]",
+            "es": "Este regalo es para mi madre.",
+            "speak": "Aquest regal és per a la meva mare."
+          },
+          {
+            "cells": ["per a", "Plazo futuro o utilidad (ante sustantivo)", "L'informe és per a dilluns; crema per a les mans.", "Marca fecha límite o uso de un objeto."],
+            "pron": "[liŋ-fór-mə és pə-rə ði-ʎúns]",
+            "es": "El informe es para el lunes; crema para las manos.",
+            "speak": "L'informe és per a dilluns."
+          }
+        ]
+      },
+      {
+        "id": "a2-u07-t3",
+        "title": "Caída de preposiciones ante 'que' y limpieza de 'a + infinitiu'",
+        "headers": ["Estructura en español", "Error habitual (calco)", "Catalán correcto", "Regla"],
+        "rows": [
+          {
+            "cells": ["Estoy seguro de que...", "Estic segur de que...", "Estic segur que vindrà.", "Cae 'de' ante conjunción 'que'."],
+            "pron": "[əs-tík sə-ɣú kə βin-drá]",
+            "es": "Estoy seguro de que vendrá.",
+            "speak": "Estic segur que vindrà."
+          },
+          {
+            "cells": ["Me doy cuenta de que...", "M'adono de que...", "M'adono que no tinc les claus.", "Cae 'de' ante 'que' (sí se usa ante nombre: m'adono del problema)."],
+            "pron": "[mə-ðó-nu kə nó tíŋ ləs kláws]",
+            "es": "Me doy cuenta de que no tengo las llaves.",
+            "speak": "M'adono que no tinc les claus."
+          },
+          {
+            "cells": ["Confío en que...", "Confio en que...", "Confio que tot sortirà bé.", "Cae 'en' ante conjunción 'que'."],
+            "pron": "[kuŋ-fí-u kə tót sur-ti-rá βé]",
+            "es": "Confío en que todo saldrá bien.",
+            "speak": "Confio que tot sortirà bé."
+          },
+          {
+            "cells": ["Temas a tratar / Trabajo a hacer", "Temes a tractar / Feina a fer", "Temes per tractar / Feina per fer.", "Evita el calco 'nom + a + infinitiu'; usa 'per'."],
+            "pron": "[tɛ́-məs pər trək-tá]",
+            "es": "Temas pendientes de tratar / Trabajo por hacer.",
+            "speak": "Tenim molts temes per tractar avui."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Visc a Barcelona, en un pis molt tranquil a prop de Sants.",
+        "es": "Vivo en Barcelona, en un piso muy tranquilo cerca de Sants.",
+        "pron": "[bísk ə βər-sə-ló-nə ən um pís mól trəŋ-kíl ə prɔ́p də sáns]",
+        "context": "Vivienda",
+        "note": "Fíjate en el contraste en la misma frase: 'a Barcelona' pero 'en un pis'.",
+        "speak": "Visc a Barcelona, en un pis molt tranquil a prop de Sants."
+      },
+      {
+        "ca": "Cada matí vaig a la feina en metro, però a la tarda torno a peu.",
+        "es": "Cada mañana voy al trabajo en metro, pero por la tarde vuelvo a pie.",
+        "pron": "[ká-ðə mə-tí βátʃ ə lə fɛ́j-nə əm mɛ́-tru pə-rɔ́ ə lə tár-ðə tór-nu ə pɛ́w]",
+        "context": "Transporte (TMB)",
+        "note": "Destino con artículo = 'a la feina'; medio de transporte = 'en metro'; caminando = 'a peu'.",
+        "speak": "Cada matí vaig a la feina en metro, però a la tarda torno a peu."
+      },
+      {
+        "ca": "Aquest cafè és per a tu i el croissant és per a la Júlia.",
+        "es": "Este café es para ti y el cruasán es para Júlia.",
+        "pron": "[ə-kɛ́t kə-fɛ́ és pə-rə tú i əl kru-ə-sán és pə-rə lə ʒú-ljə]",
+        "context": "Cafetería",
+        "note": "Con destinatario siempre usamos 'per a'.",
+        "speak": "Aquest cafè és per a tu i el croissant és per a la Júlia."
+      },
+      {
+        "ca": "Baixo al forn per comprar una barra de pa i un pastís.",
+        "es": "Bajo a la panadería para comprar una barra de pan y un pastel.",
+        "pron": "[bá-ʃu əl fórn pər kum-prá u-nə βá-rə ðə pá i um pəs-tís]",
+        "context": "Forn de pa",
+        "note": "Delante de infinitivo para indicar finalidad, usamos 'per'.",
+        "speak": "Baixo al forn per comprar una barra de pa i un pastís."
+      },
+      {
+        "ca": "No hem pogut sortir per la pluja, així que ens quedem a casa.",
+        "es": "No hemos podido salir por la lluvia, así que nos quedamos en casa.",
+        "pron": "[nó ɛ́m pu-ɣút sur-tí pər lə plú-ʒə ə-ʃí kə əns kə-ðɛ́m ə ká-zə]",
+        "context": "Tiempo libre",
+        "note": "'per' indica causa ('por la lluvia') y 'a casa' es siempre con 'a'.",
+        "speak": "No hem pogut sortir per la pluja, així que ens quedem a casa."
+      },
+      {
+        "ca": "Estic segur que t'agradarà aquest restaurant de l'Eixample.",
+        "es": "Estoy seguro de que te gustará este restaurante del Eixample.",
+        "pron": "[əs-tík sə-ɣú kə tə-ɣrə-ðə-rá ə-kɛ́t rəs-təw-rán də lə-ʃám-plə]",
+        "context": "Amigos",
+        "note": "La preposición 'de' cae obligatoriamente delante de 'que'.",
+        "speak": "Estic segur que t'agradarà aquest restaurant de l'Eixample."
+      },
+      {
+        "ca": "M'he adonat que m'he deixat les ulleres a l'oficina.",
+        "es": "Me he dado cuenta de que me he dejado las gafas en la oficina.",
+        "pron": "[mɛ ə-ðu-nát kə mɛ ðə-ʃát ləz u-ʎé-rəs ə lu-fi-sí-nə]",
+        "context": "Oficina",
+        "note": "Adonar-se + 'de' ante nombre, pero SIN 'de' ante 'que'.",
+        "speak": "M'he adonat que m'he deixat les ulleres a l'oficina."
+      },
+      {
+        "ca": "Encara tenim tres informes per revisar per a divendres.",
+        "es": "Todavía tenemos tres informes por revisar para el viernes.",
+        "pron": "[əŋ-ká-rə tə-ním trɛ́z iŋ-fór-məs pər rə-βi-zá pə-rə ði-βɛ́n-drəs]",
+        "context": "Trabajo",
+        "note": "'per revisar' (nunca '*a revisar') y 'per a divendres' (plazo futuro).",
+        "speak": "Encara tenim tres informes per revisar per a divendres."
+      },
+      {
+        "ca": "T'ho envio per WhatsApp o per correu electrònic?",
+        "es": "¿Te lo envío por WhatsApp o por correo electrónico?",
+        "pron": "[tu əm-bí-u pər wət-sáp u pər ku-rɛ́w ə-lək-trɔ́-nik]",
+        "context": "Comunicación",
+        "note": "Medio o canal de comunicación = 'per'.",
+        "speak": "T'ho envio per WhatsApp o per correu electrònic?"
+      },
+      {
+        "ca": "Aquest cap de setmana vaig en tren a Girona amb els meus cosins.",
+        "es": "Este fin de semana voy en tren a Girona con mis primos.",
+        "pron": "[ə-kɛ́t káp də səm-má-nə βátʃ ən trɛ́n ə ʒi-ró-nə əmb əlz mɛ́ws ku-zíns]",
+        "context": "Viaje",
+        "note": "Transporte = 'en tren'; destino = 'a Girona'; compañía = 'amb els meus cosins'.",
+        "speak": "Aquest cap de setmana vaig en tren a Girona amb els meus cosins."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Visc en Barcelona i ara estic en casa.",
+        "correct": "Visc a Barcelona i ara soc a casa.",
+        "explanation": "Con nombres de ciudades/pueblos y con 'casa', el catalán usa 'a' (no 'en'). Usa 'en' solo delante de 'un/una', 'aquest/aquell' o indefinidos ('en una casa', 'en aquesta ciutat').",
+        "speak": "Visc a Barcelona i ara soc a casa."
+      },
+      {
+        "wrong": "Estic segur de que avui no plourà.",
+        "correct": "Estic segur que avui no plourà.",
+        "explanation": "En catalán estándar, las preposiciones átonas 'a', 'de', 'en' y 'amb' caen siempre delante de la conjunción 'que'. Nunca digas '*segur de que', '*tinc por de que' ni '*confio en que'.",
+        "speak": "Estic segur que avui no plourà."
+      },
+      {
+        "wrong": "Tenim molta feina a fer i dos temes a tractar.",
+        "correct": "Tenim molta feina per fer i dos temes per tractar.",
+        "explanation": "La estructura 'sustantivo + a + infinitivo' es un calco muy penalizado en los exámenes del CPNL. Usa siempre 'per + infinitiu' o una oración de relativo ('feina que hem de fer').",
+        "speak": "Tenim molta feina per fer i dos temes per tractar."
+      },
+      {
+        "wrong": "Aquesta bossa és per la meva germana.",
+        "correct": "Aquesta bossa és per a la meva germana.",
+        "explanation": "Cuando indicas destinatario, beneficiario o plazo límite con sustantivo/pronombre, la normativa pide 'per a' ('per a tu', 'per a demà', 'per a la meva germana').",
+        "speak": "Aquesta bossa és per a la meva germana."
+      },
+      {
+        "wrong": "Cada matí veig a la Marta a l'estació de metro.",
+        "correct": "Cada matí veig la Marta a l'estació de metro.",
+        "explanation": "A diferencia del español, el complemento directo de persona en catalán NO lleva 'a' con verbos como 'veure', 'conèixer', 'esperar', 'ajudar' o 'estimar'.",
+        "speak": "Cada matí veig la Marta a l'estació de metro."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "a peu",
+        "pron": "[ə pɛ́w]",
+        "translation": "a pie / caminando",
+        "pos": "loc. adv.",
+        "example": "De casa a l'oficina hi ha vint minuts a peu.",
+        "exampleEs": "De casa a la oficina hay veinte minutos a pie.",
+        "speak": "a peu",
+        "speakExample": "De casa a l'oficina hi ha vint minuts a peu."
+      },
+      {
+        "term": "en bicicleta",
+        "pron": "[əm bi-si-klɛ́-tə]",
+        "translation": "en bicicleta",
+        "pos": "loc. adv.",
+        "example": "A la primavera m'agrada anar a treballar en bicicleta.",
+        "exampleEs": "En primavera me gusta ir a trabajar en bicicleta.",
+        "speak": "en bicicleta",
+        "speakExample": "A la primavera m'agrada anar a treballar en bicicleta."
+      },
+      {
+        "term": "per feina",
+        "pron": "[pər fɛ́j-nə]",
+        "translation": "por trabajo",
+        "pos": "loc. adv.",
+        "example": "Viatjo a Madrid dos cops al mes per feina.",
+        "exampleEs": "Viajo a Madrid dos veces al mes por trabajo.",
+        "speak": "per feina",
+        "speakExample": "Viatjo a Madrid dos cops al mes per feina."
+      },
+      {
+        "term": "per correu",
+        "pron": "[pər ku-rɛ́w]",
+        "translation": "por correo",
+        "pos": "loc. adv.",
+        "example": "Ja t'he enviat la factura per correu electrònic.",
+        "exampleEs": "Ya te he enviado la factura por correo electrónico.",
+        "speak": "per correu",
+        "speakExample": "Ja t'he enviat la factura per correu electrònic."
+      },
+      {
+        "term": "per a demà",
+        "pron": "[pə-rə ðə-má]",
+        "translation": "para mañana",
+        "pos": "loc. adv.",
+        "example": "Necessitem aquesta presentació per a demà al matí.",
+        "exampleEs": "Necesitamos esta presentación para mañana por la mañana.",
+        "speak": "per a demà",
+        "speakExample": "Necessitem aquesta presentació per a demà al matí."
+      },
+      {
+        "term": "estar segur que",
+        "pron": "[əs-tá sə-ɣú kə]",
+        "translation": "estar seguro de que",
+        "pos": "expr.",
+        "example": "Estic segur que aprovaràs l'examen de català.",
+        "exampleEs": "Estoy seguro de que aprobarás el examen de catalán.",
+        "speak": "estar segur que",
+        "speakExample": "Estic segur que aprovaràs l'examen de català."
+      },
+      {
+        "term": "adonar-se que",
+        "pron": "[ə-ðu-nár-sə kə]",
+        "translation": "darse cuenta de que",
+        "pos": "verb",
+        "example": "Al metro m'he adonat que no portava el mòbil.",
+        "exampleEs": "En el metro me he dado cuenta de que no llevaba el móvil.",
+        "speak": "adonar-se que",
+        "speakExample": "Al metro m'he adonat que no portava el mòbil."
+      },
+      {
+        "term": "tenir por que",
+        "pron": "[tə-ní pɔ́ kə]",
+        "translation": "tener miedo de que",
+        "pos": "expr.",
+        "example": "Tinc por que el tren arribi amb retard.",
+        "exampleEs": "Tengo miedo de que el tren llegue con retraso.",
+        "speak": "tenir por que",
+        "speakExample": "Tinc por que el tren arribi amb retard."
+      },
+      {
+        "term": "confiar que",
+        "pron": "[kuŋ-fi-á kə]",
+        "translation": "confiar en que",
+        "pos": "verb",
+        "example": "Confio que ens donaran una resposta aviat.",
+        "exampleEs": "Confío en que nos darán una respuesta pronto.",
+        "speak": "confiar que",
+        "speakExample": "Confio que ens donaran una resposta aviat."
+      },
+      {
+        "term": "amb pressa",
+        "pron": "[əm prɛ́-sə]",
+        "translation": "con prisa",
+        "pos": "loc. adv.",
+        "example": "Perdona, avui vaig amb pressa perquè tinc reunió.",
+        "exampleEs": "Perdona, hoy voy con prisa porque tengo reunión.",
+        "speak": "amb pressa",
+        "speakExample": "Perdona, avui vaig amb pressa perquè tinc reunió."
+      },
+      {
+        "term": "feina per fer",
+        "pron": "[fɛ́j-nə pər fé]",
+        "translation": "trabajo por hacer",
+        "pos": "expr.",
+        "example": "Aquesta setmana tenim molta feina per fer.",
+        "exampleEs": "Esta semana tenemos mucho trabajo por hacer.",
+        "speak": "feina per fer",
+        "speakExample": "Aquesta setmana tenim molta feina per fer."
+      },
+      {
+        "term": "a l'estiu",
+        "pron": "[ə ləs-tíw]",
+        "translation": "en verano",
+        "pos": "loc. adv.",
+        "example": "A l'estiu molta gent va a la platja en bicicleta.",
+        "exampleEs": "En verano mucha gente va a la playa en bicicleta.",
+        "speak": "a l'estiu",
+        "speakExample": "A l'estiu molta gent va a la platja en bicicleta."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Nova etapa laboral a Poblenou",
+    "context": "Barrio de Poblenou · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Des del mes passat treballo en una oficina nova a Poblenou, molt a prop de la rambla. Abans anava sempre en metro fins al centre, però ara hi vaig en bicicleta quan fa bon temps i a peu els dies que tinc ganes de caminar una estona.",
+        "es": "Desde el mes pasado trabajo en una oficina nueva en Poblenou, muy cerca de la rambla. Antes iba siempre en metro hasta el centro, pero ahora voy en bicicleta cuando hace buen tiempo y a pie los días que tengo ganas de caminar un rato.",
+        "speak": "Des del mes passat treballo en una oficina nova a Poblenou, molt a prop de la rambla. Abans anava sempre en metro fins al centre, però ara hi vaig en bicicleta quan fa bon temps i a peu els dies que tinc ganes de caminar una estona."
+      },
+      {
+        "ca": "Aquesta setmana tenim força feina per fer perquè preparem un projecte important per a una empresa de Girona. El meu cap m'ha enviat tots els documents per correu i m'ha demanat un resum clar per a dijous al matí.",
+        "es": "Esta semana tenemos bastante trabajo por hacer porque preparamos un proyecto importante para una empresa de Girona. Mi jefe me ha enviado todos los documentos por correo y me ha pedido un resumen claro para el jueves por la mañana.",
+        "speak": "Aquesta setmana tenim força feina per fer perquè preparem un projecte important per a una empresa de Girona. El meu cap m'ha enviat tots els documents per correu i m'ha demanat un resum clar per a dijous al matí."
+      },
+      {
+        "ca": "Al principi tenia una mica de nervis, però avui m'he adonat que l'equip és molt amable i col·laborador. Estic segur que aprendré molt en aquesta empresa i que a l'estiu ja parlaré català amb total fluïdesa amb els companys.",
+        "es": "Al principio tenía un poco de nervios, pero hoy me he dado cuenta de que el equipo es muy amable y colaborador. Estoy seguro de que aprenderé mucho en esta empresa y de que en verano ya hablaré catalán con total fluidez con los compañeros.",
+        "speak": "Al principi tenia una mica de nervis, però avui m'he adonat que l'equip és molt amable i col·laborador. Estic segur que aprendré molt en aquesta empresa i que a l'estiu ja parlaré català amb total fluïdesa amb els companys."
+      }
+    ],
+    "glossary": [
+      { "word": "en una oficina", "meaning": "en una oficina", "note": "Se usa 'en' delante de 'una' (evita '*a una oficina' para lugar estático)." },
+      { "word": "en bicicleta", "meaning": "en bicicleta", "note": "Los medios de transporte se introducen con 'en' (en metro, en tren, en bici)." },
+      { "word": "a peu", "meaning": "a pie", "note": "Expresión fija con 'a', nunca '*en peu'." },
+      { "word": "feina per fer", "meaning": "trabajo pendiente / por hacer", "note": "Siempre 'per + infinitiu', nunca el calco '*feina a fer'." },
+      { "word": "per a dijous", "meaning": "para el jueves (plazo)", "note": "Plazo futuro o destinatario exige 'per a'." },
+      { "word": "segur que", "meaning": "seguro de que", "note": "La preposición 'de' cae obligatoriamente ante la conjunción 'que'." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u07-q1",
+        "question": "Com va ara a la feina el protagonista quan fa bon temps?",
+        "options": ["En metro fins al centre", "En bicicleta", "En tren des de Girona"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo indica: 'ara hi vaig en bicicleta quan fa bon temps'."
+      },
+      {
+        "id": "a2-u07-q2",
+        "question": "Per a quan necessita el cap el resum dels documents?",
+        "options": ["Per a divendres a la tarda", "Per al mes vinent", "Per a dijous al matí"],
+        "correctIndex": 2,
+        "explanation": "En el segundo párrafo: 'm'ha demanat un resum clar per a dijous al matí'."
+      },
+      {
+        "id": "a2-u07-q3",
+        "question": "De què s'ha adonat avui el protagonista?",
+        "options": ["Que l'equip és molt amable i col·laborador", "Que l'oficina queda massa lluny", "Que ha de viatjar a Girona"],
+        "correctIndex": 0,
+        "explanation": "El tercer párrafo dice: 'avui m'he adonat que l'equip és molt amable i col·laborador'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u07-mp1",
+        "instruction": "Escucha si la 'b' de 'amb' suena [əmb] (ante vocal) o enmudece [əm] (ante consonante)",
+        "pair": [
+          { "text": "amb pressa", "pron": "[əm prɛ́-sə]", "meaning": "con prisa ('b' muda)", "speak": "Vaig amb pressa." },
+          { "text": "amb amics", "pron": "[əmb ə-míks]", "meaning": "con amigos ('b' pronunciada)", "speak": "Vaig amb amics." }
+        ],
+        "targetIndex": 1,
+        "explanation": "En catalán central, 'amb' suena [əmb] solo cuando la palabra siguiente empieza por vocal; ante consonante suena [əm]."
+      },
+      {
+        "id": "a2-u07-mp2",
+        "instruction": "Distingue 'per' (causa/motivo) frente a 'per a' (destinatario)",
+        "pair": [
+          { "text": "per la pluja", "pron": "[pər lə plú-ʒə]", "meaning": "por la lluvia (causa)", "speak": "Ens quedem a casa per la pluja." },
+          { "text": "per a la Laura", "pron": "[pə-rə lə láw-rə]", "meaning": "para Laura (destinatario)", "speak": "Aquest paquet és per a la Laura." }
+        ],
+        "targetIndex": 0,
+        "explanation": "'per' marca causa ('per la pluja') y suena [pər]; 'per a' marca destinatario ('per a la Laura') y suena [pə-rə]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u07-c1",
+        "context": "Dos compañeros de piso hablan sobre moverse por Barcelona.",
+        "lines": [
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "On vius ara? Encara vius ___ Gràcia?",
+            "answer": "a",
+            "accepted": ["a"],
+            "hint": "Con barrios y ciudades se usa 'a'"
+          },
+          {
+            "speaker": "Pau",
+            "gender": "m",
+            "text": "Sí, però ara visc ___ un pis més gran a prop del metro.",
+            "answer": "en",
+            "accepted": ["en"],
+            "hint": "Delante de 'un/una' para indicar lugar estático"
+          },
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "I com vas a la universitat? Vas ___ metro cada dia?",
+            "answer": "en",
+            "accepted": ["en"],
+            "hint": "Preposición estándar para medios de transporte"
+          },
+          {
+            "speaker": "Pau",
+            "gender": "m",
+            "text": "Quan no plou hi vaig en bicicleta, i els divendres torno ___ peu.",
+            "answer": "a",
+            "accepted": ["a"],
+            "hint": "Expresión fija para ir caminando"
+          }
+        ]
+      },
+      {
+        "id": "a2-u07-c2",
+        "context": "En la oficina preparando un envío para un cliente.",
+        "lines": [
+          {
+            "speaker": "Carla",
+            "gender": "f",
+            "text": "Aquest paquet tan gran és ___ la clienta de Tarragona?",
+            "answer": "per a",
+            "accepted": ["per a"],
+            "hint": "Destinatario: dos palabras ('per' + 'a')"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "Sí, i també li he enviat la factura ___ correu electrònic.",
+            "answer": "per",
+            "accepted": ["per"],
+            "hint": "Canal o medio de envío"
+          },
+          {
+            "speaker": "Carla",
+            "gender": "f",
+            "text": "Perfecte! Encara tenim molta feina ___ fer abans de les sis?",
+            "answer": "per",
+            "accepted": ["per"],
+            "hint": "Nunca '*a fer': usa la preposición catalana ante infinitivo"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "No gaire, estic segur ___ acabarem a temps.",
+            "answer": "que",
+            "accepted": ["que"],
+            "hint": "Recuerda que la preposición 'de' cae delante de esta conjunción"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u07-wt1",
+        "prompt": "Vivo en un piso pequeño en Barcelona.",
+        "tiles": ["a Barcelona.", "petit", "Visc", "pis", "en un"],
+        "answer": "Visc en un pis petit a Barcelona.",
+        "speak": "Visc en un pis petit a Barcelona."
+      },
+      {
+        "id": "a2-u07-wt2",
+        "prompt": "Estoy seguro de que vendrá en tren.",
+        "tiles": ["que", "en tren.", "Estic", "vindrà", "segur"],
+        "answer": "Estic segur que vindrà en tren.",
+        "speak": "Estic segur que vindrà en tren."
+      },
+      {
+        "id": "a2-u07-wt3",
+        "prompt": "Este libro es para mi hermano.",
+        "tiles": ["germà.", "Aquest", "per al", "llibre és", "meu"],
+        "answer": "Aquest llibre és per al meu germà.",
+        "speak": "Aquest llibre és per al meu germà."
+      },
+      {
+        "id": "a2-u07-wt4",
+        "prompt": "Estudio catalán para trabajar aquí.",
+        "tiles": ["català", "treballar", "Estudio", "aquí.", "per"],
+        "answer": "Estudio català per treballar aquí.",
+        "speak": "Estudio català per treballar aquí."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u07-es1",
+        "sentence": "El meu germà viu en Barcelona des de fa cinc anys.",
+        "wrongSegment": "en Barcelona",
+        "correction": "a Barcelona",
+        "accepted": ["a Barcelona"],
+        "explanation": "Con nombres de ciudades y pueblos se usa siempre la preposición 'a', nunca 'en'."
+      },
+      {
+        "id": "a2-u07-es2",
+        "sentence": "Estic convençut de que el projecte sortirà molt bé.",
+        "wrongSegment": "de que",
+        "correction": "que",
+        "accepted": ["que", "convençut que"],
+        "explanation": "Las preposiciones débiles ('a', 'de', 'en', 'amb') caen delante de la conjunción 'que'."
+      },
+      {
+        "id": "a2-u07-es3",
+        "sentence": "A la reunió tenim quatre punts a tractar abans de dinar.",
+        "wrongSegment": "a tractar",
+        "correction": "per tractar",
+        "accepted": ["per tractar"],
+        "explanation": "Evita el calco 'sustantivo + a + infinitivo'; en catalán se usa 'per + infinitiu'."
+      },
+      {
+        "id": "a2-u07-es4",
+        "sentence": "He comprat unes flors molt maques per la meva mare.",
+        "wrongSegment": "per la meva mare",
+        "correction": "per a la meva mare",
+        "accepted": ["per a la meva mare", "per a"],
+        "explanation": "Delante del destinatario o beneficiario se utiliza 'per a'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u07-tr1",
+        "instruction": "Cambia 'a casa' por 'un pis nou' aplicando la preposición correcta (a → en)",
+        "source": "Ara mateix visc a casa dels meus pares.",
+        "target": "Ara mateix visc en un pis nou.",
+        "accepted": ["Ara mateix visc en un pis nou.", "Ara mateix visc en un pis nou"],
+        "hint": "Delante de 'un' usamos 'en' (en un pis nou).",
+        "speak": "Ara mateix visc en un pis nou."
+      },
+      {
+        "id": "a2-u07-tr2",
+        "instruction": "Sustituye 'de l'error' por la oración 'que m'he equivocat' aplicando la caída de preposición",
+        "source": "M'he adonat de l'error massa tard.",
+        "target": "M'he adonat que m'he equivocat massa tard.",
+        "accepted": ["M'he adonat que m'he equivocat massa tard.", "M'he adonat que m'he equivocat massa tard"],
+        "hint": "Quita 'de' delante de la conjunción 'que'.",
+        "speak": "M'he adonat que m'he equivocat massa tard."
+      },
+      {
+        "id": "a2-u07-tr3",
+        "instruction": "Transforma el calco usando 'per + infinitiu'",
+        "source": "Tinc dos correus a respondre abans de sortir.",
+        "target": "Tinc dos correus per respondre abans de sortir.",
+        "accepted": ["Tinc dos correus per respondre abans de sortir.", "Tinc dos correus per respondre abans de sortir"],
+        "hint": "Sustituye 'a respondre' por 'per respondre'.",
+        "speak": "Tinc dos correus per respondre abans de sortir."
+      },
+      {
+        "id": "a2-u07-tr4",
+        "instruction": "Cambia el destinatario 'tu' por 'el meu company' haciendo la contracción correcta (per a + el = per al)",
+        "source": "Aquest paquet és per a tu.",
+        "target": "Aquest paquet és per al meu company.",
+        "accepted": ["Aquest paquet és per al meu company.", "Aquest paquet és per al meu company"],
+        "hint": "per a + el se contrae obligatoriamente en 'per al'.",
+        "speak": "Aquest paquet és per al meu company."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u07-d1",
+        "audioText": "Visc a Barcelona, en un carrer molt tranquil.",
+        "accepted": ["Visc a Barcelona, en un carrer molt tranquil.", "Visc a Barcelona, en un carrer molt tranquil", "Visc a Barcelona en un carrer molt tranquil"],
+        "hint": "Atento al contraste: a Barcelona / en un carrer.",
+        "es": "Vivo en Barcelona, en una calle muy tranquila."
+      },
+      {
+        "id": "a2-u07-d2",
+        "audioText": "Estic segur que tot sortirà molt bé.",
+        "accepted": ["Estic segur que tot sortirà molt bé.", "Estic segur que tot sortirà molt bé"],
+        "hint": "Sin 'de' delante de 'que'; tilde en sortirà y bé.",
+        "es": "Estoy seguro de que todo saldrá muy bien."
+      },
+      {
+        "id": "a2-u07-d3",
+        "audioText": "Aquest regal és per a la meva mare.",
+        "accepted": ["Aquest regal és per a la meva mare.", "Aquest regal és per a la meva mare"],
+        "hint": "Destinatario: per a + la meva mare.",
+        "es": "Este regalo es para mi madre."
+      },
+      {
+        "id": "a2-u07-d4",
+        "audioText": "Vaig a la feina en metro i torno a peu.",
+        "accepted": ["Vaig a la feina en metro i torno a peu.", "Vaig a la feina en metro i torno a peu"],
+        "hint": "a la feina / en metro / a peu.",
+        "es": "Voy al trabajo en metro y vuelvo a pie."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u07-rt1",
+        "es": "Vivo en Barcelona, en un piso cerca del metro.",
+        "accepted": ["Visc a Barcelona, en un pis a prop del metro.", "Visc a Barcelona, en un pis a prop del metro", "Visc a Barcelona en un pis a prop del metro."],
+        "hint": "a Barcelona + en un pis + a prop del metro",
+        "speak": "Visc a Barcelona, en un pis a prop del metro."
+      },
+      {
+        "id": "a2-u07-rt2",
+        "es": "Estoy seguro de que vendrá mañana.",
+        "accepted": ["Estic segur que vindrà demà.", "Estic segur que vindrà demà", "Estic segura que vindrà demà."],
+        "hint": "Cae 'de' ante 'que': Estic segur que...",
+        "speak": "Estic segur que vindrà demà."
+      },
+      {
+        "id": "a2-u07-rt3",
+        "es": "Este café es para ti y el agua es para mí.",
+        "accepted": ["Aquest cafè és per a tu i l'aigua és per a mi.", "Aquest cafè és per a tu i l'aigua és per a mi"],
+        "hint": "per a tu / l'aigua / per a mi",
+        "speak": "Aquest cafè és per a tu i l'aigua és per a mi."
+      },
+      {
+        "id": "a2-u07-rt4",
+        "es": "Necesito este informe para el lunes por la mañana.",
+        "accepted": ["Necessito aquest informe per a dilluns al matí.", "Necessito aquest informe per a dilluns al matí"],
+        "hint": "Plazo futuro: per a dilluns al matí",
+        "speak": "Necessito aquest informe per a dilluns al matí."
+      },
+      {
+        "id": "a2-u07-rt5",
+        "es": "Tengo miedo de que llueva hoy.",
+        "accepted": ["Tinc por que plogui avui.", "Tinc por que plogui avui", "Tinc por que avui plogui."],
+        "hint": "Cae 'de' ante 'que': Tinc por que plogui...",
+        "speak": "Tinc por que plogui avui."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "Hola, Oriol! Què tal a la feina nova? Al final és a Poblenou?",
+        "es": "¡Hola, Oriol! ¿Qué tal en el trabajo nuevo? ¿Al final es en Poblenou?",
+        "pron": "[ɔ́-lə u-ri-ɔ́l! kɛ́ tál ə lə fɛ́j-nə nɔ́-βə? əl fi-nál és ə pu-βlə-nɔ́w?]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Sí, treballo en una oficina molt lluminosa, a cinc minuts de la platja.",
+        "es": "Sí, trabajo en una oficina muy luminosa, a cinco minutos de la playa.",
+        "pron": "[sí trə-βá-ʎu ən u-nə u-fi-sí-nə mól ʎu-mi-nó-zə ə síŋ mi-núts də lə plá-dʒə]"
+      },
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "Que bé! I com hi vas des de Sants? En metro o en bicicleta?",
+        "es": "¡Qué bien! ¿Y cómo vas desde Sants? ¿En metro o en bicicleta?",
+        "pron": "[kɛ́ βé! i kɔ́m i βás dɛ́z də sáns? əm mɛ́-tru u əm bi-si-klɛ́-tə?]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Normalment en metro per anar més ràpid, però a la tarda torno a peu fins a l'Eixample.",
+        "es": "Normalmente en metro para ir más rápido, pero por la tarde vuelvo a pie hasta el Eixample.",
+        "pron": "[nur-məl-mén əm mɛ́-tru pər ə-ná més rá-pit pə-rɔ́ ə lə tár-ðə tór-nu ə pɛ́w finz ə lə-ʃám-plə]"
+      },
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "I tens molta feina per fer aquesta setmana?",
+        "es": "¿Y tienes mucho trabajo por hacer esta semana?",
+        "pron": "[i tɛ́ns mól-tə fɛ́j-nə pər fé ə-kɛ́s-tə səm-má-nə?]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Força, sí! Hem de preparar una proposta per a un client de Tarragona per a divendres.",
+        "es": "¡Bastante, sí! Tenemos que preparar una propuesta para un cliente de Tarragona para el viernes.",
+        "pron": "[fɔ́r-sə sí! ɛ́m də prə-pə-rá u-nə pru-pɔ́s-tə pə-rə uŋ kli-ɛ́n də tə-rə-ɣó-nə pə-rə ði-βɛ́n-drəs]"
+      },
+      {
+        "speaker": "Núria",
+        "gender": "f",
+        "text": "Segur que us sortirà genial! Si necessites res, avisa'm per WhatsApp.",
+        "es": "¡Seguro que os saldrá genial! Si necesitas algo, avísame por WhatsApp.",
+        "pron": "[sə-ɣú kə ws sur-ti-rá ʒə-ni-ál! si nə-sə-sí-təs rɛ́s ə-βí-zəm pər wət-sáp]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Gràcies, Núria! A veure si quedem dissabte amb els amics per prendre alguna cosa.",
+        "es": "¡Gracias, Núria! A ver si quedamos el sábado con los amigos para tomar algo.",
+        "pron": "[ɣrá-sjəs nú-ri-ə! ə βɛ́w-rə si kə-ðɛ́m di-sáp-tə əmb əlz ə-míks pər prɛ́n-drə əl-ɣú-nə kɔ́-zə]"
+      }
+    ],
+    "shadowingTips": "Presta atención al ritmo átono de las preposiciones: enlaza 'en una oficina' [ən u-nə u-fi-sí-nə] y 'per a un client' [pə-rə uŋ kli-ɛ́n] sin pausas artificiales, y pronuncia la 'b' de 'amb els amics' [əmb əlz ə-míks].",
+    "ai_prompts": {
+      "roleplay": "Actúa como un compañero de trabajo en Barcelona (Poblenou). Pregúntame en catalán dónde vivo, cómo voy a la oficina cada día, qué tareas tengo pendientes para esta semana y qué planes tengo con amigos. Corrige con suavidad en español si confundo a/en, per/per a, si digo 'a + infinitiu' erróneo o si pongo 'de que' donde debe caer la preposición.",
+      "bilingual_quiz": "Hazme un quiz de 8 frases cortas en español para traducir al catalán enfocadas en a vs. en, per vs. per a, evitar 'a + infinitiu' y la caída de preposiciones ante 'que'. Dame una frase a la vez, espera mi respuesta y explícame brevemente la regla.",
+      "spoken_glossary": "Practiquemos en voz alta estas expresiones de la unidad: a peu, en bicicleta, per feina, per correu, per a demà, estar segur que, adonar-se que, tenir por que, confiar que, amb pressa, feina per fer, a l'estiu. Dime una expresión en español y pídeme una frase natural en catalán."
+    }
+  }
+}

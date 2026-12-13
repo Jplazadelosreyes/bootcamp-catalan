@@ -1,0 +1,842 @@
+{
+  "id": "b1-u08",
+  "level": "B1",
+  "cpnlEquivalence": "CPNL · Certificat Elemental (B1)",
+  "unitNumber": 8,
+  "title": "Régimen Verbal y Falsos Amigos Avanzados",
+  "subtitle": "Adonar-se de, pensar en/a, somiar en, recordar-se de y limpieza de calcos",
+  "estimatedMinutes": 35,
+  "objective": "Dominar las preposiciones regidas por los verbos más frecuentes del nivel B1, aplicar la caída preposicional ante 'que' y eliminar calcos léxicos y falsos amigos habituales del español.",
+  "theory": {
+    "summary": "Muchos verbos catalanes exigen una preposición distinta de la del español o funcionan sin ella en contextos específicos: decimos 'adonar-se de' (nunca '*donar-se compte'), 'pensar a + infinitiu' (no olvidar hacer algo) frente a 'pensar en' (tener en la mente), y 'somiar en'. Además, recuerda la regla clave de la caída preposicional: las preposiciones átonas 'a', 'de' y 'en' desaparecen siempre delante de la conjunción 'que' ('m'he adonat que...', 'confio que...').",
+    "phoneticFocus": {
+      "title": "Vocales átonas y enlaces en verbos de régimen",
+      "rule": "En verbos con 'o' átona como 'adonar-se', 'somiar', 'recordar-se' o 'acostumar-se', la 'o' suena [u] en Barcelona. Además, los pronombres reflexivos se funden con 'en' o 'hi' en bloques rápidos ('me n'he adonat' -> [mə-nɛ-ðu-nát]), y la '-r' final de infinitivo es muda ('trigar' -> [tri-ɣá]).",
+      "examples": [
+        {
+          "ca": "adonar-se",
+          "pron": "[ə-ðu-nár-sə]",
+          "es": "darse cuenta",
+          "note": "La 'a' inicial y la 'e' final son neutras [ə]; la 'o' átona suena [u].",
+          "speak": "M'he adonat de l'error."
+        },
+        {
+          "ca": "me n'he adonat",
+          "pron": "[mə-nɛ-ðu-nát]",
+          "es": "me he dado cuenta (de ello)",
+          "note": "El pronombre 'en' sustituye el complemento introducido por 'de' y se enlaza sin pausa.",
+          "speak": "Ara me n'he adonat."
+        },
+        {
+          "ca": "somiar en",
+          "pron": "[su-mi-á ən]",
+          "es": "soñar con / en",
+          "note": "'o' átona cerrada a [u] y '-r' final muda.",
+          "speak": "Somio en unes vacances llargues."
+        },
+        {
+          "ca": "acostumar-se",
+          "pron": "[ə-kus-tu-már-sə]",
+          "es": "acostumbrarse",
+          "note": "La 'o' átona suena [u] igual que la 'u' siguiente.",
+          "speak": "M'he acostumat al ritme de la ciutat."
+        },
+        {
+          "ca": "trigar",
+          "pron": "[tri-ɣá]",
+          "es": "tardar",
+          "note": "No confundir al oído con 'triar' [tri-á] (elegir): la 'g' intervocálica suena suave [ɣ].",
+          "speak": "El tren no trigarà gaire."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "b1-u08-t1",
+        "title": "Régimen verbal esencial y caída ante 'que'",
+        "headers": ["Verbo + preposición", "Con sustantivo o infinitivo", "Delante de 'que' (cae la prep.)", "Equivalente ES"],
+        "rows": [
+          {
+            "cells": ["adonar-se de", "M'he adonat de l'errada.", "M'he adonat que tens raó.", "darse cuenta de"],
+            "pron": "[mɛ ðu-nát kə tɛ́nz rə-ó]",
+            "es": "Me he dado cuenta de que tienes razón.",
+            "speak": "M'he adonat de l'errada, i m'he adonat que tens raó."
+          },
+          {
+            "cells": ["recordar-se de", "Em recordo del teu pis.", "Em recordo que vas venir.", "acordarse de"],
+            "pron": "[əm rə-kɔ́r-ðu ðəl tɛ́w pís]",
+            "es": "Me acuerdo de tu piso.",
+            "speak": "Em recordo del teu pis i em recordo que vas venir."
+          },
+          {
+            "cells": ["acostumar-se a", "S'acostuma a matinar.", "S'ha acostumat que l'ajudin.", "acostumbrarse a"],
+            "pron": "[sə-kus-tú-mə ə mə-ti-ná]",
+            "es": "Se acostumbra a madrugar.",
+            "speak": "S'acostuma a matinar cada dia."
+          },
+          {
+            "cells": ["confiar en", "Confio en el meu equip.", "Confio que arribaràs bé.", "confiar en"],
+            "pron": "[kum-fí-u kə ə-ri-βə-ráz βé]",
+            "es": "Confío en que llegarás bien.",
+            "speak": "Confio en els meus companys i confio que tot sortirà bé."
+          },
+          {
+            "cells": ["dedicar-se a", "Es dedica a la docència.", "— (no suele llevar 'que')", "dedicarse a"],
+            "pron": "[əz ðə-ðí-kə ə lə ðu-sɛ́n-sjə]",
+            "es": "Se dedica a la docencia.",
+            "speak": "La meva germana es dedica a la docència."
+          },
+          {
+            "cells": ["interessar-se per", "S'interessa per la música.", "S'interessa perquè tot vagi bé.", "interesarse por"],
+            "pron": "[sin-tə-rɛ́-sə pər lə mú-zi-kə]",
+            "es": "Se interesa por la música.",
+            "speak": "M'interesso molt per la cultura catalana."
+          }
+        ]
+      },
+      {
+        "id": "b1-u08-t2",
+        "title": "Contrastes finos: 'pensar en / a', 'somiar' y 'recordar'",
+        "headers": ["Estructura", "Matiz exacto", "Ejemplo correcto"],
+        "rows": [
+          {
+            "cells": ["pensar en + nom/pron.", "Tener a alguien o algo en la mente", "Penso molt en les vacances."],
+            "pron": "[pɛ́n-su mól ən ləz βə-kán-səs]",
+            "es": "Pienso mucho en las vacaciones.",
+            "speak": "Penso molt en les vacances."
+          },
+          {
+            "cells": ["pensar a + infinitiu", "Acordarse / tener intención de hacer algo", "Pensa a tancar la porta amb clau."],
+            "pron": "[pɛ́n-sə ə təŋ-ká lə pɔ́r-tə əm kláw]",
+            "es": "Acuérdate de cerrar la puerta con llave.",
+            "speak": "Pensa a tancar la porta amb clau."
+          },
+          {
+            "cells": ["somiar en / somiar (+ CD)", "Soñar con algo / anhelar", "Somia en un pis amb terrassa."],
+            "pron": "[su-mí-ə ən um pís əm tə-rá-sə]",
+            "es": "Sueña con un piso con terraza.",
+            "speak": "Somia en un pis amb terrassa."
+          },
+          {
+            "cells": ["recordar (+ CD) vs recordar-se de", "Transitivo (sin 'de') vs pronominal (con 'de')", "Recordo el nom / Em recordo del nom."],
+            "pron": "[rə-kɔ́r-ðu əl nɔ́m]",
+            "es": "Recuerdo el nombre / Me acuerdo del nombre.",
+            "speak": "Recordo el nom, però no em recordo del cognom."
+          }
+        ]
+      },
+      {
+        "id": "b1-u08-t3",
+        "title": "Limpieza de calcos frecuentes y falsos amigos",
+        "headers": ["Calco / Falso amigo", "Catalán genuino", "Significado / Aclaración"],
+        "rows": [
+          {
+            "cells": ["*donar-se compte", "adonar-se (de)", "darse cuenta (nunca traducir literal)"],
+            "pron": "[ə-ðu-nár-sə]",
+            "es": "darse cuenta",
+            "speak": "No m'he adonat de l'hora."
+          },
+          {
+            "cells": ["*tardar / *un rato", "trigar / una estona", "tardar / un rato"],
+            "pron": "[tri-ɣá] / [u-nə əs-tó-nə]",
+            "es": "tardar / un rato",
+            "speak": "He trigat una bona estona a arribar."
+          },
+          {
+            "cells": ["*tamany / *bussó", "mida / bústia", "tamaño / buzón"],
+            "pron": "[mí-ðə] / [bús-ti-ə]",
+            "es": "tamaño / buzón",
+            "speak": "El paquet no cap a la bústia per la mida."
+          },
+          {
+            "cells": ["*a lo millor / *despedir-se", "potser / acomiadar-se", "a lo mejor / despedirse"],
+            "pron": "[put-sé] / [ə-ku-mjə-ðár-sə]",
+            "es": "a lo mejor / despedirse",
+            "speak": "Potser vindré demà a acomiadar-me."
+          },
+          {
+            "cells": ["tenda / cama / constipat", "botiga / llit / restret", "tenda = tienda de campaña; cama = pierna; constipat = resfriado"],
+            "pron": "[bu-tí-ɣə] / [ʎít]",
+            "es": "tienda (comercio) / cama / estreñido",
+            "speak": "He comprat unes sabates a la botiga perquè em feia mal la cama."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "No m'he adonat de l'hora i ara arribaré tard al sopar.",
+        "es": "No me he dado cuenta de la hora y ahora llegaré tarde a la cena.",
+        "pron": "[nó mɛ ðu-nát də lɔ́-rə i á-rə ə-ri-βə-ré tárt əl su-pá]",
+        "context": "Vida diaria",
+        "note": "'adonar-se de' sustituye siempre al calco '*donar-se compte'.",
+        "speak": "No m'he adonat de l'hora i ara arribaré tard al sopar."
+      },
+      {
+        "ca": "Quan he sortit del metro, m'he adonat que m'havia deixat el paraigua a casa.",
+        "es": "Cuando he salido del metro, me he dado cuenta de que me había dejado el paraguas en casa.",
+        "pron": "[kwán é sur-tít ðəl mɛ́-tru mɛ ðu-nát kə mə-βí-ə ðə-ʃát əl pə-ráj-ɣwə ə ká-zə]",
+        "context": "Transporte",
+        "note": "Caída preposicional obligatoria: 'm'he adonat que', nunca '*m'he adonat de que'.",
+        "speak": "Quan he sortit del metro, m'he adonat que m'havia deixat el paraigua a casa."
+      },
+      {
+        "ca": "Pensa a portar la targeta sanitària quan vagis al CAP.",
+        "es": "Acuérdate de llevar la tarjeta sanitaria cuando vayas al CAP.",
+        "pron": "[pɛ́n-sə ə pur-tá lə tər-ʒɛ́-tə sə-ni-tá-rjə kwám bá-ʒiz əl káp]",
+        "context": "Salud",
+        "note": "'pensar a + infinitiu' significa 'no olvidarse de hacer algo' o 'tener la intención de'.",
+        "speak": "Pensa a portar la targeta sanitària quan vagis al CAP."
+      },
+      {
+        "ca": "Fa dies que penso en el viatge que farem a Menorca a l'octubre.",
+        "es": "Hace días que pienso en el viaje que haremos a Menorca en octubre.",
+        "pron": "[fá ðí-əs kə pɛ́n-su ən əl bi-á-dʒə kə fə-rɛ́m ə mə-nɔ́r-kə ə luk-tú-βrə]",
+        "context": "Planes",
+        "note": "'pensar en + sustantivo' indica tener algo en el pensamiento.",
+        "speak": "Fa dies que penso en el viatge que farem a Menorca a l'octubre."
+      },
+      {
+        "ca": "Sempre he somiat en obrir una llibreria petita al barri de Gràcia.",
+        "es": "Siempre he soñado con abrir una librería pequeña en el barrio de Gràcia.",
+        "pron": "[sɛ́m-prə é su-mi-át ən u-βrí u-nə ʎi-βrə-rí-ə pə-tí-tə əl bá-ri ðə ɣrá-sjə]",
+        "context": "Proyectos personales",
+        "note": "'somiar en' es la construcción más genuinamente catalana (delante de 'que' cae la preposición).",
+        "speak": "Sempre he somiat en obrir una llibreria petita al barri de Gràcia."
+      },
+      {
+        "ca": "Al principi em costava, però ja m'he acostumat a sopar més aviat.",
+        "es": "Al principio me costaba, pero ya me he acostumbrado a cenar más temprano.",
+        "pron": "[əl prin-sí-pi əm kus-tá-βə pə-rɔ́ ʒá mɛ kus-tu-mát ə su-pá méz ə-βi-át]",
+        "context": "Hábitos",
+        "note": "'acostumar-se a' rige 'a' ante sustantivo o infinitivo, pero la pierde ante 'que'.",
+        "speak": "Al principi em costava, però ja m'he acostumat a sopar més aviat."
+      },
+      {
+        "ca": "Confio molt en l'equip i confio que acabarem la presentació abans de divendres.",
+        "es": "Confío mucho en el equipo y confío en que acabaremos la presentación antes del viernes.",
+        "pron": "[kum-fí-u mól ən lə-kíp i kum-fí-u kə ə-kə-βə-rɛ́m lə prə-zən-tə-sjó ə-βánz də ði-βɛ́n-drəs]",
+        "context": "Trabajo",
+        "note": "Observa el contraste en la misma frase: 'confio en l'equip' vs 'confio que acabarem'.",
+        "speak": "Confio molt en l'equip i confio que acabarem la presentació abans de divendres."
+      },
+      {
+        "ca": "El meu cosí es dedica a la fotografia i s'interessa molt pel cinema documental.",
+        "es": "Mi primo se dedica a la fotografía y se interesa mucho por el cine documental.",
+        "pron": "[əl mɛ́w ku-zí əz ðə-ðí-kə ə lə fu-tu-ɣrə-fí-ə i sin-tə-rɛ́-sə mól pəl si-nɛ́-mə ðu-ku-mən-tál]",
+        "context": "Profesión",
+        "note": "'dedicar-se a' e 'interessar-se per' ('per + el' = 'pel').",
+        "speak": "El meu cosí es dedica a la fotografia i s'interessa molt pel cinema documental."
+      },
+      {
+        "ca": "No em recordo del nom d'aquella botiga de formatges on vam anar.",
+        "es": "No me acuerdo del nombre de aquella tienda de quesos adonde fuimos.",
+        "pron": "[nó əm rə-kɔ́r-ðu ðəl nɔ́m də-kɛ́-ʎə βu-tí-ɣə ðə fur-má-dʒəz ón bám ə-ná]",
+        "context": "Compras",
+        "note": "'recordar-se de' + 'botiga' (nunca '*tenda' para un comercio).",
+        "speak": "No em recordo del nom d'aquella botiga de formatges on vam anar."
+      },
+      {
+        "ca": "Hem trigat una bona estona a trobar la mida correcta de les sabates.",
+        "es": "Hemos tardado un buen rato en encontrar la talla correcta de los zapatos.",
+        "pron": "[ɛ́m tri-ɣát u-nə βɔ́-nə əs-tó-nə ə tru-βá lə mí-ðə ku-rɛ́k-tə ðə ləs sə-βá-təs]",
+        "context": "Compras",
+        "note": "Tres palabras 100% genuinas: 'trigar' (no *tardar), 'estona' (no *rato) y 'mida' (no *tamany).",
+        "speak": "Hem trigat una bona estona a trobar la mida correcta de les sabates."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*No m'he donat compte de que ja eren les nou.",
+        "correct": "No m'he adonat que ja eren les nou.",
+        "explanation": "Corrige dos errores a la vez: el calco '*donar-se compte' se sustituye por 'adonar-se', y la preposición 'de' cae obligatoriamente ante 'que'.",
+        "speak": "No m'he adonat que ja eren les nou."
+      },
+      {
+        "wrong": "*Confio en que demà no plourà.",
+        "correct": "Confio que demà no plourà.",
+        "explanation": "Aunque 'confiar' rige 'en' delante de sustantivos ('confio en tu'), la preposición 'en' desaparece delante de la conjunción 'que'.",
+        "speak": "Confio que demà no plourà."
+      },
+      {
+        "wrong": "*Pensa en apagar l'ordinador abans de marxar.",
+        "correct": "Pensa a apagar l'ordinador abans de marxar.",
+        "explanation": "Cuando 'pensar' va seguido de infinitivo con sentido de 'acordarse de / tener intención de hacer algo', la preposición genuina es 'a', no 'en'.",
+        "speak": "Pensa a apagar l'ordinador abans de marxar."
+      },
+      {
+        "wrong": "*A lo millor tardo un rato a baixar al bussó.",
+        "correct": "Potser trigo una estona a baixar a la bústia.",
+        "explanation": "Evita los cuatro calcos: 'potser' (no *a lo millor), 'trigar' (no *tardar), 'estona' (no *rato) y 'bústia' (no *bussó).",
+        "speak": "Potser trigo una estona a baixar a la bústia."
+      },
+      {
+        "wrong": "*Vaig comprar el regal en una tenda del centre perquè tenia mal de cama.",
+        "correct": "Vaig comprar el regal en una botiga del centre.",
+        "explanation": "'tenda' en catalán es una tienda de campaña o un toldo; un comercio es siempre una 'botiga'. Y recuerda que 'cama' significa 'pierna' (la cama para dormir es 'llit').",
+        "speak": "Vaig comprar el regal en una botiga del centre."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "adonar-se (de)",
+        "pron": "[ə-ðu-nár-sə]",
+        "translation": "darse cuenta (de)",
+        "pos": "verb",
+        "example": "Quan vaig revisar la factura, em vaig adonar de l'error.",
+        "exampleEs": "Cuando revisé la factura, me di cuenta del error.",
+        "speak": "adonar-se",
+        "speakExample": "Quan vaig revisar la factura, em vaig adonar de l'error."
+      },
+      {
+        "term": "recordar-se (de)",
+        "pron": "[rə-kur-ðár-sə]",
+        "translation": "acordarse (de)",
+        "pos": "verb",
+        "example": "Et recordes del professor que teníem al curs bàsic?",
+        "exampleEs": "¿Te acuerdas del profesor que teníamos en el curso básico?",
+        "speak": "recordar-se",
+        "speakExample": "Et recordes del professor que teníem al curs bàsic?"
+      },
+      {
+        "term": "pensar a (+ inf.)",
+        "pron": "[pən-sá ə]",
+        "translation": "acordarse de / tener intención de",
+        "pos": "verb",
+        "example": "Has pensat a confirmar la reserva del restaurant?",
+        "exampleEs": "¿Te has acordado de confirmar la reserva del restaurante?",
+        "speak": "pensar a",
+        "speakExample": "Has pensat a confirmar la reserva del restaurant?"
+      },
+      {
+        "term": "somiar (en)",
+        "pron": "[su-mi-á]",
+        "translation": "soñar (con / en)",
+        "pos": "verb",
+        "example": "Molta gent somia en tenir una casa a la Costa Brava.",
+        "exampleEs": "Mucha gente sueña con tener una casa en la Costa Brava.",
+        "speak": "somiar",
+        "speakExample": "Molta gent somia en tenir una casa a la Costa Brava."
+      },
+      {
+        "term": "acostumar-se (a)",
+        "pron": "[ə-kus-tu-már-sə]",
+        "translation": "acostumbrarse (a)",
+        "pos": "verb",
+        "example": "Aviat t'acostumaràs a sentir el català a tot arreu.",
+        "exampleEs": "Pronto te acostumbrarás a oír el catalán en todas partes.",
+        "speak": "acostumar-se",
+        "speakExample": "Aviat t'acostumaràs a sentir el català a tot arreu."
+      },
+      {
+        "term": "confiar (en)",
+        "pron": "[kum-fi-á]",
+        "translation": "confiar (en)",
+        "pos": "verb",
+        "example": "Confiem plenament en el criteri de la directora.",
+        "exampleEs": "Confiamos plenamente en el criterio de la directora.",
+        "speak": "confiar",
+        "speakExample": "Confiem plenament en el criteri de la directora."
+      },
+      {
+        "term": "dedicar-se (a)",
+        "pron": "[də-ði-kár-sə]",
+        "translation": "dedicarse (a)",
+        "pos": "verb",
+        "example": "Fa cinc anys que em dedico al desenvolupament web.",
+        "exampleEs": "Hace cinco años que me dedico al desarrollo web.",
+        "speak": "dedicar-se",
+        "speakExample": "Fa cinc anys que em dedico al desenvolupament web."
+      },
+      {
+        "term": "interessar-se (per)",
+        "pron": "[in-tə-rə-sár-sə]",
+        "translation": "interesarse (por)",
+        "pos": "verb",
+        "example": "T'interesses per la política municipal?",
+        "exampleEs": "¿Te interesas por la política municipal?",
+        "speak": "interessar-se",
+        "speakExample": "T'interesses per la política municipal?"
+      },
+      {
+        "term": "trigar",
+        "pron": "[tri-ɣá]",
+        "translation": "tardar",
+        "pos": "verb",
+        "example": "Quant trigues a arribar a la feina amb metro?",
+        "exampleEs": "¿Cuánto tardas en llegar al trabajo en metro?",
+        "speak": "trigar",
+        "speakExample": "Quant trigues a arribar a la feina amb metro?"
+      },
+      {
+        "term": "estona",
+        "pron": "[əs-tó-nə]",
+        "translation": "rato",
+        "pos": "nom f.",
+        "example": "Si tens una estona, passem a prendre un cafè.",
+        "exampleEs": "Si tienes un rato, pasamos a tomar un café.",
+        "speak": "estona",
+        "speakExample": "Si tens una estona, passem a prendre un cafè."
+      },
+      {
+        "term": "mida",
+        "pron": "[mí-ðə]",
+        "translation": "tamaño / medida",
+        "pos": "nom f.",
+        "example": "Aquesta taula té la mida perfecta per al menjador.",
+        "exampleEs": "Esta mesa tiene el tamaño perfecto para el comedor.",
+        "speak": "mida",
+        "speakExample": "Aquesta taula té la mida perfecta per al menjador."
+      },
+      {
+        "term": "bústia",
+        "pron": "[bús-ti-ə]",
+        "translation": "buzón",
+        "pos": "nom f.",
+        "example": "He baixat a mirar la bústia per veure si havia arribat la carta.",
+        "exampleEs": "He bajado a mirar el buzón para ver si había llegado la carta.",
+        "speak": "bústia",
+        "speakExample": "He baixat a mirar la bústia per veure si havia arribat la carta."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Adaptar-se a viure a Barcelona",
+    "context": "Testimonio personal · Integración lingüística y cultural",
+    "paragraphs": [
+      {
+        "ca": "Quan vaig arribar a Barcelona fa tres anys, em dedicava a gestionar projectes en una empresa internacional i gairebé no parlava català. Al cap d'uns mesos, però, em vaig adonar que entendre l'idioma local canviava completament la meva relació amb el barri. Vaig començar a interessar-me per la cultura quotidiana i em vaig apuntar a un curs del CPNL.",
+        "es": "Cuando llegué a Barcelona hace tres años, me dedicaba a gestionar proyectos en una empresa internacional y casi no hablaba catalán. Al cabo de unos meses, sin embargo, me di cuenta de que entender el idioma local cambiaba completamente mi relación con el barrio. Empecé a interesarme por la cultura cotidiana y me apunté a un curso del CPNL.",
+        "speak": "Quan vaig arribar a Barcelona fa tres anys, em dedicava a gestionar projectes en una empresa internacional i gairebé no parlava català. Al cap d'uns mesos, però, em vaig adonar que entendre l'idioma local canviava completament la meva relació amb el barri. Vaig començar a interessar-me per la cultura quotidiana i em vaig apuntar a un curs del CPNL."
+      },
+      {
+        "ca": "Al principi trigava una bona estona a construir frases llargues i sovint barregava paraules del castellà. Encara em recordo del dia en què vaig demanar una tenda de roba en comptes d'una botiga i la veïna va somriure amb complicitat. A poc a poc, em vaig acostumar a corregir els calcos i a pensar a respondre directament en català quan entrava al forn o al mercat.",
+        "es": "Al principio tardaba un buen rato en construir frases largas y a menudo mezclaba palabras del español. Todavía me acuerdo del día en que pedí una tienda de campaña de ropa en vez de una tienda y la vecina sonrió con complicidad. Poco a poco, me acostumbré a corregir los calcos y a acordarme de responder directamente en catalán cuando entraba en la panadería o en el mercado.",
+        "speak": "Al principi trigava una bona estona a construir frases llargues i sovint barregava paraules del castellà. Encara em recordo del dia en què vaig demanar una tenda de roba en comptes d'una botiga i la veïna va somriure amb complicitat. A poc a poc, em vaig acostumar a corregir els calcos i a pensar a respondre directament en català quan entrava al forn o al mercat."
+      },
+      {
+        "ca": "Ara confio que aviat aprovaré el certificat elemental. Ja no somio en tornar a canviar de ciutat: potser algun dia canviaré de pis per un de més gran, però Barcelona ja és casa meva. Quan m'acomiado dels companys de classe cada dijous, sento que formar part d'aquesta llengua ha valgut molt la pena.",
+        "es": "Ahora confío en que pronto aprobaré el certificado elemental. Ya no sueño con volver a cambiar de ciudad: quizá algún día cambiaré de piso por uno más grande, pero Barcelona ya es mi casa. Cuando me despido de los compañeros de clase cada jueves, siento que formar parte de esta lengua ha valido mucho la pena.",
+        "speak": "Ara confio que aviat aprovaré el certificat elemental. Ja no somio en tornar a canviar de ciutat: potser algun dia canviaré de pis per un de més gran, però Barcelona ja és casa meva. Quan m'acomiado dels companys de classe cada dijous, sento que formar part d'aquesta llengua ha valgut molt la pena."
+      }
+    ],
+    "glossary": [
+      { "word": "adonar", "meaning": "darse cuenta (adonar-se)", "note": "Sin 'de' delante de 'que': 'em vaig adonar que entendre...'." },
+      { "word": "trigava", "meaning": "tardaba", "note": "Imperfecto del verbo 'trigar' (nunca '*tardar')." },
+      { "word": "estona", "meaning": "rato", "note": "Sustantivo femenino: 'una bona estona'." },
+      { "word": "botiga", "meaning": "tienda / comercio", "note": "Opuesto al falso amigo 'tenda' (tienda de campaña)." },
+      { "word": "potser", "meaning": "quizá / a lo mejor", "note": "Reemplaza al castellanismo '*a lo millor'." },
+      { "word": "m'acomiado", "meaning": "me despido", "note": "Del verbo 'acomiadar-se' (nunca '*despedir-se')." }
+    ],
+    "comprehension": [
+      {
+        "id": "b1-u08-q1",
+        "question": "Per què va decidir el protagonista apuntar-se a un curs de català?",
+        "options": [
+          "Perquè l'empresa internacional li ho va exigir",
+          "Perquè es va adonar que entendre l'idioma canviava la seva relació amb el barri",
+          "Perquè volia canviar de professió immediatament"
+        ],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo explica que se dio cuenta de que entender el idioma local cambiaba completamente su relación con el barrio."
+      },
+      {
+        "id": "b1-u08-q2",
+        "question": "Quina anècdota recorda dels seus primers mesos parlant català?",
+        "options": [
+          "Que va confondre 'tenda' amb 'botiga' davant d'una veïna",
+          "Que va oblidar les claus a la bústia",
+          "Que va arribar tard al seu primer dia de classe"
+        ],
+        "correctIndex": 0,
+        "explanation": "En el segundo párrafo relata que pidió una 'tenda de roba' en vez de una 'botiga'."
+      },
+      {
+        "id": "b1-u08-q3",
+        "question": "Quins plans de futur esmenta al tercer paràgraf?",
+        "options": [
+          "Marxar a viure fora de Catalunya aviat",
+          "Aprovar el certificat elemental i, potser, canviar a un pis més gran a Barcelona",
+          "Deixar les classes de català abans de l'estiu"
+        ],
+        "correctIndex": 1,
+        "explanation": "El texto dice: 'Ara confio que aviat aprovaré el certificat elemental' y 'potser algun dia canviaré de pis per un de més gran'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "b1-u08-mp1",
+        "instruction": "Distingue la preposición regida en 'pensar en' vs 'pensar a'",
+        "pair": [
+          { "text": "Penso en tu.", "pron": "[pɛ́n-su ən tú]", "meaning": "Pienso en ti (tener en mente)", "speak": "Penso en tu." },
+          { "text": "Pensa a trucar.", "pron": "[pɛ́n-sə ə tru-ká]", "meaning": "Acuérdate de llamar (intención + infinitivo)", "speak": "Pensa a trucar." }
+        ],
+        "targetIndex": 1,
+        "explanation": "'pensar a + infinitiu' significa acordarse o tener la intención de hacer algo; 'pensar en' significa tener algo o a alguien en la cabeza."
+      },
+      {
+        "id": "b1-u08-mp2",
+        "instruction": "Escucha la diferencia entre 'trigar' (tardar) y 'triar' (elegir)",
+        "pair": [
+          { "text": "trigar", "pron": "[tri-ɣá]", "meaning": "tardar (con g suave intervocálica)", "speak": "No vull trigar gaire." },
+          { "text": "triar", "pron": "[tri-á]", "meaning": "elegir / escoger (sin g)", "speak": "Has de triar un plat." }
+        ],
+        "targetIndex": 0,
+        "explanation": "Dos verbos genuinos de altísima frecuencia: 'trigar' (tardar, nunca *tardar) lleva una [ɣ] suave que 'triar' (elegir) no tiene."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "b1-u08-c1",
+        "context": "Dos amigos hablan de un cambio profesional y de nuevos hábitos.",
+        "lines": [
+          {
+            "speaker": "Sílvia",
+            "gender": "f",
+            "text": "Escolta, fa temps que m'he ___ que estàs molt més content a la feina nova.",
+            "answer": "adonat",
+            "accepted": ["adonat"],
+            "hint": "Participio de 'adonar-se' (nunca '*donat compte')"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Sí! Ara em dedico ___ la formació i m'encanta l'ambient de l'equip.",
+            "answer": "a",
+            "accepted": ["a"],
+            "hint": "Preposición regida por 'dedicar-se'"
+          },
+          {
+            "speaker": "Sílvia",
+            "gender": "f",
+            "text": "Em sembla genial! I ja t'has acostumat ___ entrar a les vuit del matí?",
+            "answer": "a",
+            "accepted": ["a"],
+            "hint": "Preposición regida por 'acostumar-se'"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Costava una mica, però ara confio ___ aquest horari em permetrà tenir les tardes lliures.",
+            "answer": "que",
+            "accepted": ["que"],
+            "hint": "Recuerda la caída preposicional: 'en' desaparece delante de esta conjunción"
+          }
+        ]
+      },
+      {
+        "id": "b1-u08-c2",
+        "context": "Preparando un envío y unas compras en el barrio sin castellanismos.",
+        "lines": [
+          {
+            "speaker": "Clara",
+            "gender": "f",
+            "text": "Pensa ___ comprar pa quan tornis de la feina, que avui no en tenim.",
+            "answer": "a",
+            "accepted": ["a"],
+            "hint": "Preposición tras 'pensar' + infinitivo"
+          },
+          {
+            "speaker": "Arnau",
+            "gender": "m",
+            "text": "I tant! ___ baixaré també a revisar la bústia per si ha arribat el rebut.",
+            "answer": "Potser",
+            "accepted": ["Potser"],
+            "hint": "Equivalente catalán de 'quizá / a lo mejor'"
+          },
+          {
+            "speaker": "Clara",
+            "gender": "f",
+            "text": "Perfecte. No ___ gaire, que el sopar estarà llest a les nou.",
+            "answer": "triguis",
+            "accepted": ["triguis"],
+            "hint": "Subjuntivo negativo de 'trigar' (no tardes)"
+          },
+          {
+            "speaker": "Arnau",
+            "gender": "m",
+            "text": "Tranquil·la, només m'hi estaré una ___ curta i pujo de seguida.",
+            "answer": "estona",
+            "accepted": ["estona"],
+            "hint": "Equivalente catalán de 'rato'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "b1-u08-wt1",
+        "prompt": "Me he dado cuenta de que tienes razón.",
+        "tiles": ["que", "adonat", "M'he", "raó.", "tens"],
+        "answer": "M'he adonat que tens raó.",
+        "speak": "M'he adonat que tens raó."
+      },
+      {
+        "id": "b1-u08-wt2",
+        "prompt": "Acuérdate de enviar el correo antes de salir.",
+        "tiles": ["el correu", "Pensa a", "abans de sortir.", "enviar"],
+        "answer": "Pensa a enviar el correu abans de sortir.",
+        "speak": "Pensa a enviar el correu abans de sortir."
+      },
+      {
+        "id": "b1-u08-wt3",
+        "prompt": "Confío en que todo saldrá muy bien.",
+        "tiles": ["que", "molt bé.", "tot sortirà", "Confio"],
+        "answer": "Confio que tot sortirà molt bé.",
+        "speak": "Confio que tot sortirà molt bé."
+      },
+      {
+        "id": "b1-u08-wt4",
+        "prompt": "Mi hermana se interesa por la arquitectura moderna.",
+        "tiles": ["s'interessa per", "La meva germana", "l'arquitectura", "moderna."],
+        "answer": "La meva germana s'interessa per l'arquitectura moderna.",
+        "speak": "La meva germana s'interessa per l'arquitectura moderna."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "b1-u08-es1",
+        "sentence": "No m'he donat compte que havies canviat de número.",
+        "wrongSegment": "donat compte",
+        "correction": "adonat",
+        "accepted": ["adonat"],
+        "explanation": "'donar-se compte' es un calco del español; el verbo catalán correcto es 'adonar-se'."
+      },
+      {
+        "id": "b1-u08-es2",
+        "sentence": "Confio en que la reunió acabarà abans de les sis.",
+        "wrongSegment": "en que",
+        "correction": "que",
+        "accepted": ["que"],
+        "explanation": "La preposición 'en' desaparece siempre delante de la conjunción 'que' (caída preposicional)."
+      },
+      {
+        "id": "b1-u08-es3",
+        "sentence": "Avui el tren ha tardat vint minuts a arribar a Sants.",
+        "wrongSegment": "tardat",
+        "correction": "trigat",
+        "accepted": ["trigat"],
+        "explanation": "En catalán normativo, 'tardar' se expresa con el verbo 'trigar'."
+      },
+      {
+        "id": "b1-u08-es4",
+        "sentence": "Hem comprat unes camises molt boniques a una tenda de Gràcia.",
+        "wrongSegment": "tenda",
+        "correction": "botiga",
+        "accepted": ["botiga"],
+        "explanation": "'tenda' significa 'tienda de campaña'; un establecimiento comercial es una 'botiga'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "b1-u08-tr1",
+        "instruction": "Reescribe eliminando el calco y aplicando la caída preposicional",
+        "source": "Em vaig donar compte de que havia perdut la T-usual.",
+        "target": "Em vaig adonar que havia perdut la T-usual.",
+        "accepted": [
+          "Em vaig adonar que havia perdut la T-usual.",
+          "Vaig adonar-me que havia perdut la T-usual."
+        ],
+        "hint": "'adonar-se' + 'que' (sin 'de').",
+        "speak": "Em vaig adonar que havia perdut la T-usual."
+      },
+      {
+        "id": "b1-u08-tr2",
+        "instruction": "Transforma usando 'recordar-se de' en lugar de 'recordar'",
+        "source": "Recordo molt bé aquell concert al Palau.",
+        "target": "Em recordo molt bé d'aquell concert al Palau.",
+        "accepted": [
+          "Em recordo molt bé d'aquell concert al Palau.",
+          "Em recordo d'aquell concert al Palau molt bé."
+        ],
+        "hint": "'Em recordo' + 'd'aquell concert...'",
+        "speak": "Em recordo molt bé d'aquell concert al Palau."
+      },
+      {
+        "id": "b1-u08-tr3",
+        "instruction": "Sustituye los tres calcos por catalán genuino",
+        "source": "A lo millor tardo un rato a tornar.",
+        "target": "Potser trigo una estona a tornar.",
+        "accepted": [
+          "Potser trigo una estona a tornar."
+        ],
+        "hint": "Potser + trigo + una estona a tornar.",
+        "speak": "Potser trigo una estona a tornar."
+      },
+      {
+        "id": "b1-u08-tr4",
+        "instruction": "Corrige el régimen de 'pensar' ante infinitivo",
+        "source": "Pensa en baixar les escombraries abans de sopar.",
+        "target": "Pensa a baixar les escombraries abans de sopar.",
+        "accepted": [
+          "Pensa a baixar les escombraries abans de sopar."
+        ],
+        "hint": "Cambia 'en' por 'a' ante el infinitivo 'baixar'.",
+        "speak": "Pensa a baixar les escombraries abans de sopar."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "b1-u08-d1",
+        "audioText": "M'he adonat que no porto les claus de casa.",
+        "accepted": [
+          "M'he adonat que no porto les claus de casa",
+          "M'he adonat que no porto les claus de casa."
+        ],
+        "hint": "Sin 'de' entre 'adonat' y 'que'.",
+        "es": "Me he dado cuenta de que no llevo las llaves de casa."
+      },
+      {
+        "id": "b1-u08-d2",
+        "audioText": "Sempre somia en obrir una petita botiga al barri.",
+        "accepted": [
+          "Sempre somia en obrir una petita botiga al barri",
+          "Sempre somia en obrir una petita botiga al barri."
+        ],
+        "hint": "'somiar en' + 'botiga' (comercio).",
+        "es": "Siempre sueña con abrir una pequeña tienda en el barrio."
+      },
+      {
+        "id": "b1-u08-d3",
+        "audioText": "He trigat una bona estona a trobar aparcament.",
+        "accepted": [
+          "He trigat una bona estona a trobar aparcament",
+          "He trigat una bona estona a trobar aparcament."
+        ],
+        "hint": "'trigat' + 'una bona estona' + 'a trobar'.",
+        "es": "He tardado un buen rato en encontrar aparcamiento."
+      },
+      {
+        "id": "b1-u08-d4",
+        "audioText": "Abans de marxar, em vull acomiadar de tot l'equip.",
+        "accepted": [
+          "Abans de marxar, em vull acomiadar de tot l'equip",
+          "Abans de marxar, em vull acomiadar de tot l'equip.",
+          "Abans de marxar em vull acomiadar de tot l'equip"
+        ],
+        "hint": "Verbo genuino 'acomiadar-se' (nunca '*despedir-se').",
+        "es": "Antes de marcharme, me quiero despedir de todo el equipo."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "b1-u08-rt1",
+        "es": "No me había dado cuenta de que hoy era festivo.",
+        "accepted": [
+          "No m'havia adonat que avui era festiu.",
+          "No m'havia adonat que avui és festiu."
+        ],
+        "hint": "adonar-se + caída de 'de' ante 'que'.",
+        "speak": "No m'havia adonat que avui era festiu."
+      },
+      {
+        "id": "b1-u08-rt2",
+        "es": "Acuérdate de mirar el buzón antes de subir.",
+        "accepted": [
+          "Pensa a mirar la bústia abans de pujar.",
+          "Recorda't de mirar la bústia abans de pujar."
+        ],
+        "hint": "Usa 'Pensa a mirar la bústia' o 'Recorda't de mirar la bústia'.",
+        "speak": "Pensa a mirar la bústia abans de pujar."
+      },
+      {
+        "id": "b1-u08-rt3",
+        "es": "A lo mejor tardo un rato en llegar porque hay tráfico.",
+        "accepted": [
+          "Potser trigo una estona a arribar perquè hi ha trànsit.",
+          "Potser trigaré una estona a arribar perquè hi ha trànsit."
+        ],
+        "hint": "potser + trigar una estona a + infinitivo.",
+        "speak": "Potser trigo una estona a arribar perquè hi ha trànsit."
+      },
+      {
+        "id": "b1-u08-rt4",
+        "es": "Me he acostumbrado a hablar catalán en las tiendas del barrio.",
+        "accepted": [
+          "M'he acostumat a parlar català a les botigues del barri.",
+          "M'he acostumat a parlar en català a les botigues del barri."
+        ],
+        "hint": "'acostumar-se a' + 'botigues' (nunca '*tendes').",
+        "speak": "M'he acostumat a parlar català a les botigues del barri."
+      },
+      {
+        "id": "b1-u08-rt5",
+        "es": "Confío en que encontrarás una solución de la medida adecuada.",
+        "accepted": [
+          "Confio que trobaràs una solució de la mida adequada.",
+          "Confio que trobaràs una solució a la mida adequada."
+        ],
+        "hint": "Caída de 'en' ante 'que' ('Confio que...') y 'mida' (no '*tamany').",
+        "speak": "Confio que trobaràs una solució de la mida adequada."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Sílvia",
+        "gender": "f",
+        "text": "David, quant de temps! Et recordes de l'últim cop que vam coincidir a Sarrià?",
+        "es": "¡David, cuánto tiempo! ¿Te acuerdas de la última vez que coincidimos en Sarrià?",
+        "pron": "[də-βít kwán də tɛ́ms! ət rə-kɔ́r-ðəz ðə lúl-tim kɔ́p kə βám ku-in-si-ðí ə sə-ri-á?]"
+      },
+      {
+        "speaker": "David",
+        "gender": "m",
+        "text": "I tant! Fa més d'un any. M'he adonat que ara parles català amb molta més fluïdesa.",
+        "es": "¡Por supuesto! Hace más de un año. Me he dado cuenta de que ahora hablas catalán con mucha más fluidez.",
+        "pron": "[i tán! fá méz ðun áɲ. mɛ ðu-nát kə á-rə pár-ləs kə-tə-lá əm mól-tə més flu-i-ðɛ́-zə]"
+      },
+      {
+        "speaker": "Sílvia",
+        "gender": "f",
+        "text": "Gràcies! M'he acostumat a fer-lo servir cada dia a la feina i a les botigues del barri.",
+        "es": "¡Gracias! Me he acostumbrado a usarlo cada día en el trabajo y en las tiendas del barrio.",
+        "pron": "[ɣrá-sjəs! mɛ kus-tu-mát ə fér-lu sər-βí ká-ðə ðí-ə ə lə fɛ́j-nə i ə ləz βu-tí-ɣəz ðəl bá-ri]"
+      },
+      {
+        "speaker": "David",
+        "gender": "m",
+        "text": "I a què et dediques ara? Encara t'interesses pel disseny de producte?",
+        "es": "¿Y a qué te dedicas ahora? ¿Todavía te interesas por el diseño de producto?",
+        "pron": "[i ə kɛ́ ət də-ðí-kəz á-rə? əŋ-ká-rə tin-tə-rɛ́-səs pəl di-sɛ́ɲ də pru-ðúk-tə?]"
+      },
+      {
+        "speaker": "Sílvia",
+        "gender": "f",
+        "text": "Sí, em dedico al disseny digital, tot i que sempre he somiat en muntar el meu propi estudi.",
+        "es": "Sí, me dedico al diseño digital, aunque siempre he soñado con montar mi propio estudio.",
+        "pron": "[sí əm də-ðí-ku əl di-sɛ́ɲ di-ʒi-tál tót i kə sɛ́m-prə é su-mi-át ən mun-tá əl mɛ́w prɔ́-pi əs-tú-ði]"
+      },
+      {
+        "speaker": "David",
+        "gender": "m",
+        "text": "Doncs confio que ho aconseguiràs! Només cal tenir una mica de paciència.",
+        "es": "¡Pues confío en que lo conseguirás! Solo hace falta tener un poco de paciencia.",
+        "pron": "[dɔ́ŋs kum-fí-u kə u ə-kun-sə-ɣi-rás! nu-més kál tə-ní u-nə mí-kə ðə pə-sjɛ́n-sjə]"
+      },
+      {
+        "speaker": "Sílvia",
+        "gender": "f",
+        "text": "Tant de bo! Escolta, pensa a enviar-me el teu nou correu abans d'acomiadar-nos.",
+        "es": "¡Ojalá! Escucha, acuérdate de enviarme tu nuevo correo antes de despedirnos.",
+        "pron": "[tán də βɔ́! əs-kól-tə pɛ́n-sə ə əm-bi-ár-mə əl tɛ́w nɔ́w ku-rɛ́w ə-βánz ðə-ku-mjə-ðár-nus]"
+      },
+      {
+        "speaker": "David",
+        "gender": "m",
+        "text": "Ara mateix te l'escric! I potser la setmana que ve podem fer una estona de cafè més llarga.",
+        "es": "¡Ahora mismo te lo escribo! Y quizá la semana que viene podemos echar un rato de café más largo.",
+        "pron": "[á-rə mə-téʃ tə ləs-krík! i put-sé lə səm-má-nə kə βɛ́ pu-ðɛ́m fé u-nə əs-tó-nə ðə kə-fɛ́ méz ʎár-ɣə]"
+      }
+    ],
+    "shadowingTips": "Fíjate en la fluidez al eliminar preposiciones ante 'que': di 'm'he adonat que' [mɛ ðu-nát kə] y 'confio que' [kum-fí-u kə] de corrido, sin meter ninguna pausa donde en español pondrías 'de' o 'en'. Practica también 'trigar', 'estona', 'potser' y 'botiga' hasta que salgan automáticas.",
+    "ai_prompts": {
+      "roleplay": "Mantengamos una conversación natural de nivel B1 en catalán de Barcelona sobre mi adaptación a vivir en Cataluña y mis planes profesionales. Hazme preguntas que me obliguen a usar: adonar-se de, recordar-se de, pensar en/a, somiar en, acostumar-se a, confiar en, dedicar-se a e interessar-se per. Si meto algún calco (*donar-se compte, *tardar, *rato, *a lo millor, *tenda) o no aplico la caída preposicional ante 'que', corrígeme al momento en español.",
+      "bilingual_quiz": "Ponme a prueba con 8 frases en español llenas de trampas de régimen verbal y falsos amigos (darse cuenta de que, confiar en que, acordarse de hacer algo, tardar un rato, tienda de ropa, tamaño, buzón). Evalúa mi traducción al catalán una por una.",
+      "spoken_glossary": "Practiquemos en voz alta estos 12 verbos y palabras clave sin calcos: adonar-se, recordar-se, pensar a, somiar en, acostumar-se, confiar, dedicar-se, interessar-se, trigar, estona, mida, bústia. Dime cada concepto en español y espera mi frase completa en catalán."
+    }
+  }
+}

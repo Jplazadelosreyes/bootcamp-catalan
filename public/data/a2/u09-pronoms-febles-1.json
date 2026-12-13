@@ -1,0 +1,768 @@
+{
+  "id": "a2-u09",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B2)",
+  "unitNumber": 9,
+  "title": "Pronoms Febles I: Complemento Directo y 'En'",
+  "subtitle": "El, la, l', els, les para lo definido y el partitivo 'en' (en tinc dos)",
+  "estimatedMinutes": 40,
+  "objective": "Distinguir y usar los pronombres de complemento directo determinado (el, la, l', els, les / -lo, -la, -los, -les / 'l, 'ls) frente al pronombre partitivo e indefinido 'en' (en, n', -ne, 'n) en respuestas, cantidades y 'n'hi ha'.",
+  "theory": {
+    "summary": "En español, ante una pregunta como '¿Tienes pan?' respondemos simplemente 'Sí, tengo', omitiendo el objeto. En catalán, si el objeto directo es indeterminado, incontable, va con número o con cuantificador, el pronombre 'en' es OBLIGATORIO ('Tens pa? — Sí, en tinc'; 'Quants germans tens? — En tinc dos'; 'Hi ha llet? — Sí, n'hi ha'). En cambio, cuando el objeto directo está determinado (con el/la, aquest/aquesta, el meu o nombre propio), usamos 'el, la, l', els, les' delante del verbo y sus formas enclíticas ('-lo, -la, -los, -les' o ''l, 'ls') detrás de infinitivo, gerundio o imperativo.",
+    "phoneticFocus": {
+      "title": "Cómo suenan 'el', 'en', 'n'hi ha' y los enclíticos en Barcelona",
+      "rule": "1) 'el' y 'en' llevan vocal neutra [ə]. 2) La '-r' final del infinitivo, que normalmente es muda ('comprar' = [kum-prá]), VUELVE a pronunciarse cuando lleva un pronombre detrás ('comprar-lo' = [kum-prár-lu], 'comprar-ne' = [kum-prár-nə]). 3) 'n'hi ha' suena enlazado en un solo golpe rápido [ni-á].",
+      "examples": [
+        {
+          "ca": "el compro / l'agafo",
+          "pron": "[əl kóm-pru] / [lə-ɣá-fu]",
+          "es": "lo compro / lo cojo",
+          "note": "Delante de consonante 'el' suena [əl]; ante vocal se apostrofa y enlaza [l-].",
+          "speak": "El compro ara i l'agafo de camí."
+        },
+        {
+          "ca": "en tinc dos",
+          "pron": "[ən tíŋ dós]",
+          "es": "tengo dos",
+          "note": "La 'e' de 'en' es neutra [ə] y se une suavemente al verbo.",
+          "speak": "Quants germans tens? En tinc dos."
+        },
+        {
+          "ca": "no en vull",
+          "pron": "[nó ən búʎ] / [nón búʎ]",
+          "es": "no quiero (de eso)",
+          "note": "En conversación rápida de Barcelona, 'no en' se fusiona a menudo en [nón].",
+          "speak": "Vols més cafè? No, no en vull, gràcies."
+        },
+        {
+          "ca": "sí, n'hi ha",
+          "pron": "[sí ni á]",
+          "es": "sí, hay (de eso)",
+          "note": "Combina 'en' (elidido n') + 'hi ha'; suena rapidísimo [ni-á].",
+          "speak": "Hi ha pa a la cuina? Sí, n'hi ha una barra."
+        },
+        {
+          "ca": "comprar-lo / veure'l",
+          "pron": "[kum-prár-lu] / [bɛ́w-rəl]",
+          "es": "comprarlo / verlo",
+          "note": "En 'comprar-lo' suena la 'r' del infinitivo y la 'o' átona suena [u].",
+          "speak": "Puc comprar-lo avui i veure'l demà."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u09-t1",
+        "title": "Formas del Complemento Directo determinado según posición",
+        "headers": ["Género / Número", "Delante de consonante", "Delante de vocal o h", "Detrás de cons. o -u", "Detrás de vocal (a,e,i,o)"],
+        "rows": [
+          {
+            "cells": ["Masc. singular", "el (El compro)", "l' (L'entenc)", "-lo (comprar-lo)", "'l (veure'l / compra'l)"],
+            "pron": "[əl] / [l] / [lu] / [l]",
+            "es": "lo (objeto masculino concreto)",
+            "speak": "El compro avui, però primer vull veure'l."
+          },
+          {
+            "cells": ["Fem. singular", "la (La veig)", "l' (L'obro) *no ante i/u átona", "-la (portar-la)", "-la (veure-la / compra-la)"],
+            "pron": "[lə] / [l]",
+            "es": "la (ej. 'la utilitzo' no se apostrofa)",
+            "speak": "La compro i vull portar-la a casa."
+          },
+          {
+            "cells": ["Masc. plural", "els (Els tinc)", "els (Els obro)", "-los (comprar-los)", "'ls (veure'ls / escriure'ls)"],
+            "pron": "[əls] / [əlz] / [lus] / [ls]",
+            "es": "los",
+            "speak": "Els tinc aquí i vull portar-los demà."
+          },
+          {
+            "cells": ["Fem. plural", "les (Les llegeixo)", "les (Les obro)", "-les (agafar-les)", "-les (veure-les / escriure-les)"],
+            "pron": "[ləs] / [ləz]",
+            "es": "las",
+            "speak": "Les tinc a la bossa, ara vull agafar-les."
+          }
+        ]
+      },
+      {
+        "id": "a2-u09-t2",
+        "title": "Formas y usos del pronombre partitivo/indefinido 'en'",
+        "headers": ["Posición", "Forma", "Ejemplo", "Traducción natural"],
+        "rows": [
+          {
+            "cells": ["Delante de consonante", "en", "Tens pa? — Sí, en tinc. / No en vull.", "¿Tienes pan? — Sí, tengo. / No quiero."],
+            "pron": "[ən tíŋ] / [nó ən búʎ]",
+            "es": "En español se omite; en catalán es obligatorio",
+            "speak": "Tens pa? Sí, en tinc, però no en vull més."
+          },
+          {
+            "cells": ["Delante de vocal o h", "n'", "Vols pomes? — Sí, n'agafo tres. / N'hi ha.", "¿Quieres manzanas? — Sí, cojo tres. / Hay."],
+            "pron": "[nə-ɣá-fu trɛ́s] / [ni á]",
+            "es": "Con 'hi ha' forma siempre 'n'hi ha'",
+            "speak": "Hi ha pomes? Sí, n'hi ha i n'agafo tres."
+          },
+          {
+            "cells": ["Detrás de cons. o -u", "-ne", "Vull comprar-ne un quilo. / Puc portar-ne?", "Quiero comprar un kilo. / ¿Puedo traer?"],
+            "pron": "[kum-prár-nə]",
+            "es": "Con perífrasis: 'En vull comprar' o 'Vull comprar-ne'",
+            "speak": "Vull comprar-ne un quilo al mercat."
+          },
+          {
+            "cells": ["Detrás de vocal (a,e,i,o)", "'n", "No puc beure'n més. / Porta'n dos!", "No puedo beber más. / ¡Trae dos!"],
+            "pron": "[bɛ́w-rən més]",
+            "es": "Apóstrofe tras verbos acabados en a, e, i, o",
+            "speak": "Gràcies, però no puc beure'n més."
+          }
+        ]
+      },
+      {
+        "id": "a2-u09-t3",
+        "title": "Decisión rápida: ¿CD determinado (el/la/els/les) o 'en'?",
+        "headers": ["El objeto lleva...", "Pronombre", "Pregunta", "Respuesta natural"],
+        "rows": [
+          {
+            "cells": ["el/la/els/les, aquest, el meu, nombre propio", "el / la / l' / els / les", "Tens les claus del pis?", "Sí, les tinc a la butxaca."],
+            "pron": "[sí ləs tíŋ ə lə βu-tʃá-kə]",
+            "es": "Objeto concreto e identificado",
+            "speak": "Tens les claus del pis? Sí, les tinc a la butxaca."
+          },
+          {
+            "cells": ["Sin artículo (incontable o plural general)", "en / n'", "Prens cafè al matí?", "Sí, en prenc cada dia."],
+            "pron": "[sí əm prɛ́ŋ ká-ðə ðí-ə]",
+            "es": "Sustantivo sin determinante",
+            "speak": "Prens cafè al matí? Sí, en prenc cada dia."
+          },
+          {
+            "cells": ["un/una, número, molt, poc, gaire, cap...", "en / n' (+ cantidad)", "Quants germans tens?", "En tinc dos. / No en tinc cap."],
+            "pron": "[ən tíŋ dós] / [nó ən tíŋ káp]",
+            "es": "Se mantiene el número o cuantificador al final",
+            "speak": "Quants germans tens? En tinc dos."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Has vist el meu mòbil? — Sí, l'he deixat damunt la taula.",
+        "es": "¿Has visto mi móvil? — Sí, lo he dejado encima de la mesa.",
+        "pron": "[áz bíst əl mɛ́w mɔ́-βil? sí lɛ ðə-ʃát də-mún lə táw-lə]",
+        "context": "Casa",
+        "note": "'el meu mòbil' es definido y masculino → 'l'' delante de vocal ('he').",
+        "speak": "Has vist el meu mòbil? Sí, l'he deixat damunt la taula."
+      },
+      {
+        "ca": "Coneixes la nova companya? — Sí, la vaig conèixer ahir a l'oficina.",
+        "es": "¿Conoces a la nueva compañera? — Sí, la conocí ayer en la oficina.",
+        "pron": "[ku-nɛ́-ʃəz lə nɔ́-βə kum-pá-ɲə? sí lə βátʃ ku-nɛ́-ʃə ə-í ə lu-fi-sí-nə]",
+        "context": "Oficina",
+        "note": "'la nova companya' es definida y femenina → 'la'.",
+        "speak": "Coneixes la nova companya? Sí, la vaig conèixer ahir a l'oficina."
+      },
+      {
+        "ca": "On són les entrades del concert? — Les porto jo a la motxilla.",
+        "es": "¿Dónde están las entradas del concierto? — Las llevo yo en la mochila.",
+        "pron": "[ón són ləz ən-trá-ðəz ðəl kun-sɛ́rt? ləs pɔ́r-tu ʒɔ́ ə lə mu-tʃí-ʎə]",
+        "context": "Ocio",
+        "note": "Objeto femenino plural determinado → 'les'.",
+        "speak": "On són les entrades del concert? Les porto jo a la motxilla."
+      },
+      {
+        "ca": "Tens sucre a casa? — Sí, en tinc una mica, però n'hauré de comprar.",
+        "es": "¿Tienes azúcar en casa? — Sí, tengo un poco, pero tendré que comprar.",
+        "pron": "[tɛ́ns sú-krə ə ká-zə? sí ən tíŋ u-nə mí-kə pə-rɔ́ nəw-ré ðə kum-prá]",
+        "context": "Cocina",
+        "note": "'sucre' (incontable sin artículo) pide 'en' / 'n'' en ambas cláusulas.",
+        "speak": "Tens sucre a casa? Sí, en tinc una mica, però n'hauré de comprar."
+      },
+      {
+        "ca": "Quants dies de vacances et queden? — Només me'n queden tres.",
+        "es": "¿Cuántos días de vacaciones te quedan? — Solo me quedan tres.",
+        "pron": "[kwánz ðí-əz ðə βə-kán-səz ət kɛ́-ðən? nu-més mən kɛ́-ðən trɛ́s]",
+        "context": "Trabajo",
+        "note": "El número ('tres') se queda al final y el pronombre 'en' sustituye 'dies de vacances'.",
+        "speak": "Quants dies de vacances et queden? Només me'n queden tres."
+      },
+      {
+        "ca": "Vols una altra tassa de te? — No, gràcies, no en vull més.",
+        "es": "¿Quieres otra taza de té? — No, gracias, no quiero más.",
+        "pron": "[bɔ́lz u-nə ál-trə tá-sə ðə tɛ́? nó ɣrá-sjəs nó ən búʎ més]",
+        "context": "Cafetería",
+        "note": "'No en vull més' es una de las frases más frecuentes del día a día.",
+        "speak": "Vols una altra tassa de te? No, gràcies, no en vull més."
+      },
+      {
+        "ca": "Hi ha maduixes avui al mercat? — Sí, n'hi ha de molt dolces!",
+        "es": "¿Hay fresas hoy en el mercado? — ¡Sí, hay muy dulces!",
+        "pron": "[i á mə-ðú-ʃəz ə-βúj əl mər-kát? sí ni á ðə mól dól-səs]",
+        "context": "Mercat de Sant Antoni",
+        "note": "'en' + 'hi ha' = 'n'hi ha'; el adjetivo posterior suele llevar 'de' ('de molt dolces').",
+        "speak": "Hi ha maduixes avui al mercat? Sí, n'hi ha de molt dolces!"
+      },
+      {
+        "ca": "Queda llet a la nevera? — No, no n'hi ha gens.",
+        "es": "¿Queda leche en la nevera? — No, no hay nada.",
+        "pron": "[kɛ́-ðə ʎét ə lə nə-βé-rə? nó nó ni á ʒɛ́ns]",
+        "context": "Casa",
+        "note": "Combinación esencial con cuantificador de la unidad anterior: 'no n'hi ha gens'.",
+        "speak": "Queda llet a la nevera? No, no n'hi ha gens."
+      },
+      {
+        "ca": "Aquest llibre és boníssim; pots comprar-lo aquí mateix.",
+        "es": "Este libro es buenísimo; puedes comprarlo aquí mismo.",
+        "pron": "[ə-kɛ́t ʎí-βrə éz bu-ní-sim pɔ́ts kum-prár-lu ə-kí mə-tɛ́ʃ]",
+        "context": "Librería",
+        "note": "Con infinitivo acabado en consonante ('comprar'), usamos '-lo' (y suena la -r final).",
+        "speak": "Aquest llibre és boníssim; pots comprar-lo aquí mateix."
+      },
+      {
+        "ca": "M'encanten les galetes d'aquest forn; avui vull comprar-ne una caixa.",
+        "es": "Me encantan las galletas de esta panadería; hoy quiero comprar una caja.",
+        "pron": "[məŋ-kán-tən ləz ɣə-lɛ́-təz ðə-kɛ́t fórn ə-βúj búʎ kum-prár-nə u-nə ká-ʃə]",
+        "context": "Forn de pa",
+        "note": "También es 100% correcto delante de la perífrasis: 'avui en vull comprar una caixa'.",
+        "speak": "M'encanten les galetes d'aquest forn; avui vull comprar-ne una caixa."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Tens pa integral? — Sí, tinc.",
+        "correct": "Tens pa integral? — Sí, en tinc.",
+        "explanation": "El error más típico del hispanohablante es omitir el pronombre 'en' al responder sobre algo indefinido o incontable. En catalán 'en' es obligatorio.",
+        "speak": "Tens pa integral? Sí, en tinc."
+      },
+      {
+        "wrong": "Quants germans tens? — Els tinc dos.",
+        "correct": "Quants germans tens? — En tinc dos.",
+        "explanation": "Con números y cuantificadores nunca se usan 'el/la/els/les'; siempre se utiliza el partitivo 'en' ('En tinc dos', 'N'he comprat quatre').",
+        "speak": "Quants germans tens? En tinc dos."
+      },
+      {
+        "wrong": "Hi ha cafè a l'oficina? — No, avui no hi ha.",
+        "correct": "Hi ha cafè a l'oficina? — No, avui no n'hi ha.",
+        "explanation": "Cuando sustituyes el sustantivo indefinido que acompaña a 'hi ha', debes anteponer 'n'' → 'n'hi ha' / 'no n'hi ha'.",
+        "speak": "Hi ha cafè a l'oficina? No, avui no n'hi ha."
+      },
+      {
+        "wrong": "Necessito aquest document; puc imprimir-el ara?",
+        "correct": "Necessito aquest document; puc imprimir-lo ara?",
+        "explanation": "Detrás de un verbo acabado en consonante (como los infinitivos en -r), se usan las formas plenas con guion: '-lo', '-los', '-ne' ('imprimir-lo', 'portar-los', 'comprar-ne').",
+        "speak": "Necessito aquest document; puc imprimir-lo ara?"
+      },
+      {
+        "wrong": "El meu amic arriba demà i vull veure-lo a l'estació.",
+        "correct": "El meu amic arriba demà i vull veure'l a l'estació.",
+        "explanation": "Detrás de un verbo acabado en vocal (a, e, i, o) como 'veure', 'escriure' o 'beure', el masculino singular adopta la forma reducida con apóstrofe: 'veure'l' (y en plural 'veure'ls', partitivo 'beure'n').",
+        "speak": "El meu amic arriba demà i vull veure'l a l'estació."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "en tinc",
+        "pron": "[ən tíŋ]",
+        "translation": "tengo (de eso)",
+        "pos": "expr.",
+        "example": "Tens temps demà? — Sí, en tinc una mica a la tarda.",
+        "exampleEs": "¿Tienes tiempo mañana? — Sí, tengo un poco por la tarde.",
+        "speak": "en tinc",
+        "speakExample": "Tens temps demà? Sí, en tinc una mica a la tarda."
+      },
+      {
+        "term": "no en vull",
+        "pron": "[nó ən búʎ]",
+        "translation": "no quiero (de eso)",
+        "pos": "expr.",
+        "example": "Vols més pa? — No, gràcies, no en vull més.",
+        "exampleEs": "¿Quieres más pan? — No, gracias, no quiero más.",
+        "speak": "no en vull",
+        "speakExample": "Vols més pa? No, gràcies, no en vull més."
+      },
+      {
+        "term": "n'hi ha",
+        "pron": "[ni á]",
+        "translation": "hay (de eso)",
+        "pos": "expr.",
+        "example": "Hi ha formatge? — Sí, n'hi ha un tros a la nevera.",
+        "exampleEs": "¿Hay queso? — Sí, hay un trozo en la nevera.",
+        "speak": "n'hi ha",
+        "speakExample": "Hi ha formatge? Sí, n'hi ha un tros a la nevera."
+      },
+      {
+        "term": "no n'hi ha gens",
+        "pron": "[nó ni á ʒɛ́ns]",
+        "translation": "no hay nada (de eso)",
+        "pos": "expr.",
+        "example": "Queda aigua freda? — No, no n'hi ha gens.",
+        "exampleEs": "¿Queda agua fría? — No, no hay nada.",
+        "speak": "no n'hi ha gens",
+        "speakExample": "Queda aigua freda? No, no n'hi ha gens."
+      },
+      {
+        "term": "no en tinc cap",
+        "pron": "[nó ən tíŋ káp]",
+        "translation": "no tengo ninguno/a",
+        "pos": "expr.",
+        "example": "Tens bolígrafs vermells? — No, no en tinc cap.",
+        "exampleEs": "¿Tienes bolígrafos rojos? — No, no tengo ninguno.",
+        "speak": "no en tinc cap",
+        "speakExample": "Tens bolígrafs vermells? No, no en tinc cap."
+      },
+      {
+        "term": "en queden",
+        "pron": "[əŋ kɛ́-ðən]",
+        "translation": "quedan (de esos)",
+        "pos": "expr.",
+        "example": "Encara queden croissants? — Sí, només en queden dos.",
+        "exampleEs": "¿Todavía quedan cruasanes? — Sí, solo quedan dos.",
+        "speak": "en queden",
+        "speakExample": "Encara queden croissants? Sí, només en queden dos."
+      },
+      {
+        "term": "comprar-ne",
+        "pron": "[kum-prár-nə]",
+        "translation": "comprar (de eso)",
+        "pos": "verb + pron.",
+        "example": "S'ha acabat l'oli; hem de comprar-ne avui.",
+        "exampleEs": "Se ha acabado el aceite; tenemos que comprar hoy.",
+        "speak": "comprar-ne",
+        "speakExample": "S'ha acabat l'oli; hem de comprar-ne avui."
+      },
+      {
+        "term": "beure'n",
+        "pron": "[bɛ́w-rən]",
+        "translation": "beber (de eso)",
+        "pos": "verb + pron.",
+        "example": "Aquest suc és boníssim; vull beure'n un altre got.",
+        "exampleEs": "Este zumo es buenísimo; quiero beber otro vaso.",
+        "speak": "beure'n",
+        "speakExample": "Aquest suc és boníssim; vull beure'n un altre got."
+      },
+      {
+        "term": "portar-lo",
+        "pron": "[pur-tár-lu]",
+        "translation": "llevarlo / traerlo",
+        "pos": "verb + pron.",
+        "example": "El paquet pesa molt, però puc portar-lo jo.",
+        "exampleEs": "El paquete pesa mucho, pero puedo llevarlo yo.",
+        "speak": "portar-lo",
+        "speakExample": "El paquet pesa molt, però puc portar-lo jo."
+      },
+      {
+        "term": "veure'l",
+        "pron": "[bɛ́w-rəl]",
+        "translation": "verlo",
+        "pos": "verb + pron.",
+        "example": "En Pau és a Barcelona i vull veure'l aquest cap de setmana.",
+        "exampleEs": "Pau está en Barcelona y quiero verlo este fin de semana.",
+        "speak": "veure'l",
+        "speakExample": "En Pau és a Barcelona i vull veure'l aquest cap de setmana."
+      },
+      {
+        "term": "agafar-les",
+        "pron": "[ə-ɣə-fár-ləs]",
+        "translation": "cogerlas",
+        "pos": "verb + pron.",
+        "example": "Les claus són al rebedor; recorda d'agafar-les.",
+        "exampleEs": "Las llaves están en el recibidor; acuérdate de cogerlas.",
+        "speak": "agafar-les",
+        "speakExample": "Les claus són al rebedor; recorda d'agafar-les."
+      },
+      {
+        "term": "parada de mercat",
+        "pron": "[pə-rá-ðə ðə mər-kát]",
+        "translation": "puesto de mercado",
+        "pos": "nom f.",
+        "example": "Sempre compro la fruita a la mateixa parada de mercat.",
+        "exampleEs": "Siempre compro la fruta en el mismo puesto de mercado.",
+        "speak": "parada de mercat",
+        "speakExample": "Sempre compro la fruita a la mateixa parada de mercat."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Dissabte al Mercat de Sant Antoni",
+    "context": "Mercat de Sant Antoni · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Cada dissabte al matí baixo al Mercat de Sant Antoni amb la meva bossa de tela per fer la compra de la setmana. Primer passo per la parada de fruita i verdura: avui busco tomàquets de sucar pa i pregunto a la venedora si n'hi ha de ben madurs. Ella somriu i em diu que sí, que en té uns d'excel·lents, i li dic que en vull un quilo.",
+        "es": "Cada sábado por la mañana bajo al Mercado de Sant Antoni con mi bolsa de tela para hacer la compra de la semana. Primero paso por el puesto de fruta y verdura: hoy busco tomates de untar pan y pregunto a la vendedora si hay bien maduros. Ella sonríe y me dice que sí, que tiene unos excelentes, y le digo que quiero un kilo.",
+        "speak": "Cada dissabte al matí baixo al Mercat de Sant Antoni amb la meva bossa de tela per fer la compra de la setmana. Primer passo per la parada de fruita i verdura: avui busco tomàquets de sucar pa i pregunto a la venedora si n'hi ha de ben madurs. Ella somriu i em diu que sí, que en té uns d'excel·lents, i li dic que en vull un quilo."
+      },
+      {
+        "ca": "Després miro les maduixes del Maresme perquè m'encanten i vull comprar-ne dues caixes, però la venedora m'avisa que avui no en queden gaires. Per sort encara puc agafar-les abans que s'acabin! També compro un formatge artesanal del Pirineu; la noia me l'embolica amb cura perquè pugui portar-lo còmodament dins la bossa.",
+        "es": "Después miro las fresas del Maresme porque me encantan y quiero comprar dos cajas, pero la vendedora me avisa de que hoy no quedan muchas. ¡Por suerte todavía puedo cogerlas antes de que se acaben! También compro un queso artesanal del Pirineo; la chica me lo envuelve con cuidado para que pueda llevarlo cómodamente dentro de la bolsa.",
+        "speak": "Després miro les maduixes del Maresme perquè m'encanten i vull comprar-ne dues caixes, però la venedora m'avisa que avui no en queden gaires. Per sort encara puc agafar-les abans que s'acabin! També compro un formatge artesanal del Pirineu; la noia me l'embolica amb cura perquè pugui portar-lo còmodament dins la bossa."
+      },
+      {
+        "ca": "Abans de marxar, passo pel forn de la cantonada a buscar el pa de pagès. El forner em pregunta si vull alguna pasta per esmorzar, però li responc que avui no en vull cap perquè a casa encara en tinc d'ahir. Amb la bossa ben plena, torno cap al pis molt content i preparat per fer un bon pa amb tomàquet.",
+        "es": "Antes de marcharme, paso por la panadería de la esquina a buscar el pan de payés. El panadero me pregunta si quiero algún bollo para desayunar, pero le respondo que hoy no quiero ninguno porque en casa todavía tengo de ayer. Con la bolsa bien llena, vuelvo hacia el piso muy contento y preparado para hacer un buen pan con tomate.",
+        "speak": "Abans de marxar, passo pel forn de la cantonada a buscar el pa de pagès. El forner em pregunta si vull alguna pasta per esmorzar, però li responc que avui no en vull cap perquè a casa encara en tinc d'ahir. Amb la bossa ben plena, torno cap al pis molt content i preparat per fer un bon pa amb tomàquet."
+      }
+    ],
+    "glossary": [
+      { "word": "n'hi ha", "meaning": "hay (de eso)", "note": "Pronombre 'en' elidido (n') + 'hi ha', referido aquí a 'tomàquets'." },
+      { "word": "en vull", "meaning": "quiero (de eso)", "note": "Se usa 'en' porque va acompañado de una cantidad ('un quilo')." },
+      { "word": "comprar-ne", "meaning": "comprar (de esas)", "note": "Detrás de infinitivo en -r, el partitivo toma la forma '-ne'." },
+      { "word": "no en queden", "meaning": "no quedan (de esas)", "note": "Con cuantificador ('gaires'), el partitivo 'en' es obligatorio." },
+      { "word": "agafar-les", "meaning": "cogerlas", "note": "Complemento directo femenino plural determinado ('les maduixes')." },
+      { "word": "portar-lo", "meaning": "llevarlo", "note": "Complemento directo masculino singular determinado ('el formatge') tras infinitivo." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u09-q1",
+        "question": "Quina quantitat de tomàquets compra el protagonista?",
+        "options": ["Mig quilo", "Un quilo", "Dues caixes"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo dice: 'li dic que en vull un quilo'."
+      },
+      {
+        "id": "a2-u09-q2",
+        "question": "Què li diu la venedora sobre les maduixes del Maresme?",
+        "options": ["Que ja no n'hi ha gens", "Que avui no en queden gaires", "Que són massa verdes"],
+        "correctIndex": 1,
+        "explanation": "En el segundo párrafo: 'la venedora m'avisa que avui no en queden gaires'."
+      },
+      {
+        "id": "a2-u09-q3",
+        "question": "Per què no compra cap pasta al forn de la cantonada?",
+        "options": ["Perquè no porta diners en efectiu", "Perquè no té gana", "Perquè a casa encara en té d'ahir"],
+        "correctIndex": 2,
+        "explanation": "En el tercer párrafo: 'li responc que avui no en vull cap perquè a casa encara en tinc d'ahir'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u09-mp1",
+        "instruction": "Escucha cómo la '-r' final del infinitivo es muda sola, pero suena claramente ante pronombre enclítico",
+        "pair": [
+          { "text": "comprar", "pron": "[kum-prá]", "meaning": "comprar (-r muda)", "speak": "Vull comprar pa." },
+          { "text": "comprar-lo", "pron": "[kum-prár-lu]", "meaning": "comprarlo (-r pronunciada)", "speak": "Vull comprar-lo." }
+        ],
+        "targetIndex": 1,
+        "explanation": "En catalán central, la -r de 'comprar' enmudece, pero reaparece nítida delante de '-lo', '-la', '-los', '-les' o '-ne'."
+      },
+      {
+        "id": "a2-u09-mp2",
+        "instruction": "Distingue 'hi ha' (hay) de 'n'hi ha' (hay de eso, con 'n'' partitiva inicial)",
+        "pair": [
+          { "text": "Sí, hi ha pa.", "pron": "[sí i á pá]", "meaning": "Sí, hay pan (sustantivo presente)", "speak": "Sí, hi ha pa." },
+          { "text": "Sí, n'hi ha.", "pron": "[sí ni á]", "meaning": "Sí, hay (sustituyendo 'pa')", "speak": "Sí, n'hi ha." }
+        ],
+        "targetIndex": 1,
+        "explanation": "Cuando no repites el sustantivo indefinido ('pa'), aparece la nasal inicial de 'n'hi ha' [ni-á]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u09-c1",
+        "context": "Comprando en la parada de fruta del Mercat de Sant Antoni.",
+        "lines": [
+          {
+            "speaker": "Montse",
+            "gender": "f",
+            "text": "Bon dia! Què et poso avui? Vols taronges de València? Avui ___ tinc de molt bones.",
+            "answer": "en",
+            "accepted": ["en"],
+            "hint": "Partitivo delante de consonante ('tinc')"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Sí, posa-me'n dos quilos! I maduixes, ___ ha avui?",
+            "answer": "n'hi",
+            "accepted": ["n'hi"],
+            "hint": "Combinación de partitivo + 'hi ha'"
+          },
+          {
+            "speaker": "Montse",
+            "gender": "f",
+            "text": "Sí, ___ queden tres caixes. Vols aquest meló tan maco també?",
+            "answer": "en",
+            "accepted": ["en"],
+            "hint": "Sustituye 'maduixes' acompañado del número 'tres'"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Aquest meló sí! Posa-me'l, o millor, ___ porto jo directament a la bossa.",
+            "answer": "el",
+            "accepted": ["el"],
+            "hint": "CD determinado masculino singular ('aquest meló') delante de consonante"
+          }
+        ]
+      },
+      {
+        "id": "a2-u09-c2",
+        "context": "En la oficina preparando una reunión.",
+        "lines": [
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Has imprès les còpies de l'informe? — Sí, ___ tinc totes aquí damunt.",
+            "answer": "les",
+            "accepted": ["les"],
+            "hint": "CD determinado femenino plural ('les còpies')"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "I tens bolígrafs de recanvi? — Només ___ tinc dos, però n'hi ha més a l'armari.",
+            "answer": "en",
+            "accepted": ["en"],
+            "hint": "Partitivo con número ('dos')"
+          },
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Genial! I el projecte nou, ja ___ has enviat al client?",
+            "answer": "l'",
+            "accepted": ["l'"],
+            "hint": "CD determinado masculino singular delante de 'h' muda ('has')"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Encara no, vull revisar-___ una última vegada abans d'enviar-lo.",
+            "answer": "lo",
+            "accepted": ["lo", "-lo"],
+            "hint": "Forma enclítica de CD masculino singular tras consonante ('revisar')"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u09-wt1",
+        "prompt": "¿Cuántos hermanos tienes? — Tengo dos.",
+        "tiles": ["dos.", "Quants", "En tinc", "tens?", "germans"],
+        "answer": "Quants germans tens? En tinc dos.",
+        "speak": "Quants germans tens? En tinc dos."
+      },
+      {
+        "id": "a2-u09-wt2",
+        "prompt": "No, gracias, no quiero más café.",
+        "tiles": ["més.", "gràcies,", "no en", "No,", "vull"],
+        "answer": "No, gràcies, no en vull més.",
+        "speak": "No, gràcies, no en vull més."
+      },
+      {
+        "id": "a2-u09-wt3",
+        "prompt": "¿Queda leche? — No, no hay nada.",
+        "tiles": ["gens.", "Queda", "llet?", "no n'hi ha", "No,"],
+        "answer": "Queda llet? No, no n'hi ha gens.",
+        "speak": "Queda llet? No, no n'hi ha gens."
+      },
+      {
+        "id": "a2-u09-wt4",
+        "prompt": "Las llaves están aquí, quiero cogerlas.",
+        "tiles": ["són aquí,", "vull", "Les claus", "agafar-les."],
+        "answer": "Les claus són aquí, vull agafar-les.",
+        "speak": "Les claus són aquí, vull agafar-les."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u09-es1",
+        "sentence": "Tens pa a casa? — Sí, tinc una barra a la cuina.",
+        "wrongSegment": "Sí, tinc",
+        "correction": "Sí, en tinc",
+        "accepted": ["Sí, en tinc", "en tinc"],
+        "explanation": "El sustantivo indefinido ('pa') acompañado de cantidad ('una barra') exige obligatoriamente el pronombre partitivo 'en'."
+      },
+      {
+        "id": "a2-u09-es2",
+        "sentence": "Quants pisos has visitat avui? — Els he visitat tres.",
+        "wrongSegment": "Els he visitat",
+        "correction": "N'he visitat",
+        "accepted": ["N'he visitat", "n'he visitat"],
+        "explanation": "Con números ('tres') nunca se usa 'els', sino el partitivo 'en' elidido ante 'h': 'N'he visitat tres'."
+      },
+      {
+        "id": "a2-u09-es3",
+        "sentence": "Aquest informe és molt llarg i vull llegir-el amb calma.",
+        "wrongSegment": "llegir-el",
+        "correction": "llegir-lo",
+        "accepted": ["llegir-lo"],
+        "explanation": "Detrás de un verbo acabado en consonante ('llegir'), el CD masculino singular siempre toma la forma plena '-lo'."
+      },
+      {
+        "id": "a2-u09-es4",
+        "sentence": "En Marc arriba demà a Sants i vull veure-lo a l'estació.",
+        "wrongSegment": "veure-lo",
+        "correction": "veure'l",
+        "accepted": ["veure'l"],
+        "explanation": "Detrás de un verbo acabado en vocal (a, e, i, o) como 'veure', el CD masculino singular se escribe con apóstrofe: 'veure'l'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u09-tr1",
+        "instruction": "Sustituye el complemento directo determinado ('les claus') por el pronombre correspondiente",
+        "source": "Sempre deixo les claus damunt de la taula.",
+        "target": "Sempre les deixo damunt de la taula.",
+        "accepted": ["Sempre les deixo damunt de la taula.", "Sempre les deixo damunt de la taula"],
+        "hint": "Femenino plural determinado delante del verbo → 'les'.",
+        "speak": "Sempre les deixo damunt de la taula."
+      },
+      {
+        "id": "a2-u09-tr2",
+        "instruction": "Sustituye el objeto indefinido ('cafè') por el pronombre partitivo 'en'",
+        "source": "Jo no bec cafè a la nit.",
+        "target": "Jo no en bec a la nit.",
+        "accepted": ["Jo no en bec a la nit.", "Jo no en bec a la nit", "No en bec a la nit."],
+        "hint": "Sustantivo incontable sin artículo → 'en' delante de 'bec'.",
+        "speak": "Jo no en bec a la nit."
+      },
+      {
+        "id": "a2-u09-tr3",
+        "instruction": "Sustituye 'pomes' manteniendo la cantidad ('un quilo')",
+        "source": "He comprat un quilo de pomes al mercat.",
+        "target": "N'he comprat un quilo al mercat.",
+        "accepted": ["N'he comprat un quilo al mercat.", "N'he comprat un quilo al mercat"],
+        "hint": "Delante de 'he' (h muda), 'en' se apostrofa en 'N''.",
+        "speak": "N'he comprat un quilo al mercat."
+      },
+      {
+        "id": "a2-u09-tr4",
+        "instruction": "Coloca el pronombre 'en' detrás del infinitivo en lugar de delante de 'vull'",
+        "source": "En vull comprar dues caixes.",
+        "target": "Vull comprar-ne dues caixes.",
+        "accepted": ["Vull comprar-ne dues caixes.", "Vull comprar-ne dues caixes"],
+        "hint": "Detrás de infinitivo en -r, 'en' toma la forma '-ne'.",
+        "speak": "Vull comprar-ne dues caixes."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u09-d1",
+        "audioText": "Quants germans tens? En tinc dos.",
+        "accepted": ["Quants germans tens? En tinc dos.", "Quants germans tens? En tinc dos"],
+        "hint": "Recuerda el pronombre 'en' obligatorio con el número.",
+        "es": "¿Cuántos hermanos tienes? Tengo dos."
+      },
+      {
+        "id": "a2-u09-d2",
+        "audioText": "Vols cafè? No, gràcies, no en vull.",
+        "accepted": ["Vols cafè? No, gràcies, no en vull.", "Vols cafè? No, gràcies, no en vull"],
+        "hint": "cafè (è abierta) / no en vull.",
+        "es": "¿Quieres café? No, gracias, no quiero."
+      },
+      {
+        "id": "a2-u09-d3",
+        "audioText": "Hi ha llet a la nevera? Sí, n'hi ha una mica.",
+        "accepted": ["Hi ha llet a la nevera? Sí, n'hi ha una mica.", "Hi ha llet a la nevera? Sí, n'hi ha una mica"],
+        "hint": "Combinación con apóstrofe: n'hi ha.",
+        "es": "¿Hay leche en la nevera? Sí, hay un poco."
+      },
+      {
+        "id": "a2-u09-d4",
+        "audioText": "Aquest llibre és molt bo; vull comprar-lo avui.",
+        "accepted": ["Aquest llibre és molt bo; vull comprar-lo avui.", "Aquest llibre és molt bo, vull comprar-lo avui.", "Aquest llibre és molt bo; vull comprar-lo avui"],
+        "hint": "Guion + forma plena tras consonante: comprar-lo.",
+        "es": "Este libro es muy bueno; quiero comprarlo hoy."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u09-rt1",
+        "es": "¿Tienes pan? — Sí, tengo.",
+        "accepted": ["Tens pa? Sí, en tinc.", "Tens pa? — Sí, en tinc.", "Tens pa? Sí, en tinc"],
+        "hint": "No omitas 'en': Sí, en tinc.",
+        "speak": "Tens pa? Sí, en tinc."
+      },
+      {
+        "id": "a2-u09-rt2",
+        "es": "¿Cuántos pisos has visto? — He visto tres.",
+        "accepted": ["Quants pisos has vist? N'he vist tres.", "Quants pisos has vist? — N'he vist tres.", "Quants pisos has vist? N'he vist tres"],
+        "hint": "en + he vist = N'he vist tres.",
+        "speak": "Quants pisos has vist? N'he vist tres."
+      },
+      {
+        "id": "a2-u09-rt3",
+        "es": "¿Queda agua? — No, no hay nada.",
+        "accepted": ["Queda aigua? No, no n'hi ha gens.", "Queda aigua? — No, no n'hi ha gens.", "Hi ha aigua? No, no n'hi ha gens."],
+        "hint": "no n'hi ha gens",
+        "speak": "Queda aigua? No, no n'hi ha gens."
+      },
+      {
+        "id": "a2-u09-rt4",
+        "es": "No quiero comprar más, ya tengo suficiente.",
+        "accepted": ["No en vull comprar més, ja en tinc prou.", "No vull comprar-ne més, ja en tinc prou.", "No en vull comprar més, ja en tinc prou"],
+        "hint": "Usa 'en' en ambas partes: No en vull comprar més / No vull comprar-ne més, ja en tinc prou.",
+        "speak": "No en vull comprar més, ja en tinc prou."
+      },
+      {
+        "id": "a2-u09-rt5",
+        "es": "¿Tienes las llaves? — Sí, las tengo en el bolsillo.",
+        "accepted": ["Tens les claus? Sí, les tinc a la butxaca.", "Tens les claus? — Sí, les tinc a la butxaca.", "Tens les claus? Sí, les tinc a la butxaca"],
+        "hint": "Objeto definido femenino plural: les tinc + a la butxaca.",
+        "speak": "Tens les claus? Sí, les tinc a la butxaca."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Montse",
+        "gender": "f",
+        "text": "Bon dia, David! Què necessites avui del mercat?",
+        "es": "¡Buenos días, David! ¿Qué necesitas hoy del mercado?",
+        "pron": "[bɔ́n dí-ə ðə-βít! kɛ́ nə-sə-sí-təz ə-βúj ðəl mər-kát?]"
+      },
+      {
+        "speaker": "David",
+        "gender": "m",
+        "text": "Bon dia, Montse! Tens tomàquets de sucar pa?",
+        "es": "¡Buenos días, Montse! ¿Tienes tomates de untar pan?",
+        "pron": "[bɔ́n dí-ə món-sə! tɛ́ns tu-má-kəts də su-ká pá?]"
+      },
+      {
+        "speaker": "Montse",
+        "gender": "f",
+        "text": "I tant! N'hi ha de boníssims avui. Quants en vols?",
+        "es": "¡Claro! Hay buenísimos hoy. ¿Cuántos quieres?",
+        "pron": "[i tán! ni á ðə βu-ní-simz ə-βúj. kwánz ən bɔ́ls?]"
+      },
+      {
+        "speaker": "David",
+        "gender": "m",
+        "text": "En vull sis o set, si us plau. I maduixes, encara en queden?",
+        "es": "Quiero seis o siete, por favor. Y fresas, ¿todavía quedan?",
+        "pron": "[əm búʎ síz u sɛ́t siws pláw. i mə-ðú-ʃəs əŋ-ká-rə əŋ kɛ́-ðən?]"
+      },
+      {
+        "speaker": "Montse",
+        "gender": "f",
+        "text": "Sí, només en queden dues caixes! Les vols totes dues?",
+        "es": "¡Sí, solo quedan dos cajas! ¿Las quieres las dos?",
+        "pron": "[sí nu-méz əŋ kɛ́-ðən dú-əs ká-ʃəs! ləz βɔ́ls tó-təz ðú-əs?]"
+      },
+      {
+        "speaker": "David",
+        "gender": "m",
+        "text": "No, només n'agafo una, gràcies. I aquest meló, el puc tocar?",
+        "es": "No, solo cojo una, gracias. Y este melón, ¿lo puedo tocar?",
+        "pron": "[nó nu-méz nə-ɣá-fu u-nə ɣrá-sjəs. i ə-kɛ́t mə-ló əl púk tu-ká?]"
+      },
+      {
+        "speaker": "Montse",
+        "gender": "f",
+        "text": "Sí, esclar! Està al punt. Si el compres, te'l poso en una bossa a part.",
+        "es": "¡Sí, claro! Está en su punto. Si lo compras, te lo pongo en una bolsa aparte.",
+        "pron": "[sí əs-klá! əs-tá əl pún. si əl kóm-prəs təl pɔ́-zu ən u-nə βɔ́-sə ə párt]"
+      },
+      {
+        "speaker": "David",
+        "gender": "m",
+        "text": "Perfecte, me l'emporto! I de patates no en vull, que a casa ja en tinc prou.",
+        "es": "¡Perfecto, me lo llevo! Y patatas no quiero, que en casa ya tengo suficientes.",
+        "pron": "[pər-fɛ́k-tə mə ləm-pɔ́r-tu! i ðə pə-tá-təs nó ən búʎ kə ə ká-zə ʒá ən tíŋ prɔ́w]"
+      }
+    ],
+    "shadowingTips": "Entrena el reflejo automático de no soltar nunca el verbo sin 'en': repite en voz alta el bloque rítmico 'quants en vols? — en vull sis', 'n'hi ha', 'no en queden' y 'no en vull', manteniendo la 'e' neutra [ə] bien ligera.",
+    "ai_prompts": {
+      "roleplay": "Actúa como paradista en el Mercat de Sant Antoni de Barcelona. Hazme preguntas cortas en catalán sobre fruta, verdura, pan y queso para que yo tenga que responder alternando pronombres determinados (el, la, l', els, les) y el partitivo 'en' (en tinc, en vull, n'hi ha, comprar-ne). Si olvido 'en', párate amablemente y pídemelo de nuevo.",
+      "bilingual_quiz": "Hazme un ejercicio rápido de 8 preguntas en catalán del tipo 'Tens cafè?' o 'Tens les claus?' donde yo tenga que contestar sustituyendo el objeto por el/la/els/les o por en/n'hi ha. Evalúa cada respuesta al momento.",
+      "spoken_glossary": "Practiquemos en voz alta estos bloques esenciales: en tinc, no en vull, n'hi ha, no n'hi ha gens, no en tinc cap, en queden, comprar-ne, beure'n, portar-lo, veure'l, agafar-les. Dime una situación cotidiana y pídeme responder usando el bloque adecuado."
+    }
+  }
+}

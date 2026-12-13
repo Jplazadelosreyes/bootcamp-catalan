@@ -1,0 +1,249 @@
+{
+  "intro": "Los pronoms febles son la pieza que separa un catalán traducido del español de un catalán realmente natural. Muchos ya los conoces (em, et, es, el, la, li), pero el catalán añade tres herramientas que el español no tiene: «en» (cantidad o «de + algo»), «hi» (lugar o «a/en/amb + algo») y «ho» (neutro para ideas o frases enteras). Además, cada pronombre adopta hasta 4 formas según vaya antes del verbo (reforçada / elidida) o detrás de un infinitivo, gerundio o imperativo (plena / reduïda).",
+  "layers": [
+    {
+      "level": "A1",
+      "title": "Reflexius i pronominals (em, et, es, ens, us)",
+      "rule": "Ante consonante van en forma reforçada (em, et, es, ens, us); ante vocal o h- se eliden m', t', s' (ens y us no se apostrofan nunca). Detrás de infinitivo, gerundio o imperativo van unidos con guion o apóstrofe (llevar-me, dutxa't, asseu-te).",
+      "examples": [
+        {
+          "ca": "Cada dia em llevo a les set i m'afaito abans d'esmorzar.",
+          "es": "Cada día me levanto a las siete y me afeito antes de desayunar.",
+          "why": "«em» ante consonante (llevo) y «m'» elidido ante vocal (afaito)."
+        },
+        {
+          "ca": "Com et dius i a què et dediques?",
+          "es": "¿Cómo te llamas y a qué te dedicas?",
+          "why": "«dir-se» y «dedicar-se» son verbos pronominales esenciales desde el nivel A1."
+        },
+        {
+          "ca": "Ens trobem a dos quarts de vuit davant de la boca del metro?",
+          "es": "¿Nos encontramos a las siete y media delante de la salida del metro?",
+          "why": "«ens» equivale a «nos» y nunca se apostrofa aunque el verbo empiece por vocal."
+        },
+        {
+          "ca": "Demà he de llevar-me molt d'hora per agafar el tren cap a Tarragona.",
+          "es": "Mañana tengo que levantarme muy temprano para coger el tren hacia Tarragona.",
+          "why": "Detrás de infinitivo el pronombre adopta la forma plena con guion (-me, -te, -se, -nos, -vos)."
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "Complement directe determinat (el, la, l', els, les)",
+      "rule": "Sustituyen un objeto directo específico (con artículo definido, posesivo, demostrativo o nombre propio). Ante vocal o h-, tanto «el» como «la» se apostrofan siempre en «l'» (a diferencia del artículo «la», el pronombre «la» sí se apostrofa ante i-/u- átonas: l'utilitzo). Detrás del verbo son -lo/'l, -la, -los/'ls, -les.",
+      "examples": [
+        {
+          "ca": "Tens les claus del pis? Sí, les porto dins la motxilla.",
+          "es": "¿Tienes las llaves del piso? Sí, las llevo dentro de la mochila.",
+          "why": "«les claus» es femenino plural definido → pronombre «les»."
+        },
+        {
+          "ca": "Aquesta camisa m'agrada molt; me la compro o l'agafo en blau?",
+          "es": "Esta camisa me gusta mucho; ¿me la compro o la cojo en azul?",
+          "why": "«la» se elide en «l'» ante vocal (agafo)."
+        },
+        {
+          "ca": "El meu company de pis és molt simpàtic; el vaig conèixer a la universitat.",
+          "es": "Mi compañero de piso es muy simpático; lo conocí en la universidad.",
+          "why": "En catalán el CD masculino singular de persona es siempre «el» (nunca *li, evita el leísmo)."
+        },
+        {
+          "ca": "Aquest informe és urgent: pots revisar-lo abans de dinar?",
+          "es": "Este informe es urgente: ¿puedes revisarlo antes de almorzar?",
+          "why": "Detrás de infinitivo terminado en consonante, «el» adopta la forma plena «-lo»."
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "Partitiu i indefinit (en / n' / -ne / 'n)",
+      "rule": "Obligatorio en catalán (y sin equivalente en español) en tres casos: 1) cuando el objeto directo es indeterminado o va con numeral/cuantificador (en tinc dos, no en queda gens); 2) cuando sustituye un complemento introducido por «de» (en parlem, en vinc); 3) en verbos pronominales con «de» (recordar-se'n, anar-se'n).",
+      "examples": [
+        {
+          "ca": "Tens germans? Sí, en tinc dos: un noi i una noia.",
+          "es": "¿Tienes hermanos? Sí, tengo dos: un chico y una chica.",
+          "why": "Con numeral sin sustantivo repetido, el catalán exige «en» (nunca *tinc dos)."
+        },
+        {
+          "ca": "Queda cafè a la cuina? No, no en queda gens; n'he de comprar.",
+          "es": "¿Queda café en la cocina? No, no queda nada; tengo que comprar.",
+          "why": "«cafè» es incontable sin artículo → «en» ante consonante y «n'» ante vocal o h-."
+        },
+        {
+          "ca": "Vens de la reunió amb direcció? Sí, ara mateix en vinc.",
+          "es": "¿Vienes de la reunión con dirección? Sí, ahora mismo vengo de allí.",
+          "why": "Sustituye un complemento de procedencia introducido por «de» (de la reunió)."
+        },
+        {
+          "ca": "Si vas al forn, compra'n dues barres de pa integral, si us plau.",
+          "es": "Si vas a la panadería, compra dos barras de pan integral, por favor.",
+          "why": "Detrás de imperativo acabado en vocal, «en» toma la forma reduïda «'n»."
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "Locatiu i preposicional (hi)",
+      "rule": "Invariable en todas las posiciones (ante verbo «hi», detrás «-hi»). Sustituye: 1) cualquier complemento de lugar que NO empiece por «de» (hi vaig, hi visc); 2) complementos preposicionales con a, en, amb o per (hi penso, hi compto); 3) verbos de percepción o existencia (hi ha, no hi veig, no hi sento).",
+      "examples": [
+        {
+          "ca": "Has estat mai a Menorca? Sí, hi vaig anar l'estiu passat.",
+          "es": "¿Has estado alguna vez en Menorca? Sí, fui el verano pasado.",
+          "why": "Sustituye el lugar «a Menorca» (en español suele omitirse, en catalán es obligatorio)."
+        },
+        {
+          "ca": "Hi ha alguna farmàcia de guàrdia oberta per aquí a prop?",
+          "es": "¿Hay alguna farmacia de guardia abierta por aquí cerca?",
+          "why": "Con el verbo existencial «haver-hi», el pronombre «hi» es obligatorio en todos los tiempos."
+        },
+        {
+          "ca": "Sempre penses en la feina? No, el cap de setmana procuro no pensar-hi.",
+          "es": "¿Siempre piensas en el trabajo? No, el fin de semana procuro no pensar en ello.",
+          "why": "Sustituye el complemento de régimen «en la feina»; detrás de infinitivo lleva guion (-hi)."
+        },
+        {
+          "ca": "Què fem aquest diumenge, anem a la platja? Sí, anem-hi d'hora!",
+          "es": "¿Qué hacemos este domingo, vamos a la playa? ¡Sí, vayamos temprano!",
+          "why": "Imperativo + «-hi» para retomar el destino «a la platja»."
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "Complement directe neutre i atribut (ho)",
+      "rule": "Invariable («ho» antes del verbo, «-ho» detrás; nunca se apostrofa). Sustituye: 1) un objeto directo neutro como això, allò o toda una oración (No ho sé, Ho sento); 2) el atributo indeterminado de ser, estar o semblar (És metgessa? Sí, ho és; Estàs cansat? Sí, ho estic).",
+      "examples": [
+        {
+          "ca": "Saps a quina hora tanca el supermercat? No, no ho sé segur.",
+          "es": "¿Sabes a qué hora cierra el supermercado? No, no lo sé seguro.",
+          "why": "Sustituye una oración subordinada completa (a quina hora tanca...) → siempre «ho», nunca *el."
+        },
+        {
+          "ca": "Estàs segur que el tren surt de la via quatre? Sí, n'estic segur; ho acaben d'anunciar.",
+          "es": "¿Estás seguro de que el tren sale de la vía cuatro? Sí, estoy seguro; lo acaban de anunciar.",
+          "why": "«ho» sustituye la proposición neutra («que el tren surt de la via quatre»)."
+        },
+        {
+          "ca": "Sembla complicat d'entendre, però en realitat no ho és gens.",
+          "es": "Parece complicado de entender, pero en realidad no lo es nada.",
+          "why": "Sustituye el atributo adjetival «complicat» con el verbo «ser»."
+        },
+        {
+          "ca": "Això que m'has explicat és molt útil; gràcies per dir-ho.",
+          "es": "Eso que me has explicado es muy útil; gracias por decirlo.",
+          "why": "Detrás de infinitivo se une con guion: «-ho» (y nunca se elide)."
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "title": "Complement indirecte (li, els)",
+      "rule": "«li» equivale a «le» (singular) y «els» (o «-los / 'ls» detrás del verbo) equivale a «les» (plural). Nunca se apostrofan ante vocal. Atención crucial para hispanohablantes: cuando «li» o «els» se combinan con «el/la/ho», NO se transforman en «se» (en catalán se dice «li ho», «els ho», nunca *s'ho).",
+      "examples": [
+        {
+          "ca": "He vist la Clara pel carrer i li he donat records de part teva.",
+          "es": "He visto a Clara por la calle y le he dado recuerdos de tu parte.",
+          "why": "«li» sustituye «a la Clara» (CI singular femenino o masculino)."
+        },
+        {
+          "ca": "Als veïns del tercer els molesta el soroll de les obres al matí.",
+          "es": "A los vecinos del tercero les molesta el ruido de las obras por la mañana.",
+          "why": "CI plural = «els» (en catalán oral coloquial a veces se oye «*els hi», pero en normativa IEC estándar es «els»)."
+        },
+        {
+          "ca": "Si truques al propietari del pis, digues-li que la caldera perd aigua.",
+          "es": "Si llamas al propietario del piso, dile que la caldera pierde agua.",
+          "why": "Detrás de imperativo, «li» se une siempre con guion: «digues-li»."
+        },
+        {
+          "ca": "Quan arribin els convidats, dona'ls la benvinguda i ofereix-los una beguda.",
+          "es": "Cuando lleguen los invitados, dales la bienvenida y ofréceles una bebida.",
+          "why": "CI plural enclítico: «'ls» tras vocal (dona'ls) y «-los» tras consonante (ofereix-los)."
+        }
+      ]
+    }
+  ],
+  "combinations": [
+    {
+      "formula": "em + ho → m'ho",
+      "ca": "M'ho pots repetir una mica més a poc a poc, si us plau?",
+      "es": "¿Me lo puedes repetir un poco más despacio, por favor?"
+    },
+    {
+      "formula": "et + ho → t'ho",
+      "ca": "No pateixis, t'ho envio ara mateix per correu electrònic.",
+      "es": "No te preocupes, te lo envío ahora mismo por correo electrónico."
+    },
+    {
+      "formula": "es + ho → s'ho",
+      "ca": "Els nens s'ho han passat molt bé a la festa major del barri.",
+      "es": "Los niños se lo han pasado muy bien en la fiesta mayor del barrio."
+    },
+    {
+      "formula": "et + en → te'n",
+      "ca": "Te'n vas ja cap al metro o et quedes a fer l'últim cafè?",
+      "es": "¿Te vas ya hacia el metro o te quedas a tomar el último café?"
+    },
+    {
+      "formula": "em + en → me'n",
+      "ca": "Me'n vaig a comprar pa al forn abans que tanquin al migdia.",
+      "es": "Me voy a comprar pan a la panadería antes de que cierren al mediodía."
+    },
+    {
+      "formula": "es + en → se'n",
+      "ca": "Li vas explicar l'anècdota fa mesos i encara se'n recorda perfectament.",
+      "es": "Le contaste la anécdota hace meses y todavía se acuerda perfectamente."
+    },
+    {
+      "formula": "li + ho → li ho",
+      "ca": "La directora encara no sap que canviem d'horari; demà li ho explicaré amb calma.",
+      "es": "La directora todavía no sabe que cambiamos de horario; mañana se lo explicaré con calma."
+    },
+    {
+      "formula": "els + ho → els ho",
+      "ca": "Els veïns encara no saben que demà tallen l'aigua; ara els ho comunicarem per escrit.",
+      "es": "Los vecinos todavía no saben que mañana cortan el agua; ahora se lo comunicaremos por escrito."
+    },
+    {
+      "formula": "en + hi → n'hi",
+      "ca": "Queden entrades per al concert de dissabte? Sí, encara n'hi ha.",
+      "es": "¿Quedan entradas para el concierto del sábado? Sí, todavía hay."
+    },
+    {
+      "formula": "em + hi → m'hi",
+      "ca": "Al principi l'horari em costava, però m'hi acostumo de seguida.",
+      "es": "Al principio el horario me costaba, pero me acostumbro enseguida a él."
+    },
+    {
+      "formula": "et + hi → t'hi",
+      "ca": "Si ens conviden al dinar de diumenge, t'hi apuntes?",
+      "es": "Si nos invitan a la comida del domingo, ¿te apuntas?"
+    },
+    {
+      "formula": "es + hi → s'hi",
+      "ca": "Al museu s'hi pot arribar fàcilment amb la línia verda del metro.",
+      "es": "Al museo se puede llegar fácilmente con la línea verde del metro."
+    },
+    {
+      "formula": "em + el → me'l",
+      "ca": "Aquest llibre me'l va recomanar la meva professora del curs de català.",
+      "es": "Este libro me lo recomendó mi profesora del curso de catalán."
+    },
+    {
+      "formula": "et + la → te la",
+      "ca": "Si vols la recepta del pa amb tomàquet, te la passo per missatge.",
+      "es": "Si quieres la receta del pan con tomate, te la paso por mensaje."
+    },
+    {
+      "formula": "li + en → li'n",
+      "ca": "Al meu avi li agraden molt les taronges i li'n vaig portar dos quilos.",
+      "es": "A mi abuelo le gustan mucho las naranjas y le llevé dos kilos."
+    },
+    {
+      "formula": "els + en → els en",
+      "ca": "Si els clients nous demanen mostres del cafè, els en donem una de gratuïta.",
+      "es": "Si los clientes nuevos piden muestras del café, les damos una gratuita."
+    }
+  ]
+}

@@ -1,0 +1,843 @@
+{
+  "id": "a2-u02",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B1)",
+  "unitNumber": 2,
+  "title": "Pretérito Perfecto Compuesto y Participios",
+  "subtitle": "Avui he fet, aquesta setmana he anat y los participios irregulares clave",
+  "estimatedMinutes": 30,
+  "objective": "Usar el perfet d'indicatiu (he/has/ha/hem/heu/han + participi) para hechos ocurridos en un período no acabado o experiencias de vida, dominando los participios regulares e irregulares esenciales y contrastándolo con el perifrástico.",
+  "theory": {
+    "summary": "El perfet d'indicatiu (he/has/ha/hem/heu/han + participi) expresa acciones pasadas vinculadas al presente porque el período de tiempo todavía no ha terminado (avui, aquest matí, aquesta setmana, enguany) o porque hablamos de experiencias vitales (ja, encara no, mai). En catalán la frontera con el pasado perifrástico es muy estricta: con 'avui' casi siempre se usa perfet ('Avui he anat al CAP'), mientras que con 'ahir' siempre se usa perifrástico ('Ahir vaig anar al CAP').",
+    "phoneticFocus": {
+      "title": "La -t final nítida de los participios y las vocales de 'fet', 'obert' y 'pres'",
+      "rule": "A diferencia de la -r muda de los infinitivos, la -t final de los participios ('anat', 'fet', 'escrit', 'vingut', 'estat') SÍ se pronuncia clara en Barcelona. Además, el auxiliar 'haver' se enlaza sin aspirar la hache ('he estat' [ə əs-tát] o [é əs-tát]) y debes fijarte en el timbre tónico: 'fet' lleva e cerrada [fét], mientras 'obert' [u-βɛ́rt] y 'pres' [prɛ́s] llevan e abierta [ɛ].",
+      "examples": [
+        {
+          "ca": "he fet",
+          "pron": "[é fét]",
+          "es": "he hecho",
+          "note": "E cerrada en 'fet' y -t final audible y seca.",
+          "speak": "Avui he fet molta feina."
+        },
+        {
+          "ca": "hem obert",
+          "pron": "[ɛ́m u-βɛ́rt]",
+          "es": "hemos abierto",
+          "note": "En 'obert', la 'o' átona suena [u] y la 'e' tónica es abierta [ɛ].",
+          "speak": "Aquest matí hem obert les finestres."
+        },
+        {
+          "ca": "ha vingut",
+          "pron": "[á βiŋ-gút]",
+          "es": "ha venido",
+          "note": "Cuidado: 'vingut' (de venir) no debe confundirse con 'venut' (de vendre).",
+          "speak": "La directora ha vingut a la reunió."
+        },
+        {
+          "ca": "han escrit",
+          "pron": "[án əs-krít]",
+          "es": "han escrito",
+          "note": "La 'e' inicial átona de 'escrit' suena neutra [ə] y la -t final suena clara.",
+          "speak": "Els clients ens han escrit un correu."
+        },
+        {
+          "ca": "has pres",
+          "pron": "[ás prɛ́s]",
+          "es": "has tomado",
+          "note": "De 'prendre': lleva e abierta [ɛ] y -s final sorda.",
+          "speak": "Ja has pres el cafè d'aquest matí?"
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u02-t1",
+        "title": "El auxiliar 'haver' + Participios regulares (-at, -ut, -it)",
+        "headers": ["Persona", "Auxiliar haver", "1.ª conj. (-ar → -at)", "2.ª conj. (-er/-re → -ut)", "3.ª conj. (-ir → -it)"],
+        "rows": [
+          {
+            "cells": ["jo", "he", "parlat", "perdut", "dormit"],
+            "pron": "[é pər-lát] / [pər-ðút] / [dur-mít]",
+            "es": "he hablado / perdido / dormido",
+            "speak": "Avui he dormit molt bé i he parlat amb la meva mare."
+          },
+          {
+            "cells": ["tu", "has", "menjat", "begut", "sortit"],
+            "pron": "[áz mən-ʒát] / [bə-ɣút] / [sur-tít]",
+            "es": "has comido / bebido / salido",
+            "speak": "Ja has menjat o encara no has sortit de casa?"
+          },
+          {
+            "cells": ["ell / ella / vostè", "ha", "treballat", "sabut", "llegit"],
+            "pron": "[á trə-βə-ʎát] / [sə-βút] / [ʎə-ʒít]",
+            "es": "ha trabajado / sabido / leído",
+            "speak": "L'Anna ha treballat tot el matí i ha llegit l'informe."
+          },
+          {
+            "cells": ["nosaltres", "hem", "comprat", "conegut", "rebut"],
+            "pron": "[ɛ́m kum-prát] / [ku-nə-ɣút]",
+            "es": "hemos comprado / conocido / recibido",
+            "speak": "Aquesta setmana hem comprat les entrades."
+          },
+          {
+            "cells": ["vosaltres", "heu", "trucat", "corregut", "acabat"],
+            "pron": "[ɛ́w tru-kát] / [ku-rə-ɣút]",
+            "es": "habéis llamado / corrido / acabado",
+            "speak": "Ja heu trucat al propietari del pis?"
+          },
+          {
+            "cells": ["ells / elles / vostès", "han", "arribat", "tingut", "sentit"],
+            "pron": "[án ə-ri-βát] / [tiŋ-gút] / [sən-tít]",
+            "es": "han llegado / tenido / oído",
+            "speak": "Els companys ja han arribat a l'oficina."
+          }
+        ]
+      },
+      {
+        "id": "a2-u02-t2",
+        "title": "Los 10 participios irregulares imprescindibles (CPNL A2)",
+        "headers": ["Infinitivo", "Participio", "Pronunciación", "Significado"],
+        "rows": [
+          {
+            "cells": ["fer", "fet", "[fét]", "hecho"],
+            "pron": "[fét]",
+            "es": "he hecho un café",
+            "speak": "He fet un cafè ben calent."
+          },
+          {
+            "cells": ["dir", "dit", "[dít]", "dicho"],
+            "pron": "[dít]",
+            "es": "me ha dicho la verdad",
+            "speak": "M'ha dit que arribarà a les deu."
+          },
+          {
+            "cells": ["veure", "vist", "[bíst]", "visto"],
+            "pron": "[bíst]",
+            "es": "hemos visto una exposición",
+            "speak": "Aquesta setmana hem vist una exposició al MACBA."
+          },
+          {
+            "cells": ["escriure", "escrit", "[əs-krít]", "escrito"],
+            "pron": "[əs-krít]",
+            "es": "he escrito un correo",
+            "speak": "Ja he escrit el correu al client."
+          },
+          {
+            "cells": ["obrir", "obert", "[u-βɛ́rt]", "abierto"],
+            "pron": "[u-βɛ́rt]",
+            "es": "han abierto una panadería nueva",
+            "speak": "Han obert un forn de pa nou al nostre carrer."
+          },
+          {
+            "cells": ["prendre", "pres", "[prɛ́s]", "tomado"],
+            "pron": "[prɛ́s]",
+            "es": "he tomado una decisión / un té",
+            "speak": "Aquest matí he pres un te verd."
+          },
+          {
+            "cells": ["venir", "vingut", "[biŋ-gút]", "venido"],
+            "pron": "[biŋ-gút]",
+            "es": "ha venido al despacho",
+            "speak": "El tècnic ha vingut a revisar la caldera."
+          },
+          {
+            "cells": ["poder", "pogut", "[pu-ɣút]", "podido"],
+            "pron": "[pu-ɣút]",
+            "es": "no he podido venir",
+            "speak": "Avui no he pogut sortir d'hora."
+          },
+          {
+            "cells": ["voler", "volgut", "[bul-gút]", "querido"],
+            "pron": "[bul-gút]",
+            "es": "no ha querido esperar",
+            "speak": "No han volgut agafar el cotxe pel trànsit."
+          },
+          {
+            "cells": ["ser / estar", "estat", "[əs-tát]", "sido / estado"],
+            "pron": "[əs-tát]",
+            "es": "he estado en Tarragona / ha sido genial",
+            "speak": "He estat al CAP tot el matí i la metgessa ha estat molt amable."
+          }
+        ]
+      },
+      {
+        "id": "a2-u02-t3",
+        "title": "Cuándo elegir Perfet vs. Passat Perifràstic",
+        "headers": ["Tiempo verbal", "Marcadores típicos", "Ejemplo contrastado"],
+        "rows": [
+          {
+            "cells": ["Perfet (he anat)", "avui, aquest matí, aquesta setmana, aquest mes, enguany", "Avui he anat a l'oficina en bici."],
+            "pron": "[ə-βúj é ə-nát ə lu-fi-sí-nə əm bí-si]",
+            "es": "Hoy he ido a la oficina en bici.",
+            "speak": "Avui he anat a l'oficina en bici."
+          },
+          {
+            "cells": ["Perfet (experiencias)", "ja, encara no, mai, alguna vegada", "Has estat mai a Menorca? Encara no hi he anat."],
+            "pron": "[áz əs-tát máj ə mə-nɔ́r-kə?]",
+            "es": "¿Has estado alguna vez en Menorca? Todavía no he ido.",
+            "speak": "Has estat mai a Menorca? Encara no hi he anat."
+          },
+          {
+            "cells": ["Perifràstic (vaig anar)", "ahir, la setmana passada, el mes passat, l'any passat, fa...", "Ahir vaig anar a l'oficina en metro."],
+            "pron": "[ə-í bádʒ ə-ná ə lu-fi-sí-nə əm mɛ́-tru]",
+            "es": "Ayer fui a la oficina en metro.",
+            "speak": "Ahir vaig anar a l'oficina en metro."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Aquest matí he pres un cafè amb llet al bar del costat de casa.",
+        "es": "Esta mañana he tomado un café con leche en el bar de al lado de casa.",
+        "pron": "[ə-kɛ́t mə-tí é prɛ́z uŋ kə-fɛ́ əm ʎét əl bár dəl kus-tát də ká-zə]",
+        "context": "Desayuno",
+        "note": "'pres' es el participio irregular de 'prendre' (tomar bebidas, medicamentos o decisiones).",
+        "speak": "Aquest matí he pres un cafè amb llet al bar del costat de casa."
+      },
+      {
+        "ca": "Avui encara no he pogut respondre tots els correus.",
+        "es": "Hoy todavía no he podido responder todos los correos.",
+        "pron": "[ə-βúj əŋ-ká-rə nó é pu-ɣút rəs-pɔ́n-drə tóts əls ku-rɛ́ws]",
+        "context": "Oficina",
+        "note": "Participio de 'poder': 'pogut' (con 'g', nunca '*podut').",
+        "speak": "Avui encara no he pogut respondre tots els correus."
+      },
+      {
+        "ca": "Has vist les notícies d'avui sobre el servei de Rodalies?",
+        "es": "¿Has visto las noticias de hoy sobre el servicio de Rodalies?",
+        "pron": "[áz βíst ləz nu-tí-sjəz ðə-βúj só-βrə əl sər-βɛ́j ðə ru-ðə-lí-əs?]",
+        "context": "Transporte",
+        "note": "'vist' es el participio de 'veure'.",
+        "speak": "Has vist les notícies d'avui sobre el servei de Rodalies?"
+      },
+      {
+        "ca": "Aquesta setmana hem escrit dos informes per al projecte nou.",
+        "es": "Esta semana hemos escrito dos informes para el proyecto nuevo.",
+        "pron": "[ə-kɛ́s-tə səm-má-nə ɛ́m əs-krít dóz iɱ-fɔ́r-məs pər əl pru-ʒɛ́k-tə nɔ́w]",
+        "context": "Trabajo",
+        "note": "El participio de 'escriure' es 'escrit', sin -o final en masculino.",
+        "speak": "Aquesta setmana hem escrit dos informes per al projecte nou."
+      },
+      {
+        "ca": "Han obert una llibreria preciosa al carrer de Verdi.",
+        "es": "Han abierto una librería preciosa en la calle de Verdi.",
+        "pron": "[án u-βɛ́rt u-nə ʎi-βrə-rí-ə prə-sjó-zə əl kə-ré ðə βɛ́r-ði]",
+        "context": "Gràcia",
+        "note": "'obrir' hace el participio irregular 'obert' (igual que 'cobrir -> cobert').",
+        "speak": "Han obert una llibreria preciosa al carrer de Verdi."
+      },
+      {
+        "ca": "El lampista ha vingut puntual i ha arreglat l'aixeta de la cuina.",
+        "es": "El fontanero ha venido puntual y ha arreglado el grifo de la cocina.",
+        "pron": "[əl ləm-pís-tə á βiŋ-gút pun-tu-ál i á ə-rə-glát lə-ʃɛ́-tə ðə lə kúj-nə]",
+        "context": "Vivienda",
+        "note": "'lampista' en Cataluña designa al electricista y fontanero; 'vingut' viene de 'venir'.",
+        "speak": "El lampista ha vingut puntual i ha arreglat l'aixeta de la cuina."
+      },
+      {
+        "ca": "Què t'ha dit la doctora quan has estat al CAP?",
+        "es": "¿Qué te ha dicho la doctora cuando has estado en el ambulatorio?",
+        "pron": "[kɛ́ tá ðít lə ðuk-tó-rə kwán áz əs-tát əl káp?]",
+        "context": "Salud / CAP",
+        "note": "Dos participios clave juntos: 'dit' (de dir) y 'estat' (de ser/estar).",
+        "speak": "Què t'ha dit la doctora quan has estat al CAP?"
+      },
+      {
+        "ca": "Enguany he fet el curs de Bàsic al CPNL i he après moltíssim.",
+        "es": "Este año he hecho el curso de Básico en el CPNL y he aprendido muchísimo.",
+        "pron": "[əŋ-gwáɲ é fét əl kúrz ðə βá-zik əl sé pé ɛ́-nə ɛ́-lə i é ə-prɛ́z mul-tí-sim]",
+        "context": "Estudios",
+        "note": "'enguany' = este año (muy usado y elegante en catalán); 'après' es el participio de 'aprendre'.",
+        "speak": "Enguany he fet el curs de Bàsic al CPNL i he après moltíssim."
+      },
+      {
+        "ca": "Els meus companys no han volgut baixar a dinar perquè tenen molta feina.",
+        "es": "Mis compañeros no han querido bajar a comer porque tienen mucho trabajo.",
+        "pron": "[əlz mɛ́ws kum-páɲs nó ám bul-gút bə-ʃá ə ði-ná pər-kɛ́ té-nəm mól-tə fɛ́j-nə]",
+        "context": "Oficina",
+        "note": "'voler -> volgut' (la 'o' átona suena [u] en Barcelona: [bulgút]).",
+        "speak": "Els meus companys no han volgut baixar a dinar perquè tenen molta feina."
+      },
+      {
+        "ca": "No he estat mai a la Vall d'Aran, però m'agradaria anar-hi aquest hivern.",
+        "es": "No he estado nunca en el Valle de Arán, pero me gustaría ir este invierno.",
+        "pron": "[nó é əs-tát máj ə lə βáʎ də-rán pə-rɔ́ mə-ɣrə-ðə-rí-ə ə-ná-ri ə-kɛ́t i-βɛ́rn]",
+        "context": "Experiencias",
+        "note": "'mai' (nunca) con experiencias de vida pide siempre perfet: 'No he estat mai'.",
+        "speak": "No he estat mai a la Vall d'Aran, però m'agradaria anar-hi aquest hivern."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "El meu amic ha venut a casa meva avui.",
+        "correct": "El meu amic ha vingut a casa meva avui.",
+        "explanation": "'venut' es el participio de 'vendre' (vendido). El participio de 'venir' (venido) es SIEMPRE 'vingut'.",
+        "speak": "El meu amic ha vingut a casa meva avui."
+      },
+      {
+        "wrong": "Ja he escribit el missatge i he abrit el document.",
+        "correct": "Ja he escrit el missatge i he obert el document.",
+        "explanation": "Nunca regularices estos participios: 'escriure -> escrit' y 'obrir -> obert'.",
+        "speak": "Ja he escrit el missatge i he obert el document."
+      },
+      {
+        "wrong": "No he podut arribar abans perquè he prendut el bus equivocat.",
+        "correct": "No he pogut arribar abans perquè he agafat el bus equivocat.",
+        "explanation": "El participio de 'poder' es 'pogut' (con g) y el de 'prendre' es 'pres' (además, para transporte se usa 'agafar -> agafat').",
+        "speak": "No he pogut arribar abans perquè he agafat el bus equivocat."
+      },
+      {
+        "wrong": "Avui al matí vaig anar al mercat a comprar peix.",
+        "correct": "Avui al matí he anat al mercat a comprar peix.",
+        "explanation": "Si todavía estamos dentro del mismo día ('avui', 'aquest matí'), en catalán se usa perfet ('he anat'), no perifrástico.",
+        "speak": "Avui al matí he anat al mercat a comprar peix."
+      },
+      {
+        "wrong": "Aquesta reunió ha sigut molt útil.",
+        "correct": "Aquesta reunió ha estat molt útil.",
+        "explanation": "Aunque 'sigut' se oye coloquialmente, la forma estándar preferida en el CPNL y en la normativa para 'ser' y 'estar' es 'estat'.",
+        "speak": "Aquesta reunió ha estat molt útil."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "avui",
+        "pron": "[ə-βúj]",
+        "translation": "hoy",
+        "pos": "adv.",
+        "example": "Avui he començat a treballar a les vuit.",
+        "exampleEs": "Hoy he empezado a trabajar a las ocho.",
+        "speak": "avui",
+        "speakExample": "Avui he començat a treballar a les vuit."
+      },
+      {
+        "term": "aquest matí",
+        "pron": "[ə-kɛ́t mə-tí]",
+        "translation": "esta mañana",
+        "pos": "expr.",
+        "example": "Aquest matí he anat al forn abans de la reunió.",
+        "exampleEs": "Esta mañana he ido a la panadería antes de la reunión.",
+        "speak": "aquest matí",
+        "speakExample": "Aquest matí he anat al forn abans de la reunió."
+      },
+      {
+        "term": "enguany",
+        "pron": "[əŋ-gwáɲ]",
+        "translation": "este año",
+        "pos": "adv.",
+        "example": "Enguany hem viatjat poc, però hem estalviat força.",
+        "exampleEs": "Este año hemos viajado poco, pero hemos ahorrado bastante.",
+        "speak": "enguany",
+        "speakExample": "Enguany hem viatjat poc, però hem estalviat força."
+      },
+      {
+        "term": "encara no",
+        "pron": "[əŋ-ká-rə nó]",
+        "translation": "todavía no / aún no",
+        "pos": "expr.",
+        "example": "Encara no he vist el pis nou de la Carla.",
+        "exampleEs": "Todavía no he visto el piso nuevo de Carla.",
+        "speak": "encara no",
+        "speakExample": "Encara no he vist el pis nou de la Carla."
+      },
+      {
+        "term": "mai",
+        "pron": "[máj]",
+        "translation": "nunca / alguna vez (en pregunta)",
+        "pos": "adv.",
+        "example": "Has anat mai a un concert al Liceu?",
+        "exampleEs": "¿Has ido alguna vez a un concierto en el Liceu?",
+        "speak": "mai",
+        "speakExample": "Has anat mai a un concert al Liceu?"
+      },
+      {
+        "term": "fet",
+        "pron": "[fét]",
+        "translation": "hecho (participio de fer)",
+        "pos": "part.",
+        "example": "Hem fet una llista amb tot el que falta.",
+        "exampleEs": "Hemos hecho una lista con todo lo que falta.",
+        "speak": "fet",
+        "speakExample": "Hem fet una llista amb tot el que falta."
+      },
+      {
+        "term": "obert / oberta",
+        "pron": "[u-βɛ́rt]",
+        "translation": "abierto / abierta (participio de obrir)",
+        "pos": "part. / adj.",
+        "example": "Has obert el paquet que ha arribat?",
+        "exampleEs": "¿Has abierto el paquete que ha llegado?",
+        "speak": "obert",
+        "speakExample": "Has obert el paquet que ha arribat?"
+      },
+      {
+        "term": "vingut",
+        "pron": "[biŋ-gút]",
+        "translation": "venido (participio de venir)",
+        "pos": "part.",
+        "example": "Avui no ha vingut ningú del departament comercial.",
+        "exampleEs": "Hoy no ha venido nadie del departamento comercial.",
+        "speak": "vingut",
+        "speakExample": "Avui no ha vingut ningú del departament comercial."
+      },
+      {
+        "term": "pres",
+        "pron": "[prɛ́s]",
+        "translation": "tomado (participio de prendre)",
+        "pos": "part.",
+        "example": "Ja t'has pres la pastilla de després de dinar?",
+        "exampleEs": "¿Ya te has tomado la pastilla de después de comer?",
+        "speak": "pres",
+        "speakExample": "Ja t'has pres la pastilla de després de dinar?"
+      },
+      {
+        "term": "escrit",
+        "pron": "[əs-krít]",
+        "translation": "escrito (participio de escriure)",
+        "pos": "part.",
+        "example": "He escrit tots els apunts en català.",
+        "exampleEs": "He escrito todos los apuntes en catalán.",
+        "speak": "escrit",
+        "speakExample": "He escrit tots els apunts en català."
+      },
+      {
+        "term": "pogut",
+        "pron": "[pu-ɣút]",
+        "translation": "podido (participio de poder)",
+        "pos": "part.",
+        "example": "Perdona, avui no he pogut passar pel forn.",
+        "exampleEs": "Perdona, hoy no he podido pasar por la panadería.",
+        "speak": "pogut",
+        "speakExample": "Perdona, avui no he pogut passar pel forn."
+      },
+      {
+        "term": "lampista",
+        "pron": "[ləm-pís-tə]",
+        "translation": "fontanero / electricista",
+        "pos": "nom m./f.",
+        "example": "Hem trucat al lampista perquè perd aigua l'aixeta.",
+        "exampleEs": "Hemos llamado al fontanero porque pierde agua el grifo.",
+        "speak": "lampista",
+        "speakExample": "Hem trucat al lampista perquè perd aigua l'aixeta."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Un matí intens al districte del 22@",
+    "context": "Jornada laboral en una oficina de Poblenou · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Aquest matí he arribat a l'oficina del Poblenou a dos quarts de nou i no he parat ni un minut. Primer he obert l'ordinador, he llegit vint correus i he escrit tres respostes urgents als clients de Girona. També hem fet una reunió curta amb tot l'equip per organitzar la setmana.",
+        "es": "Esta mañana he llegado a la oficina del Poblenou a las ocho y media y no he parado ni un minuto. Primero he abierto el ordenador, he leído veinte correos y he escrito tres respuestas urgentes a los clientes de Girona. También hemos hecho una reunión corta con todo el equipo para organizar la semana.",
+        "speak": "Aquest matí he arribat a l'oficina del Poblenou a dos quarts de nou i no he parat ni un minut. Primer he obert l'ordinador, he llegit vint correus i he escrit tres respostes urgents als clients de Girona. També hem fet una reunió curta amb tot l'equip per organitzar la setmana."
+      },
+      {
+        "ca": "A les onze ha vingut el tècnic de sistemes perquè ahir el servidor va fallar dues vegades. Sortosament, avui ho ha resolt molt de pressa i ens ha dit que el sistema ja funciona sense problemes. Mentre esperàvem, la Berta i jo hem baixat al bar del davant i hem pres un tallat.",
+        "es": "A las once ha venido el técnico de sistemas porque ayer el servidor falló dos veces. Afortunadamente, hoy lo ha resuelto muy deprisa y nos ha dicho que el sistema ya funciona sin problemas. Mientras esperábamos, Berta y yo hemos bajado al bar de enfrente y hemos tomado un cortado.",
+        "speak": "A les onze ha vingut el tècnic de sistemes perquè ahir el servidor va fallar dues vegades. Sortosament, avui ho ha resolt molt de pressa i ens ha dit que el sistema ja funciona sense problemes. Mentre esperàvem, la Berta i jo hem baixat al bar del davant i hem pres un tallat."
+      },
+      {
+        "ca": "Aquesta setmana hem tingut molta feina, però encara no he pogut revisar l'últim pressupost. Enguany el nostre departament ha crescut força i gairebé no hem estat tranquils cap dia, tot i que estem molt satisfets amb els resultats.",
+        "es": "Esta semana hemos tenido mucho trabajo, pero todavía no he podido revisar el último presupuesto. Este año nuestro departamento ha crecido bastante y casi no hemos estado tranquilos ningún día, aunque estamos muy satisfechos con los resultados.",
+        "speak": "Aquesta setmana hem tingut molta feina, però encara no he pogut revisar l'últim pressupost. Enguany el nostre departament ha crescut força i gairebé no hem estat tranquils cap dia, tot i que estem molt satisfets amb els resultats."
+      }
+    ],
+    "glossary": [
+      { "word": "he obert", "meaning": "he abierto", "note": "Participio irregular de 'obrir'." },
+      { "word": "ha vingut", "meaning": "ha venido", "note": "Participio irregular de 'venir' (no confundir con 'venut' de vendre)." },
+      { "word": "molt de pressa", "meaning": "muy deprisa / muy rápido", "note": "Locución adverbial muy habitual en catalán." },
+      { "word": "tallat", "meaning": "café cortado", "note": "Una de las bebidas más pedidas en los bares de Barcelona." },
+      { "word": "encara no", "meaning": "todavía no", "note": "Marcador típico del perfet d'indicatiu." },
+      { "word": "Enguany", "meaning": "este año", "note": "Adverbio genuino que equivale a 'aquest any'." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u02-q1",
+        "question": "Per què ha vingut el tècnic de sistemes a les onze?",
+        "options": ["Per portar un ordinador nou", "Perquè ahir el servidor va fallar dues vegades", "Per fer un tallat amb la Berta"],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo explica: 'ha vingut el tècnic de sistemes perquè ahir el servidor va fallar dues vegades'."
+      },
+      {
+        "id": "a2-u02-q2",
+        "question": "Què han fet el narrador i la Berta mentre esperaven?",
+        "options": ["Han revisat l'últim pressupost", "Han anat a Girona", "Han baixat al bar del davant i han pres un tallat"],
+        "correctIndex": 2,
+        "explanation": "En el segundo párrafo: 'la Berta i jo hem baixat al bar del davant i hem pres un tallat'."
+      },
+      {
+        "id": "a2-u02-q3",
+        "question": "Quina tasca encara no ha pogut fer el protagonista?",
+        "options": ["Revisar l'últim pressupost", "Respondre els correus de Girona", "Fer la reunió d'equip"],
+        "correctIndex": 0,
+        "explanation": "El tercer párrafo dice: 'encara no he pogut revisar l'últim pressupost'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u02-mp1",
+        "instruction": "Distingue entre 'vingut' (de venir) y 'venut' (de vendre)",
+        "pair": [
+          { "text": "ha vingut", "pron": "[á βiŋ-gút]", "meaning": "ha venido (de venir)", "speak": "El client ha vingut avui" },
+          { "text": "ha venut", "pron": "[á βə-nút]", "meaning": "ha vendido (de vendre)", "speak": "El client ha venut el pis" }
+        ],
+        "targetIndex": 0,
+        "explanation": "Es un error clásico de hispanohablantes decir 'venut' por 'venido'. Recuerda: venir → vingut; vendre → venut."
+      },
+      {
+        "id": "a2-u02-mp2",
+        "instruction": "Escucha el timbre de la 'e' en dos participios irregulares: cerrada [é] vs abierta [ɛ́]",
+        "pair": [
+          { "text": "he fet", "pron": "[é fét]", "meaning": "he hecho (e cerrada)", "speak": "Avui he fet un cafè" },
+          { "text": "he pres", "pron": "[é prɛ́s]", "meaning": "he tomado (e abierta)", "speak": "Avui he pres un cafè" }
+        ],
+        "targetIndex": 1,
+        "explanation": "'fet' tiene vocal tónica cerrada [e]; 'pres' (de prendre) tiene vocal tónica abierta [ɛ]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u02-c1",
+        "context": "Dos compañeros de piso hablan al volver del trabajo por la tarde.",
+        "lines": [
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Hola! Ja ___ arribat? Jo he plegat fa deu minuts.",
+            "answer": "has",
+            "accepted": ["has"],
+            "hint": "Auxiliar 'haver' para 'tu'"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Sí, avui he ___ sortir d'hora perquè no hem tingut reunions a la tarda.",
+            "answer": "pogut",
+            "accepted": ["pogut"],
+            "hint": "Participio irregular de 'poder'"
+          },
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Que bé! Has ___ el correu de l'agència del pis?",
+            "answer": "vist",
+            "accepted": ["vist"],
+            "hint": "Participio irregular de 'veure'"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Sí, i ja els he ___ una resposta perquè el lampista vingui demà.",
+            "answer": "escrit",
+            "accepted": ["escrit"],
+            "hint": "Participio irregular de 'escriure'"
+          }
+        ]
+      },
+      {
+        "id": "a2-u02-c2",
+        "context": "Conversación en el descanso del curso de catalán en el CPNL.",
+        "lines": [
+          {
+            "speaker": "Laura",
+            "gender": "f",
+            "text": "Què ___ fet aquest matí abans de venir a classe?",
+            "answer": "heu",
+            "accepted": ["heu"],
+            "hint": "Auxiliar 'haver' para 'vosaltres'"
+          },
+          {
+            "speaker": "Sergi",
+            "gender": "m",
+            "text": "Jo he ___ al CAP a fer-me una anàlisi i després he pres un cafè.",
+            "answer": "estat",
+            "accepted": ["estat", "anat"],
+            "hint": "Participio de 'ser/estar' (o 'anar')"
+          },
+          {
+            "speaker": "Laura",
+            "gender": "f",
+            "text": "I la professora ja ha ___ la porta de l'aula?",
+            "answer": "obert",
+            "accepted": ["obert"],
+            "hint": "Participio irregular de 'obrir'"
+          },
+          {
+            "speaker": "Sergi",
+            "gender": "m",
+            "text": "Sí, i ens ha ___ que avui practicarem els participis.",
+            "answer": "dit",
+            "accepted": ["dit"],
+            "hint": "Participio irregular de 'dir'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u02-wt1",
+        "prompt": "Hoy todavía no he podido responder los correos.",
+        "tiles": ["respondre", "Avui", "els correus.", "he pogut", "encara no"],
+        "answer": "Avui encara no he pogut respondre els correus.",
+        "speak": "Avui encara no he pogut respondre els correus."
+      },
+      {
+        "id": "a2-u02-wt2",
+        "prompt": "Esta mañana he tomado un café con leche.",
+        "tiles": ["un cafè", "he pres", "amb llet.", "Aquest matí"],
+        "answer": "Aquest matí he pres un cafè amb llet.",
+        "speak": "Aquest matí he pres un cafè amb llet."
+      },
+      {
+        "id": "a2-u02-wt3",
+        "prompt": "Han abierto una panadería nueva en nuestro barrio.",
+        "tiles": ["un forn de pa nou", "Han obert", "al nostre barri."],
+        "answer": "Han obert un forn de pa nou al nostre barri.",
+        "speak": "Han obert un forn de pa nou al nostre barri."
+      },
+      {
+        "id": "a2-u02-wt4",
+        "prompt": "¿Has estado alguna vez en la Costa Brava?",
+        "tiles": ["mai", "a la Costa Brava?", "Has estat"],
+        "answer": "Has estat mai a la Costa Brava?",
+        "speak": "Has estat mai a la Costa Brava?"
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u02-es1",
+        "sentence": "Aquest matí ha venut el tècnic a arreglar el wifi.",
+        "wrongSegment": "ha venut",
+        "correction": "ha vingut",
+        "accepted": ["ha vingut"],
+        "explanation": "'venut' significa 'vendido' (de vendre). Para 'venido' (de venir) se usa siempre 'vingut'."
+      },
+      {
+        "id": "a2-u02-es2",
+        "sentence": "Encara no he escribit el correu per al meu cap.",
+        "wrongSegment": "escribit",
+        "correction": "escrit",
+        "accepted": ["escrit"],
+        "explanation": "El participio de 'escriure' es irregular: 'escrit'."
+      },
+      {
+        "id": "a2-u02-es3",
+        "sentence": "No hem podut agafar el metro perquè estava avariat.",
+        "wrongSegment": "podut",
+        "correction": "pogut",
+        "accepted": ["pogut"],
+        "explanation": "El participio de 'poder' es 'pogut', con 'g', nunca '*podut'."
+      },
+      {
+        "id": "a2-u02-es4",
+        "sentence": "Avui al matí vaig anar al metge del CAP.",
+        "wrongSegment": "vaig anar",
+        "correction": "he anat",
+        "accepted": ["he anat"],
+        "explanation": "Con 'avui al matí' el día no ha terminado: en catalán estándar se exige el perfet ('he anat')."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u02-tr1",
+        "instruction": "Cambia el marcador 'ahir' por 'avui' y transforma del perifrástico al perfet",
+        "source": "Ahir vaig fer una reunió i vaig escriure l'informe.",
+        "target": "Avui he fet una reunió i he escrit l'informe.",
+        "accepted": [
+          "Avui he fet una reunió i he escrit l'informe.",
+          "Avui he fet una reunió i he escrit l'informe"
+        ],
+        "hint": "he fet ... i he escrit",
+        "speak": "Avui he fet una reunió i he escrit l'informe."
+      },
+      {
+        "id": "a2-u02-tr2",
+        "instruction": "Pasa esta frase del presente al perfet d'indicatiu añadiendo 'Aquest matí'",
+        "source": "Obro la finestra i prenc un cafè.",
+        "target": "Aquest matí he obert la finestra i he pres un cafè.",
+        "accepted": [
+          "Aquest matí he obert la finestra i he pres un cafè.",
+          "Aquest matí he obert la finestra i he pres un cafè"
+        ],
+        "hint": "obrir -> obert; prendre -> pres",
+        "speak": "Aquest matí he obert la finestra i he pres un cafè."
+      },
+      {
+        "id": "a2-u02-tr3",
+        "instruction": "Cambia 'la setmana passada' por 'aquesta setmana' y adapta los verbos al perfet",
+        "source": "La setmana passada vam veure la Marta i vam poder parlar-hi.",
+        "target": "Aquesta setmana hem vist la Marta i hem pogut parlar-hi.",
+        "accepted": [
+          "Aquesta setmana hem vist la Marta i hem pogut parlar-hi.",
+          "Aquesta setmana hem vist la Marta i hem pogut parlar-hi"
+        ],
+        "hint": "veure -> vist; poder -> pogut",
+        "speak": "Aquesta setmana hem vist la Marta i hem pogut parlar-hi."
+      },
+      {
+        "id": "a2-u02-tr4",
+        "instruction": "Transforma a negativa con 'encara no' en perfet",
+        "source": "Els clients ja han vingut a l'oficina.",
+        "target": "Els clients encara no han vingut a l'oficina.",
+        "accepted": [
+          "Els clients encara no han vingut a l'oficina.",
+          "Els clients encara no han vingut a l'oficina"
+        ],
+        "hint": "Sustituye 'ja' por 'encara no'.",
+        "speak": "Els clients encara no han vingut a l'oficina."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u02-d1",
+        "audioText": "Avui he fet molta feina a l'oficina.",
+        "accepted": ["Avui he fet molta feina a l'oficina.", "Avui he fet molta feina a l'oficina"],
+        "hint": "Atención a 'he fet' y el apóstrofe en 'l'oficina'.",
+        "es": "Hoy he hecho mucho trabajo en la oficina."
+      },
+      {
+        "id": "a2-u02-d2",
+        "audioText": "Encara no he pogut respondre el correu.",
+        "accepted": ["Encara no he pogut respondre el correu.", "Encara no he pogut respondre el correu"],
+        "hint": "Participio de poder: 'pogut'.",
+        "es": "Todavía no he podido responder el correo."
+      },
+      {
+        "id": "a2-u02-d3",
+        "audioText": "El lampista ha vingut aquest matí.",
+        "accepted": ["El lampista ha vingut aquest matí.", "El lampista ha vingut aquest matí"],
+        "hint": "Participio de venir: 'vingut'.",
+        "es": "El fontanero ha venido esta mañana."
+      },
+      {
+        "id": "a2-u02-d4",
+        "audioText": "Han obert un forn nou al carrer.",
+        "accepted": ["Han obert un forn nou al carrer.", "Han obert un forn nou al carrer"],
+        "hint": "Participio de obrir: 'obert'.",
+        "es": "Han abierto una panadería nueva en la calle."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u02-rt1",
+        "es": "Hoy he estado en el CAP toda la mañana.",
+        "accepted": [
+          "Avui he estat al CAP tot el matí.",
+          "Avui he estat al CAP tot el matí"
+        ],
+        "hint": "'matí' es masculino en catalán (tot el matí).",
+        "speak": "Avui he estat al CAP tot el matí."
+      },
+      {
+        "id": "a2-u02-rt2",
+        "es": "¿Qué te ha dicho el profesor?",
+        "accepted": [
+          "Què t'ha dit el professor?",
+          "Què t'ha dit el professor"
+        ],
+        "hint": "Què + t'ha dit",
+        "speak": "Què t'ha dit el professor?"
+      },
+      {
+        "id": "a2-u02-rt3",
+        "es": "Esta semana hemos escrito dos informes.",
+        "accepted": [
+          "Aquesta setmana hem escrit dos informes.",
+          "Aquesta setmana hem escrit dos informes"
+        ],
+        "hint": "hem escrit (de escriure)",
+        "speak": "Aquesta setmana hem escrit dos informes."
+      },
+      {
+        "id": "a2-u02-rt4",
+        "es": "No han querido venir porque hace frío.",
+        "accepted": [
+          "No han volgut venir perquè fa fred.",
+          "No han volgut venir perquè fa fred"
+        ],
+        "hint": "voler -> volgut",
+        "speak": "No han volgut venir perquè fa fred."
+      },
+      {
+        "id": "a2-u02-rt5",
+        "es": "Esta mañana he tomado un café y he abierto las ventanas.",
+        "accepted": [
+          "Aquest matí he pres un cafè i he obert les finestres.",
+          "Aquest matí he pres un cafè i he obert les finestres"
+        ],
+        "hint": "he pres ... i he obert",
+        "speak": "Aquest matí he pres un cafè i he obert les finestres."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "Hola, Jordi! Com ha anat el dia avui?",
+        "es": "¡Hola, Jordi! ¿Cómo ha ido el día hoy?",
+        "pron": "[ɔ́-lə ʒɔ́r-ði! kɔ́m á ə-nát əl dí-ə ə-βúj?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Força intens! Aquest matí he fet tres reunions i encara no he pogut acabar l'informe.",
+        "es": "¡Bastante intenso! Esta mañana he hecho tres reuniones y todavía no he podido acabar el informe.",
+        "pron": "[fɔ́r-sə in-tɛ́ns! ə-kɛ́t mə-tí é fét trɛ́z rə-w-njóns i əŋ-ká-rə nó é pu-ɣút ə-kə-βá liɱ-fɔ́r-mə]"
+      },
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "Ostres! I almenys has pres un cafè o has baixat a dinar tranquil?",
+        "es": "¡Ostras! ¿Y al menos has tomado un café o has bajado a comer tranquilo?",
+        "pron": "[ɔ́s-trəs! i əl-mɛ́ɲs ás prɛ́z uŋ kə-fɛ́ u áz βə-ʃát ə ði-ná trəŋ-kíl?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Sí, a mig matí hem baixat al forn nou que han obert a la cantonada. Tu has vist el missatge del propietari?",
+        "es": "Sí, a media mañana hemos bajado a la panadería nueva que han abierto en la esquina. ¿Tú has visto el mensaje del propietario?",
+        "pron": "[sí ə mídʒ mə-tí ɛ́m bə-ʃát əl fórn nɔ́w kə án u-βɛ́rt ə lə kən-tu-ná-ðə. tú áz βíst əl mi-sád-ʒə ðəl pru-pjə-tá-ri?]"
+      },
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "Sí! M'ha escrit fa una hora i m'ha dit que el lampista ja ha vingut a mirar la caldera.",
+        "es": "¡Sí! Me ha escrito hace una hora y me ha dicho que el fontanero ya ha venido a mirar la caldera.",
+        "pron": "[sí! má əs-krít fá u-nə ɔ́-rə i má ðít kə əl ləm-pís-tə ʒá á βiŋ-gút ə mi-rá lə kəl-dé-rə]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Genial! I com ha anat? Ho ha deixat arreglat?",
+        "es": "¡Genial! ¿Y cómo ha ido? ¿Lo ha dejado arreglado?",
+        "pron": "[ʒə-njál! i kɔ́m á ə-nát? ú á ðə-ʃát ə-rə-glát?]"
+      },
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "Sí, ha estat molt ràpid. I jo també he passat pel mercat i he comprat verdura per sopar.",
+        "es": "Sí, ha sido muy rápido. Y yo también he pasado por el mercado y he comprado verdura para cenar.",
+        "pron": "[sí á əs-tát mól rá-pit. i ʒɔ́ təm-bé é pə-sát pəl mər-kát i é kum-prát bər-ðú-rə pər su-pá]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Moltes gràcies! Enguany formem un equip imbatible a casa.",
+        "es": "¡Muchas gracias! Este año formamos un equipo imbatible en casa.",
+        "pron": "[mól-təz ɣrá-sjəs! əŋ-gwáɲ fur-mɛ́m un ə-kíp im-bə-tíb-blə ə ká-zə]"
+      }
+    ],
+    "shadowingTips": "Practica el enlace entre el auxiliar y el participio ('ha-obert', 'm'ha-escrit', 'he-estat') sin cortes bruscos y pronuncia con claridad la -t final de cada participio ('fet', 'dit', 'vist', 'vingut', 'estat').",
+    "ai_prompts": {
+      "roleplay": "Actúa como mi compañero de piso en Barcelona al final de la tarde. Pregúntame en catalán central qué he hecho hoy, qué correos he escrito, si he tomado café, si ha venido el técnico o si he comprado pan. Ayúdame a alternar bien entre perfet (avui) y perifrástico (ahir) y corrige cualquier participio irregular mal formado.",
+      "bilingual_quiz": "Hazme un entrenamiento rápido con los 10 participios irregulares clave del catalán (fer, dir, veure, escriure, obrir, prendre, venir, poder, voler, ser/estar). Dime el infinitivo y un sujeto (ej. 'nosaltres / obrir') de uno en uno, espera mi respuesta en perfet y corrígeme la ortografía y la pronunciación.",
+      "spoken_glossary": "Practiquemos en voz alta estas palabras y participios: avui, aquest matí, enguany, encara no, mai, fet, obert, vingut, pres, escrit, pogut, lampista. Pídeme frases cotidianas en Barcelona usando una palabra cada vez."
+    }
+  }
+}

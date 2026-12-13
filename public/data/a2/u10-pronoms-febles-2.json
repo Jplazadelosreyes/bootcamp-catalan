@@ -1,0 +1,762 @@
+{
+  "id": "a2-u10",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B3)",
+  "unitNumber": 10,
+  "title": "Pronoms Febles II: 'Hi' y el Neutro 'Ho'",
+  "subtitle": "Hi vaig, n'hi ha, no ho sé: las dos partículas que transforman tu catalán",
+  "estimatedMinutes": 40,
+  "objective": "Usar con fluidez el pronombre adverbial 'hi' (lugar, destino, haver-hi, percepción y régimen) y el pronombre neutro 'ho' (oraciones, ideas, això/allò/tot y atributos), distinguiendo claramente 'ho' de 'el'.",
+  "theory": {
+    "summary": "Estas dos partículas invariables (que nunca se apostrofan: siempre 'hi/-hi' y 'ho/-ho') marcan la diferencia entre un catalán traducido y un catalán auténtico. 'Hi' sustituye lugares, destinos y complementos con a/en/amb ('Vas al gimnàs? — Sí, hi vaig', nunca '*Sí, vaig' a secas), además de formar 'haver-hi' y verbos de percepción ('no hi veig'). Por su parte, 'ho' es el pronombre neutro para ideas, oraciones enteras, 'això/allò/tot' y atributos ('No ho sé', 'Ho entenc', 'Ja ho faré'): mientras el español usa 'lo' para todo, el catalán separa radicalmente 'el' (objeto masculino concreto) de 'ho' (neutro).",
+    "phoneticFocus": {
+      "title": "Cómo suenan 'ho' [u], 'hi' [i] y sus enlaces en Barcelona",
+      "rule": "La 'h' de 'hi' y 'ho' es totalmente muda: 'hi' suena [i] y 'ho' suena [u] (por ser o átona). En el habla natural de Barcelona, 'ho' forma diptongo rápido con vocales vecinas ('no ho sé' = [nów sé], 'ja ho faré' = [ʒáw fə-ré]), y la '-r' del infinitivo vuelve a pronunciarse delante de '-hi' y '-ho' ('anar-hi' = [ə-ná-ri], 'fer-ho' = [fé-ru]).",
+      "examples": [
+        {
+          "ca": "no ho sé",
+          "pron": "[nów sé] / [nó u sé]",
+          "es": "no lo sé",
+          "note": "En conversación fluida, 'no ho' se fusiona en [nów] en un solo golpe de voz.",
+          "speak": "On són les claus? No ho sé."
+        },
+        {
+          "ca": "ja ho faré",
+          "pron": "[ʒáw fə-ré]",
+          "es": "ya lo haré",
+          "note": "'ja ho' suena como diptongo [ʒáw]; nunca se escribe apostrofado.",
+          "speak": "No et preocupis, ja ho faré demà."
+        },
+        {
+          "ca": "ho entenc",
+          "pron": "[u ən-tɛ́ŋ]",
+          "es": "lo entiendo",
+          "note": "'ho' suena [u] y enlaza directamente con 'entenc' sin pausa.",
+          "speak": "Ara sí que ho entenc molt millor."
+        },
+        {
+          "ca": "hi vaig",
+          "pron": "[i βátʃ]",
+          "es": "voy (allí)",
+          "note": "H muda; la 'v' suena [β] suave en catalán central.",
+          "speak": "Vas al mercat avui? Sí, hi vaig ara."
+        },
+        {
+          "ca": "anar-hi / fer-ho",
+          "pron": "[ə-ná-ri] / [fé-ru]",
+          "es": "ir allí / hacerlo",
+          "note": "La -r final del infinitivo se pronuncia nítida al añadir '-hi' o '-ho'.",
+          "speak": "Vull anar-hi demà i fer-ho amb calma."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u10-t1",
+        "title": "Usos principales del pronombre 'hi / -hi'",
+        "headers": ["Uso", "Qué sustituye o acompaña", "Ejemplo en catalán", "Traducción natural"],
+        "rows": [
+          {
+            "cells": ["Lugar o destino", "CC de lugar (a, en, dins, sobre...)", "Vas al gimnàs? — Sí, hi vaig cada dia.", "¿Vas al gimnasio? — Sí, voy cada día."],
+            "pron": "[sí i βátʃ ká-ðə ðí-ə]",
+            "es": "Obligatorio aunque en español se omita",
+            "speak": "Vas al gimnàs? Sí, hi vaig cada dia."
+          },
+          {
+            "cells": ["Verbo 'haver-hi'", "Existencia (presente, pasado, futuro)", "Hi ha metro, hi havia cua, hi haurà concert.", "Hay metro, había cola, habrá concierto."],
+            "pron": "[i á mɛ́-tru / i ə-βí-ə kú-ə]",
+            "es": "Con 'en' forma 'n'hi ha / n'hi havia'",
+            "speak": "Avui hi ha molta gent, ahir no hi havia cua."
+          },
+          {
+            "cells": ["Percepción física", "Capacidad de ver u oír (veure-hi, sentir-hi)", "Sense ulleres no hi veig bé. Hi sents?", "Sin gafas no veo bien. ¿Oyes?"],
+            "pron": "[sɛ́n-sə u-ʎé-rəs nó i βɛ́tʃ bé]",
+            "es": "Exclusivo del catalán con 'veure' y 'sentir'",
+            "speak": "Sense ulleres no hi veig bé."
+          },
+          {
+            "cells": ["Régimen con a / en / amb", "pensar-hi, jugar-hi, estar-hi d'acord", "Hi estic d'acord. / No hi pensis més!", "Estoy de acuerdo (en eso). / ¡No pienses más en ello!"],
+            "pron": "[i əs-tík də-kɔ́rt]",
+            "es": "Con infinitivo/imperativo: anar-hi, pensar-hi",
+            "speak": "Hi estic totalment d'acord."
+          }
+        ]
+      },
+      {
+        "id": "a2-u10-t2",
+        "title": "Usos principales del pronombre neutro 'ho / -ho'",
+        "headers": ["Uso", "Qué sustituye", "Ejemplo en catalán", "Nota ES→CA"],
+        "rows": [
+          {
+            "cells": ["Oración completa o idea", "Frase con 'que', pregunta indirecta o hecho", "Saps a quina hora arriba? — No, no ho sé.", "Nunca '*no el sé'."],
+            "pron": "[nó nów sé]",
+            "es": "¿Sabes a qué hora llega? — No, no lo sé.",
+            "speak": "Saps a quina hora arriba? No, no ho sé."
+          },
+          {
+            "cells": ["Neutros això / allò / tot", "Pronombres demostrativos o cuantificador 'tot'", "Pots fer això avui? — Sí, ja ho faré / puc fer-ho.", "Tras infinitivo o imperativo: '-ho' (fer-ho, dir-ho)."],
+            "pron": "[sí ʒáw fə-ré / púk fé-ru]",
+            "es": "¿Puedes hacer esto hoy? — Sí, ya lo haré / puedo hacerlo.",
+            "speak": "Pots fer això avui? Sí, ja ho faré aquesta tarda."
+          },
+          {
+            "cells": ["Atributo (ser / estar / semblar)", "Adjetivo, profesión o estado mencionado antes", "Estàs cansat? — Sí, ho estic força.", "A veces en español se omite, en catalán se usa 'ho'."],
+            "pron": "[sí u əs-tík fɔ́r-sə]",
+            "es": "¿Estás cansado? — Sí, lo estoy bastante.",
+            "speak": "Estàs cansat? Sí, ho estic força."
+          }
+        ]
+      },
+      {
+        "id": "a2-u10-t3",
+        "title": "El trío clave: 'el' vs. 'ho' vs. 'hi'",
+        "headers": ["Referente", "Pronombre", "Ejemplo", "Por qué"],
+        "rows": [
+          {
+            "cells": ["Objeto masculino concreto", "el / l' / -lo / 'l", "Tens el contracte? — Sí, el tinc i vull llegir-lo.", "Tiene género masculino definido ('el contracte')."],
+            "pron": "[sí əl tíŋ i βúʎ ʎə-ʒír-lu]",
+            "es": "¿Tienes el contrato? — Sí, lo tengo y quiero leerlo.",
+            "speak": "Tens el contracte? Sí, el tinc i vull llegir-lo."
+          },
+          {
+            "cells": ["Idea, hecho o 'això/tot'", "ho / -ho", "Entens això? — Sí, ho entenc i puc explicar-ho.", "Es neutro, no tiene género ni número."],
+            "pron": "[sí u ən-tɛ́ŋ i púk əs-pli-ká-ru]",
+            "es": "¿Entiendes esto? — Sí, lo entiendo y puedo explicarlo.",
+            "speak": "Entens això? Sí, ho entenc i puc explicar-ho."
+          },
+          {
+            "cells": ["Lugar o destino", "hi / -hi", "Vas a l'oficina demà? — Sí, hi vaig i vull arribar-hi d'hora.", "Sustituye el lugar ('a l'oficina')."],
+            "pron": "[sí i βátʃ i βúʎ ə-ri-βá-ri ðɔ́-rə]",
+            "es": "¿Vas a la oficina mañana? — Sí, voy y quiero llegar temprano.",
+            "speak": "Vas a l'oficina demà? Sí, hi vaig i vull arribar-hi d'hora."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Has anat mai al Mercat de la Boqueria? — Sí, hi vaig anar el mes passat.",
+        "es": "¿Has ido alguna vez al Mercado de la Boqueria? — Sí, fui el mes pasado.",
+        "pron": "[áz ə-nát máj əl mər-kát də lə βu-kə-rí-ə? sí i βátʃ ə-ná əl més pə-sát]",
+        "context": "Barcelona",
+        "note": "'hi' sustituye 'al Mercat de la Boqueria' delante del pasado perifrástico 'vaig anar'.",
+        "speak": "Has anat mai al Mercat de la Boqueria? Sí, hi vaig anar el mes passat."
+      },
+      {
+        "ca": "Vius a Gràcia? — Sí, hi visc des de fa quatre anys i m'encanta.",
+        "es": "¿Vives en Gràcia? — Sí, vivo allí desde hace cuatro años y me encanta.",
+        "pron": "[bíwz ə ɣrá-sjə? sí i βísk dɛ́z də fá kwá-trə áɲz i məŋ-kán-tə]",
+        "context": "Barrio",
+        "note": "'hi visc' = vivo allí (sustituye 'a Gràcia').",
+        "speak": "Vius a Gràcia? Sí, hi visc des de fa quatre anys i m'encanta."
+      },
+      {
+        "ca": "Demà obren una exposició nova al MACBA; podem anar-hi a la tarda.",
+        "es": "Mañana abren una exposición nueva en el MACBA; podemos ir por la tarde.",
+        "pron": "[də-má ɔ́-βrən u-nə əs-pu-zi-sjó nɔ́-βə əl mák-bə pu-ðɛ́m ə-ná-ri ə lə tár-ðə]",
+        "context": "Cultura",
+        "note": "También se puede poner delante: 'hi podem anar a la tarda'.",
+        "speak": "Demà obren una exposició nova al MACBA; podem anar-hi a la tarda."
+      },
+      {
+        "ca": "Saps a quina hora surt l'últim metro? — No ho sé, però ara ho miro al mòbil.",
+        "es": "¿Sabes a qué hora sale el último metro? — No lo sé, pero ahora lo miro en el móvil.",
+        "pron": "[sáps ə kí-nə ɔ́-rə súrt lúl-tim mɛ́-tru? nów sé pə-rɔ́ á-rə w mí-ru əl mɔ́-βil]",
+        "context": "Transporte (TMB)",
+        "note": "Dos neutros seguidos: 'no ho sé' y 'ho miro' (se refieren a la hora de salida).",
+        "speak": "Saps a quina hora surt l'últim metro? No ho sé, però ara ho miro al mòbil."
+      },
+      {
+        "ca": "M'has entès quan t'he explicat la ruta? — Sí, ho he entès perfectament.",
+        "es": "¿Me has entendido cuando te he explicado la ruta? — Sí, lo he entendido perfectamente.",
+        "pron": "[máz ən-tɛ́s kwán tɛ əs-pli-kát lə rú-tə? sí u ɛ ən-tɛ́s pər-fɛk-tə-mén]",
+        "context": "Conversación",
+        "note": "Recuerda: 'ho' NUNCA se apostrofa delante de 'he' ('ho he entès', jamás '*h'he entès').",
+        "speak": "M'has entès quan t'he explicat la ruta? Sí, ho he entès perfectament."
+      },
+      {
+        "ca": "No cal que netegis la cuina ara, ja ho faré jo després de sopar.",
+        "es": "No hace falta que limpies la cocina ahora, ya lo haré yo después de cenar.",
+        "pron": "[nó kál kə nə-tɛ́-ʒiz lə kúj-nə á-rə ʒáw fə-ré ʒɔ́ ðəs-prés də su-pá]",
+        "context": "Casa",
+        "note": "'ja ho faré' sustituye toda la acción ('netejar la cuina').",
+        "speak": "No cal que netegis la cuina ara, ja ho faré jo després de sopar."
+      },
+      {
+        "ca": "És difícil l'examen de nivell bàsic? — No ho sembla, però cal practicar.",
+        "es": "¿Es difícil el examen de nivel básico? — No lo parece, pero hace falta practicar.",
+        "pron": "[éz di-fí-sil ləg-zá-mən də ni-βɛ́ʎ bá-zik? nów sɛ́m-blə pə-rɔ́ kál prək-ti-ká]",
+        "context": "CPNL / Estudio",
+        "note": "'ho' sustituye el atributo 'difícil' con el verbo 'semblar'.",
+        "speak": "És difícil l'examen de nivell bàsic? No ho sembla, però cal practicar."
+      },
+      {
+        "ca": "Aquí no hi ha gaire llum i no hi veig bé per llegir la lletra petita.",
+        "es": "Aquí no hay mucha luz y no veo bien para leer la letra pequeña.",
+        "pron": "[ə-kí nó i á ɣáj-rə ʎúm i nó i βɛ́tʃ bé pər ʎə-ʒí lə ʎɛ́-trə pə-tí-tə]",
+        "context": "Vida diaria",
+        "note": "Dos usos clásicos de 'hi': existencia ('no hi ha') y percepción ('no hi veig').",
+        "speak": "Aquí no hi ha gaire llum i no hi veig bé per llegir la lletra petita."
+      },
+      {
+        "ca": "Si vols, sopem a les nou a la plaça del Sol. — Perfecte, hi estic d'acord!",
+        "es": "Si quieres, cenamos a las nueve en la plaza del Sol. — ¡Perfecto, estoy de acuerdo!",
+        "pron": "[si βɔ́ls su-pɛ́m ə ləz nɔ́w ə lə plá-sə ðəl sɔ́l. pər-fɛ́k-tə i əs-tík də-kɔ́rt]",
+        "context": "Amigos",
+        "note": "'estar d'acord amb això' → 'hi estic d'acord'.",
+        "speak": "Si vols, sopem a les nou a la plaça del Sol. Perfecte, hi estic d'acord!"
+      },
+      {
+        "ca": "Ahir hi havia molta cua al CAP, però avui no hi ha gairebé ningú.",
+        "es": "Ayer había mucha cola en el CAP, pero hoy no hay casi nadie.",
+        "pron": "[ə-í i ə-βí-ə mól-tə kú-ə əl káp pə-rɔ́ ə-βúj nó i á ɣəj-rə-βé niŋ-gú]",
+        "context": "CAP / Salud",
+        "note": "El verbo 'haver-hi' mantiene 'hi' en todos los tiempos: hi ha, hi havia, hi haurà.",
+        "speak": "Ahir hi havia molta cua al CAP, però avui no hi ha gairebé ningú."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Vas a la reunió de demà? — Sí, vaig a les deu.",
+        "correct": "Vas a la reunió de demà? — Sí, hi vaig a les deu.",
+        "explanation": "Cuando no repites el lugar o destino ('a la reunió'), el catalán exige incluir el pronombre 'hi' delante de verbos como 'anar', 'ser', 'viure', 'treballar' o 'quedar-se'.",
+        "speak": "Vas a la reunió de demà? Sí, hi vaig a les deu."
+      },
+      {
+        "wrong": "Saps quan obre el forn? — No, no el sé.",
+        "correct": "Saps quan obre el forn? — No, no ho sé.",
+        "explanation": "Nunca traduzcas el 'lo' neutro español por 'el'. Para una oración o idea ('quan obre el forn', 'això') se usa siempre 'ho'; reserva 'el' solo para objetos masculinos concretos ('el pa').",
+        "speak": "Saps quan obre el forn? No, no ho sé."
+      },
+      {
+        "wrong": "No h'entenc gaire bé, pots repetir això?",
+        "correct": "No ho entenc gaire bé, pots repetir-ho?",
+        "explanation": "Los pronombres 'ho' y 'hi' son totalmente invariables y NUNCA se apostrofan delante de vocal ni de 'h' ('ho entenc', 'ho he fet', 'hi ha').",
+        "speak": "No ho entenc gaire bé, pots repetir-ho?"
+      },
+      {
+        "wrong": "Necessito fer això avui, però no puc fer-lo abans de dinar.",
+        "correct": "Necessito fer això avui, però no puc fer-ho abans de dinar.",
+        "explanation": "Al referirse a 'això' (neutro), detrás del infinitivo se usa '-ho' ('fer-ho'), nunca '-lo' (que solo sirve para objetos masculinos como 'el pastís' → 'fer-lo').",
+        "speak": "Necessito fer això avui, però no puc fer-ho abans de dinar."
+      },
+      {
+        "wrong": "Puja una mica el volum que no sento bé.",
+        "correct": "Puja una mica el volum que no hi sento bé.",
+        "explanation": "Cuando 'veure' y 'sentir' expresan la capacidad física de ver u oír (sin complemento directo concreto), en catalán llevan 'hi': 'no hi veig', 'no hi sento'.",
+        "speak": "Puja una mica el volum que no hi sento bé."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "hi vaig",
+        "pron": "[i βátʃ]",
+        "translation": "voy (allí)",
+        "pos": "expr.",
+        "example": "Vas al gimnàs aquesta tarda? — Sí, hi vaig a les set.",
+        "exampleEs": "¿Vas al gimnasio esta tarde? — Sí, voy a las siete.",
+        "speak": "hi vaig",
+        "speakExample": "Vas al gimnàs aquesta tarda? Sí, hi vaig a les set."
+      },
+      {
+        "term": "hi visc",
+        "pron": "[i βísk]",
+        "translation": "vivo allí",
+        "pos": "expr.",
+        "example": "M'agrada molt Poblenou; hi visc des del 2023.",
+        "exampleEs": "Me gusta mucho Poblenou; vivo allí desde 2023.",
+        "speak": "hi visc",
+        "speakExample": "M'agrada molt Poblenou; hi visc des del 2023."
+      },
+      {
+        "term": "anar-hi",
+        "pron": "[ə-ná-ri]",
+        "translation": "ir allí",
+        "pos": "verb + pron.",
+        "example": "Aquest restaurant és boníssim; hem d'anar-hi un dia.",
+        "exampleEs": "Este restaurante es buenísimo; tenemos que ir un día.",
+        "speak": "anar-hi",
+        "speakExample": "Aquest restaurant és boníssim; hem d'anar-hi un dia."
+      },
+      {
+        "term": "no hi veig",
+        "pron": "[nó i βɛ́tʃ]",
+        "translation": "no veo (capacidad visual)",
+        "pos": "expr.",
+        "example": "Encén el llum, si us plau, que aquí no hi veig gens.",
+        "exampleEs": "Enciende la luz, por favor, que aquí no veo nada.",
+        "speak": "no hi veig",
+        "speakExample": "Encén el llum, si us plau, que aquí no hi veig gens."
+      },
+      {
+        "term": "hi estic d'acord",
+        "pron": "[i əs-tík də-kɔ́rt]",
+        "translation": "estoy de acuerdo (con eso)",
+        "pos": "expr.",
+        "example": "La teva proposta és molt bona, hi estic d'acord.",
+        "exampleEs": "Tu propuesta es muy buena, estoy de acuerdo.",
+        "speak": "hi estic d'acord",
+        "speakExample": "La teva proposta és molt bona, hi estic d'acord."
+      },
+      {
+        "term": "hi havia",
+        "pron": "[i ə-βí-ə]",
+        "translation": "había",
+        "pos": "verb",
+        "example": "Aquest matí hi havia molta gent al metro.",
+        "exampleEs": "Esta mañana había mucha gente en el metro.",
+        "speak": "hi havia",
+        "speakExample": "Aquest matí hi havia molta gent al metro."
+      },
+      {
+        "term": "no ho sé",
+        "pron": "[nów sé]",
+        "translation": "no lo sé",
+        "pos": "expr.",
+        "example": "Plourà aquesta tarda? — No ho sé, ara miro el temps.",
+        "exampleEs": "¿Lloverá esta tarde? — No lo sé, ahora miro el tiempo.",
+        "speak": "no ho sé",
+        "speakExample": "Plourà aquesta tarda? No ho sé, ara miro el temps."
+      },
+      {
+        "term": "ho entenc",
+        "pron": "[u ən-tɛ́ŋ]",
+        "translation": "lo entiendo",
+        "pos": "expr.",
+        "example": "Gràcies per explicar-m'ho, ara ho entenc molt bé.",
+        "exampleEs": "Gracias por explicármelo, ahora lo entiendo muy bien.",
+        "speak": "ho entenc",
+        "speakExample": "Gràcies per explicar-m'ho, ara ho entenc molt bé."
+      },
+      {
+        "term": "ja ho faré",
+        "pron": "[ʒáw fə-ré]",
+        "translation": "ya lo haré",
+        "pos": "expr.",
+        "example": "Deixa els plats aquí, ja ho faré jo més tard.",
+        "exampleEs": "Deja los platos aquí, ya lo haré yo más tarde.",
+        "speak": "ja ho faré",
+        "speakExample": "Deixa els plats aquí, ja ho faré jo més tard."
+      },
+      {
+        "term": "fer-ho",
+        "pron": "[fé-ru]",
+        "translation": "hacerlo (neutro: eso)",
+        "pos": "verb + pron.",
+        "example": "No t'amoïnis, podem fer-ho junts demà al matí.",
+        "exampleEs": "No te preocupes, podemos hacerlo juntos mañana por la mañana.",
+        "speak": "fer-ho",
+        "speakExample": "No t'amoïnis, podem fer-ho junts demà al matí."
+      },
+      {
+        "term": "ho sento",
+        "pron": "[u sɛ́n-tu]",
+        "translation": "lo siento",
+        "pos": "expr.",
+        "example": "Ho sento molt, avui he arribat cinc minuts tard.",
+        "exampleEs": "Lo siento mucho, hoy he llegado cinco minutos tarde.",
+        "speak": "ho sento",
+        "speakExample": "Ho sento molt, avui he arribat cinc minuts tard."
+      },
+      {
+        "term": "pensar-hi",
+        "pron": "[pən-sá-ri]",
+        "translation": "pensar en ello",
+        "pos": "verb + pron.",
+        "example": "És una decisió important; vull pensar-hi una mica més.",
+        "exampleEs": "Es una decisión importante; quiero pensarlo un poco más.",
+        "speak": "pensar-hi",
+        "speakExample": "És una decisió important; vull pensar-hi una mica més."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Una escapada a Sitges",
+    "context": "Planes de fin de semana · Cataluña",
+    "paragraphs": [
+      {
+        "ca": "Aquest cap de setmana fa molt bon temps i uns amics de la feina han proposat d'anar a Sitges dissabte al matí. M'han preguntat si hi he anat alguna vegada i els he respost que sí, que hi vaig anar l'estiu passat en tren des de Sants i em va encantar. És molt còmode anar-hi amb Rodalies perquè en quaranta minuts ja ets davant del mar.",
+        "es": "Este fin de semana hace muy buen tiempo y unos amigos del trabajo han propuesto ir a Sitges el sábado por la mañana. Me han preguntado si he ido alguna vez y les he respondido que sí, que fui el verano pasado en tren desde Sants y me encantó. Es muy cómodo ir en Cercanías porque en cuarenta minutos ya estás frente al mar.",
+        "speak": "Aquest cap de setmana fa molt bon temps i uns amics de la feina han proposat d'anar a Sitges dissabte al matí. M'han preguntat si hi he anat alguna vegada i els he respost que sí, que hi vaig anar l'estiu passat en tren des de Sants i em va encantar. És molt còmode anar-hi amb Rodalies perquè en quaranta minuts ja ets davant del mar."
+      },
+      {
+        "ca": "L'any passat hi havia força gent al passeig marítim, però al mes d'abril tot és molt més tranquil. La Marta vol reservar una taula per dinar a prop del port i m'ha preguntat si ens quedarem fins al vespre, però encara no ho sé segur. Li he dit que ho entenc si vol reservar aviat, perquè els dissabtes els bons restaurants s'omplen de seguida.",
+        "es": "El año pasado había bastante gente en el paseo marítimo, pero en el mes de abril todo es mucho más tranquilo. Marta quiere reservar una mesa para comer cerca del puerto y me ha preguntado si nos quedaremos hasta la tarde-noche, pero todavía no lo sé seguro. Le he dicho que lo entiendo si quiere reservar pronto, porque los sábados los buenos restaurantes se llenan enseguida.",
+        "speak": "L'any passat hi havia força gent al passeig marítim, però al mes d'abril tot és molt més tranquil. La Marta vol reservar una taula per dinar a prop del port i m'ha preguntat si ens quedarem fins al vespre, però encara no ho sé segur. Li he dit que ho entenc si vol reservar aviat, perquè els dissabtes els bons restaurants s'omplen de seguida."
+      },
+      {
+        "ca": "Aquesta nit miraré els horaris dels trens i ja ho faré saber al grup de WhatsApp abans de les deu. Tothom té moltes ganes de desconnectar una mica de la ciutat, i jo hi estic totalment d'acord: un dia de sol, passejada i bon menjar sempre ve de gust.",
+        "es": "Esta noche miraré los horarios de los trenes y ya lo haré saber al grupo de WhatsApp antes de las diez. Todo el mundo tiene muchas ganas de desconectar un poco de la ciudad, y yo estoy totalmente de acuerdo: un día de sol, paseo y buena comida siempre apetece.",
+        "speak": "Aquesta nit miraré els horaris dels trens i ja ho faré saber al grup de WhatsApp abans de les deu. Tothom té moltes ganes de desconnectar una mica de la ciutat, i jo hi estic totalment d'acord: un dia de sol, passejada i bon menjar sempre ve de gust."
+      }
+    ],
+    "glossary": [
+      { "word": "hi vaig anar", "meaning": "fui allí", "note": "'hi' sustituye 'a Sitges' delante del pasado perifrástico 'vaig anar'." },
+      { "word": "anar-hi", "meaning": "ir allí", "note": "Con infinitivo, el pronombre se une con guion: '-hi'." },
+      { "word": "hi havia", "meaning": "había", "note": "Imperfecto del verbo existencial 'haver-hi'." },
+      { "word": "no ho sé", "meaning": "no lo sé", "note": "Neutro 'ho' sustituyendo toda la pregunta indirecta." },
+      { "word": "ho entenc", "meaning": "lo entiendo", "note": "'ho' nunca se apostrofa delante de vocal." },
+      { "word": "ja ho faré", "meaning": "ya lo haré", "note": "Pronunciado [ʒáw fə-ré] en catalán central." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u10-q1",
+        "question": "Per què diu el protagonista que és molt còmode anar a Sitges amb Rodalies?",
+        "options": ["Perquè el bitllet és gratuït", "Perquè en quaranta minuts des de Sants ja ets davant del mar", "Perquè surt cada dos minuts"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo explica: 'en quaranta minuts ja ets davant del mar'."
+      },
+      {
+        "id": "a2-u10-q2",
+        "question": "Què vol fer la Marta abans de dissabte?",
+        "options": ["Comprar els bitllets de tren", "Reservar una taula per dinar a prop del port", "Convidar més companys de l'oficina"],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo dice: 'La Marta vol reservar una taula per dinar a prop del port'."
+      },
+      {
+        "id": "a2-u10-q3",
+        "question": "Què farà aquesta nit el protagonista?",
+        "options": ["Trucar al restaurant del port", "Mirar els horaris dels trens i avisar el grup de WhatsApp", "Anar a dormir d'hora sense contestar"],
+        "correctIndex": 1,
+        "explanation": "En el tercer párrafo: 'miraré els horaris dels trens i ja ho faré saber al grup de WhatsApp abans de les deu'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u10-mp1",
+        "instruction": "Distingue el pronombre masculino 'el' [əl] (objeto concreto) del neutro 'ho' [u] (idea / això)",
+        "pair": [
+          { "text": "El compro.", "pron": "[əl kóm-pru]", "meaning": "Lo compro (ej. el llibre)", "speak": "El compro avui." },
+          { "text": "Ho compro.", "pron": "[u kóm-pru]", "meaning": "Lo compro (ej. això / todo eso)", "speak": "Ho compro avui." }
+        ],
+        "targetIndex": 1,
+        "explanation": "'El' suena [əl] (con vocal neutra y ele); 'ho' suena [u] (sin ele, puro sonido vocálico)."
+      },
+      {
+        "id": "a2-u10-mp2",
+        "instruction": "Escucha cómo reaparece la '-r' final del infinitivo delante de '-hi'",
+        "pair": [
+          { "text": "anar", "pron": "[ə-ná]", "meaning": "ir (-r final muda)", "speak": "Vull anar a Sitges." },
+          { "text": "anar-hi", "pron": "[ə-ná-ri]", "meaning": "ir allí (-r final pronunciada)", "speak": "Vull anar-hi dissabte." }
+        ],
+        "targetIndex": 1,
+        "explanation": "En catalán central, la -r muda de 'anar' se pronuncia claramente al enclitizar '-hi': [ə-ná-ri]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u10-c1",
+        "context": "Dos amigos hablan de ir al gimnasio y a un concierto en Barcelona.",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "gender": "f",
+            "text": "Encara vas al gimnàs del carrer Balmes? — Sí, ___ vaig tres cops per setmana.",
+            "answer": "hi",
+            "accepted": ["hi"],
+            "hint": "Sustituye un lugar/destino ('al gimnàs')"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "I dissabte vas al concert de l'Auditori? Jo tinc moltes ganes d'anar-___.",
+            "answer": "hi",
+            "accepted": ["hi", "-hi"],
+            "hint": "Pronombre de lugar detrás de infinitivo"
+          },
+          {
+            "speaker": "Elena",
+            "gender": "f",
+            "text": "A quina hora comença exactament? — Doncs ara mateix no ___ sé.",
+            "answer": "ho",
+            "accepted": ["ho"],
+            "hint": "Pronombre neutro para una pregunta indirecta o hecho"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "Cap problema! Quan arribis a casa ja ___ mires i m'envies un missatge.",
+            "answer": "ho",
+            "accepted": ["ho"],
+            "hint": "Pronombre neutro ('eso / la hora')"
+          }
+        ]
+      },
+      {
+        "id": "a2-u10-c2",
+        "context": "En la oficina revisando un proyecto y el contrato de un cliente.",
+        "lines": [
+          {
+            "speaker": "Gemma",
+            "gender": "f",
+            "text": "Tens el contracte imprès? — Sí, ___ tinc a la meva carpeta.",
+            "answer": "el",
+            "accepted": ["el"],
+            "hint": "Objeto masculino concreto ('el contracte'), NO es neutro"
+          },
+          {
+            "speaker": "Joan",
+            "gender": "m",
+            "text": "I has entès tot el que ha dit el client? — Sí, ___ he entès perfectament.",
+            "answer": "ho",
+            "accepted": ["ho"],
+            "hint": "Sustituye 'tot el que ha dit' (neutro; nunca se apostrofa)"
+          },
+          {
+            "speaker": "Gemma",
+            "gender": "f",
+            "text": "Podem enviar el resum demà al matí? — Sí, ___ estic d'acord.",
+            "answer": "hi",
+            "accepted": ["hi"],
+            "hint": "Con 'estar d'acord' (con eso) se usa este pronombre"
+          },
+          {
+            "speaker": "Joan",
+            "gender": "m",
+            "text": "Perfecte, no t'amoïnis, ja ___ faré jo a primera hora.",
+            "answer": "ho",
+            "accepted": ["ho"],
+            "hint": "Pronombre neutro para toda la acción ('enviar el resum')"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u10-wt1",
+        "prompt": "No lo sé, pero ahora lo miro.",
+        "tiles": ["però", "No ho sé,", "miro.", "ara ho"],
+        "answer": "No ho sé, però ara ho miro.",
+        "speak": "No ho sé, però ara ho miro."
+      },
+      {
+        "id": "a2-u10-wt2",
+        "prompt": "Sí, voy al gimnasio cada martes.",
+        "tiles": ["hi vaig", "cada", "Sí,", "dimarts."],
+        "answer": "Sí, hi vaig cada dimarts.",
+        "speak": "Sí, hi vaig cada dimarts."
+      },
+      {
+        "id": "a2-u10-wt3",
+        "prompt": "No te preocupes, ya lo haré mañana.",
+        "tiles": ["ja ho", "preocupis,", "demà.", "faré", "No et"],
+        "answer": "No et preocupis, ja ho faré demà.",
+        "speak": "No et preocupis, ja ho faré demà."
+      },
+      {
+        "id": "a2-u10-wt4",
+        "prompt": "Sin gafas no veo nada bien.",
+        "tiles": ["no hi veig", "gens", "Sense", "bé.", "ulleres"],
+        "answer": "Sense ulleres no hi veig gens bé.",
+        "speak": "Sense ulleres no hi veig gens bé."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u10-es1",
+        "sentence": "Saps a quina hora tanca el supermercat? — No, no el sé.",
+        "wrongSegment": "no el sé",
+        "correction": "no ho sé",
+        "accepted": ["no ho sé", "ho"],
+        "explanation": "Para una idea o pregunta indirecta se usa siempre el neutro 'ho', nunca 'el'."
+      },
+      {
+        "id": "a2-u10-es2",
+        "sentence": "Anem al cinema aquest vespre? — Sí, vaig amb molt de gust.",
+        "wrongSegment": "Sí, vaig",
+        "correction": "Sí, hi vaig",
+        "accepted": ["Sí, hi vaig", "hi vaig"],
+        "explanation": "Con el verbo 'anar' cuando se omite el destino ('al cinema'), el pronombre 'hi' es obligatorio."
+      },
+      {
+        "id": "a2-u10-es3",
+        "sentence": "Gràcies per l'explicació, ara h'entenc molt millor.",
+        "wrongSegment": "h'entenc",
+        "correction": "ho entenc",
+        "accepted": ["ho entenc"],
+        "explanation": "El pronombre neutro 'ho' jamás se apostrofa delante de vocal."
+      },
+      {
+        "id": "a2-u10-es4",
+        "sentence": "No cal que facis això ara, ja puc fer-lo jo demà.",
+        "wrongSegment": "fer-lo",
+        "correction": "fer-ho",
+        "accepted": ["fer-ho"],
+        "explanation": "Como sustituye al neutro 'això', detrás del infinitivo corresponde '-ho' ('fer-ho'), no '-lo'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u10-tr1",
+        "instruction": "Sustituye el lugar ('a Barcelona') por el pronombre 'hi'",
+        "source": "El meu cosí viu a Barcelona des del 2021.",
+        "target": "El meu cosí hi viu des del 2021.",
+        "accepted": ["El meu cosí hi viu des del 2021.", "El meu cosí hi viu des del 2021"],
+        "hint": "Coloca 'hi' inmediatamente delante del verbo 'viu'.",
+        "speak": "El meu cosí hi viu des del 2021."
+      },
+      {
+        "id": "a2-u10-tr2",
+        "instruction": "Sustituye 'això' por el pronombre neutro 'ho'",
+        "source": "Ja entenc això perfectament.",
+        "target": "Ja ho entenc perfectament.",
+        "accepted": ["Ja ho entenc perfectament.", "Ja ho entenc perfectament"],
+        "hint": "'ho' delante del verbo sin apostrofar: 'Ja ho entenc'.",
+        "speak": "Ja ho entenc perfectament."
+      },
+      {
+        "id": "a2-u10-tr3",
+        "instruction": "Sustituye 'al nou restaurant' colocando '-hi' detrás del infinitivo",
+        "source": "Aquest divendres volem anar al nou restaurant.",
+        "target": "Aquest divendres volem anar-hi.",
+        "accepted": ["Aquest divendres volem anar-hi.", "Aquest divendres volem anar-hi", "Aquest divendres hi volem anar."],
+        "hint": "anar + -hi = anar-hi.",
+        "speak": "Aquest divendres volem anar-hi."
+      },
+      {
+        "id": "a2-u10-tr4",
+        "instruction": "Sustituye el atributo 'molt cansat' por el pronombre neutro 'ho'",
+        "source": "Avui estic molt cansat després de la feina.",
+        "target": "Avui ho estic després de la feina.",
+        "accepted": ["Avui ho estic després de la feina.", "Avui ho estic després de la feina", "Avui ho estic molt després de la feina."],
+        "hint": "Atributo con 'estar' → 'ho estic'.",
+        "speak": "Avui ho estic després de la feina."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u10-d1",
+        "audioText": "No ho sé, però ja ho miraré aquesta tarda.",
+        "accepted": ["No ho sé, però ja ho miraré aquesta tarda.", "No ho sé, però ja ho miraré aquesta tarda"],
+        "hint": "Dos neutros 'ho', más tildes en sé, però y miraré.",
+        "es": "No lo sé, pero ya lo miraré esta tarde."
+      },
+      {
+        "id": "a2-u10-d2",
+        "audioText": "Vas a la platja dissabte? Sí, hi vaig al matí.",
+        "accepted": ["Vas a la platja dissabte? Sí, hi vaig al matí.", "Vas a la platja dissabte? Sí, hi vaig al matí"],
+        "hint": "No olvides el pronombre 'hi' delante de 'vaig'.",
+        "es": "¿Vas a la playa el sábado? Sí, voy por la mañana."
+      },
+      {
+        "id": "a2-u10-d3",
+        "audioText": "Ho entenc molt bé i hi estic totalment d'acord.",
+        "accepted": ["Ho entenc molt bé i hi estic totalment d'acord.", "Ho entenc molt bé i hi estic totalment d'acord"],
+        "hint": "ho entenc (sin apóstrofe) + hi estic d'acord.",
+        "es": "Lo entiendo muy bien y estoy totalmente de acuerdo."
+      },
+      {
+        "id": "a2-u10-d4",
+        "audioText": "Ahir hi havia molta cua, però podem anar-hi demà.",
+        "accepted": ["Ahir hi havia molta cua, però podem anar-hi demà.", "Ahir hi havia molta cua, però podem anar-hi demà"],
+        "hint": "hi havia / anar-hi (con guion).",
+        "es": "Ayer había mucha cola, pero podemos ir mañana."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u10-rt1",
+        "es": "No lo sé, lo siento.",
+        "accepted": ["No ho sé, ho sento.", "No ho sé, ho sento"],
+        "hint": "Ambos son neutros: 'ho'.",
+        "speak": "No ho sé, ho sento."
+      },
+      {
+        "id": "a2-u10-rt2",
+        "es": "¿Vives en Sants? — Sí, vivo allí desde hace dos años.",
+        "accepted": ["Vius a Sants? Sí, hi visc des de fa dos anys.", "Vius a Sants? — Sí, hi visc des de fa dos anys.", "Vius a Sants? Sí, hi visc des de fa dos anys"],
+        "hint": "a Sants / hi visc des de fa dos anys",
+        "speak": "Vius a Sants? Sí, hi visc des de fa dos anys."
+      },
+      {
+        "id": "a2-u10-rt3",
+        "es": "Ya lo haré mañana, no te preocupes.",
+        "accepted": ["Ja ho faré demà, no et preocupis.", "Ja ho faré demà, no et preocupis", "No et preocupis, ja ho faré demà."],
+        "hint": "ja ho faré demà",
+        "speak": "Ja ho faré demà, no et preocupis."
+      },
+      {
+        "id": "a2-u10-rt4",
+        "es": "Sin gafas no veo bien.",
+        "accepted": ["Sense ulleres no hi veig bé.", "Sense ulleres no hi veig bé"],
+        "hint": "Verbo de percepción 'veure-hi': no hi veig bé.",
+        "speak": "Sense ulleres no hi veig bé."
+      },
+      {
+        "id": "a2-u10-rt5",
+        "es": "¿Quieres ir allí en tren? — Sí, estoy de acuerdo.",
+        "accepted": ["Vols anar-hi en tren? Sí, hi estic d'acord.", "Hi vols anar en tren? Sí, hi estic d'acord.", "Vols anar-hi en tren? — Sí, hi estic d'acord."],
+        "hint": "anar-hi en tren / hi estic d'acord",
+        "speak": "Vols anar-hi en tren? Sí, hi estic d'acord."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Clara",
+        "gender": "f",
+        "text": "Arnau, dissabte anem a passar el dia a Sitges. Hi vols venir?",
+        "es": "Arnau, el sábado vamos a pasar el día a Sitges. ¿Quieres venir?",
+        "pron": "[ər-náw di-sáp-tə ə-nɛ́m ə pə-sá əl dí-ə ə sí-dʒəs. i βɔ́lz βə-ní?]"
+      },
+      {
+        "speaker": "Arnau",
+        "gender": "m",
+        "text": "I tant! Fa molt de temps que no hi vaig. Hi anem en tren des de Sants?",
+        "es": "¡Claro! Hace mucho tiempo que no voy. ¿Vamos en tren desde Sants?",
+        "pron": "[i tán! fá mól də tɛ́ms kə nó i βátʃ. i ə-nɛ́m ən trɛ́n dɛ́z də sáns?]"
+      },
+      {
+        "speaker": "Clara",
+        "gender": "f",
+        "text": "Sí, és molt més fàcil anar-hi amb Rodalies que buscar aparcament.",
+        "es": "Sí, es mucho más fácil ir en Cercanías que buscar aparcamiento.",
+        "pron": "[sí éz mól més fá-sil ə-ná-ri əm ru-ðə-lí-əs kə βus-ká ə-pər-kə-mén]"
+      },
+      {
+        "speaker": "Arnau",
+        "gender": "m",
+        "text": "Hi estic totalment d'acord. Saps a quina hora surt el tren de les deu?",
+        "es": "Estoy totalmente de acuerdo. ¿Sabes a qué hora sale el tren de las diez?",
+        "pron": "[i əs-tík tu-təl-mén də-kɔ́rt. sáps ə kí-nə ɔ́-rə súrt əl trɛ́n də ləz ðɛ́w?]"
+      },
+      {
+        "speaker": "Clara",
+        "gender": "f",
+        "text": "Ara mateix no ho sé exactament, però tinc l'horari al mòbil i ara ho miro.",
+        "es": "Ahora mismo no lo sé exactamente, pero tengo el horario en el móvil y ahora lo miro.",
+        "pron": "[á-rə mə-tɛ́ʃ nów sé əg-zək-tə-mén pə-rɔ́ tíŋ lu-rá-ri əl mɔ́-βil i á-rə w mí-ru]"
+      },
+      {
+        "speaker": "Arnau",
+        "gender": "m",
+        "text": "I per dinar, reservem algun restaurant o decidim allà mateix?",
+        "es": "Y para comer, ¿reservamos algún restaurante o decidimos allí mismo?",
+        "pron": "[i pər ði-ná rə-zər-βɛ́m əl-ɣún rəs-təw-rán u ðə-si-ðím ə-ʎá mə-tɛ́ʃ?]"
+      },
+      {
+        "speaker": "Clara",
+        "gender": "f",
+        "text": "Millor reservar, que l'últim cop hi havia cues a tot arreu. Pots fer-ho tu?",
+        "es": "Mejor reservar, que la última vez había colas en todas partes. ¿Puedes hacerlo tú?",
+        "pron": "[mi-ʎó rə-zər-βá kə lúl-tim kɔ́p i ə-βí-ə kú-əz ə tót ə-rɛ́w. pɔ́ts fé-ru tú?]"
+      },
+      {
+        "speaker": "Arnau",
+        "gender": "m",
+        "text": "Cap problema, ja ho faré aquesta tarda i us ho confirmo pel grup!",
+        "es": "Sin problema, ya lo haré esta tarde y os lo confirmo por el grupo.",
+        "pron": "[káp pru-βlɛ́-mə ʒáw fə-ré ə-kɛ́s-tə tár-ðə i wz u kuŋ-fír-mu pəl ɣrúp]"
+      }
+    ],
+    "shadowingTips": "Practica la fluidez de los enlaces con 'ho' y 'hi': 'no ho sé' [nów sé], 'ja ho faré' [ʒáw fə-ré], 'anar-hi' [ə-ná-ri] y 'fer-ho' [fé-ru]. Repite al 80% hasta que te salgan como una sola palabra rítmica.",
+    "ai_prompts": {
+      "roleplay": "Actúa como un amigo en Barcelona que planea conmigo una excursión a Sitges o Girona. Hazme preguntas sobre si he estado allí, si quiero ir, si sé horarios y si puedo encargarme de reservar, para que yo use 'hi', '-hi', 'ho' y '-ho' en cada turno. Corrige en español solo si omito 'hi' o uso 'el' en lugar de 'ho'.",
+      "bilingual_quiz": "Hazme un quiz contrastivo de 8 preguntas alternando 'el/la' (objeto definido), 'en' (partitivo), 'hi' (lugar/haver-hi) y 'ho' (neutro). Dame una frase en español cada vez y dime si elegí el pronombre correcto.",
+      "spoken_glossary": "Practiquemos en voz alta estas expresiones esenciales: hi vaig, hi visc, anar-hi, no hi veig, hi estic d'acord, hi havia, no ho sé, ho entenc, ja ho faré, fer-ho, ho sento, pensar-hi. Dime una pista en español cada vez y pídeme una frase natural en catalán."
+    }
+  }
+}

@@ -1,0 +1,796 @@
+{
+  "id": "a1-u01",
+  "level": "A1",
+  "cpnlEquivalence": "CPNL · Nivell Inicial (A1)",
+  "unitNumber": 1,
+  "title": "Saludos, Presentaciones y Ser vs. Estar (Básico)",
+  "subtitle": "Presentarte, decir de dónde eres, profesión y estados básicos",
+  "estimatedMinutes": 30,
+  "objective": "Saludar y despedirte con naturalidad en Cataluña, presentarte (nombre, origen, profesión) y conjugar correctamente 'ser' y 'estar' evitando los primeros calcos del español.",
+  "theory": {
+    "summary": "En catalán los saludos van siempre en singular ('Bon dia', 'Bona tarda', 'Bona nit'), se usa el artículo delante de los nombres propios ('en Marc', 'la Laia') y el verbo 'ser' cubre más terreno que en español: además de identidad, origen y profesión, 'ser' se usa para situar lugares fijos ('Barcelona és a Catalunya', 'On és el metro?'). Reserva 'estar' para estados de ánimo, salud y sensaciones ('Estic bé', 'Estic cansat').",
+    "phoneticFocus": {
+      "title": "Pronunciación natural de los saludos y de 'ser/estar'",
+      "rule": "1) En 'Bon dia' la 'o' es abierta [bɔ́n dí-ə]; en 'soc' y 'són' la 'o' es cerrada [sók, són]. 2) En 'ets' (eres) la 'e' es cerrada [éts]. 3) 'estàs' y 'està' llevan 'a' tónica plena; la 'e' inicial se reduce a [ə]: [əs-tás], [əs-tík]. 4) En 'nosaltres / vosaltres' la 'l' a menudo suena muy suave en habla coloquial de Barcelona.",
+      "examples": [
+        {
+          "ca": "Bon dia! Com estàs?",
+          "pron": "[bɔ́n dí-ə! kɔ́m əs-tás?]",
+          "es": "¡Buenos días! ¿Cómo estás?",
+          "note": "Siempre en singular: 'Bon dia', nunca '*Bons dies'.",
+          "speak": "Bon dia! Com estàs?"
+        },
+        {
+          "ca": "Em dic Laura i soc de València.",
+          "pron": "[əm dík láw-rə i sók də βə-lɛ́n-sjə]",
+          "es": "Me llamo Laura y soy de Valencia.",
+          "note": "'soc' suena [sók] (o cerrada) y se escribe sin tilde según el IEC.",
+          "speak": "Em dic Laura i soc de València."
+        },
+        {
+          "ca": "D'on ets?",
+          "pron": "[dón éts?]",
+          "es": "¿De dónde eres?",
+          "note": "Enlace directo de 'd'on' [dón] con 'ets' [éts]; no digas '*eres'.",
+          "speak": "D'on ets?"
+        },
+        {
+          "ca": "Estic molt content a Barcelona.",
+          "pron": "[əs-tík mól kun-tén ə βər-sə-ló-nə]",
+          "es": "Estoy muy contento en Barcelona.",
+          "note": "La '-t' final de 'molt' y 'content' enmudece en catalán central.",
+          "speak": "Estic molt content a Barcelona."
+        },
+        {
+          "ca": "On és l'estació de metro?",
+          "pron": "[ón éz ləs-tə-sjó ðə mɛ́-tru?]",
+          "es": "¿Dónde está la estación de metro?",
+          "note": "Para ubicar lugares fijos se usa 'és' (ser), enlazando [éz] sonora con 'l'estació'.",
+          "speak": "On és l'estació de metro?"
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a1-u01-t1",
+        "title": "Presente de Indicativo: SER y ESTAR",
+        "headers": ["Persona", "SER (identidad, origen, lugar fijo)", "ESTAR (estado, salud, ánimo)"],
+        "rows": [
+          {
+            "cells": ["jo", "soc", "estic"],
+            "pron": "[sók] / [əs-tík]",
+            "es": "yo soy / estoy",
+            "speak": "Jo soc enginyer i avui estic molt bé."
+          },
+          {
+            "cells": ["tu", "ets", "estàs"],
+            "pron": "[éts] / [əs-tás]",
+            "es": "tú eres / estás",
+            "speak": "Tu ets de Xile i estàs content."
+          },
+          {
+            "cells": ["ell / ella / vostè", "és", "està"],
+            "pron": "[és] / [əs-tá]",
+            "es": "él / ella / usted es / está",
+            "speak": "Ella és professora i ara està ocupada."
+          },
+          {
+            "cells": ["nosaltres", "som", "estem"],
+            "pron": "[sóm] / [əs-tɛ́m]",
+            "es": "nosotros somos / estamos",
+            "speak": "Nosaltres som amics i estem a gust."
+          },
+          {
+            "cells": ["vosaltres", "sou", "esteu"],
+            "pron": "[sɔ́w] / [əs-tɛ́w]",
+            "es": "vosotros sois / estáis",
+            "speak": "Vosaltres sou companys i esteu cansats."
+          },
+          {
+            "cells": ["ells / elles / vostès", "són", "estan"],
+            "pron": "[són] / [əs-tán]",
+            "es": "ellos / ellas / ustedes son / están",
+            "speak": "Ells són veïns i estan molt tranquils."
+          }
+        ]
+      },
+      {
+        "id": "a1-u01-t2",
+        "title": "Kit diario de saludos, despedidas y presentaciones",
+        "headers": ["Situación", "En catalán real (Barcelona)", "Equivalente en español"],
+        "rows": [
+          {
+            "cells": ["Saludos por franja", "Bon dia / Bona tarda / Bona nit", "Buenos días / Buenas tardes / Buenas noches"],
+            "pron": "[bɔ́n dí-ə] / [bɔ́-nə tár-ðə] / [bɔ́-nə nít]",
+            "es": "Siempre en singular en catalán",
+            "speak": "Bon dia, bona tarda i bona nit."
+          },
+          {
+            "cells": ["Preguntar el estado", "Com estàs? / Què tal? / Com va?", "¿Cómo estás? / ¿Qué tal? / ¿Cómo va?"],
+            "pron": "[kɔ́m əs-tás?] / [kɛ́ tál?] / [kɔ́m bá?]",
+            "es": "Formas cotidianas de saludo",
+            "speak": "Hola! Què tal? Com va tot?"
+          },
+          {
+            "cells": ["Decir el nombre", "Com et dius? — Em dic... / Soc en... / Soc la...", "¿Cómo te llamas? — Me llamo... / Soy..."],
+            "pron": "[kɔ́m əd díws?] — [əm dík]",
+            "es": "Artículo personal: en (m.), la (f.), l' (vocal)",
+            "speak": "Com et dius? Em dic Pau. Jo soc la Marta."
+          },
+          {
+            "cells": ["Origen y profesión", "D'on ets? — Soc de... / A què et dediques?", "¿De dónde eres? / ¿A qué te dedicas?"],
+            "pron": "[dón éts?] / [ə kɛ́ əd də-ðí-kəs?]",
+            "es": "Preguntas clásicas al conocer a alguien",
+            "speak": "D'on ets i a què et dediques?"
+          },
+          {
+            "cells": ["Despedidas", "Adeu! / Fins demà! / Fins aviat! / Que vagi bé!", "¡Adiós! / ¡Hasta mañana! / ¡Hasta pronto! / ¡Que vaya bien!"],
+            "pron": "[ə-ðɛ́w] / [finz də-má] / [kə βá-ʒi βé]",
+            "es": "'Que vagi bé' se oye constantemente al salir de tiendas",
+            "speak": "Adeu, fins demà! Que vagi molt bé!"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Bon dia! Em dic Jordi i soc informàtic.",
+        "es": "¡Buenos días! Me llamo Jordi y soy informático.",
+        "pron": "[bɔ́n dí-ə! əm dík ʒɔ́r-ði i sók iɱ-fur-má-tik]",
+        "context": "Primer día de trabajo",
+        "note": "Como en español, no hace falta poner 'un' delante de la profesión ('soc informàtic').",
+        "speak": "Bon dia! Em dic Jordi i soc informàtic."
+      },
+      {
+        "ca": "Hola, soc la Clara. D'on ets tu?",
+        "es": "Hola, soy Clara. ¿De dónde eres tú?",
+        "pron": "[ɔ́-lə, sók lə klá-rə. dón éts tú?]",
+        "context": "Evento / Café",
+        "note": "En Cataluña es completamente normal y cariñoso poner el artículo ('la Clara', 'en Jordi') ante el nombre.",
+        "speak": "Hola, soc la Clara. D'on ets tu?"
+      },
+      {
+        "ca": "Soc de Xile, però visc a Barcelona des de fa tres anys.",
+        "es": "Soy de Chile, pero vivo en Barcelona desde hace tres años.",
+        "pron": "[sók də ʃí-lə, pə-rɔ́ βísk ə βər-sə-ló-nə dɛ́z də fá trɛ́z áɲs]",
+        "context": "Presentación",
+        "note": "'Xile' empieza por [ʃ] ('sh'); 'visc' es 1a persona de 'viure' (vivir).",
+        "speak": "Soc de Xile, però visc a Barcelona des de fa tres anys."
+      },
+      {
+        "ca": "Com esteu? — Molt bé, gràcies, una mica cansats però contents.",
+        "es": "¿Cómo estáis? — Muy bien, gracias, un poco cansados pero contentos.",
+        "pron": "[kɔ́m əs-tɛ́w? mól bé, ɣrá-sjəs, u-nə mí-kə kən-sáts pə-rɔ́ kun-téns]",
+        "context": "Encuentro con amigos",
+        "note": "Con estados de ánimo o cansancio siempre se usa 'estar'.",
+        "speak": "Com esteu? Molt bé, gràcies, una mica cansats però contents."
+      },
+      {
+        "ca": "Perdona, on és el lavabo, si us plau?",
+        "es": "Perdona, ¿dónde está el baño, por favor?",
+        "pron": "[pər-ðó-nə, ón éz əl lə-βá-βu, siws pláw?]",
+        "context": "Restaurante / Bar",
+        "note": "El baño tiene ubicación fija: en catalán se pregunta con 'és' (ser), no con '*està'.",
+        "speak": "Perdona, on és el lavabo, si us plau?"
+      },
+      {
+        "ca": "La Sagrada Família és al barri de l'Eixample.",
+        "es": "La Sagrada Familia está en el barrio del Eixample.",
+        "pron": "[lə sə-ɣrá-ðə fə-mí-ljə éz əl βá-ri ðə lə-ʃám-plə]",
+        "context": "Ciudad",
+        "note": "Ubicación de monumentos, edificios y ciudades: siempre 'és / són' + 'a'.",
+        "speak": "La Sagrada Família és al barri de l'Eixample."
+      },
+      {
+        "ca": "A què et dediques? — Soc dissenyadora gràfica.",
+        "es": "¿A qué te dedicas? — Soy diseñadora gráfica.",
+        "pron": "[ə kɛ́ əd də-ðí-kəs? sók di-sə-ɲə-ðó-rə ɣrá-fi-kə]",
+        "context": "Networking",
+        "note": "'dissenyadora' lleva doble 'ss' sorda y 'ny' [ɲ].",
+        "speak": "A què et dediques? Soc dissenyadora gràfica."
+      },
+      {
+        "ca": "Avui no estic gaire bé, estic una mica refredat.",
+        "es": "Hoy no estoy muy bien, estoy un poco resfriado.",
+        "pron": "[ə-βúj nó əs-tík ɣáj-rə βé, əs-tík u-nə mí-kə rə-frə-ðát]",
+        "context": "Salud",
+        "note": "'no... gaire' significa 'no muy / no mucho' en frases negativas.",
+        "speak": "Avui no estic gaire bé, estic una mica refredat."
+      },
+      {
+        "ca": "Encantat de conèixer-te! — Igualment, molt de gust.",
+        "es": "¡Encantado de conocerte! — Igualmente, mucho gusto.",
+        "pron": "[əŋ-kən-tád də ku-nɛ́-ʃər-tə! i-ɣwəl-mɛ́n, mól də ɣúst]",
+        "context": "Presentación formal/cordial",
+        "note": "Si habla una mujer dice 'Encantada'. 'Molt de gust' sirve para ambos.",
+        "speak": "Encantat de conèixer-te! Igualment, molt de gust."
+      },
+      {
+        "ca": "Bona tarda! Gràcies per tot, adeu i que vagi molt bé!",
+        "es": "¡Buenas tardes! Gracias por todo, ¡adiós y que vaya muy bien!",
+        "pron": "[bɔ́-nə tár-ðə! ɣrá-sjəs pər tót, ə-ðɛ́w i kə βá-ʒi mól bé!]",
+        "context": "Comercio de barrio",
+        "note": "Fórmula de oro al salir de cualquier tienda, bar o panadería en Cataluña.",
+        "speak": "Bona tarda! Gràcies per tot, adeu i que vagi molt bé!"
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*Bons dies / *Bones tardes / *Bones nits (en plural como en español)",
+        "correct": "Bon dia / Bona tarda / Bona nit (SIEMPRE en singular)",
+        "explanation": "Es el error más instantáneo de los hispanohablantes recién llegados. En catalán todos los saludos van en singular.",
+        "speak": "Bon dia! Bona tarda! Bona nit!"
+      },
+      {
+        "wrong": "*On està el metro? / *Barcelona està a Catalunya",
+        "correct": "On és el metro? / Barcelona és a Catalunya",
+        "explanation": "Para indicar dónde está situado un lugar fijo (ciudad, edificio, baño, estación), el catalán usa 'ser' (és / són), no 'estar'.",
+        "speak": "On és el metro? És a prop d'aquí."
+      },
+      {
+        "wrong": "*Em dic és Marc / *Jo sóc de Madrid (con tilde antigua)",
+        "correct": "Em dic Marc / Jo soc de Madrid",
+        "explanation": "'Em dic' ya significa 'me llamo' (no añadas 'és'), y 'soc' se escribe hoy sin tilde según el IEC.",
+        "speak": "Em dic Marc i soc de Madrid."
+      },
+      {
+        "wrong": "*Fins a demà / *Fins a aviat (metiendo 'a' delante de adverbio)",
+        "correct": "Fins demà / Fins aviat / Fins dilluns (sin 'a' ante adverbios y días)",
+        "explanation": "Delante de adverbios de tiempo (demà, aviat, ara, després) y días de la semana, 'fins' va solo, sin 'a'. Con horas sí lleva 'a': 'fins a les sis'.",
+        "speak": "Fins demà! Fins dilluns!"
+      },
+      {
+        "wrong": "*Tu eres de Girona? (usando la forma castellana 'eres')",
+        "correct": "Tu ets de Girona?",
+        "explanation": "La 2a persona singular de 'ser' en catalán es 'ets' [éts], nunca '*eres'.",
+        "speak": "Tu ets de Girona o de Tarragona?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "bon dia",
+        "pron": "[bɔ́n dí-ə]",
+        "translation": "buenos días",
+        "pos": "expr.",
+        "example": "Bon dia! Com has dormit?",
+        "exampleEs": "¡Buenos días! ¿Cómo has dormido?",
+        "speak": "bon dia",
+        "speakExample": "Bon dia! Com has dormit?"
+      },
+      {
+        "term": "bona tarda",
+        "pron": "[bɔ́-nə tár-ðə]",
+        "translation": "buenas tardes",
+        "pos": "expr.",
+        "example": "Bona tarda! Puc passar?",
+        "exampleEs": "¡Buenas tardes! ¿Puedo pasar?",
+        "speak": "bona tarda",
+        "speakExample": "Bona tarda! Puc passar?"
+      },
+      {
+        "term": "bona nit",
+        "pron": "[bɔ́-nə nít]",
+        "translation": "buenas noches",
+        "pos": "expr.",
+        "example": "Bona nit, fins demà!",
+        "exampleEs": "¡Buenas noches, hasta mañana!",
+        "speak": "bona nit",
+        "speakExample": "Bona nit, fins demà!"
+      },
+      {
+        "term": "fins aviat",
+        "pron": "[finz ə-βját]",
+        "translation": "hasta pronto",
+        "pos": "expr.",
+        "example": "Ha estat un plaer, fins aviat!",
+        "exampleEs": "Ha sido un placer, ¡hasta pronto!",
+        "speak": "fins aviat",
+        "speakExample": "Ha estat un plaer, fins aviat!"
+      },
+      {
+        "term": "que vagi bé",
+        "pron": "[kə βá-ʒi βé]",
+        "translation": "que vaya bien (despedida)",
+        "pos": "expr.",
+        "example": "Gràcies per la compra, que vagi molt bé!",
+        "exampleEs": "¡Gracias por la compra, que vaya muy bien!",
+        "speak": "que vagi bé",
+        "speakExample": "Gràcies per la compra, que vagi molt bé!"
+      },
+      {
+        "term": "molt de gust",
+        "pron": "[mól də ɣúst]",
+        "translation": "mucho gusto",
+        "pos": "expr.",
+        "example": "Soc la Núria. — Molt de gust, Núria!",
+        "exampleEs": "Soy Núria. — ¡Mucho gusto, Núria!",
+        "speak": "molt de gust",
+        "speakExample": "Soc la Núria. Molt de gust, Núria!"
+      },
+      {
+        "term": "feina",
+        "pron": "[fɛ́j-nə]",
+        "translation": "trabajo / empleo",
+        "pos": "nom f.",
+        "example": "Estic molt content amb la meva feina nova.",
+        "exampleEs": "Estoy muy contento con mi trabajo nuevo.",
+        "speak": "feina",
+        "speakExample": "Estic molt content amb la meva feina nova."
+      },
+      {
+        "term": "enginyer / enginyera",
+        "pron": "[ən-ʒi-ɲé] / [ən-ʒi-ɲé-rə]",
+        "translation": "ingeniero / ingeniera",
+        "pos": "nom m./f.",
+        "example": "El meu germà és enginyer de sistemes.",
+        "exampleEs": "Mi hermano es ingeniero de sistemas.",
+        "speak": "enginyer",
+        "speakExample": "El meu germà és enginyer de sistemes."
+      },
+      {
+        "term": "cansat / cansada",
+        "pron": "[kən-sát] / [kən-sá-ðə]",
+        "translation": "cansado / cansada",
+        "pos": "adj.",
+        "example": "Avui estic bastant cansada després de la reunió.",
+        "exampleEs": "Hoy estoy bastante cansada después de la reunión.",
+        "speak": "cansat",
+        "speakExample": "Avui estic bastant cansada després de la reunió."
+      },
+      {
+        "term": "content / contenta",
+        "pron": "[kun-tén] / [kun-tén-tə]",
+        "translation": "contento / contenta",
+        "pos": "adj.",
+        "example": "Estem molt contents de viure en aquest barri.",
+        "exampleEs": "Estamos muy contentos de vivir en este barrio.",
+        "speak": "content",
+        "speakExample": "Estem molt contents de viure en aquest barri."
+      },
+      {
+        "term": "refredat / refredada",
+        "pron": "[rə-frə-ðát] / [rə-frə-ðá-ðə]",
+        "translation": "resfriado / resfriada",
+        "pos": "adj.",
+        "example": "No puc venir perquè estic una mica refredat.",
+        "exampleEs": "No puedo venir porque estoy un poco resfriado.",
+        "speak": "refredat",
+        "speakExample": "No puc venir perquè estic una mica refredat."
+      },
+      {
+        "term": "lavabo",
+        "pron": "[lə-βá-βu]",
+        "translation": "baño / aseo (en locales)",
+        "pos": "nom m.",
+        "example": "Disculpi, on és el lavabo?",
+        "exampleEs": "Disculpe, ¿dónde está el baño?",
+        "speak": "lavabo",
+        "speakExample": "Disculpi, on és el lavabo?"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Primer dia en un coworking del Poblenou",
+    "context": "Espacio de trabajo compartido · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Bon dia! Avui és el meu primer dia en un espai de coworking del barri del Poblenou. L'edifici és modern, lluminós i és molt a prop de l'estació de metro de Llacuna. Estic una mica nerviós, però també molt content perquè vull conèixer gent nova.",
+        "es": "¡Buenos días! Hoy es mi primer día en un espacio de coworking del barrio del Poblenou. El edificio es moderno, luminoso y está muy cerca de la estación de metro de Llacuna. Estoy un poco nervioso, pero también muy contento porque quiero conocer gente nueva.",
+        "speak": "Bon dia! Avui és el meu primer dia en un espai de coworking del barri del Poblenou. L'edifici és modern, lluminós i és molt a prop de l'estació de metro de Llacuna. Estic una mica nerviós, però també molt content perquè vull conèixer gent nova."
+      },
+      {
+        "ca": "A la zona del cafè em trobo la Berta, que treballa a la taula del costat. Em saluda amb un somriure: «Hola, benvingut! Com et dius?». Jo li responc: «Molt de gust! Em dic Tomàs, soc de Xile i soc enginyer. I tu, a què et dediques?». Ella em diu que és de Sabadell i que és dissenyadora.",
+        "es": "En la zona del café me encuentro a Berta, que trabaja en la mesa de al lado. Me saluda con una sonrisa: «Hola, ¡bienvenido! ¿Cómo te llamas?». Yo le respondo: «¡Mucho gusto! Me llamo Tomàs, soy de Chile y soy ingeniero. Y tú, ¿a qué te dedicas?». Ella me dice que es de Sabadell y que es diseñadora.",
+        "speak": "A la zona del cafè em trobo la Berta, que treballa a la taula del costat. Em saluda amb un somriure: «Hola, benvingut! Com et dius?». Jo li responc: «Molt de gust! Em dic Tomàs, soc de Xile i soc enginyer. I tu, a què et dediques?». Ella em diu que és de Sabadell i que és dissenyadora."
+      },
+      {
+        "ca": "Parlem deu minuts sobre la feina i el barri. Ella m'ensenya on és el lavabo i on són les sales de reunions. Quan acabo la jornada a la tarda, ens diem adeu: «Fins demà, Tomàs, que vagi molt bé!». Ja em sento com a casa.",
+        "es": "Hablamos diez minutos sobre el trabajo y el barrio. Ella me enseña dónde está el baño y dónde están las salas de reuniones. Cuando termino la jornada por la tarde, nos decimos adiós: «¡Hasta mañana, Tomàs, que vaya muy bien!». Ya me siento como en casa.",
+        "speak": "Parlem deu minuts sobre la feina i el barri. Ella m'ensenya on és el lavabo i on són les sales de reunions. Quan acabo la jornada a la tarda, ens diem adeu: «Fins demà, Tomàs, que vagi molt bé!». Ja em sento com a casa."
+      }
+    ],
+    "glossary": [
+      { "word": "bon dia", "meaning": "buenos días", "note": "Saludo siempre en singular." },
+      { "word": "molt de gust", "meaning": "mucho gusto", "note": "Fórmula invariable al conocer a alguien." },
+      { "word": "enginyer", "meaning": "ingeniero", "note": "Femenino: 'enginyera'." },
+      { "word": "feina", "meaning": "trabajo / empleo", "note": "Muy usada en el día a día en lugar de 'treball'." },
+      { "word": "lavabo", "meaning": "baño / aseo", "note": "Ubicación fija → 'on és el lavabo?'." },
+      { "word": "que vagi molt bé", "meaning": "que vaya muy bien", "note": "Despedida cotidiana en toda Cataluña." }
+    ],
+    "comprehension": [
+      {
+        "id": "a1-u01-q1",
+        "question": "D'on és en Tomàs i quina feina fa?",
+        "options": ["És de Sabadell i és dissenyador", "És de Xile i és enginyer", "És de Barcelona i és professor"],
+        "correctIndex": 1,
+        "explanation": "En el segundo párrafo se presenta: 'Em dic Tomàs, soc de Xile i soc enginyer'."
+      },
+      {
+        "id": "a1-u01-q2",
+        "question": "Com se sent en Tomàs el seu primer dia al coworking?",
+        "options": ["Cansat i refredat", "Una mica nerviós, però molt content", "Avorrit i sol"],
+        "correctIndex": 1,
+        "explanation": "En el primer párrafo explica: 'Estic una mica nerviós, però també molt content'."
+      },
+      {
+        "id": "a1-u01-q3",
+        "question": "Què li ensenya la Berta a l'edifici?",
+        "options": ["On és el lavabo i on són les sales de reunions", "On és l'estació de Llacuna", "On pot comprar un portàtil nou"],
+        "correctIndex": 0,
+        "explanation": "En el tercer párrafo: 'Ella m'ensenya on és el lavabo i on són les sales de reunions'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a1-u01-mp1",
+        "instruction": "Escucha el contraste de vocal cerrada [é] vs abierta [ɛ́] en dos formas básicas",
+        "pair": [
+          { "text": "ets (eres)", "pron": "[éts]", "meaning": "2a persona singular de 'ser'", "speak": "D'on ets?" },
+          { "text": "set (7)", "pron": "[sɛ́t]", "meaning": "número siete", "speak": "Són les set" }
+        ],
+        "targetIndex": 0,
+        "explanation": "'ets' lleva 'e' cerrada [éts]; nunca digas '*eres' en catalán."
+      },
+      {
+        "id": "a1-u01-mp2",
+        "instruction": "Distingue la forma singular 'és' (3a sing.) frente a la plural 'són' (3a pl.)",
+        "pair": [
+          { "text": "és", "pron": "[és]", "meaning": "es / está (lugar fijo singular)", "speak": "On és el lavabo?" },
+          { "text": "són", "pron": "[són]", "meaning": "son / están (lugar fijo plural)", "speak": "On són les claus?" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Ambas llevan tilde diacrítica y se usan tanto para identidad como para situar lugares u objetos fijos."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a1-u01-c1",
+        "context": "Presentación en una clase del CPNL en Barcelona.",
+        "lines": [
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "___ dia! Benvingut a la classe de català. Com et dius?",
+            "answer": "Bon",
+            "accepted": ["Bon", "bon"],
+            "hint": "Saludo de mañana (siempre en singular)"
+          },
+          {
+            "speaker": "Mateu",
+            "gender": "m",
+            "text": "Hola! Em ___ Mateu i soc de Buenos Aires.",
+            "answer": "dic",
+            "accepted": ["dic"],
+            "hint": "Me llamo = Em ___"
+          },
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "Molt de gust! I a què et dediques? ___ estudiant o treballes?",
+            "answer": "Ets",
+            "accepted": ["Ets", "ets"],
+            "hint": "2a persona singular de 'ser' (eres)"
+          },
+          {
+            "speaker": "Mateu",
+            "gender": "m",
+            "text": "___ informàtic, i estic molt content de començar aquest curs.",
+            "answer": "Soc",
+            "accepted": ["Soc", "soc"],
+            "hint": "1a persona singular de 'ser' (sin tilde)"
+          }
+        ]
+      },
+      {
+        "id": "a1-u01-c2",
+        "context": "Preguntando por el estado y por un lugar en la oficina.",
+        "lines": [
+          {
+            "speaker": "Sergi",
+            "gender": "m",
+            "text": "Hola Anna! Com ___ avui?",
+            "answer": "estàs",
+            "accepted": ["estàs"],
+            "hint": "2a persona singular de 'estar' (con acento grave en la à)"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "f",
+            "text": "Avui ___ una mica cansada, però tot bé. I tu?",
+            "answer": "estic",
+            "accepted": ["estic"],
+            "hint": "1a persona singular de 'estar'"
+          },
+          {
+            "speaker": "Sergi",
+            "gender": "m",
+            "text": "Molt bé! Perdona, saps on ___ la sala de reunions?",
+            "answer": "és",
+            "accepted": ["és"],
+            "hint": "Ubicación fija de una sala → verbo 'ser' (con diacrítico)"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "f",
+            "text": "Sí, és al fons del passadís. ___ després!",
+            "answer": "Fins",
+            "accepted": ["Fins", "fins"],
+            "hint": "Hasta después = ___ després (sin 'a')"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a1-u01-wt1",
+        "prompt": "¡Buenos días! Me llamo Marta y soy de Girona.",
+        "tiles": ["Marta", "i soc", "Em dic", "Bon dia!", "de Girona."],
+        "answer": "Bon dia! Em dic Marta i soc de Girona.",
+        "speak": "Bon dia! Em dic Marta i soc de Girona."
+      },
+      {
+        "id": "a1-u01-wt2",
+        "prompt": "Perdona, ¿dónde está el baño, por favor?",
+        "tiles": ["el lavabo,", "Perdona,", "és", "si us plau?", "on"],
+        "answer": "Perdona, on és el lavabo, si us plau?",
+        "speak": "Perdona, on és el lavabo, si us plau?"
+      },
+      {
+        "id": "a1-u01-wt3",
+        "prompt": "Hoy estoy un poco cansado, pero muy contento.",
+        "tiles": ["molt content.", "una mica", "Avui estic", "però", "cansat,"],
+        "answer": "Avui estic una mica cansat, però molt content.",
+        "speak": "Avui estic una mica cansat, però molt content."
+      },
+      {
+        "id": "a1-u01-wt4",
+        "prompt": "¡Hasta mañana, que vaya muy bien!",
+        "tiles": ["molt bé!", "demà,", "Fins", "que vagi"],
+        "answer": "Fins demà, que vagi molt bé!",
+        "speak": "Fins demà, que vagi molt bé!"
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a1-u01-es1",
+        "sentence": "Bons dies! Com estàs avui?",
+        "wrongSegment": "Bons dies",
+        "correction": "Bon dia",
+        "accepted": ["Bon dia"],
+        "explanation": "En catalán los saludos van siempre en singular: 'Bon dia', 'Bona tarda', 'Bona nit'."
+      },
+      {
+        "id": "a1-u01-es2",
+        "sentence": "Hola, tu eres el company nou de l'oficina?",
+        "wrongSegment": "eres",
+        "correction": "ets",
+        "accepted": ["ets"],
+        "explanation": "La segunda persona singular del verbo 'ser' es 'ets', nunca '*eres'."
+      },
+      {
+        "id": "a1-u01-es3",
+        "sentence": "Barcelona està a Catalunya, al costat del mar.",
+        "wrongSegment": "està",
+        "correction": "és",
+        "accepted": ["és"],
+        "explanation": "Para la localización fija de ciudades, edificios o lugares se usa el verbo 'ser' ('és')."
+      },
+      {
+        "id": "a1-u01-es4",
+        "sentence": "Gràcies per tot, fins a demà!",
+        "wrongSegment": "fins a demà",
+        "correction": "fins demà",
+        "accepted": ["fins demà"],
+        "explanation": "Delante de adverbios de tiempo ('demà', 'aviat', 'ara') no se pone la preposición 'a'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a1-u01-tr1",
+        "instruction": "Pasa la presentación a primera persona del plural ('nosaltres')",
+        "source": "Jo soc enginyer i estic molt content.",
+        "target": "Nosaltres som enginyers i estem molt contents.",
+        "accepted": [
+          "Nosaltres som enginyers i estem molt contents.",
+          "Nosaltres som enginyers i estem molt contents"
+        ],
+        "hint": "jo soc → nosaltres som; estic → estem; plural en -s",
+        "speak": "Nosaltres som enginyers i estem molt contents."
+      },
+      {
+        "id": "a1-u01-tr2",
+        "instruction": "Cambia la frase al femenino para hablar de una mujer ('la Laura')",
+        "source": "En Marc és dissenyador i avui està cansat.",
+        "target": "La Laura és dissenyadora i avui està cansada.",
+        "accepted": [
+          "La Laura és dissenyadora i avui està cansada.",
+          "La Laura és dissenyadora i avui està cansada"
+        ],
+        "hint": "dissenyador → dissenyadora; cansat → cansada",
+        "speak": "La Laura és dissenyadora i avui està cansada."
+      },
+      {
+        "id": "a1-u01-tr3",
+        "instruction": "Transforma esta presentación en una pregunta directa usando 'tu'",
+        "source": "Soc de Colòmbia i estic molt bé.",
+        "target": "Ets de Colòmbia i estàs molt bé?",
+        "accepted": [
+          "Ets de Colòmbia i estàs molt bé?",
+          "Tu ets de Colòmbia i estàs molt bé?"
+        ],
+        "hint": "soc → ets; estic → estàs",
+        "speak": "Ets de Colòmbia i estàs molt bé?"
+      },
+      {
+        "id": "a1-u01-tr4",
+        "instruction": "Cambia el saludo de mañana a tarde y añade la despedida 'Fins aviat!'",
+        "source": "Bon dia! Com va? Adeu!",
+        "target": "Bona tarda! Com va? Fins aviat!",
+        "accepted": [
+          "Bona tarda! Com va? Fins aviat!",
+          "Bona tarda! Com va? Adeu, fins aviat!"
+        ],
+        "hint": "Bon dia → Bona tarda; Adeu → Fins aviat",
+        "speak": "Bona tarda! Com va? Fins aviat!"
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a1-u01-d1",
+        "audioText": "Bon dia! Em dic Clara i soc de Barcelona.",
+        "accepted": [
+          "Bon dia! Em dic Clara i soc de Barcelona",
+          "Bon dia! Em dic Clara i soc de Barcelona.",
+          "Bon dia, em dic Clara i soc de Barcelona."
+        ],
+        "hint": "'Bon dia' en singular y 'soc' sin tilde.",
+        "es": "¡Buenos días! Me llamo Clara y soy de Barcelona."
+      },
+      {
+        "id": "a1-u01-d2",
+        "audioText": "Perdona, on és el lavabo, si us plau?",
+        "accepted": [
+          "Perdona, on és el lavabo, si us plau?",
+          "Perdona, on és el lavabo si us plau?"
+        ],
+        "hint": "Recuerda 'és' (ser) con diacrítico.",
+        "es": "Perdona, ¿dónde está el baño, por favor?"
+      },
+      {
+        "id": "a1-u01-d3",
+        "audioText": "Estic una mica refredat, però estic bé.",
+        "accepted": [
+          "Estic una mica refredat, però estic bé",
+          "Estic una mica refredat, però estic bé."
+        ],
+        "hint": "Atento a 'però' (ò abierta) y 'bé' (é cerrada).",
+        "es": "Estoy un poco resfriado, pero estoy bien."
+      },
+      {
+        "id": "a1-u01-d4",
+        "audioText": "Bona nit, fins demà i que vagi molt bé!",
+        "accepted": [
+          "Bona nit, fins demà i que vagi molt bé!",
+          "Bona nit, fins demà i que vagi molt bé"
+        ],
+        "hint": "'Bona nit' en singular y 'fins demà' sin 'a'.",
+        "es": "¡Buenas noches, hasta mañana y que vaya muy bien!"
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a1-u01-rt1",
+        "es": "¡Buenas tardes! ¿Cómo estás?",
+        "accepted": [
+          "Bona tarda! Com estàs?",
+          "Bona tarda, com estàs?"
+        ],
+        "hint": "'Bona tarda' en singular; 'estàs' con à grave.",
+        "speak": "Bona tarda! Com estàs?"
+      },
+      {
+        "id": "a1-u01-rt2",
+        "es": "¿De dónde eres y a qué te dedicas?",
+        "accepted": [
+          "D'on ets i a què et dediques?",
+          "D'on ets i quina feina fas?"
+        ],
+        "hint": "D'on ets... / a què et dediques?",
+        "speak": "D'on ets i a què et dediques?"
+      },
+      {
+        "id": "a1-u01-rt3",
+        "es": "La Sagrada Familia está en Barcelona.",
+        "accepted": [
+          "La Sagrada Família és a Barcelona.",
+          "La Sagrada Família és a Barcelona"
+        ],
+        "hint": "Lugar fijo → verbo 'ser' ('és a').",
+        "speak": "La Sagrada Família és a Barcelona."
+      },
+      {
+        "id": "a1-u01-rt4",
+        "es": "Estamos muy contentos con nuestro trabajo.",
+        "accepted": [
+          "Estem molt contents amb la nostra feina.",
+          "Estem molt contents amb la nostra feina",
+          "Estem molt contents amb el nostre treball."
+        ],
+        "hint": "Estem molt contents amb la nostra feina.",
+        "speak": "Estem molt contents amb la nostra feina."
+      },
+      {
+        "id": "a1-u01-rt5",
+        "es": "¡Mucho gusto! Adiós, hasta pronto.",
+        "accepted": [
+          "Molt de gust! Adeu, fins aviat.",
+          "Molt de gust! Adeu, fins aviat!",
+          "Molt de gust! Adeu, fins aviat"
+        ],
+        "hint": "'Molt de gust', 'adeu' (sin tilde) y 'fins aviat' (sin 'a').",
+        "speak": "Molt de gust! Adeu, fins aviat!"
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Berta",
+        "gender": "f",
+        "text": "Bon dia! Ets el company nou de l'equip?",
+        "es": "¡Buenos días! ¿Eres el compañero nuevo del equipo?",
+        "pron": "[bɔ́n dí-ə! éts əl kum-páɲ nɔ́w ðə lə-kíp?]"
+      },
+      {
+        "speaker": "Tomàs",
+        "gender": "m",
+        "text": "Hola! Sí, soc en Tomàs. Molt de gust!",
+        "es": "¡Hola! Sí, soy Tomàs. ¡Mucho gusto!",
+        "pron": "[ɔ́-lə! sí, sók ən tu-más. mól də ɣúst!]"
+      },
+      {
+        "speaker": "Berta",
+        "gender": "f",
+        "text": "Encantada, jo soc la Berta. Com estàs el primer dia?",
+        "es": "Encantada, yo soy Berta. ¿Cómo estás el primer día?",
+        "pron": "[əŋ-kən-tá-ðə, ʒɔ́ sók lə βɛ́r-tə. kɔ́m əs-táz əl pri-mé ðí-ə?]"
+      },
+      {
+        "speaker": "Tomàs",
+        "gender": "m",
+        "text": "Molt content! Una mica nerviós, però molt a gust aquí.",
+        "es": "¡Muy contento! Un poco nervioso, pero muy a gusto aquí.",
+        "pron": "[mól kun-tén! u-nə mí-kə nər-βjós, pə-rɔ́ mól ə ɣúst ə-kí]"
+      },
+      {
+        "speaker": "Berta",
+        "gender": "f",
+        "text": "Que bé! D'on ets? Tens un accent molt bonic.",
+        "es": "¡Qué bien! ¿De dónde eres? Tienes un acento muy bonito.",
+        "pron": "[kə βé! dón éts? ténz un ək-sɛ́m mól bu-ník]"
+      },
+      {
+        "speaker": "Tomàs",
+        "gender": "m",
+        "text": "Soc de Xile, però visc a Barcelona. Perdona, on és la màquina de cafè?",
+        "es": "Soy de Chile, pero vivo en Barcelona. Perdona, ¿dónde está la máquina de café?",
+        "pron": "[sók də ʃí-lə, pə-rɔ́ βísk ə βər-sə-ló-nə. pər-ðó-nə, ón éz lə má-ki-nə ðə kə-fɛ́?]"
+      },
+      {
+        "speaker": "Berta",
+        "gender": "f",
+        "text": "És just al fons, a la dreta. Anem-hi junts! Fins ara!",
+        "es": "Está justo al fondo, a la derecha. ¡Vamos juntos! ¡Hasta ahora!",
+        "pron": "[és ʒúst əl fónz, ə lə ðrɛ́-tə. ə-nɛ́-mi ʒúns! finz á-rə!]"
+      }
+    ],
+    "shadowingTips": "Presta especial atención al ritmo de las preguntas ('D'on ets?', 'On és la màquina de cafè?') y a pronunciar 'Bon dia' con 'o' abierta [bɔ́n] y 'soc' con 'o' cerrada [sók]. Practica repetir el diálogo sustituyendo tu propio nombre, país y profesión.",
+    "ai_prompts": {
+      "roleplay": "Actúa como una compañera catalana de mi nueva oficina en el Poblenou (Barcelona). Hazme preguntas de primer día en catalán sencillo (nombre, origen, profesión, cómo estoy, si conozco el barrio). Corrige suavemente en español si uso 'Bons dies', '*eres' o 'està' para lugares fijos.",
+      "bilingual_quiz": "Hazme un quiz interactivo de 6 frases para elegir entre 'ser' y 'estar' (nivel A1) y saludos correctos en catalán. Dame una frase en español cada vez, espera mi traducción en catalán y explícame el matiz contrastivo si fallo.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario de presentaciones: bon dia, bona tarda, bona nit, fins aviat, que vagi bé, molt de gust, feina, enginyer, cansat, content, refredat, lavabo. Hazme una pregunta rápida con cada término y corrige mi pronunciación."
+    }
+  }
+}

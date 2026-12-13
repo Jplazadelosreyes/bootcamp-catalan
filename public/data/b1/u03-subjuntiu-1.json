@@ -1,0 +1,867 @@
+{
+  "id": "b1-u03",
+  "level": "B1",
+  "cpnlEquivalence": "CPNL · Certificat Elemental (E1–E3)",
+  "unitNumber": 3,
+  "title": "Subjuntivo Presente I: Deseos, Voluntad y Necesidad",
+  "subtitle": "Formación en -i (-i, -is, -i, -em, -eu, -in) tras vull que, cal que, espero que",
+  "estimatedMinutes": 40,
+  "objective": "Conjugar el presente de subjuntivo regular e irregular en catalán (patrón en -i e irregulares clave como sigui, faci, tingui, vagi, pugui y sàpiga) para expresar deseos, peticiones y necesidades cuando cambia el sujeto.",
+  "theory": {
+    "summary": "Mientras que el español invierte la vocal temática en el subjuntivo (hablar → hable, comer → coma), el catalán central simplifica las tres conjugaciones con una marca sonora inconfundible: la terminación en -i (-i, -is, -i, -em/-im, -eu/-iu, -in). Así, parlar → parli, perdre → perdi y dormir → dormi (con -eixi en incoativos como servir → serveixi). Se activa siempre que hay cambio de sujeto tras verbos de deseo, voluntad o necesidad (vull que vinguis, espero que tot vagi bé, cal que ho facis avui).",
+    "phoneticFocus": {
+      "title": "La marca sonora -i [i] y la fuerza de las velares -gu-",
+      "rule": "1) Las personas singulares y 3ª plural terminan siempre en [i] clara y nítida (parli, parlis, parlin), nunca en [ə] como el indicativo (parla [pár-lə]). 2) Muchos irregulares adoptan una raíz velar con -gu- ante i: tingui [tíŋ-gi], vingui [bíŋ-gi], pugui [pú-ɣi], estigui [əs-tí-ɣi]. 3) En verbos en -iar/-uar (enviar, estudiar), la diéresis (ï) marca que suenan dos sílabas seguidas: enviï [əm-bí-i]. 4) En 'nosaltres/vosaltres' de 1ª y 2ª conj., la -e- tónica es abierta [ɛ]: parlem [pər-lɛ́m], fem [fɛ́m].",
+      "examples": [
+        {
+          "ca": "Vull que parlis català.",
+          "pron": "[búʎ kə pár-lis kə-tə-lá]",
+          "es": "Quiero que hables catalán.",
+          "note": "Contraste nítido entre indicativo 'parles' [pár-ləs] y subjuntivo 'parlis' [pár-lis].",
+          "speak": "Vull que parlis català."
+        },
+        {
+          "ca": "Espero que vingui aviat.",
+          "pron": "[əs-pɛ́-ru kə βíŋ-gi ə-βját]",
+          "es": "Espero que venga pronto.",
+          "note": "'vingui' lleva raíz velar [bíŋ-gi] y la u es muda (solo hace sonar dura la g).",
+          "speak": "Espero que vingui aviat."
+        },
+        {
+          "ca": "Cal que m'ho enviïs avui.",
+          "pron": "[kál kə mu əm-bí-iz ə-βúj]",
+          "es": "Hace falta que me lo envíes hoy.",
+          "note": "La diéresis en 'enviïs' obliga a pronunciar las dos i separadas: [əm-bí-is].",
+          "speak": "Cal que m'ho enviïs avui."
+        },
+        {
+          "ca": "Tant de bo tot vagi bé!",
+          "pron": "[tán də βɔ́ tót bá-ʒi βé!]",
+          "es": "¡Ojalá todo vaya bien!",
+          "note": "'vagi' suena con j sonora catalana [ʒ]; 'tant de bo' lleva ò abierta [ɔ́].",
+          "speak": "Tant de bo tot vagi bé!"
+        },
+        {
+          "ca": "Necessito que ho sàpigues.",
+          "pron": "[nə-sə-sí-tu kə u sá-pi-ɣəs]",
+          "es": "Necesito que lo sepas.",
+          "note": "'saber' es la gran excepción que no acaba en -i sino en -a/-es/-a/-en, con tilde en 'sàpiga'.",
+          "speak": "Necessito que ho sàpigues."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "b1-u03-t1",
+        "title": "Presente de subjuntivo regular (3 conjugaciones + incoativos)",
+        "headers": ["Persona", "1ª (parlar)", "2ª (perdre)", "3ª pura (dormir)", "3ª incoativa (decidir)"],
+        "rows": [
+          {
+            "cells": ["jo", "parli", "perdi", "dormi", "decideixi"],
+            "pron": "[pár-li] / [pɛ́r-ði] / [dɔ́r-mi] / [də-si-ðɛ́-ʃi]",
+            "es": "hable / pierda / duerma / decida",
+            "speak": "Volen que jo parli primer i decideixi avui."
+          },
+          {
+            "cells": ["tu", "parlis", "perdis", "dormis", "decideixis"],
+            "pron": "[pár-lis] / [pɛ́r-ðis] / [dɔ́r-mis] / [də-si-ðɛ́-ʃis]",
+            "es": "hables / pierdas / duermas / decidas",
+            "speak": "Espero que dormis bé i decideixis amb calma."
+          },
+          {
+            "cells": ["ell / ella / vostè", "parli", "perdi", "dormi", "decideixi"],
+            "pron": "[pár-li] / [pɛ́r-ði] / [dɔ́r-mi] / [də-si-ðɛ́-ʃi]",
+            "es": "hable / pierda / duerma / decida",
+            "speak": "Cal que ella parli amb el propietari."
+          },
+          {
+            "cells": ["nosaltres", "parlem", "perdem", "dormim", "decidim"],
+            "pron": "[pər-lɛ́m] / [pər-ðɛ́m] / [dur-mím] / [də-si-ðím]",
+            "es": "hablemos / perdamos / durmamos / decidamos",
+            "speak": "Vol que parlem i decidim entre tots."
+          },
+          {
+            "cells": ["vosaltres", "parleu", "perdeu", "dormiu", "decidiu"],
+            "pron": "[pər-lɛ́w] / [pər-ðɛ́w] / [dur-míw] / [də-si-ðíw]",
+            "es": "habléis / perdáis / durmáis / decidáis",
+            "speak": "Us demano que no perdeu el ritme."
+          },
+          {
+            "cells": ["ells / elles / vostès", "parlin", "perdin", "dormin", "decideixin"],
+            "pron": "[pár-lin] / [pɛ́r-ðin] / [dɔ́r-min] / [də-si-ðɛ́-ʃin]",
+            "es": "hablen / pierdan / duerman / decidan",
+            "speak": "Espero que decideixin la data aquesta setmana."
+          }
+        ]
+      },
+      {
+        "id": "b1-u03-t2",
+        "title": "Los 9 verbos irregulares clave del subjuntivo presente",
+        "headers": ["Verbo", "jo / ell(a)", "tu / ells(es)", "nosaltres / vosaltres"],
+        "rows": [
+          {
+            "cells": ["ser", "sigui", "siguis / siguin", "siguem / sigueu"],
+            "pron": "[sí-ɣi] / [sí-ɣis] / [si-ɣɛ́m]",
+            "es": "sea / seas / sean / seamos",
+            "speak": "Espero que la reunió sigui curta."
+          },
+          {
+            "cells": ["estar", "estigui", "estiguis / estiguin", "estiguem / estigueu"],
+            "pron": "[əs-tí-ɣi] / [əs-tí-ɣis] / [əs-ti-ɣɛ́m]",
+            "es": "esté / estés / estén / estemos",
+            "speak": "Vull que estiguis tranquil a la feina."
+          },
+          {
+            "cells": ["fer", "faci", "facis / facin", "fem / feu"],
+            "pron": "[fá-si] / [fá-sis] / [fɛ́m]",
+            "es": "haga / hagas / hagan / hagamos",
+            "speak": "Cal que facis una còpia de seguretat."
+          },
+          {
+            "cells": ["tenir", "tingui", "tinguis / tinguin", "tinguem / tingueu"],
+            "pron": "[tíŋ-gi] / [tíŋ-gis] / [tiŋ-gɛ́m]",
+            "es": "tenga / tengas / tengan / tengamos",
+            "speak": "Espero que tingueu molt bon viatge!"
+          },
+          {
+            "cells": ["anar", "vagi", "vagis / vagin", "anem / aneu"],
+            "pron": "[bá-ʒi] / [bá-ʒis] / [ə-nɛ́m]",
+            "es": "vaya / vayas / vayan / vayamos",
+            "speak": "Et recomano que vagis al CAP avui mateix."
+          },
+          {
+            "cells": ["venir", "vingui", "vinguis / vinguin", "vinguem / vingueu"],
+            "pron": "[bíŋ-gi] / [bíŋ-gis] / [biŋ-gɛ́m]",
+            "es": "venga / vengas / vengan / vengamos",
+            "speak": "Vull que vinguis al sopar de divendres."
+          },
+          {
+            "cells": ["poder", "pugui", "puguis / puguin", "puguem / pugueu"],
+            "pron": "[pú-ɣi] / [pú-ɣis] / [pu-ɣɛ́m]",
+            "es": "pueda / puedas / puedan / podamos",
+            "speak": "Tant de bo puguis venir amb nosaltres!"
+          },
+          {
+            "cells": ["voler", "vulgui", "vulguis / vulguin", "vulguem / vulgueu"],
+            "pron": "[búl-gi] / [búl-gis] / [bul-gɛ́m]",
+            "es": "quiera / quieras / quieran / queramos",
+            "speak": "Fes el que vulguis, però avisa'm abans."
+          },
+          {
+            "cells": ["saber (excepción)", "sàpiga", "sàpigues / sàpiguen", "sapiguem / sapigueu"],
+            "pron": "[sá-pi-ɣə] / [sá-pi-ɣəs] / [sə-pi-ɣɛ́m]",
+            "es": "sepa / sepas / sepan / sepamos",
+            "speak": "Vull que tothom sàpiga el nou horari."
+          }
+        ]
+      },
+      {
+        "id": "b1-u03-t3",
+        "title": "Disparadores de deseo, voluntad y obligación (Infinitivo vs. Subjuntivo)",
+        "headers": ["Disparador", "Mismo sujeto (+ infinitiu)", "Sujeto distinto (+ que + subjuntiu)"],
+        "rows": [
+          {
+            "cells": ["voler (deseo)", "Vull descansar avui.", "Vull que descansis avui."],
+            "pron": "[búʎ kə ðəs-kán-siz ə-βúj]",
+            "es": "Quiero descansar / Quiero que descanses hoy.",
+            "speak": "Vull que descansis avui."
+          },
+          {
+            "cells": ["esperar (esperanza)", "Espero arribar a temps.", "Espero que arribis a temps."],
+            "pron": "[əs-pɛ́-ru kə ə-rí-βiz ə téms]",
+            "es": "Espero llegar / Espero que llegues a tiempo.",
+            "speak": "Espero que arribis a temps."
+          },
+          {
+            "cells": ["caldre (obligación)", "Cal portar el passaport.", "Cal que portis el passaport."],
+            "pron": "[kál kə pɔ́r-tiz əl pə-sə-pɔ́rt]",
+            "es": "Hace falta llevar / Hace falta que lleves el pasaporte.",
+            "speak": "Cal que portis el passaport."
+          },
+          {
+            "cells": ["demanar / recomanar", "Demano parlar amb ell.", "Et demano que parlis amb ell."],
+            "pron": "[ət də-má-nu kə pár-liz əm éʎ]",
+            "es": "Te pido que hables con él.",
+            "speak": "Et demano que parlis amb ell."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Espero que tot vagi molt bé a l'entrevista de demà!",
+        "es": "¡Espero que todo vaya muy bien en la entrevista de mañana!",
+        "pron": "[əs-pɛ́-ru kə tót bá-ʒi mól bé ə lən-trə-βís-tə ðə ðə-má!]",
+        "context": "Amigos / Feina",
+        "note": "'vagi' es el subjuntivo irregular de 'anar' (3ª persona singular).",
+        "speak": "Espero que tot vagi molt bé a l'entrevista de demà!"
+      },
+      {
+        "ca": "Cal que porteu la targeta sanitària quan aneu al CAP.",
+        "es": "Hace falta que llevéis la tarjeta sanitaria cuando vayáis al CAP.",
+        "pron": "[kál kə pur-tɛ́w lə tər-ʒɛ́-tə sə-ni-tá-rjə kwán ə-nɛ́w əl káp]",
+        "context": "CAP / Salud",
+        "note": "'cal que + subjuntiu' (porteu) expresa necesidad dirigida a personas concretas.",
+        "speak": "Cal que porteu la targeta sanitària quan aneu al CAP."
+      },
+      {
+        "ca": "Vull que vinguis al meu aniversari dissabte a la nit.",
+        "es": "Quiero que vengas a mi cumpleaños el sábado por la noche.",
+        "pron": "[búʎ kə βíŋ-giz əl mɛ́w ə-ni-βər-sá-ri ði-sáp-tə ə lə nít]",
+        "context": "Celebración",
+        "note": "Cambio de sujeto (jo vull -> tu vinguis): exige 'que + subjuntiu'.",
+        "speak": "Vull que vinguis al meu aniversari dissabte a la nit."
+      },
+      {
+        "ca": "La directora necessita que enviïs el pressupost abans del migdia.",
+        "es": "La directora necesita que envíes el presupuesto antes del mediodía.",
+        "pron": "[lə ði-rək-tó-rə nə-sə-sí-tə kə əm-bí-iz əl prə-su-pɔ́st ə-βánz dəl midʒ-ðí-ə]",
+        "context": "Oficina",
+        "note": "Verbos acabados en -iar (enviar, estudiar, canviar) llevan diéresis: 'enviïs', 'estudiïs'.",
+        "speak": "La directora necessita que enviïs el pressupost abans del migdia."
+      },
+      {
+        "ca": "Tant de bo faci sol aquest cap de setmana a la Costa Brava!",
+        "es": "¡Ojalá haga sol este fin de semana en la Costa Brava!",
+        "pron": "[tán də βɔ́ fá-si sɔ́l ə-kɛ́t káp də səm-má-nə ə lə kɔ́s-tə βrá-βə!]",
+        "context": "Excursión",
+        "note": "'Tant de bo' es el equivalente catalán de 'ojalá' y rige subjuntivo ('faci').",
+        "speak": "Tant de bo faci sol aquest cap de setmana a la Costa Brava!"
+      },
+      {
+        "ca": "Prefereixo que quedem a les vuit a la sortida del metro de Fontana.",
+        "es": "Prefiero que quedemos a las ocho en la salida del metro de Fontana.",
+        "pron": "[prə-fə-rɛ́-ʃu kə kə-ðɛ́m ə ləz βújt ə lə sur-tí-ðə ðəl mɛ́-tru ðə fun-tá-nə]",
+        "context": "Gràcia / Metro",
+        "note": "En 1ª persona plural de la 1ª conj., 'quedem' tiene la misma forma en presente y subjuntivo.",
+        "speak": "Prefereixo que quedem a les vuit a la sortida del metro de Fontana."
+      },
+      {
+        "ca": "Vull que tots els companys sàpiguen el nou procediment.",
+        "es": "Quiero que todos los compañeros sepan el nuevo procedimiento.",
+        "pron": "[búʎ kə tóts əls kum-páɲs sá-pi-ɣən əl nɔ́w pru-sə-ði-mén]",
+        "context": "Equipo laboral",
+        "note": "'sàpiguen' (3ª plural de saber) es esdrújula: lleva tilde grave en la à y termina en -en.",
+        "speak": "Vull que tots els companys sàpiguen el nou procediment."
+      },
+      {
+        "ca": "Et demano que no paguis res encara fins que revisin la factura.",
+        "es": "Te pido que no pagues nada todavía hasta que revisen la factura.",
+        "pron": "[ət də-má-nu kə nó pá-ɣiz rɛ́s əŋ-ká-rə fíns kə rə-βí-zin lə fək-tú-rə]",
+        "context": "Trámites / Vivienda",
+        "note": "Ajuste ortográfico g → gu ante i: pagar → paguis (igual que buscar → busquis, començar → comencis).",
+        "speak": "Et demano que no paguis res encara fins que revisin la factura."
+      },
+      {
+        "ca": "Espero que estigueu còmodes al pis nou i que tingueu bons veïns.",
+        "es": "Espero que estéis cómodos en el piso nuevo y que tengáis buenos vecinos.",
+        "pron": "[əs-pɛ́-ru kə əs-ti-ɣɛ́w kɔ́-mu-ðəz əl pís nɔ́w i kə tiŋ-gɛ́w bɔ́nz βə-íns]",
+        "context": "Piso nuevo",
+        "note": "Doble subjuntivo irregular en 'vosaltres': estigueu (estar) y tingueu (tenir).",
+        "speak": "Espero que estigueu còmodes al pis nou i que tingueu bons veïns."
+      },
+      {
+        "ca": "Cal que decideixin aviat quin candidat contracten per a la plaça.",
+        "es": "Hace falta que decidan pronto qué candidato contratan para la plaza.",
+        "pron": "[kál kə ðə-si-ðɛ́-ʃin ə-βját kíŋ kən-di-ðát kun-trák-tən pər ə lə plá-sə]",
+        "context": "Selección / Feina",
+        "note": "'decidir' es incoativo (3ª conj.): mantiene -eix- en 3ª plural de subjuntivo ('decideixin').",
+        "speak": "Cal que decideixin aviat quin candidat contracten per a la plaça."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Vull que *parles amb ella i que *comences avui.",
+        "correct": "Vull que parlis amb ella i que comencis avui.",
+        "explanation": "El mayor error de hispanohablantes es usar -e/-es/-en en la 1ª conjugación ('hables -> *parles'). En catalán 'parles' es indicativo; el subjuntivo siempre lleva -i ('parlis', 'comencis').",
+        "speak": "Vull que parlis amb ella i que comencis avui."
+      },
+      {
+        "wrong": "Espero que *tingas sort i que *pugas venir.",
+        "correct": "Espero que tinguis sort i que puguis venir.",
+        "explanation": "En catalán los irregulares clave también terminan en -i (-i, -is, -i, -in), nunca en -a como en español: tinguis, puguis, vinguis, facis, siguis.",
+        "speak": "Espero que tinguis sort i que puguis venir."
+      },
+      {
+        "wrong": "Necessito que ho *sàpigi tothom abans de demà.",
+        "correct": "Necessito que ho sàpiga tothom abans de demà.",
+        "explanation": "'saber' es la gran excepción al patrón en -i: se conjuga 'sàpiga, sàpigues, sàpiga, sapiguem, sapigueu, sàpiguen' (con -a/-es/-a/-en).",
+        "speak": "Necessito que ho sàpiga tothom abans de demà."
+      },
+      {
+        "wrong": "Cal que *enviis el fitxer i *estudii el tema.",
+        "correct": "Cal que enviïs el fitxer i estudiï el tema.",
+        "explanation": "Los verbos acabados en -iar y -uar necesitan diéresis (ï) en 1ª, 2ª, 3ª singular y 3ª plural del presente de subjuntivo para romper el diptongo.",
+        "speak": "Cal que enviïs el fitxer i estudiï el tema."
+      },
+      {
+        "wrong": "*Ojalà que faci bon temps aquest cap de setmana!",
+        "correct": "Tant de bo faci bon temps aquest cap de setmana!",
+        "explanation": "'Ojalà' es un castellanismo. En catalán se usa 'Tant de bo' (con o sin 'que' coloquialmente, preferiblemente sin 'que': 'Tant de bo puguis venir').",
+        "speak": "Tant de bo faci bon temps aquest cap de setmana!"
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "tant de bo",
+        "pron": "[tán də βɔ́]",
+        "translation": "ojalá",
+        "pos": "loc. adv.",
+        "example": "Tant de bo trobem un pis lluminós a bon preu.",
+        "exampleEs": "Ojalá encontremos un piso luminoso a buen precio.",
+        "speak": "tant de bo",
+        "speakExample": "Tant de bo trobem un pis lluminós a bon preu."
+      },
+      {
+        "term": "cal que",
+        "pron": "[kál kə]",
+        "translation": "hace falta que / es necesario que",
+        "pos": "expr.",
+        "example": "Cal que portis una fotocòpia del contracte.",
+        "exampleEs": "Hace falta que lleves una fotocopia del contrato.",
+        "speak": "cal que",
+        "speakExample": "Cal que portis una fotocòpia del contracte."
+      },
+      {
+        "term": "desitjar",
+        "pron": "[də-zi-dʒá]",
+        "translation": "desear",
+        "pos": "verb",
+        "example": "Us desitjo que passeu unes molt bones vacances.",
+        "exampleEs": "Os deseo que paséis unas muy buenas vacaciones.",
+        "speak": "desitjar",
+        "speakExample": "Us desitjo que passeu unes molt bones vacances."
+      },
+      {
+        "term": "recomanar",
+        "pron": "[rə-ku-mə-ná]",
+        "translation": "recomendar",
+        "pos": "verb",
+        "example": "Et recomano que reservis abans de divendres.",
+        "exampleEs": "Te recomiendo que reserves antes del viernes.",
+        "speak": "recomanar",
+        "speakExample": "Et recomano que reservis abans de divendres."
+      },
+      {
+        "term": "aconsellar",
+        "pron": "[ə-kun-sə-ʎá]",
+        "translation": "aconsejar",
+        "pos": "verb",
+        "example": "La metgessa m'ha aconsellat que begui molta aigua.",
+        "exampleEs": "La médica me ha aconsejado que beba mucha agua.",
+        "speak": "aconsellar",
+        "speakExample": "La metgessa m'ha aconsellat que begui molta aigua."
+      },
+      {
+        "term": "entrevista",
+        "pron": "[ən-trə-βís-tə]",
+        "translation": "entrevista",
+        "pos": "nom f.",
+        "example": "Espero que et vagi genial a l'entrevista de feina.",
+        "exampleEs": "Espero que te vaya genial en la entrevista de trabajo.",
+        "speak": "entrevista",
+        "speakExample": "Espero que et vagi genial a l'entrevista de feina."
+      },
+      {
+        "term": "procediment",
+        "pron": "[pru-sə-ði-mén]",
+        "translation": "procedimiento",
+        "pos": "nom m.",
+        "example": "Vull que tothom entengui bé el procediment nou.",
+        "exampleEs": "Quiero que todo el mundo entienda bien el procedimiento nuevo.",
+        "speak": "procediment",
+        "speakExample": "Vull que tothom entengui bé el procediment nou."
+      },
+      {
+        "term": "exigir",
+        "pron": "[ək-si-ʒí]",
+        "translation": "exigir",
+        "pos": "verb",
+        "example": "El banc exigeix que presentem les dues últimes nòmines.",
+        "exampleEs": "El banco exige que presentemos las dos últimas nóminas.",
+        "speak": "exigir",
+        "speakExample": "El banc exigeix que presentem les dues últimes nòmines."
+      },
+      {
+        "term": "evitar",
+        "pron": "[ə-βi-tá]",
+        "translation": "evitar",
+        "pos": "verb",
+        "example": "Cal que evitem qualsevol malentès amb el proveïdor.",
+        "exampleEs": "Hace falta que evitemos cualquier malentendido con el proveedor.",
+        "speak": "evitar",
+        "speakExample": "Cal que evitem qualsevol malentès amb el proveïdor."
+      },
+      {
+        "term": "còpia de seguretat",
+        "pron": "[kɔ́-pjə ðə sə-ɣu-rə-tát]",
+        "translation": "copia de seguridad",
+        "pos": "nom f.",
+        "example": "Et demano que facis una còpia de seguretat cada divendres.",
+        "exampleEs": "Te pido que hagas una copia de seguridad cada viernes.",
+        "speak": "còpia de seguretat",
+        "speakExample": "Et demano que facis una còpia de seguretat cada divendres."
+      },
+      {
+        "term": "lliurament",
+        "pron": "[ʎiw-rə-mén]",
+        "translation": "entrega (de trabajo o paquete)",
+        "pos": "nom m.",
+        "example": "Necessito que el lliurament estigui a punt dijous.",
+        "exampleEs": "Necesito que la entrega esté lista el jueves.",
+        "speak": "lliurament",
+        "speakExample": "Necessito que el lliurament estigui a punt dijous."
+      },
+      {
+        "term": "a punt",
+        "pron": "[ə pún]",
+        "translation": "listo / preparado",
+        "pos": "loc. adj.",
+        "example": "Espero que el sopar estigui a punt quan arribin.",
+        "exampleEs": "Espero que la cena esté lista cuando lleguen.",
+        "speak": "a punt",
+        "speakExample": "Espero que el sopar estigui a punt quan arribin."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Preparant una festa sorpresa a l'Eixample",
+    "context": "Grupo de WhatsApp de amigos · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Dissabte que ve la Gemma fa quaranta anys i volem preparar-li una festa sorpresa al seu pis de l'Eixample. La seva parella, en Roger, ens ha escrit un missatge ben clar: «Vull que vinguin tots els amics de la colla, però cal que ningú no digui res fins dissabte al vespre. Necessito que tothom sigui molt puntual i que estigueu tots dins del pis a les vuit en punt».",
+        "es": "El próximo sábado Gemma cumple cuarenta años y queremos prepararle una fiesta sorpresa en su piso del Eixample. Su pareja, Roger, nos ha escrito un mensaje bien claro: «Quiero que vengan todos los amigos de la pandilla, pero hace falta que nadie diga nada hasta el sábado al anochecer. Necesito que todo el mundo sea muy puntual y que estéis todos dentro del piso a las ocho en punto».",
+        "speak": "Dissabte que ve la Gemma fa quaranta anys i volem preparar-li una festa sorpresa al seu pis de l'Eixample. La seva parella, en Roger, ens ha escrit un missatge ben clar: Vull que vinguin tots els amics de la colla, però cal que ningú no digui res fins dissabte al vespre. Necessito que tothom sigui molt puntual i que estigueu tots dins del pis a les vuit en punt."
+      },
+      {
+        "ca": "Per repartir les tasques sense embolics, hem organitzat una llista compartida. En Roger ens demana que cadascú porti alguna cosa per picar i que decidim avui mateix qui compra el pastís al forn del barri. També ens aconsella que no aparqui ningú davant de la porteria perquè la Gemma no sàpiga que hi som quan torni del teatre.",
+        "es": "Para repartir las tareas sin líos, hemos organizado una lista compartida. Roger nos pide que cada uno lleve algo para picar y que decidamos hoy mismo quién compra la tarta en la panadería del barrio. También nos aconseja que no aparque nadie delante de la portería para que Gemma no sepa que estamos allí cuando vuelva del teatro.",
+        "speak": "Per repartir les tasques sense embolics, hem organitzat una llista compartida. En Roger ens demana que cadascú porti alguna cosa per picar i que decidim avui mateix qui compra el pastís al forn del barri. També ens aconsella que no aparqui ningú davant de la porteria perquè la Gemma no sàpiga que hi som quan torni del teatre."
+      },
+      {
+        "ca": "Jo m'encarrego de la música i de les begudes fredes. Espero que tot estigui a punt mitja hora abans i que la sorpresa li faci molta il·lusió. Tant de bo faci una nit agradable i puguem sortir al balcó a brindar tots plegats!",
+        "es": "Yo me encargo de la música y de las bebidas frías. Espero que todo esté listo media hora antes y que la sorpresa le haga mucha ilusión. ¡Ojalá haga una noche agradable y podamos salir al balcón a brindar todos juntos!",
+        "speak": "Jo m'encarrego de la música i de les begudes fredes. Espero que tot estigui a punt mitja hora abans i que la sorpresa li faci molta il·lusió. Tant de bo faci una nit agradable i puguem sortir al balcó a brindar tots plegats!"
+      }
+    ],
+    "glossary": [
+      { "word": "colla", "meaning": "pandilla / grupo de amigos", "note": "Palabra muy viva en Cataluña para referirse a un grupo habitual de amigos." },
+      { "word": "embolics", "meaning": "líos / confusiones", "note": "Plural de 'embolic'." },
+      { "word": "aconsella", "meaning": "aconseja", "note": "Verbo que dispara subjuntivo cuando cambia el sujeto ('aconsella que no aparqui')." },
+      { "word": "sàpiga", "meaning": "sepa", "note": "Presente de subjuntivo irregular de 'saber' (excepción en -a)." },
+      { "word": "a punt", "meaning": "listo / preparado", "note": "Locución muy habitual con 'estar': 'estigui a punt'." },
+      { "word": "tant de bo", "meaning": "ojalá", "note": "Expresión genuina de deseo seguida de subjuntivo ('faci', 'puguem')." }
+    ],
+    "comprehension": [
+      {
+        "id": "b1-u03-q1",
+        "question": "A quina hora vol en Roger que tothom sigui dins del pis?",
+        "options": [
+          "A les set i mitja",
+          "A les vuit en punt",
+          "A les nou del vespre"
+        ],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo dice: 'Necessito que tothom sigui molt puntual i que estigueu tots dins del pis a les vuit en punt'."
+      },
+      {
+        "id": "b1-u03-q2",
+        "question": "Per què aconsella en Roger que ningú no aparqui davant de la porteria?",
+        "options": [
+          "Perquè és zona de càrrega i descàrrega",
+          "Perquè la Gemma no sàpiga que hi són quan torni del teatre",
+          "Perquè arribarà el repartidor del pastís"
+        ],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo explica: 'perquè la Gemma no sàpiga que hi som quan torni del teatre'."
+      },
+      {
+        "id": "b1-u03-q3",
+        "question": "De què s'encarrega la persona que narra el text?",
+        "options": [
+          "De comprar el pastís al forn del barri",
+          "D'acompanyar la Gemma al teatre",
+          "De la música i de les begudes fredes"
+        ],
+        "correctIndex": 2,
+        "explanation": "El tercer párrafo dice: 'Jo m'encarrego de la música i de les begudes fredes'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "b1-u03-mp1",
+        "instruction": "Distingue el indicativo (-es [əs]) del subjuntivo (-is [is]) en la 1ª conjugación",
+        "pair": [
+          { "text": "parles", "pron": "[pár-ləs]", "meaning": "hablas (indicativo)", "speak": "Tu parles molt bé català." },
+          { "text": "parlis", "pron": "[pár-lis]", "meaning": "hables (subjuntivo)", "speak": "Vull que parlis català amb mi." }
+        ],
+        "targetIndex": 1,
+        "explanation": "En catalán central, la -es de indicativo se neutraliza a [əs], mientras que la -is de subjuntivo suena [is] muy clara."
+      },
+      {
+        "id": "b1-u03-mp2",
+        "instruction": "Escucha el contraste entre presente de indicativo y presente de subjuntivo irregular",
+        "pair": [
+          { "text": "fa", "pron": "[fá]", "meaning": "hace (indicativo)", "speak": "Avui fa molt bon temps." },
+          { "text": "faci", "pron": "[fá-si]", "meaning": "haga (subjuntivo)", "speak": "Espero que demà faci bon temps." }
+        ],
+        "targetIndex": 1,
+        "explanation": "'fer' pasa de 'fa' (indicativo) a 'faci' [fá-si] en presente de subjuntivo."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "b1-u03-c1",
+        "context": "Antes de una entrevista de trabajo en Barcelona, dos amigos hablan por teléfono.",
+        "lines": [
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "Molts ànims per a l'entrevista! Espero que tot et ___ molt bé.",
+            "answer": "vagi",
+            "accepted": ["vagi"],
+            "hint": "Subjuntivo de 'anar' (3ª persona singular)"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Gràcies! Estic una mica nerviós. La meva mare vol que ___ una còpia en paper del currículum.",
+            "answer": "porti",
+            "accepted": ["porti"],
+            "hint": "Subjuntivo de 'portar' (1ª persona singular)"
+          },
+          {
+            "speaker": "Aina",
+            "gender": "f",
+            "text": "No és mala idea! Jo et recomano que ___ cinc minuts abans i que estiguis tranquil.",
+            "answer": "arribis",
+            "accepted": ["arribis"],
+            "hint": "Subjuntivo de 'arribar' (tu)"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Tant de bo ___ aconseguir aquesta plaça! Després et truco i t'ho explico.",
+            "answer": "pugui",
+            "accepted": ["pugui"],
+            "hint": "Subjuntivo de 'poder' (jo)"
+          }
+        ]
+      },
+      {
+        "id": "b1-u03-c2",
+        "context": "Coordinando un proyecto urgente en la oficina.",
+        "lines": [
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "Cal que ___ el pressupost abans de les tres, el client l'espera.",
+            "answer": "enviem",
+            "accepted": ["enviem", "enviïs", "acabeu", "acabem"],
+            "hint": "Subjuntivo de 'enviar' (nosaltres)"
+          },
+          {
+            "speaker": "Carla",
+            "gender": "f",
+            "text": "D'acord, però necessito que la Laura em ___ els preus definitius.",
+            "answer": "doni",
+            "accepted": ["doni", "passi", "digui", "enviï"],
+            "hint": "Subjuntivo de 'donar' (3ª persona singular)"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "Ara l'aviso perquè ho ___ de seguida i no hi hagi retards.",
+            "answer": "faci",
+            "accepted": ["faci", "sàpiga"],
+            "hint": "Subjuntivo de 'fer' (ella)"
+          },
+          {
+            "speaker": "Carla",
+            "gender": "f",
+            "text": "Perfecte! També vull que tothom ___ que demà la reunió és a les deu.",
+            "answer": "sàpiga",
+            "accepted": ["sàpiga"],
+            "hint": "Subjuntivo irregular de 'saber' (3ª persona singular, con tilde)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "b1-u03-wt1",
+        "prompt": "Quiero que vengas a cenar el viernes.",
+        "tiles": ["a sopar", "que vinguis", "Vull", "divendres."],
+        "answer": "Vull que vinguis a sopar divendres.",
+        "speak": "Vull que vinguis a sopar divendres."
+      },
+      {
+        "id": "b1-u03-wt2",
+        "prompt": "Hace falta que todo el mundo sepa el nuevo horario.",
+        "tiles": ["el nou horari.", "tothom", "Cal que", "sàpiga"],
+        "answer": "Cal que tothom sàpiga el nou horari.",
+        "speak": "Cal que tothom sàpiga el nou horari."
+      },
+      {
+        "id": "b1-u03-wt3",
+        "prompt": "Espero que tengáis muy buen viaje.",
+        "tiles": ["molt bon", "que tingueu", "viatge.", "Espero"],
+        "answer": "Espero que tingueu molt bon viatge.",
+        "speak": "Espero que tingueu molt bon viatge."
+      },
+      {
+        "id": "b1-u03-wt4",
+        "prompt": "Ojalá haga sol este fin de semana.",
+        "tiles": ["aquest cap", "Tant de bo", "de setmana.", "faci sol"],
+        "answer": "Tant de bo faci sol aquest cap de setmana.",
+        "speak": "Tant de bo faci sol aquest cap de setmana."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "b1-u03-es1",
+        "sentence": "Vull que parles amb el propietari del pis aquesta tarda.",
+        "wrongSegment": "parles",
+        "correction": "parlis",
+        "accepted": ["parlis"],
+        "explanation": "En catalán el subjuntivo de la 1ª conjugación acaba en -i/-is/-i/-in, nunca en -es ('parles' es indicativo)."
+      },
+      {
+        "id": "b1-u03-es2",
+        "sentence": "Espero que tingas molta sort al nou departament.",
+        "wrongSegment": "tingas",
+        "correction": "tinguis",
+        "accepted": ["tinguis"],
+        "explanation": "El presente de subjuntivo de 'tenir' es 'tingui, tinguis, tingui, tinguem, tingueu, tinguin'."
+      },
+      {
+        "id": "b1-u03-es3",
+        "sentence": "Cal que tots els veïns sàpigin quan comencen les obres.",
+        "wrongSegment": "sàpigin",
+        "correction": "sàpiguen",
+        "accepted": ["sàpiguen"],
+        "explanation": "'saber' es irregular en subjuntivo y toma terminaciones en -a/-es/-a/-en: 'sàpiga, sàpigues, sàpiga, sapiguem, sapigueu, sàpiguen'."
+      },
+      {
+        "id": "b1-u03-es4",
+        "sentence": "Necessito que m'enviis el contracte signat avui mateix.",
+        "wrongSegment": "m'enviis",
+        "correction": "m'enviïs",
+        "accepted": ["m'enviïs"],
+        "explanation": "Los verbos acabados en -iar llevan diéresis en la segunda i del subjuntivo ('enviïs', 'estudiïs', 'canviïs')."
+      }
+    ],
+    "transform": [
+      {
+        "id": "b1-u03-tr1",
+        "instruction": "Cambia el sujeto de la segunda acción a 'tu' usando 'que + subjuntiu'",
+        "source": "Vull descansar una mica aquesta tarda.",
+        "target": "Vull que descansis una mica aquesta tarda.",
+        "accepted": [
+          "Vull que descansis una mica aquesta tarda.",
+          "Vull que descansis una mica aquesta tarda"
+        ],
+        "hint": "descansar -> descansis",
+        "speak": "Vull que descansis una mica aquesta tarda."
+      },
+      {
+        "id": "b1-u03-tr2",
+        "instruction": "Reescribe la frase dirigida a 'tu' usando 'Cal que + subjuntiu'",
+        "source": "Cal fer una còpia de seguretat abans de tancar.",
+        "target": "Cal que facis una còpia de seguretat abans de tancar.",
+        "accepted": [
+          "Cal que facis una còpia de seguretat abans de tancar.",
+          "Cal que facis una còpia de seguretat abans de tancar"
+        ],
+        "hint": "Subjuntivo de 'fer' para 'tu': facis.",
+        "speak": "Cal que facis una còpia de seguretat abans de tancar."
+      },
+      {
+        "id": "b1-u03-tr3",
+        "instruction": "Transforma el deseo introduciendo 'Espero que' + presente de subjuntivo",
+        "source": "La reunió és curta i útil.",
+        "target": "Espero que la reunió sigui curta i útil.",
+        "accepted": [
+          "Espero que la reunió sigui curta i útil.",
+          "Espero que la reunió sigui curta i útil"
+        ],
+        "hint": "Subjuntivo de 'ser' (3ª persona singular): sigui.",
+        "speak": "Espero que la reunió sigui curta i útil."
+      },
+      {
+        "id": "b1-u03-tr4",
+        "instruction": "Pasa el verbo en subjuntivo de singular ('ell') a plural ('ells')",
+        "source": "Vull que ell decideixi la data del sopar.",
+        "target": "Vull que ells decideixin la data del sopar.",
+        "accepted": [
+          "Vull que ells decideixin la data del sopar.",
+          "Vull que decideixin la data del sopar."
+        ],
+        "hint": "decideixi -> decideixin (verbo incoativo en -eix-).",
+        "speak": "Vull que ells decideixin la data del sopar."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "b1-u03-d1",
+        "audioText": "Espero que tot vagi molt bé a la feina nova.",
+        "accepted": [
+          "Espero que tot vagi molt bé a la feina nova.",
+          "Espero que tot vagi molt bé a la feina nova"
+        ],
+        "hint": "'vagi' con g; 'bé' lleva acento diacrítico.",
+        "es": "Espero que todo vaya muy bien en el trabajo nuevo."
+      },
+      {
+        "id": "b1-u03-d2",
+        "audioText": "Cal que enviïs l'informe abans de les dues.",
+        "accepted": [
+          "Cal que enviïs l'informe abans de les dues.",
+          "Cal que enviïs l'informe abans de les dues"
+        ],
+        "hint": "Atento a la diéresis en 'enviïs'.",
+        "es": "Hace falta que envíes el informe antes de las dos."
+      },
+      {
+        "id": "b1-u03-d3",
+        "audioText": "Vull que estiguis tranquil i que no perdis la paciència.",
+        "accepted": [
+          "Vull que estiguis tranquil i que no perdis la paciència.",
+          "Vull que estiguis tranquil i que no perdis la paciència"
+        ],
+        "hint": "'estiguis' y 'perdis' acaban en -is.",
+        "es": "Quiero que estés tranquilo y que no pierdas la paciencia."
+      },
+      {
+        "id": "b1-u03-d4",
+        "audioText": "Tant de bo puguis venir al sopar i que tothom ho sàpiga.",
+        "accepted": [
+          "Tant de bo puguis venir al sopar i que tothom ho sàpiga.",
+          "Tant de bo puguis venir al sopar i que tothom ho sàpiga"
+        ],
+        "hint": "'Tant de bo' + 'puguis' + 'sàpiga' (tilde grave en la à).",
+        "es": "Ojalá puedas venir a la cena y que todo el mundo lo sepa."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "b1-u03-rt1",
+        "es": "Quiero que hables catalán conmigo cada día.",
+        "accepted": [
+          "Vull que parlis català amb mi cada dia.",
+          "Vull que parlis català amb mi cada dia"
+        ],
+        "hint": "Vull que parlis...",
+        "speak": "Vull que parlis català amb mi cada dia."
+      },
+      {
+        "id": "b1-u03-rt2",
+        "es": "Hace falta que hagas una copia de seguridad hoy.",
+        "accepted": [
+          "Cal que facis una còpia de seguretat avui.",
+          "Cal que facis una còpia de seguretat avui"
+        ],
+        "hint": "Cal que facis...",
+        "speak": "Cal que facis una còpia de seguretat avui."
+      },
+      {
+        "id": "b1-u03-rt3",
+        "es": "Espero que estéis bien y que tengáis una buena semana.",
+        "accepted": [
+          "Espero que estigueu bé i que tingueu una bona setmana.",
+          "Espero que estigueu bé i tingueu una bona setmana."
+        ],
+        "hint": "estigueu + tingueu",
+        "speak": "Espero que estigueu bé i que tingueu una bona setmana."
+      },
+      {
+        "id": "b1-u03-rt4",
+        "es": "Te pido que no pagues todavía la factura.",
+        "accepted": [
+          "Et demano que no paguis encara la factura.",
+          "Et demano que no paguis la factura encara."
+        ],
+        "hint": "pagar -> paguis (con gu ante i)",
+        "speak": "Et demano que no paguis encara la factura."
+      },
+      {
+        "id": "b1-u03-rt5",
+        "es": "Ojalá pueda venir y que todo el mundo sepa la dirección.",
+        "accepted": [
+          "Tant de bo pugui venir i que tothom sàpiga l'adreça.",
+          "Tant de bo pugui venir i tothom sàpiga l'adreça."
+        ],
+        "hint": "Tant de bo pugui... i que tothom sàpiga l'adreça.",
+        "speak": "Tant de bo pugui venir i que tothom sàpiga l'adreça."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Sílvia",
+        "gender": "f",
+        "text": "Hola, Ferran! Demà comences el projecte nou, oi? Espero que tot vagi genial!",
+        "es": "¡Hola, Ferran! Mañana empiezas el proyecto nuevo, ¿verdad? ¡Espero que todo vaya genial!",
+        "pron": "[ɔ́-lə fə-rán! də-má ku-mɛ́n-səz əl pru-ʒɛ́k-tə nɔ́w ɔ́j? əs-pɛ́-ru kə tót bá-ʒi ʒə-njál!]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "Gràcies, Sílvia! La veritat és que vull que els primers dies siguin tranquils per situar-me.",
+        "es": "¡Gracias, Sílvia! La verdad es que quiero que los primeros días sean tranquilos para situarme.",
+        "pron": "[ɣrá-sjəs síl-βjə! lə βə-ri-tát és kə βúʎ kə əls pri-méz ðí-əs sí-ɣin trəŋ-kíls pər si-tu-ár-mə]"
+      },
+      {
+        "speaker": "Sílvia",
+        "gender": "f",
+        "text": "I tant! Què t'han demanat que portis el primer dia?",
+        "es": "¡Y tanto! ¿Qué te han pedido que lleves el primer día?",
+        "pron": "[i tán! kɛ́ tán də-mə-nát kə pɔ́r-tiz əl pri-mé ðí-ə?]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "M'han dit que cal que porti el DNI original i que els enviï el número de compte.",
+        "es": "Me han dicho que hace falta que lleve el DNI original y que les envíe el número de cuenta.",
+        "pron": "[mán dít kə kál kə pɔ́r-ti əl dé-ɛ-nə-í u-ri-ʒi-nál i kə əlz əm-bí-i əl nú-mə-ru ðə kóm-tə]"
+      },
+      {
+        "speaker": "Sílvia",
+        "gender": "f",
+        "text": "Molt bé. Jo et recomano que facis totes les preguntes que vulguis des del principi.",
+        "es": "Muy bien. Yo te recomiendo que hagas todas las preguntas que quieras desde el principio.",
+        "pron": "[mól bé. ʒɔ́ ət rə-ku-má-nu kə fá-sis tó-təz ləs prə-ɣún-təs kə βúl-giz dɛ́z ðəl prin-sí-pi]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "Sí, vull que l'equip sàpiga que tinc moltes ganes d'aprendre i d'ajudar.",
+        "es": "Sí, quiero que el equipo sepa que tengo muchas ganas de aprender y de ayudar.",
+        "pron": "[sí búʎ kə lə-kíp sá-pi-ɣə kə tíŋ mól-təz ɣá-nəz də-prɛ́n-drə i ðə-ʒu-ðá]"
+      },
+      {
+        "speaker": "Sílvia",
+        "gender": "f",
+        "text": "Segur que tindràs molta sort! Tant de bo estiguis molt a gust amb els nous companys.",
+        "es": "¡Seguro que tendrás mucha suerte! Ojalá estés muy a gusto con los nuevos compañeros.",
+        "pron": "[sə-ɣú kə tin-dráz mól-tə sɔ́rt! tán də βɔ́ əs-tí-ɣiz mól ə ɣúst əm əlz nɔ́ws kum-páɲs]"
+      },
+      {
+        "speaker": "Ferran",
+        "gender": "m",
+        "text": "Moltes gràcies! Divendres vull que vinguis a fer una cervesa i t'explico la primera setmana.",
+        "es": "¡Muchas gracias! El viernes quiero que vengas a tomar una cerveza y te cuento la primera semana.",
+        "pron": "[mól-təz ɣrá-sjəs! di-βɛ́n-drəz βúʎ kə βíŋ-giz ə fɛ́ u-nə sər-βɛ́-zə i təks-plí-ku lə pri-mé-rə səm-má-nə]"
+      }
+    ],
+    "shadowingTips": "Al practicar este diálogo, exagera al principio la vocal -i final de los subjuntivos ('siguin', 'portis', 'enviï', 'facis', 'vulguis', 'estiguis', 'vinguis') para entrenar a tu boca a no deslizarse nunca hacia las terminaciones en -e/-a del español.",
+    "ai_prompts": {
+      "roleplay": "Eres un compañero de piso en Barcelona y estamos organizando una fiesta sorpresa para un amigo en común. Practiquemos 6 turnos en catalán central usando disparadores de subjuntivo (vull que, cal que, espero que, et demano que, tant de bo) y verbos irregulares (sigui, faci, tingui, vagi, vingui, pugui, sàpiga). Corrige en español solo si uso terminaciones en -e/-a en vez de -i.",
+      "bilingual_quiz": "Hazme un quiz interactivo de 8 verbos en presente de subjuntivo catalán mezclando regulares (parlar, enviar, pagar, decidir) e irregulares clave (ser, estar, fer, tenir, anar, venir, poder, voler, saber). Dame el verbo y la persona dentro de un disparador ('Vull que tu...', 'Cal que ells...'), espera mi respuesta y corrige.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario de B1: tant de bo, cal que, desitjar, recomanar, aconsellar, entrevista, procediment, exigir, evitar, còpia de seguretat, lliurament, a punt. Pídeme frases usando el subjuntivo presente."
+    }
+  }
+}

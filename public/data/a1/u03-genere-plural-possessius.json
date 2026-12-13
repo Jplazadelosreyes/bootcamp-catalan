@@ -1,0 +1,788 @@
+{
+  "id": "a1-u03",
+  "level": "A1",
+  "cpnlEquivalence": "CPNL · Nivell Inicial (A1)",
+  "unitNumber": 3,
+  "title": "Género, Plural, Demostrativos y Posesivos",
+  "subtitle": "Formación del femenino/plural (-es, -os), aquest/aquell y el meu/la meva",
+  "estimatedMinutes": 30,
+  "objective": "Formar correctamente femeninos y plurales catalanes (-es, -os, -ns y cambios ortográficos), evitar cambios de género ES→CA, señalar con aquest/aquell y usar los posesivos siempre con artículo.",
+  "theory": {
+    "summary": "Cuatro diferencias inmediatas separan el catalán del español en sustantivos y determinantes: 1) los femeninos en '-a' hacen el plural en '-es' ('cases', 'botigues', jamás '*-as'); 2) masculinos acabados en -s/-ç/-x/-tx añaden '-os' ('pisos', 'despatxos'); 3) en catalán central solo hay dos distancias demostrativas ('aquest' y 'aquell'); y 4) los posesivos llevan SIEMPRE artículo delante ('el meu pis', 'la meva feina', 'les meves claus').",
+    "phoneticFocus": {
+      "title": "Cómo suenan los plurales en -es/-os y los demostrativos en Barcelona",
+      "rule": "1) El plural '-es' suena siempre [əs] con vocal neutra ('cases' [ká-zəs], 'places' [plá-səs]). 2) El plural '-os' suena [us] porque la 'o' es átona ('pisos' [pí-zus], 'mesos' [mɛ́-zus]). 3) En Barcelona, 'aquest' suele pronunciarse [ə-kɛ́t] y 'aquests' [ə-kɛ́ts], pero se escriben siempre con 'st'. 4) 'meu / teu / seu' llevan 'e' cerrada [éw] en central.",
+      "examples": [
+        {
+          "ca": "una casa / dues cases",
+          "pron": "[u-nə ká-zə] / [dú-əs ká-zəs]",
+          "es": "una casa / dos casas",
+          "note": "El plural de '-a' es siempre '-es' [əs], nunca '-as'.",
+          "speak": "En aquest carrer hi ha dues cases antigues."
+        },
+        {
+          "ca": "un pis / molts pisos",
+          "pron": "[um pís] / [móls pí-zus]",
+          "es": "un piso / muchos pisos",
+          "note": "Al añadir '-os', la 's' queda entre vocales y pasa a sonar sonora [z]: [pí-zus].",
+          "speak": "Aquest edifici té molts pisos petits."
+        },
+        {
+          "ca": "aquestes botigues / aquelles places",
+          "pron": "[ə-kɛ́s-təz βu-tí-ɣəs] / [ə-kɛ́-ʎəs plá-səs]",
+          "es": "estas tiendas / aquellas plazas",
+          "note": "Cambios ortográficos obligatorios en plural: botiga → botigues (-ga → -gues), plaça → places (-ça → -ces).",
+          "speak": "Aquestes botigues i aquelles places són molt boniques."
+        },
+        {
+          "ca": "el meu barri / les meves amigues",
+          "pron": "[əl méw βá-ri] / [ləz mé-βəz ə-mí-ɣəs]",
+          "es": "mi barrio / mis amigas",
+          "note": "Artículo obligatorio delante del posesivo; en femenino plural siempre '-ves' ('meves').",
+          "speak": "Les meves amigues viuen al meu barri."
+        },
+        {
+          "ca": "una habitació / dues habitacions",
+          "pron": "[u-nə ə-βi-tə-sjó] / [dú-əz ə-βi-tə-sjóns]",
+          "es": "una habitación / dos habitaciones",
+          "note": "Las palabras agudas acabadas en vocal tónica recuperan la '-n' en plural: '-ns'.",
+          "speak": "El nostre pis té dues habitacions."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a1-u03-t1",
+        "title": "Formación del plural y cambios ortográficos clave",
+        "headers": ["Patrón singular", "Regla plural", "Ejemplos"],
+        "rows": [
+          {
+            "cells": ["General (cons. o vocal ≠ -a)", "+ -s", "amic → amics · barri → barris · llibre → llibres"],
+            "pron": "[ə-míks], [bá-ris], [ʎí-βrəs]",
+            "es": "amigos, barrios, libros",
+            "speak": "Els meus amics tenen molts llibres."
+          },
+          {
+            "cells": ["Acabados en -a", "-a → -es", "casa → cases · taula → taules · clau → claus"],
+            "pron": "[ká-zəs], [táw-ləs], [kláws]",
+            "es": "casas, mesas, llaves",
+            "speak": "Les taules d'aquestes cases són grans."
+          },
+          {
+            "cells": ["-ca / -ga / -ça / -ja / -gua", "-ques / -gues / -ces / -ges / -gües", "amiga → amigues · botiga → botigues · plaça → places · platja → platges"],
+            "pron": "[ə-mí-ɣəs], [bu-tí-ɣəs], [plá-səs], [plá-dʒəs]",
+            "es": "amigas, tiendas, plazas, playas",
+            "speak": "Les amigues visiten botigues, places i platges."
+          },
+          {
+            "cells": ["Masc. en -s, -ç, -x, -ix, -tx", "+ -os", "pis → pisos · mes → mesos · autobús → autobusos · despatx → despatxos"],
+            "pron": "[pí-zus], [mɛ́-zus], [əw-tu-βú-zus], [dəs-pá-tʃus]",
+            "es": "pisos, meses, autobuses, despachos",
+            "speak": "Aquests autobusos passen pels pisos i despatxos."
+          },
+          {
+            "cells": ["Agudos en vocal tónica", "+ -ns", "mà → mans · pa → pans · veí → veïns · estació → estacions"],
+            "pron": "[máns], [páns], [bə-íns], [əs-tə-sjóns]",
+            "es": "manos, panes, vecinos, estaciones",
+            "speak": "Els veïns compren pans a prop de les estacions."
+          }
+        ]
+      },
+      {
+        "id": "a1-u03-t2",
+        "title": "Demostrativos (2 grados) y Posesivos (con artículo obligatorio)",
+        "headers": ["Categoría", "Masc. sing.", "Fem. sing.", "Masc. pl.", "Fem. pl."],
+        "rows": [
+          {
+            "cells": ["Cerca (este/ese)", "aquest", "aquesta", "aquests", "aquestes"],
+            "pron": "[ə-kɛ́t], [ə-kɛ́s-tə], [ə-kɛ́ts], [ə-kɛ́s-təs]",
+            "es": "Neutro: això (esto/eso)",
+            "speak": "Aquest carrer i aquestes botigues m'agraden."
+          },
+          {
+            "cells": ["Lejos (aquel)", "aquell", "aquella", "aquells", "aquelles"],
+            "pron": "[ə-kɛ́ʎ], [ə-kɛ́-ʎə], [ə-kɛ́ʎs], [ə-kɛ́-ʎəs]",
+            "es": "Neutro: allò (aquello)",
+            "speak": "Aquell barri i aquelles places són lluny."
+          },
+          {
+            "cells": ["1a sing. (mi/mis)", "el meu", "la meva", "els meus", "les meves"],
+            "pron": "[əl méw], [lə mé-βə], [əlz méws], [ləz mé-βəs]",
+            "es": "mi piso, mi casa, mis amigos, mis amigas",
+            "speak": "El meu pis i les meves claus."
+          },
+          {
+            "cells": ["2a sing. (tu/tus)", "el teu", "la teva", "els teus", "les teves"],
+            "pron": "[əl téw], [lə té-βə], [əls téws], [ləs té-βəs]",
+            "es": "tu barrio, tu trabajo, tus libros, tus cosas",
+            "speak": "La teva feina i els teus amics."
+          },
+          {
+            "cells": ["3a sing./pl. (su/sus)", "el seu", "la seva", "els seus", "les seves"],
+            "pron": "[əl séw], [lə sé-βə], [əls séws], [ləs sé-βəs]",
+            "es": "su coche, su familia, sus vecinos, sus ideas",
+            "speak": "El seu cotxe i les seves idees."
+          },
+          {
+            "cells": ["1a y 2a pl.", "el nostre / el vostre", "la nostra / la vostra", "els nostres / els vostres", "les nostres / les vostres"],
+            "pron": "[əl nɔ́s-trə], [lə βɔ́s-trə]",
+            "es": "nuestro/a/os/as y vuestro/a/os/as",
+            "speak": "El nostre pis és a prop de la vostra oficina."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "El meu pis té dues habitacions i un balcó molt lluminós.",
+        "es": "Mi piso tiene dos habitaciones y un balcón muy luminoso.",
+        "pron": "[əl méw pís té ðú-əz ə-βi-tə-sjónz i um bəl-kó mól ʎu-mi-nós]",
+        "context": "Vivienda",
+        "note": "Artículo obligatorio en 'el meu pis' y plural '-ns' en 'habitacions'.",
+        "speak": "El meu pis té dues habitacions i un balcó molt lluminós."
+      },
+      {
+        "ca": "Aquest carrer és molt ample, però aquelles places són més tranquil·les.",
+        "es": "Esta calle es muy ancha, pero aquellas plazas son más tranquilas.",
+        "pron": "[ə-kɛ́t kə-ré éz mól ám-plə, pə-rɔ́ ə-kɛ́-ʎəs plá-səs sóm més trəŋ-kíl-ləs]",
+        "context": "Paseando por Barcelona",
+        "note": "'carrer' es MASCULINO en catalán ('aquest carrer', 'ample'); 'plaça' → 'places'.",
+        "speak": "Aquest carrer és molt ample, però aquelles places són més tranquil·les."
+      },
+      {
+        "ca": "Les meves amigues tenen una botiga de roba a Gràcia.",
+        "es": "Mis amigas tienen una tienda de ropa en Gràcia.",
+        "pron": "[ləz mé-βəz ə-mí-ɣəs tɛ́-nən u-nə βu-tí-ɣə ðə rɔ́-βə ə ɣrá-sjə]",
+        "context": "Amigos",
+        "note": "Recuerda el cambio '-ga → -gues' en 'amigues' y el posesivo femenino plural 'les meves'.",
+        "speak": "Les meves amigues tenen una botiga de roba a Gràcia."
+      },
+      {
+        "ca": "Em pots portar el compte, si us plau?",
+        "es": "¿Me puedes traer la cuenta, por favor?",
+        "pron": "[əm pɔ́ts pur-tá əl kóm-tə, siws pláw?]",
+        "context": "Restaurante",
+        "note": "¡Cambio de género clave! 'el compte' (la cuenta del bar o banco) es MASCULINO en catalán.",
+        "speak": "Em pots portar el compte, si us plau?"
+      },
+      {
+        "ca": "Quina calor que fa avui! Tinc molta set.",
+        "es": "¡Qué calor hace hoy! Tengo mucha sed.",
+        "pron": "[kí-nə kə-ló kə fá ə-βúj! tíŋ mól-tə sét]",
+        "context": "Verano en Barcelona",
+        "note": "'la calor' es FEMENINO en catalán ('quina calor', 'molta calor'), igual que 'la son'.",
+        "speak": "Quina calor que fa avui! Tinc molta set."
+      },
+      {
+        "ca": "Aquests autobusos passen cada deu minuts pel nostre barri.",
+        "es": "Estos autobuses pasan cada diez minutos por nuestro barrio.",
+        "pron": "[ə-kɛ́ts əw-tu-βú-zus pá-səŋ ká-ðə ðɛ́w mi-núts pəl nɔ́s-trə βá-ri]",
+        "context": "Transporte (TMB)",
+        "note": "'autobús → autobusos' (+os) y 'pel nostre barri' (contracción 'per + el' + posesivo).",
+        "speak": "Aquests autobusos passen cada deu minuts pel nostre barri."
+      },
+      {
+        "ca": "On són les teves claus? Són sobre aquella taula nova.",
+        "es": "¿Dónde están tus llaves? Están sobre aquella mesa nueva.",
+        "pron": "[ón són ləs té-βəs kláws? són só-βrə ə-kɛ́-ʎə táw-lə nɔ́-βə]",
+        "context": "En casa",
+        "note": "'nou' (m.) hace femenino 'nova' (-u → -va); 'les teves claus' lleva artículo.",
+        "speak": "On són les teves claus? Són sobre aquella taula nova."
+      },
+      {
+        "ca": "Els nostres veïns són molt amables i sempre ens saluden.",
+        "es": "Nuestros vecinos son muy amables y siempre nos saludan.",
+        "pron": "[əlz nɔ́s-trəz βə-íns sóm mól ə-má-bləz i sɛ́m-prə əns sə-lú-ðən]",
+        "context": "Escalera de vecinos",
+        "note": "'veí → veïns' (+ns y diéresis); 'amable' es invariable en género.",
+        "speak": "Els nostres veïns són molt amables i sempre ens saluden."
+      },
+      {
+        "ca": "Tinc un dubte sobre aquests exercicis de gramàtica.",
+        "es": "Tengo una duda sobre estos ejercicios de gramática.",
+        "pron": "[tíŋ un dúp-tə só-βrə ə-kɛ́ts əg-zər-sí-siz də ɣrə-má-ti-kə]",
+        "context": "Clase de catalán",
+        "note": "¡Cambio de género! 'el dubte' (la duda) es MASCULINO en catalán ('un dubte').",
+        "speak": "Tinc un dubte sobre aquests exercicis de gramàtica."
+      },
+      {
+        "ca": "Les platges d'aquesta ciutat estan plenes a l'agost.",
+        "es": "Las playas de esta ciudad están llenas en agosto.",
+        "pron": "[ləs plá-dʒəz ðə-kɛ́s-tə siw-tát əs-tám plɛ́-nəz ə lə-ɣóst]",
+        "context": "Verano",
+        "note": "'platja → platges' (-ja → -ges) y concordancia en femenino plural 'plenes'.",
+        "speak": "Les platges d'aquesta ciutat estan plenes a l'agost."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*Mi casa / *Meva feina / *Meus amics (olvidando el artículo delante del posesivo)",
+        "correct": "La meva casa / La meva feina / Els meus amics",
+        "explanation": "En catalán es obligatorio poner el artículo definido delante del posesivo tónico ('el meu, la meva, els meus, les meves').",
+        "speak": "La meva casa i els meus amics."
+      },
+      {
+        "wrong": "*les casas / *dues botigas / *les mevas amigues (plural castellano en '-as')",
+        "correct": "les cases / dues botigues / les meves amigues",
+        "explanation": "En catalán NINGÚN plural femenino acaba en '-as'. Todas las palabras terminadas en '-a' hacen el plural en '-es' (y con los cambios -ca→-ques, -ga→-gues, -ça→-ces, -ja→-ges).",
+        "speak": "Aquestes cases i aquestes botigues són meves."
+      },
+      {
+        "wrong": "*la carrer / *una dubte / *la compte / *molt calor",
+        "correct": "el carrer / un dubte / el compte / molta calor",
+        "explanation": "Memoriza los 5 cambios de género más cotidianos: son masculinos 'el carrer, el dubte, el compte, el senyal', y son femeninos 'la calor, la son, la dent, la xocolata'.",
+        "speak": "En aquest carrer fa molta calor."
+      },
+      {
+        "wrong": "*un pis → *dos pises / *dos despatxes (plural incorrecto en '-es')",
+        "correct": "un pis → dos pisos / un despatx → dos despatxos / un mes → dos mesos",
+        "explanation": "Los sustantivos masculinos acabados en -s, -ç, -x, -ix, -tx hacen el plural añadiendo '-os', nunca '-es'.",
+        "speak": "Hem visitat dos pisos i dos despatxos aquests mesos."
+      },
+      {
+        "wrong": "*aquestos pisos / *aquestes amigues de *ese barri (mezclando formas castellanas)",
+        "correct": "aquests pisos / aquestes amigues d'aquest barri (o d'aquell barri)",
+        "explanation": "El masculino plural normativo es 'aquests' (nunca '*aquestos') y para 'ese/este' se usa siempre 'aquest' (o 'aquell' si está lejos).",
+        "speak": "Aquests pisos d'aquell barri són molt grans."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "botiga",
+        "pron": "[bu-tí-ɣə]",
+        "translation": "tienda",
+        "pos": "nom f.",
+        "example": "Aquestes botigues tanquen a les vuit del vespre.",
+        "exampleEs": "Estas tiendas cierran a las ocho de la tarde.",
+        "speak": "botiga",
+        "speakExample": "Aquestes botigues tanquen a les vuit del vespre."
+      },
+      {
+        "term": "compte",
+        "pron": "[kóm-tə]",
+        "translation": "cuenta (bar / banco)",
+        "pos": "nom m.",
+        "example": "Ens pot portar el compte, si us plau?",
+        "exampleEs": "¿Nos puede traer la cuenta, por favor?",
+        "speak": "el compte",
+        "speakExample": "Ens pot portar el compte, si us plau?"
+      },
+      {
+        "term": "dubte",
+        "pron": "[dúp-tə]",
+        "translation": "duda",
+        "pos": "nom m.",
+        "example": "Si tens algun dubte, pregunta-ho sense por.",
+        "exampleEs": "Si tienes alguna duda, pregúntalo sin miedo.",
+        "speak": "un dubte",
+        "speakExample": "Si tens algun dubte, pregunta-ho sense por."
+      },
+      {
+        "term": "calor",
+        "pron": "[kə-ló]",
+        "translation": "calor",
+        "pos": "nom f.",
+        "example": "Al juliol fa molta calor a Barcelona.",
+        "exampleEs": "En julio hace mucho calor en Barcelona.",
+        "speak": "la calor",
+        "speakExample": "Al juliol fa molta calor a Barcelona."
+      },
+      {
+        "term": "pis",
+        "pron": "[pís]",
+        "translation": "piso / apartamento",
+        "pos": "nom m.",
+        "example": "Els pisos del centre són petits però bonics.",
+        "exampleEs": "Los pisos del centro son pequeños pero bonitos.",
+        "speak": "el pis",
+        "speakExample": "Els pisos del centre són petits però bonics."
+      },
+      {
+        "term": "habitació",
+        "pron": "[ə-βi-tə-sjó]",
+        "translation": "habitación",
+        "pos": "nom f.",
+        "example": "Busquem un pis amb tres habitacions.",
+        "exampleEs": "Buscamos un piso con tres habitaciones.",
+        "speak": "habitació",
+        "speakExample": "Busquem un pis amb tres habitacions."
+      },
+      {
+        "term": "clau",
+        "pron": "[kláw]",
+        "translation": "llave",
+        "pos": "nom f.",
+        "example": "Sempre perdo les meves claus dins la bossa.",
+        "exampleEs": "Siempre pierdo mis llaves dentro del bolso.",
+        "speak": "les claus",
+        "speakExample": "Sempre perdo les meves claus dins la bossa."
+      },
+      {
+        "term": "nou / nova",
+        "pron": "[nɔ́w] / [nɔ́-βə]",
+        "translation": "nuevo / nueva",
+        "pos": "adj.",
+        "example": "La nostra oficina nova és molt a prop del metro.",
+        "exampleEs": "Nuestra oficina nueva está muy cerca del metro.",
+        "speak": "nou, nova",
+        "speakExample": "La nostra oficina nova és molt a prop del metro."
+      },
+      {
+        "term": "ample / ampla",
+        "pron": "[ám-plə]",
+        "translation": "ancho / ancha",
+        "pos": "adj.",
+        "example": "L'avinguda Diagonal és molt ampla.",
+        "exampleEs": "La avenida Diagonal es muy ancha.",
+        "speak": "ample, ampla",
+        "speakExample": "L'avinguda Diagonal és molt ampla."
+      },
+      {
+        "term": "barri",
+        "pron": "[bá-ri]",
+        "translation": "barrio",
+        "pos": "nom m.",
+        "example": "El nostre barri té moltes places i mercats.",
+        "exampleEs": "Nuestro barrio tiene muchas plazas y mercados.",
+        "speak": "barri",
+        "speakExample": "El nostre barri té moltes places i mercats."
+      },
+      {
+        "term": "balcó",
+        "pron": "[bəl-kó]",
+        "translation": "balcón",
+        "pos": "nom m.",
+        "example": "Els balcons de l'Eixample tenen moltes plantes.",
+        "exampleEs": "Los balcones del Eixample tienen muchas plantas.",
+        "speak": "balcó",
+        "speakExample": "Els balcons de l'Eixample tenen moltes plantes."
+      },
+      {
+        "term": "veí / veïns",
+        "pron": "[bə-í] / [bə-íns]",
+        "translation": "vecino / vecinos",
+        "pos": "nom m.",
+        "example": "Els nostres veïns són d'Olot i són molt simpàtics.",
+        "exampleEs": "Nuestros vecinos son de Olot y son muy simpáticos.",
+        "speak": "els veïns",
+        "speakExample": "Els nostres veïns són d'Olot i són molt simpàtics."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Buscant un pis nou per Sants",
+    "context": "Búsqueda de vivienda · Barrio de Sants, Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Aquest mes la meva parella i jo busquem un pis nou al barri de Sants. Hem visitat tres pisos diferents, però el que més ens agrada és en un carrer molt tranquil, a prop de l'estació i de moltes botigues locals.",
+        "es": "Este mes mi pareja y yo buscamos un piso nuevo en el barrio de Sants. Hemos visitado tres pisos diferentes, pero el que más nos gusta está en una calle muy tranquila, cerca de la estación y de muchas tiendas locales.",
+        "speak": "Aquest mes la meva parella i jo busquem un pis nou al barri de Sants. Hem visitat tres pisos diferents, però el que més ens agrada és en un carrer molt tranquil, a prop de l'estació i de moltes botigues locals."
+      },
+      {
+        "ca": "L'apartament té dues habitacions àmplies, una cuina nova i un balcó petit on entra el sol al matí. Els veïns de l'escala semblen molt amables i aquelles places del costat tenen arbres alts que donen ombra quan fa molta calor a l'estiu.",
+        "es": "El apartamento tiene dos habitaciones amplias, una cocina nueva y un balcón pequeño donde entra el sol por la mañana. Los vecinos de la escalera parecen muy amables y aquellas plazas de al lado tienen árboles altos que dan sombra cuando hace mucho calor en verano.",
+        "speak": "L'apartament té dues habitacions àmplies, una cuina nova i un balcó petit on entra el sol al matí. Els veïns de l'escala semblen molt amables i aquelles places del costat tenen arbres alts que donen ombra quan fa molta calor a l'estiu."
+      },
+      {
+        "ca": "Encara tenim un dubte sobre el preu de les despeses, però demà parlem amb la propietària per tancar els detalls. Si tot va bé, la setmana que ve ja tindrem les nostres claus!",
+        "es": "Todavía tenemos una duda sobre el precio de los gastos, pero mañana hablamos con la propietaria para cerrar los detalles. ¡Si todo va bien, la semana que viene ya tendremos nuestras llaves!",
+        "speak": "Encara tenim un dubte sobre el preu de les despeses, però demà parlem amb la propietària per tancar els detalls. Si tot va bé, la setmana que ve ja tindrem les nostres claus!"
+      }
+    ],
+    "glossary": [
+      { "word": "pisos", "meaning": "pisos / apartamentos", "note": "Plural en '-os' de palabras acabadas en '-s' (pis → pisos)." },
+      { "word": "botigues", "meaning": "tiendas", "note": "Plural de 'botiga' con cambio ortográfico '-ga → -gues'." },
+      { "word": "habitacions", "meaning": "habitaciones", "note": "Aguda acabada en vocal tónica: recupera la '-n' (+ns)." },
+      { "word": "calor", "meaning": "calor", "note": "Femenino en catalán: 'molta calor'." },
+      { "word": "dubte", "meaning": "duda", "note": "Masculino en catalán: 'un dubte'." },
+      { "word": "les nostres claus", "meaning": "nuestras llaves", "note": "Posesivo siempre con artículo definido delante." }
+    ],
+    "comprehension": [
+      {
+        "id": "a1-u03-q1",
+        "question": "Quants pisos han visitat al barri de Sants?",
+        "options": ["Dos pisos", "Tres pisos diferents", "Quatre pisos"],
+        "correctIndex": 1,
+        "explanation": "En el primer párrafo dicen: 'Hem visitat tres pisos diferents'."
+      },
+      {
+        "id": "a1-u03-q2",
+        "question": "Què té el pis que més els agrada?",
+        "options": ["Tres habitacions i una terrassa gran", "Dues habitacions àmplies, una cuina nova i un balcó petit", "Un garatge privat i piscina"],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo describe: 'té dues habitacions àmplies, una cuina nova i un balcó petit'."
+      },
+      {
+        "id": "a1-u03-q3",
+        "question": "Quin dubte tenen encara abans de signar?",
+        "options": ["Sobre el preu de les despeses", "Sobre els veïns de l'escala", "Sobre l'horari del metro"],
+        "correctIndex": 0,
+        "explanation": "En el tercer párrafo: 'Encara tenim un dubte sobre el preu de les despeses'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a1-u03-mp1",
+        "instruction": "Escucha cómo cambia la 's' de sorda [s] a sonora [z] al formar el plural '-os'",
+        "pair": [
+          { "text": "el pis", "pron": "[əl pís]", "meaning": "singular ('s' final sorda)", "speak": "el pis" },
+          { "text": "els pisos", "pron": "[əls pí-zus]", "meaning": "plural ('s' intervocálica sonora [z])", "speak": "els pisos" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Al añadir '-os' [us], la primera 's' queda entre vocales y vibra como [z]: [pí-zus]."
+      },
+      {
+        "id": "a1-u03-mp2",
+        "instruction": "Distingue la terminación singular '-a' [ə] frente al plural femenino '-es' [əs]",
+        "pair": [
+          { "text": "la meva amiga", "pron": "[lə mé-βə ə-mí-ɣə]", "meaning": "mi amiga (singular)", "speak": "la meva amiga" },
+          { "text": "les meves amigues", "pron": "[ləz mé-βəz ə-mí-ɣəs]", "meaning": "mis amigas (plural en -es)", "speak": "les meves amigues" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Observa que la 'e' de '-es' suena también neutra [ə], pero acompañada de la '-s' final sonora o sorda."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a1-u03-c1",
+        "context": "Enseñando un piso nuevo a unos amigos en Barcelona.",
+        "lines": [
+          {
+            "speaker": "Júlia",
+            "gender": "f",
+            "text": "Benvinguts! Aquest és ___ pis nou, passeu, passeu!",
+            "answer": "el nostre",
+            "accepted": ["el nostre", "el meu"],
+            "hint": "Nuestro (posesivo masculino singular con artículo obligatorio)"
+          },
+          {
+            "speaker": "Àlex",
+            "gender": "m",
+            "text": "Que bonic! M'encanten aquestes dues ___ tan lluminoses.",
+            "answer": "habitacions",
+            "accepted": ["habitacions"],
+            "hint": "Plural de 'habitació' (+ns)"
+          },
+          {
+            "speaker": "Júlia",
+            "gender": "f",
+            "text": "I al barri hi ha moltes ___ petites i mercats de proximitat.",
+            "answer": "botigues",
+            "accepted": ["botigues"],
+            "hint": "Plural de 'botiga' (-ga → -gues)"
+          },
+          {
+            "speaker": "Àlex",
+            "gender": "m",
+            "text": "I els ___ de l'escala són tranquils?",
+            "answer": "veïns",
+            "accepted": ["veïns"],
+            "hint": "Plural de 'veí' (lleva diéresis y -ns)"
+          }
+        ]
+      },
+      {
+        "id": "a1-u03-c2",
+        "context": "Pagando en un bar en verano.",
+        "lines": [
+          {
+            "speaker": "Nil",
+            "gender": "m",
+            "text": "Quina ___ que fa avui en aquest carrer!",
+            "answer": "calor",
+            "accepted": ["calor"],
+            "hint": "Calor (recuerda que es femenino: 'quina ___')"
+          },
+          {
+            "speaker": "Gemma",
+            "gender": "f",
+            "text": "Sí! Perdona, em pots portar ___ , si us plau?",
+            "answer": "el compte",
+            "accepted": ["el compte"],
+            "hint": "La cuenta del bar (¡es masculino en catalán!)"
+          },
+          {
+            "speaker": "Nil",
+            "gender": "m",
+            "text": "Espera, tinc ___ sobre el preu d'aquestes begudes.",
+            "answer": "un dubte",
+            "accepted": ["un dubte"],
+            "hint": "Una duda (¡es masculino en catalán!)"
+          },
+          {
+            "speaker": "Gemma",
+            "gender": "f",
+            "text": "No passa res, és tot correcte. Agafa ___ claus i marxem!",
+            "answer": "les teves",
+            "accepted": ["les teves", "les meves"],
+            "hint": "Tus llaves (posesivo femenino plural con artículo)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a1-u03-wt1",
+        "prompt": "Mi piso tiene dos habitaciones muy luminosas.",
+        "tiles": ["habitacions", "El meu", "molt lluminoses.", "té dues", "pis"],
+        "answer": "El meu pis té dues habitacions molt lluminoses.",
+        "speak": "El meu pis té dues habitacions molt lluminoses."
+      },
+      {
+        "id": "a1-u03-wt2",
+        "prompt": "Mis amigas tienen una tienda en esta calle.",
+        "tiles": ["aquest carrer.", "una botiga", "Les meves", "tenen", "en", "amigues"],
+        "answer": "Les meves amigues tenen una botiga en aquest carrer.",
+        "speak": "Les meves amigues tenen una botiga en aquest carrer."
+      },
+      {
+        "id": "a1-u03-wt3",
+        "prompt": "¿Me puedes traer la cuenta, por favor?",
+        "tiles": ["el compte,", "portar", "si us plau?", "Em pots"],
+        "answer": "Em pots portar el compte, si us plau?",
+        "speak": "Em pots portar el compte, si us plau?"
+      },
+      {
+        "id": "a1-u03-wt4",
+        "prompt": "Estos autobuses pasan por nuestro barrio.",
+        "tiles": ["pel nostre", "passen", "autobusos", "barri.", "Aquests"],
+        "answer": "Aquests autobusos passen pel nostre barri.",
+        "speak": "Aquests autobusos passen pel nostre barri."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a1-u03-es1",
+        "sentence": "Aquesta carrer del centre és molt ample i bonic.",
+        "wrongSegment": "Aquesta carrer",
+        "correction": "Aquest carrer",
+        "accepted": ["Aquest carrer"],
+        "explanation": "'carrer' es masculino en catalán ('el carrer', 'aquest carrer')."
+      },
+      {
+        "id": "a1-u03-es2",
+        "sentence": "Meva amiga viu a prop de la platja de la Barceloneta.",
+        "wrongSegment": "Meva amiga",
+        "correction": "La meva amiga",
+        "accepted": ["La meva amiga"],
+        "explanation": "Los posesivos en catalán llevan siempre artículo definido delante: 'La meva amiga'."
+      },
+      {
+        "id": "a1-u03-es3",
+        "sentence": "Hem visitat dos pises nous aquesta setmana.",
+        "wrongSegment": "pises",
+        "correction": "pisos",
+        "accepted": ["pisos"],
+        "explanation": "Los masculinos acabados en '-s' hacen el plural en '-os': 'pis → pisos'."
+      },
+      {
+        "id": "a1-u03-es4",
+        "sentence": "En aquest barri hi ha moltes botigas i places tranquil·les.",
+        "wrongSegment": "botigas",
+        "correction": "botigues",
+        "accepted": ["botigues"],
+        "explanation": "Los femeninos en '-a' hacen plural en '-es', con cambio '-ga → -gues': 'botigues'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a1-u03-tr1",
+        "instruction": "Pasa toda la frase al plural (atento a los cambios '-ga → -gues' y 'meva → meves')",
+        "source": "La meva amiga té una botiga nova.",
+        "target": "Les meves amigues tenen unes botigues noves.",
+        "accepted": [
+          "Les meves amigues tenen unes botigues noves.",
+          "Les meves amigues tenen unes botigues noves"
+        ],
+        "hint": "La meva → Les meves; amiga → amigues; botiga → botigues; nova → noves",
+        "speak": "Les meves amigues tenen unes botigues noves."
+      },
+      {
+        "id": "a1-u03-tr2",
+        "instruction": "Pasa toda la frase al plural (recuerda '-s → -os' y '-ó → -ons')",
+        "source": "Aquest pis té una habitació gran.",
+        "target": "Aquests pisos tenen unes habitacions grans.",
+        "accepted": [
+          "Aquests pisos tenen unes habitacions grans.",
+          "Aquests pisos tenen unes habitacions grans",
+          "Aquests pisos tenen habitacions grans."
+        ],
+        "hint": "Aquest → Aquests; pis → pisos; habitació → habitacions",
+        "speak": "Aquests pisos tenen unes habitacions grans."
+      },
+      {
+        "id": "a1-u03-tr3",
+        "instruction": "Cambia el demostrativo de cerca ('aquest/aquesta') al de lejos ('aquell/aquella')",
+        "source": "Aquest balcó i aquesta plaça són molt bonics.",
+        "target": "Aquell balcó i aquella plaça són molt bonics.",
+        "accepted": [
+          "Aquell balcó i aquella plaça són molt bonics.",
+          "Aquell balcó i aquella plaça són molt bonics"
+        ],
+        "hint": "aquest → aquell; aquesta → aquella",
+        "speak": "Aquell balcó i aquella plaça són molt bonics."
+      },
+      {
+        "id": "a1-u03-tr4",
+        "instruction": "Pasa la frase al plural cambiando también 'la platja' (-ja → -ges)",
+        "source": "Aquella platja del nostre barri és molt tranquil·la.",
+        "target": "Aquelles platges del nostre barri són molt tranquil·les.",
+        "accepted": [
+          "Aquelles platges del nostre barri són molt tranquil·les.",
+          "Aquelles platges del nostre barri són molt tranquil·les"
+        ],
+        "hint": "platja → platges; tranquil·la → tranquil·les",
+        "speak": "Aquelles platges del nostre barri són molt tranquil·les."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a1-u03-d1",
+        "audioText": "El nostre pis té dues habitacions i un balcó.",
+        "accepted": [
+          "El nostre pis té dues habitacions i un balcó",
+          "El nostre pis té dues habitacions i un balcó."
+        ],
+        "hint": "Posesivo con artículo ('El nostre') y plural '-ns' en 'habitacions'.",
+        "es": "Nuestro piso tiene dos habitaciones y un balcón."
+      },
+      {
+        "id": "a1-u03-d2",
+        "audioText": "Aquestes botigues i aquelles places són molt boniques.",
+        "accepted": [
+          "Aquestes botigues i aquelles places són molt boniques",
+          "Aquestes botigues i aquelles places són molt boniques."
+        ],
+        "hint": "Cambios en plural: botigues (-gues), places (-ces), boniques (-ques).",
+        "es": "Estas tiendas y aquellas plazas son muy bonitas."
+      },
+      {
+        "id": "a1-u03-d3",
+        "audioText": "Tinc un dubte sobre el compte del restaurant.",
+        "accepted": [
+          "Tinc un dubte sobre el compte del restaurant",
+          "Tinc un dubte sobre el compte del restaurant."
+        ],
+        "hint": "'dubte' y 'compte' son masculinos en catalán.",
+        "es": "Tengo una duda sobre la cuenta del restaurante."
+      },
+      {
+        "id": "a1-u03-d4",
+        "audioText": "Al juliol fa molta calor a les platges.",
+        "accepted": [
+          "Al juliol fa molta calor a les platges",
+          "Al juliol fa molta calor a les platges."
+        ],
+        "hint": "'molta calor' (femenino) y 'platges' (-ja → -ges).",
+        "es": "En julio hace mucho calor en las playas."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a1-u03-rt1",
+        "es": "Mi barrio es muy tranquilo y tiene muchas plazas.",
+        "accepted": [
+          "El meu barri és molt tranquil i té moltes places.",
+          "El meu barri és molt tranquil i té moltes places"
+        ],
+        "hint": "Artículo obligatorio en 'El meu barri' y plural 'places'.",
+        "speak": "El meu barri és molt tranquil i té moltes places."
+      },
+      {
+        "id": "a1-u03-rt2",
+        "es": "Nuestros vecinos son muy amables.",
+        "accepted": [
+          "Els nostres veïns són molt amables.",
+          "Els nostres veïns són molt amables"
+        ],
+        "hint": "'Els nostres veïns' (con diéresis y -ns).",
+        "speak": "Els nostres veïns són molt amables."
+      },
+      {
+        "id": "a1-u03-rt3",
+        "es": "Tengo una duda sobre estos ejercicios.",
+        "accepted": [
+          "Tinc un dubte sobre aquests exercicis.",
+          "Tinc un dubte sobre aquests exercicis"
+        ],
+        "hint": "'un dubte' (masculino) + 'aquests'.",
+        "speak": "Tinc un dubte sobre aquests exercicis."
+      },
+      {
+        "id": "a1-u03-rt4",
+        "es": "¡Qué calor hace hoy en esta calle!",
+        "accepted": [
+          "Quina calor que fa avui en aquest carrer!",
+          "Quina calor fa avui en aquest carrer!",
+          "Quina calor que fa avui en aquest carrer"
+        ],
+        "hint": "'Quina calor' (femenino) + 'en aquest carrer' (masculino).",
+        "speak": "Quina calor que fa avui en aquest carrer!"
+      },
+      {
+        "id": "a1-u03-rt5",
+        "es": "¿Dónde están tus llaves? Están en tu mochila nueva.",
+        "accepted": [
+          "On són les teves claus? Són a la teva motxilla nova.",
+          "On són les teves claus? Són dins la teva motxilla nova."
+        ],
+        "hint": "'les teves claus' y 'la teva motxilla nova'.",
+        "speak": "On són les teves claus? Són a la teva motxilla nova."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Hola Nil! Com va la recerca de pis? Heu vist aquests pisos de Sants?",
+        "es": "¡Hola Nil! ¿Cómo va la búsqueda de piso? ¿Habéis visto estos pisos de Sants?",
+        "pron": "[ɔ́-lə níl! kɔ́m bá lə rə-sɛ́r-kə ðə pís? ɛ́w βíst ə-kɛ́ts pí-zuz də sáns?]"
+      },
+      {
+        "speaker": "Nil",
+        "gender": "m",
+        "text": "Sí! El que més ens agrada és en aquell carrer tranquil, a prop de l'estació.",
+        "es": "¡Sí! El que más nos gusta está en aquella calle tranquila, cerca de la estación.",
+        "pron": "[sí! əl kə méz ənz ə-ɣrá-ðə éz ən ə-kɛ́ʎ kə-ré trəŋ-kíl, ə prɔ́p də ləs-tə-sjó]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Quantes habitacions té? És gran?",
+        "es": "¿Cuántas habitaciones tiene? ¿Es grande?",
+        "pron": "[kwán-təz ə-βi-tə-sjóns té? éz ɣrán?]"
+      },
+      {
+        "speaker": "Nil",
+        "gender": "m",
+        "text": "Té dues habitacions àmplies, una cuina nova i un balcó molt assolellat.",
+        "es": "Tiene dos habitaciones amplias, una cocina nueva y un balcón muy soleado.",
+        "pron": "[té ðú-əz ə-βi-tə-sjónz ám-pljəs, u-nə kúj-nə nɔ́-βə i um bəl-kó mól ə-su-lə-ʎát]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Que bé! I el barri té bones botigues i places?",
+        "es": "¡Qué bien! ¿Y el barrio tiene buenas tiendas y plazas?",
+        "pron": "[kə βé! i əl βá-ri té βɔ́-nəz βu-tí-ɣəz i plá-səs?]"
+      },
+      {
+        "speaker": "Nil",
+        "gender": "m",
+        "text": "I tant! A més, els nostres amics viuen a dues cantonades i els autobusos passen molt sovint.",
+        "es": "¡Por supuesto! Además, nuestros amigos viven a dos esquinas y los autobuses pasan muy a menudo.",
+        "pron": "[i tán! ə més, əlz nɔ́s-trəz ə-mígz bí-wən ə ðú-əs kən-tu-ná-ðəz i əlz əw-tu-βú-zus pá-səm mól su-βín]"
+      }
+    ],
+    "shadowingTips": "En Shadowing escucha especialmente cómo suenan las terminaciones '-es' [əs] ('habitacions àmplies', 'botigues', 'places') y '-os' [us] ('pisos', 'autobusos') sin abrir las vocales átonas hacia 'a' u 'o' españolas. Practica describir tu propio piso o barrio usando 'el meu / la meva / el nostre'.",
+    "ai_prompts": {
+      "roleplay": "Actúa como agente inmobiliaria en Barcelona que me enseña dos pisos en Sants o Gràcia. Hagamos un diálogo de 6 turnos describiendo habitaciones, balcones, el barrio, los vecinos y las tiendas cercanas. Corrígeme en español si olvido el artículo en los posesivos, confundo el género de 'carrer/calor/dubte' o hago un plural en '-as'.",
+      "bilingual_quiz": "Hazme un reto rápido de 8 palabras donde me das un sustantivo catalán en singular con artículo (como 'la botiga', 'el pis', 'la platja', 'el veí', 'el carrer', 'la calor', 'el compte', 'l'habitació') y yo debo decir su plural y una frase corta con posesivo o demostrativo.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario: botiga, compte, dubte, calor, pis, habitació, clau, nou/nova, ample/ampla, barri, balcó, veïns. Pídeme frases sobre mi casa y mi barrio usando siempre demostrativos y posesivos con artículo."
+    }
+  }
+}

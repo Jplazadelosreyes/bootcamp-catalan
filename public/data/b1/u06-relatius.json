@@ -1,0 +1,833 @@
+{
+  "id": "b1-u06",
+  "level": "B1",
+  "cpnlEquivalence": "CPNL · Certificat Elemental (B1)",
+  "unitNumber": 6,
+  "title": "Oraciones de Relativo y Precisión Descriptiva",
+  "subtitle": "Que, què, qui, el qual / la qual, on y evitar errores con 'lo que' (el que / allò que)",
+  "estimatedMinutes": 35,
+  "objective": "Enlazar ideas y describir personas, objetos, lugares y conceptos con precisión en catalán usando que, què, qui, el qual / la qual y on, y erradicar el calco 'lo que' sustituyéndolo por el que o allò que.",
+  "theory": {
+    "summary": "El sistema de relativos catalán es uno de los puntos que más diferencia un nivel básico de un B1 real. Nunca se usa 'que' tras una preposición (para cosas se usa 'què' o 'el qual'; para personas, 'qui' o 'el qual'), 'on' sustituye a 'en donde / a donde' estático sin preposición, y el neutro español 'lo que' no existe: se traduce siempre por 'el que' o 'allò que'.",
+    "phoneticFocus": {
+      "title": "Contraste tónico y átono en los relativos",
+      "rule": "'que' sin preposición es átono y suena [kə] (vocal neutra). En cambio, 'què' tras preposición es tónico y lleva e abierta [kɛ́]. En 'el qual / la qual', la 'qu-' suena [kw] como en 'quatre', y en 'allò que', la 'ò' es abierta [ɔ́].",
+      "examples": [
+        {
+          "ca": "El pis que busco",
+          "pron": "[əl pís kə βús-ku]",
+          "es": "El piso que busco",
+          "note": "'que' átono se reduce por completo a [kə] y se apoya en el verbo siguiente.",
+          "speak": "El pis que busco"
+        },
+        {
+          "ca": "El tema de què parlem",
+          "pron": "[əl tɛ́-mə ðə kɛ́ pər-lɛ́m]",
+          "es": "El tema del que hablamos",
+          "note": "'què' lleva acento diacrítico y suena tónico con è abierta [kɛ́].",
+          "speak": "El tema de què parlem"
+        },
+        {
+          "ca": "La noia amb qui visc",
+          "pron": "[lə nɔ́-jə əm kí βísk]",
+          "es": "La chica con quien vivo",
+          "note": "La 'b' de 'amb' no se pronuncia ante consonante; 'qui' suena [kí].",
+          "speak": "La noia amb qui visc"
+        },
+        {
+          "ca": "El motiu pel qual marxo",
+          "pron": "[əl mu-tíw pəl kwál már-ʃu]",
+          "es": "El motivo por el cual me marcho",
+          "note": "'pel qual' contrae 'per + el' y pronuncia la 'u' de 'qual' como [w].",
+          "speak": "El motiu pel qual marxo"
+        },
+        {
+          "ca": "Allò que em vas dir",
+          "pron": "[ə-ʎɔ́ kəm báz dí]",
+          "es": "Aquello que me dijiste",
+          "note": "'allò' tiene ò abierta [ɔ́] y 'que em' se enlaza en una sola sílaba [kəm].",
+          "speak": "Allò que em vas dir"
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "b1-u06-t1",
+        "title": "Mapa de pronombres relativos en catalán",
+        "headers": ["Forma catalana", "Función / Uso", "Ejemplo", "Equivalente ES"],
+        "rows": [
+          {
+            "cells": ["que", "Sujeto u objeto directo (sin preposición)", "El llibre que llegeixo", "que"],
+            "pron": "[əl ʎí-βrə kə ʎə-ʒɛ́-ʃu]",
+            "es": "El libro que leo",
+            "speak": "El llibre que llegeixo és molt interessant."
+          },
+          {
+            "cells": ["prep. + què", "Cosa/concepto tras preposición simple (a, de, en, amb, per)", "El projecte en què treballo", "en (el) que"],
+            "pron": "[əl pru-ʒɛ́k-tə əŋ kɛ́ trə-βá-ʎu]",
+            "es": "El proyecto en el que trabajo",
+            "speak": "El projecte en què treballo acaba divendres."
+          },
+          {
+            "cells": ["prep. + qui", "Persona tras preposición (o sin antecedente: 'qui vulgui')", "El company amb qui dino", "con quien / con el que"],
+            "pron": "[əl kum-páɲ əm kí ðí-nu]",
+            "es": "El compañero con quien como",
+            "speak": "El company amb qui dino viu a Gràcia."
+          },
+          {
+            "cells": ["el qual / la qual / els quals / les quals", "Tras preposición compuesta, en explicativas o registro formal", "La reunió, la qual va durar poc", "el cual / la cual"],
+            "pron": "[lə rə-w-njó lə kwál bá ðu-rá pɔ́k]",
+            "es": "La reunión, la cual duró poco",
+            "speak": "La reunió, la qual va durar poc, va ser molt útil."
+          },
+          {
+            "cells": ["on (d'on, per on, cap on)", "Lugar (sin 'a' cuando es estático)", "El barri on visc", "donde / en el que"],
+            "pron": "[əl bá-ri ón βísk]",
+            "es": "El barrio donde vivo",
+            "speak": "El barri on visc té molt bon ambient."
+          }
+        ]
+      },
+      {
+        "id": "b1-u06-t2",
+        "title": "Cómo eliminar el castellanismo 'lo' neutro",
+        "headers": ["Error habitual (ES)", "Catalán correcto", "Regla práctica"],
+        "rows": [
+          {
+            "cells": ["*lo que vull", "el que vull / allò que vull", "Artículo 'el' o demostrativo 'allò' + que"],
+            "pron": "[əl kə βúʎ] / [ə-ʎɔ́ kə βúʎ]",
+            "es": "lo que quiero",
+            "speak": "El que vull és un pis amb balcó."
+          },
+          {
+            "cells": ["*lo millor / *lo pitjor", "el millor / el pitjor", "Superlativo con 'el', nunca 'lo'"],
+            "pron": "[əl mi-ʎó] / [əl pi-dʒó]",
+            "es": "lo mejor / lo peor",
+            "speak": "El millor del barri és la proximitat al metro."
+          },
+          {
+            "cells": ["*lo més important", "el més important / la cosa més important", "Adjetivo sustantivado con 'el' o sustantivo"],
+            "pron": "[əl méz im-pur-tán]",
+            "es": "lo más importante",
+            "speak": "El més important és signar el contracte avui."
+          },
+          {
+            "cells": ["*lo de sempre", "allò de sempre / el de sempre", "Referencia conocida con 'allò de' o 'el de'"],
+            "pron": "[ə-ʎɔ́ ðə sɛ́m-prə]",
+            "es": "lo de siempre",
+            "speak": "Ha passat allò de sempre amb el trànsit."
+          }
+        ]
+      },
+      {
+        "id": "b1-u06-t3",
+        "title": "Relativos con preposición: alternativa simple y formal",
+        "headers": ["Preposición", "Opción natural (cosas / personas)", "Opción con el qual / la qual"],
+        "rows": [
+          {
+            "cells": ["de", "de què / de qui", "del qual / de la qual / dels quals"],
+            "pron": "[də kɛ́] / [də kí] / [dəl kwál]",
+            "es": "del que / de quien",
+            "speak": "Aquest és l'informe del qual et vaig parlar."
+          },
+          {
+            "cells": ["en", "en què", "en el qual / en la qual"],
+            "pron": "[əŋ kɛ́] / [ən əl kwál]",
+            "es": "en el que / en la que",
+            "speak": "La sala en què fem la classe és molt lluminosa."
+          },
+          {
+            "cells": ["amb", "amb què / amb qui", "amb el qual / amb la qual"],
+            "pron": "[əm kɛ́] / [əm kí] / [əm əl kwál]",
+            "es": "con el que / con quien",
+            "speak": "L'eina amb què treballem és molt ràpida."
+          },
+          {
+            "cells": ["compuesta (sobre, sense, durant, entre)", "— (no admite 'què')", "sobre el qual / sense la qual / durant els quals"],
+            "pron": "[só-βrə əl kwál]",
+            "es": "sobre el cual / durante los cuales",
+            "speak": "Els mesos durant els quals vaig viure a Girona van ser genials."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "El pis que vam visitar ahir al Poblenou té molta llum natural.",
+        "es": "El piso que visitamos ayer en el Poblenou tiene mucha luz natural.",
+        "pron": "[əl pís kə βám bi-zi-tá ə-í əl pu-βlə-nɔ́w té mól-tə ʎúm nə-tu-rál]",
+        "context": "Vivienda",
+        "note": "'que' funciona como objeto directo sin preposición; es invariable para personas y cosas.",
+        "speak": "El pis que vam visitar ahir al Poblenou té molta llum natural."
+      },
+      {
+        "ca": "La noia amb qui comparteixo pis treballa a l'Hospital Clínic.",
+        "es": "La chica con la que comparto piso trabaja en el Hospital Clínic.",
+        "pron": "[lə nɔ́-jə əm kí kum-pər-tɛ́-ʃu pís trə-βá-ʎə ə lus-pi-tál klí-nik]",
+        "context": "Convivencia",
+        "note": "Para personas tras preposición, 'qui' es la forma más natural y ágil.",
+        "speak": "La noia amb qui comparteixo pis treballa a l'Hospital Clínic."
+      },
+      {
+        "ca": "Aquest és el curs de català de què et vaig parlar la setmana passada.",
+        "es": "Este es el curso de catalán del que te hablé la semana pasada.",
+        "pron": "[ə-kɛ́t éz əl kúrs də kə-tə-lá ðə kɛ́ ət bádʒ pər-lá lə səm-má-nə pə-sá-ðə]",
+        "context": "Estudios",
+        "note": "Nunca se dice '*del que et vaig parlar'; tras 'de' va 'què' o 'del qual'.",
+        "speak": "Aquest és el curs de català de què et vaig parlar la setmana passada."
+      },
+      {
+        "ca": "El que més m'agrada de Sants és el mercat i la vida de barri.",
+        "es": "Lo que más me gusta de Sants es el mercado y la vida de barrio.",
+        "pron": "[əl kə méz mə-ɣrá-ðə ðə sáns éz əl mər-kát i lə βí-ðə ðə bá-ri]",
+        "context": "Barcelona",
+        "note": "'El que' traduce 'lo que' de forma natural y correcta en catalán.",
+        "speak": "El que més m'agrada de Sants és el mercat i la vida de barri."
+      },
+      {
+        "ca": "No entenc allò que volies explicar al correu d'ahir.",
+        "es": "No entiendo aquello que querías explicar en el correo de ayer.",
+        "pron": "[nó ən-tɛ́ŋ ə-ʎɔ́ kə βu-lí-əz əs-pli-ká əl ku-rɛ́w ðə-í]",
+        "context": "Trabajo",
+        "note": "'Allò que' aporta un matiz más específico o distante, equivalente a 'aquello que'.",
+        "speak": "No entenc allò que volies explicar al correu d'ahir."
+      },
+      {
+        "ca": "La cafeteria on hem quedat és just davant de la boca de metro.",
+        "es": "La cafetería donde hemos quedado está justo delante de la boca de metro.",
+        "pron": "[lə kə-fə-tə-rí-ə ón ɛ́m kə-ðát éz ʒúst də-βán də lə βó-kə ðə mɛ́-tru]",
+        "context": "Quedar con amigos",
+        "note": "'on' no lleva preposición 'a' ni 'en' delante cuando indica ubicación estática.",
+        "speak": "La cafeteria on hem quedat és just davant de la boca de metro."
+      },
+      {
+        "ca": "El poble d'on ve la meva família és a prop de Tarragona.",
+        "es": "El pueblo de donde viene mi familia está cerca de Tarragona.",
+        "pron": "[əl pɔ́-βlə ðón bɛ́ lə mɛ́-βə fə-mí-ljə éz ə prɔ́p də tə-rə-ɣó-nə]",
+        "context": "Origen",
+        "note": "Con verbos de origen o dirección, 'on' sí admite preposiciones: d'on, cap on, per on, fins on.",
+        "speak": "El poble d'on ve la meva família és a prop de Tarragona."
+      },
+      {
+        "ca": "Hem revisat les condicions del contracte, les quals em semblen molt clares.",
+        "es": "Hemos revisado las condiciones del contrato, las cuales me parecen muy claras.",
+        "pron": "[ɛ́m rə-βi-zát ləs kun-di-sjónz ðəl kun-trák-tə ləs kwálz əm sɛ́m-bləm mól klá-rəs]",
+        "context": "Trámites",
+        "note": "En oraciones explicativas entre comas, 'el qual / les quals' aporta claridad y registro cuidado.",
+        "speak": "Hem revisat les condicions del contracte, les quals em semblen molt clares."
+      },
+      {
+        "ca": "El motiu pel qual canvio d'horari és que ara tinc classes a la tarda.",
+        "es": "El motivo por el cual cambio de horario es que ahora tengo clases por la tarde.",
+        "pron": "[əl mu-tíw pəl kwál kəm-bí-u ðu-rá-ri és kə á-rə tíŋ klá-səz ə lə tár-ðə]",
+        "context": "Oficina",
+        "note": "También es válido 'el motiu per què canvio d'horari', pero 'pel qual' evita confusiones con 'perquè'.",
+        "speak": "El motiu pel qual canvio d'horari és que ara tinc classes a la tarda."
+      },
+      {
+        "ca": "La taula sobre la qual hem deixat els papers és del despatx de direcció.",
+        "es": "La mesa sobre la cual hemos dejado los papeles es del despacho de dirección.",
+        "pron": "[lə táw-lə só-βrə lə kwál ɛ́m də-ʃát əls pə-pés éz ðəl dəs-pádʒ də ði-rək-sjó]",
+        "context": "Oficina",
+        "note": "Tras preposiciones tónicas o compuestas (sobre, sota, entre, durant, fins a), es obligatorio usar 'el qual / la qual'.",
+        "speak": "La taula sobre la qual hem deixat els papers és del despatx de direcció."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*Lo que necessito és una habitació més gran.",
+        "correct": "El que necessito és una habitació més gran.",
+        "explanation": "El artículo neutro 'lo' es un castellanismo que nunca se admite en catalán estándar. Sustitúyelo siempre por 'el que' o 'allò que'.",
+        "speak": "El que necessito és una habitació més gran."
+      },
+      {
+        "wrong": "*La companya amb que treballo és de Girona.",
+        "correct": "La companya amb qui treballo és de Girona.",
+        "explanation": "En catalán jamás puede ir 'que' átono después de una preposición. Para personas, usa 'qui' (o 'la qual').",
+        "speak": "La companya amb qui treballo és de Girona."
+      },
+      {
+        "wrong": "*El problema del que parlem avui és urgent.",
+        "correct": "El problema de què parlem avui és urgent. / El problema del qual parlem avui és urgent.",
+        "explanation": "La secuencia '*del que / *en el que / *amb el que' con antecedente expreso es incorrecta en catalán. Usa 'de què / en què / amb què' o 'del qual / en el qual / amb el qual'.",
+        "speak": "El problema de què parlem avui és urgent."
+      },
+      {
+        "wrong": "*L'edifici a on treballo té quatre plantes.",
+        "correct": "L'edifici on treballo té quatre plantes.",
+        "explanation": "Cuando no hay movimiento de dirección ni origen, 'on' ya incluye el valor de lugar ('en donde'). No pongas 'a' ni 'en' delante.",
+        "speak": "L'edifici on treballo té quatre plantes."
+      },
+      {
+        "wrong": "*Lo millor d'aquest barri és que és tranquil.",
+        "correct": "El millor d'aquest barri és que és tranquil.",
+        "explanation": "Delante de adjetivos sustantivados o superlativos ('millor', 'pitjor', 'més difícil'), usa el artículo 'el' o expresiones como 'la millor cosa'.",
+        "speak": "El millor d'aquest barri és que és tranquil."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "el que",
+        "pron": "[əl kə]",
+        "translation": "lo que",
+        "pos": "pron. rel.",
+        "example": "Fes el que creguis més convenient.",
+        "exampleEs": "Haz lo que creas más conveniente.",
+        "speak": "el que",
+        "speakExample": "Fes el que creguis més convenient."
+      },
+      {
+        "term": "allò que",
+        "pron": "[ə-ʎɔ́ kə]",
+        "translation": "aquello que / lo que",
+        "pos": "pron. rel.",
+        "example": "Recordo molt bé allò que ens van explicar.",
+        "exampleEs": "Recuerdo muy bien aquello que nos explicaron.",
+        "speak": "allò que",
+        "speakExample": "Recordo molt bé allò que ens van explicar."
+      },
+      {
+        "term": "en què",
+        "pron": "[əŋ kɛ́]",
+        "translation": "en el que / en la que",
+        "pos": "pron. rel.",
+        "example": "L'empresa en què treballo té seu a Barcelona.",
+        "exampleEs": "La empresa en la que trabajo tiene sede en Barcelona.",
+        "speak": "en què",
+        "speakExample": "L'empresa en què treballo té seu a Barcelona."
+      },
+      {
+        "term": "amb qui",
+        "pron": "[əm kí]",
+        "translation": "con quien / con el que (persona)",
+        "pos": "pron. rel.",
+        "example": "L'amic amb qui vaig sopar estudia arquitectura.",
+        "exampleEs": "El amigo con quien cené estudia arquitectura.",
+        "speak": "amb qui",
+        "speakExample": "L'amic amb qui vaig sopar estudia arquitectura."
+      },
+      {
+        "term": "el qual / la qual",
+        "pron": "[əl kwál] / [lə kwál]",
+        "translation": "el cual / la cual",
+        "pos": "pron. rel.",
+        "example": "Vam signar l'acord, el qual entra en vigor demà.",
+        "exampleEs": "Firmamos el acuerdo, el cual entra en vigor mañana.",
+        "speak": "el qual, la qual",
+        "speakExample": "Vam signar l'acord, el qual entra en vigor demà."
+      },
+      {
+        "term": "on",
+        "pron": "[ón]",
+        "translation": "donde",
+        "pos": "adv. rel.",
+        "example": "Aquesta és la plaça on fan el mercat cada dissabte.",
+        "exampleEs": "Esta es la plaza donde hacen el mercado cada sábado.",
+        "speak": "on",
+        "speakExample": "Aquesta és la plaça on fan el mercat cada dissabte."
+      },
+      {
+        "term": "d'on",
+        "pron": "[dón]",
+        "translation": "de donde",
+        "pos": "adv. rel.",
+        "example": "La ciutat d'on vinc té un clima molt sec.",
+        "exampleEs": "La ciudad de donde vengo tiene un clima muy seco.",
+        "speak": "d'on",
+        "speakExample": "La ciutat d'on vinc té un clima molt sec."
+      },
+      {
+        "term": "motiu",
+        "pron": "[mu-tíw]",
+        "translation": "motivo / razón",
+        "pos": "nom m.",
+        "example": "No sabem el motiu pel qual s'ha anul·lat el tren.",
+        "exampleEs": "No sabemos el motivo por el cual se ha anulado el tren.",
+        "speak": "motiu",
+        "speakExample": "No sabem el motiu pel qual s'ha anul·lat el tren."
+      },
+      {
+        "term": "lloguer",
+        "pron": "[ʎu-ɣɛ́]",
+        "translation": "alquiler",
+        "pos": "nom m.",
+        "example": "El lloguer que paguem inclou les despeses de comunitat.",
+        "exampleEs": "El alquiler que pagamos incluye los gastos de comunidad.",
+        "speak": "lloguer",
+        "speakExample": "El lloguer que paguem inclou les despeses de comunitat."
+      },
+      {
+        "term": "fiança",
+        "pron": "[fi-án-sə]",
+        "translation": "fianza",
+        "pos": "nom f.",
+        "example": "La fiança que demana l'agència és d'un mes.",
+        "exampleEs": "La fianza que pide la agencia es de un mes.",
+        "speak": "fiança",
+        "speakExample": "La fiança que demana l'agència és d'un mes."
+      },
+      {
+        "term": "veïnat",
+        "pron": "[bə-i-nát]",
+        "translation": "vecindario",
+        "pos": "nom m.",
+        "example": "És un veïnat tranquil on tothom es coneix.",
+        "exampleEs": "Es un vecindario tranquilo donde todo el mundo se conoce.",
+        "speak": "veïnat",
+        "speakExample": "És un veïnat tranquil on tothom es coneix."
+      },
+      {
+        "term": "propietari / propietària",
+        "pron": "[pru-pjə-tá-ri] / [pru-pjə-tá-rjə]",
+        "translation": "propietario / propietaria",
+        "pos": "nom m./f.",
+        "example": "La propietària amb qui vam parlar va ser molt amable.",
+        "exampleEs": "La propietaria con la que hablamos fue muy amable.",
+        "speak": "propietari, propietària",
+        "speakExample": "La propietària amb qui vam parlar va ser molt amable."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Un pis nou al Poblenou",
+    "context": "Búsqueda de vivienda · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Després de tres mesos mirant anuncis, per fi hem trobat el pis que buscàvem al Poblenou. El barri on viurem a partir del mes que ve és a deu minuts de la platja i té un veïnat molt actiu, ple de cafeteries i petits tallers. El millor de tot és que l'estació de metro és a només dos carrers.",
+        "es": "Después de tres meses mirando anuncios, por fin hemos encontrado el piso que buscábamos en el Poblenou. El barrio donde viviremos a partir del mes que viene está a diez minutos de la playa y tiene un vecindario muy activo, lleno de cafeterías y pequeños talleres. Lo mejor de todo es que la estación de metro está a solo dos calles.",
+        "speak": "Després de tres mesos mirant anuncis, per fi hem trobat el pis que buscàvem al Poblenou. El barri on viurem a partir del mes que ve és a deu minuts de la platja i té un veïnat molt actiu, ple de cafeteries i petits tallers. El millor de tot és que l'estació de metro és a només dos carrers."
+      },
+      {
+        "ca": "La propietària amb qui vam signar el contracte ens va explicar tots els detalls amb molta transparència. El lloguer no és barat, però les condicions de què vam parlar durant la visita s'han respectat al peu de la lletra. Fins i tot ens va deixar un armari antic, el qual encaixa perfectament al menjador.",
+        "es": "La propietaria con la que firmamos el contrato nos explicó todos los detalles con mucha transparencia. El alquiler no es barato, pero las condiciones de las que hablamos durante la visita se han respetado al pie de la letra. Incluso nos dejó un armario antiguo, el cual encaja perfectamente en el comedor.",
+        "speak": "La propietària amb qui vam signar el contracte ens va explicar tots els detalls amb molta transparència. El lloguer no és barat, però les condicions de què vam parlar durant la visita s'han respectat al peu de la lletra. Fins i tot ens va deixar un armari antic, el qual encaixa perfectament al menjador."
+      },
+      {
+        "ca": "El que ara ens il·lusiona més és organitzar el trasllat i muntar un racó tranquil en què puguem teletreballar sense soroll. El motiu pel qual vam decidir deixar el centre va ser precisament aquest: buscàvem un lloc amb més calma sense perdre la connexió amb la ciutat.",
+        "es": "Lo que ahora nos ilusiona más es organizar la mudanza y montar un rincón tranquilo en el que podamos teletrabajar sin ruido. El motivo por el cual decidimos dejar el centro fue precisamente este: buscábamos un lugar con más calma sin perder la conexión con la ciudad.",
+        "speak": "El que ara ens il·lusiona més és organitzar el trasllat i muntar un racó tranquil en què puguem teletreballar sense soroll. El motiu pel qual vam decidir deixar el centre va ser precisament aquest: buscàvem un lloc amb més calma sense perdre la connexió amb la ciutat."
+      }
+    ],
+    "glossary": [
+      { "word": "veïnat", "meaning": "vecindario", "note": "Lleva diéresis en la ï para separar el hiato ve-ï-nat." },
+      { "word": "propietària", "meaning": "propietaria / casera", "note": "La o átona suena [u] y la e átona suena [ə]: [pru-pjə-tá-rjə]." },
+      { "word": "de què", "meaning": "de las que / de que", "note": "Relativo tras preposición simple para referirse a cosas ('les condicions')." },
+      { "word": "el qual", "meaning": "el cual", "note": "Relativo en oración explicativa entre comas referido a 'armari antic'." },
+      { "word": "trasllat", "meaning": "mudanza / traslado", "note": "En Cataluña también es muy común decir 'canvi de pis'." },
+      { "word": "pel qual", "meaning": "por el cual", "note": "Contracción de 'per + el' + relativo 'qual'." }
+    ],
+    "comprehension": [
+      {
+        "id": "b1-u06-q1",
+        "question": "Quin avantatge destaca el text com 'el millor de tot' del nou pis?",
+        "options": [
+          "Que el lloguer és molt barat",
+          "Que l'estació de metro és a només dos carrers",
+          "Que té una terrassa davant del mar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Al final del primer párrafo dice: 'El millor de tot és que l'estació de metro és a només dos carrers.'"
+      },
+      {
+        "id": "b1-u06-q2",
+        "question": "Com va ser el tracte amb la propietària?",
+        "options": [
+          "Va canviar les condicions a última hora",
+          "No es va presentar a la visita",
+          "Va ser transparent i va respectar les condicions acordades"
+        ],
+        "correctIndex": 2,
+        "explanation": "El segundo párrafo explica que dio los detalles con transparencia y respetó las condiciones de las que habían hablado."
+      },
+      {
+        "id": "b1-u06-q3",
+        "question": "Per quin motiu van decidir deixar el centre?",
+        "options": [
+          "Perquè buscaven un lloc més tranquil per viure i teletreballar",
+          "Perquè l'empresa s'ha traslladat fora de Barcelona",
+          "Perquè volien compartir pis amb més gent"
+        ],
+        "correctIndex": 0,
+        "explanation": "El tercer párrafo indica: 'El motiu pel qual vam decidir deixar el centre va ser precisament aquest: buscàvem un lloc amb més calma'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "b1-u06-mp1",
+        "instruction": "Escucha la diferencia entre 'que' átono [kə] y 'què' tónico con e abierta [kɛ́]",
+        "pair": [
+          { "text": "el tema que tractem", "pron": "[əl tɛ́-mə kə trək-tɛ́m]", "meaning": "el tema que tratamos (sin preposición)", "speak": "el tema que tractem" },
+          { "text": "el tema de què parlem", "pron": "[əl tɛ́-mə ðə kɛ́ pər-lɛ́m]", "meaning": "el tema del que hablamos (con preposición)", "speak": "el tema de què parlem" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Sin preposición, 'que' es átono [kə]. Tras preposición, 'què' es tónico con è abierta [kɛ́] y lleva acento diacrítico."
+      },
+      {
+        "id": "b1-u06-mp2",
+        "instruction": "Distingue entre 'el que' (lo que) y 'en què' (en el que)",
+        "pair": [
+          { "text": "el que penses", "pron": "[əl kə pɛ́n-səs]", "meaning": "lo que piensas", "speak": "el que penses" },
+          { "text": "en què penses", "pron": "[əŋ kɛ́ pɛ́n-səs]", "meaning": "en qué piensas / en lo que piensas", "speak": "en què penses" }
+        ],
+        "targetIndex": 0,
+        "explanation": "'el que' lleva 'que' átono [kə] para sustituir al 'lo que' español; 'en què' marca la preposición seguida de 'què' tónico [kɛ́]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "b1-u06-c1",
+        "context": "Dos amigos hablan sobre un piso nuevo en el barrio de Sants.",
+        "lines": [
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "Ja has vist el pis ___ ens va ensenyar l'agència ahir?",
+            "answer": "que",
+            "accepted": ["que"],
+            "hint": "Relativo directo sin preposición"
+          },
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "Sí! El carrer ___ està situat és molt tranquil, gairebé no hi passen cotxes.",
+            "answer": "on",
+            "accepted": ["on"],
+            "hint": "Relativo de lugar estático (sin preposición delante)"
+          },
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "I la noia amb ___ compartirem la terrassa em va caure molt bé.",
+            "answer": "qui",
+            "accepted": ["qui", "la qual"],
+            "hint": "Relativo de persona después de preposición"
+          },
+          {
+            "speaker": "Jordi",
+            "gender": "m",
+            "text": "Totalment! ___ més em preocupa ara és pagar la fiança aquesta setmana.",
+            "answer": "El que",
+            "accepted": ["El que", "Allò que"],
+            "hint": "Equivalente catalán de 'Lo que' (nunca 'lo')"
+          }
+        ]
+      },
+      {
+        "id": "b1-u06-c2",
+        "context": "En la oficina comentan un informe y una reunión de proyecto.",
+        "lines": [
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Tens a mà l'informe de ___ vam parlar dimarts passat?",
+            "answer": "què",
+            "accepted": ["què"],
+            "hint": "Relativo tónico para cosas después de preposición 'de'"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "Sí, és l'arxiu en ___ vaig afegir les dades de facturació.",
+            "answer": "què",
+            "accepted": ["què"],
+            "hint": "Tras preposición simple 'en' referido a un objeto"
+          },
+          {
+            "speaker": "Núria",
+            "gender": "f",
+            "text": "Perfecte. El motiu pel ___ t'ho demano és que hem de presentar-lo demà.",
+            "answer": "qual",
+            "accepted": ["qual"],
+            "hint": "Forma masculina singular tras 'pel'"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "Cap problema, ara mateix t'envio ___ vaig preparar ahir a la tarda.",
+            "answer": "el que",
+            "accepted": ["el que", "allò que"],
+            "hint": "Equivalente de 'lo que'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "b1-u06-wt1",
+        "prompt": "Lo que más me gusta de Barcelona es el mar.",
+        "tiles": ["és el mar.", "m'agrada", "de Barcelona", "El que", "més"],
+        "answer": "El que més m'agrada de Barcelona és el mar.",
+        "speak": "El que més m'agrada de Barcelona és el mar."
+      },
+      {
+        "id": "b1-u06-wt2",
+        "prompt": "La compañera con quien trabajo vive en Gràcia.",
+        "tiles": ["treballo", "amb qui", "La companya", "viu a Gràcia."],
+        "answer": "La companya amb qui treballo viu a Gràcia.",
+        "speak": "La companya amb qui treballo viu a Gràcia."
+      },
+      {
+        "id": "b1-u06-wt3",
+        "prompt": "Este es el tema del que hablamos ayer.",
+        "tiles": ["parlar ahir.", "de què", "Aquest és", "vam", "el tema"],
+        "answer": "Aquest és el tema de què vam parlar ahir.",
+        "speak": "Aquest és el tema de què vam parlar ahir."
+      },
+      {
+        "id": "b1-u06-wt4",
+        "prompt": "El barrio donde vivimos tiene un buen mercado.",
+        "tiles": ["un bon mercat.", "on vivim", "El barri", "té"],
+        "answer": "El barri on vivim té un bon mercat.",
+        "speak": "El barri on vivim té un bon mercat."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "b1-u06-es1",
+        "sentence": "Lo que vull dir és que necessitem més temps.",
+        "wrongSegment": "Lo que",
+        "correction": "El que",
+        "accepted": ["El que", "Allò que"],
+        "explanation": "El catalán normativo no admite el neutro 'lo'; debe usarse 'El que' o 'Allò que'."
+      },
+      {
+        "id": "b1-u06-es2",
+        "sentence": "L'arquitecte amb que vam parlar era molt simpàtic.",
+        "wrongSegment": "amb que",
+        "correction": "amb qui",
+        "accepted": ["amb qui", "amb el qual"],
+        "explanation": "Después de preposición no se puede poner 'que' átono. Para personas se usa 'qui' (o 'el qual')."
+      },
+      {
+        "id": "b1-u06-es3",
+        "sentence": "Aquest és el projecte del que depèn el pressupost.",
+        "wrongSegment": "del que",
+        "correction": "de què",
+        "accepted": ["de què", "del qual"],
+        "explanation": "Con antecedente expreso ('el projecte'), no se usa 'del que'; debe decirse 'de què' o 'del qual'."
+      },
+      {
+        "id": "b1-u06-es4",
+        "sentence": "La biblioteca a on estudio tanca a les nou del vespre.",
+        "wrongSegment": "a on",
+        "correction": "on",
+        "accepted": ["on"],
+        "explanation": "Para ubicación estática, 'on' no lleva la preposición 'a' delante."
+      }
+    ],
+    "transform": [
+      {
+        "id": "b1-u06-tr1",
+        "instruction": "Une las dos frases usando 'amb qui'",
+        "source": "Tinc una amiga. Sempre vaig al cinema amb ella.",
+        "target": "Tinc una amiga amb qui sempre vaig al cinema.",
+        "accepted": [
+          "Tinc una amiga amb qui sempre vaig al cinema.",
+          "Tinc una amiga amb qui vaig sempre al cinema."
+        ],
+        "hint": "Sustituye 'amb ella' por 'amb qui' justo después de 'amiga'.",
+        "speak": "Tinc una amiga amb qui sempre vaig al cinema."
+      },
+      {
+        "id": "b1-u06-tr2",
+        "instruction": "Une las dos frases usando 'de què' o 'del qual'",
+        "source": "He perdut el document. Parlàvem d'aquest document.",
+        "target": "He perdut el document de què parlàvem.",
+        "accepted": [
+          "He perdut el document de què parlàvem.",
+          "He perdut el document del qual parlàvem."
+        ],
+        "hint": "Usa 'de què' o 'del qual' después de 'el document'.",
+        "speak": "He perdut el document de què parlàvem."
+      },
+      {
+        "id": "b1-u06-tr3",
+        "instruction": "Sustituye los dos castellanismos con 'lo' por catalán normativo",
+        "source": "Lo millor és explicar lo que penses.",
+        "target": "El millor és explicar el que penses.",
+        "accepted": [
+          "El millor és explicar el que penses.",
+          "El millor és explicar allò que penses."
+        ],
+        "hint": "Cambia ambos 'lo' por 'el' (o 'allò' en el segundo).",
+        "speak": "El millor és explicar el que penses."
+      },
+      {
+        "id": "b1-u06-tr4",
+        "instruction": "Une las dos frases usando el relativo compuesto 'durant el qual'",
+        "source": "Va ser un mes intens. Durant aquest mes vam aprendre molt.",
+        "target": "Va ser un mes intens durant el qual vam aprendre molt.",
+        "accepted": [
+          "Va ser un mes intens durant el qual vam aprendre molt.",
+          "Va ser un mes intens, durant el qual vam aprendre molt."
+        ],
+        "hint": "Tras 'durant' (preposición tónica), usa 'el qual'.",
+        "speak": "Va ser un mes intens durant el qual vam aprendre molt."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "b1-u06-d1",
+        "audioText": "El que necessito ara és descansar una mica.",
+        "accepted": [
+          "El que necessito ara és descansar una mica",
+          "El que necessito ara és descansar una mica."
+        ],
+        "hint": "Empieza con 'El que' (nunca 'lo que').",
+        "es": "Lo que necesito ahora es descansar un poco."
+      },
+      {
+        "id": "b1-u06-d2",
+        "audioText": "La noia amb qui visc és de Girona.",
+        "accepted": [
+          "La noia amb qui visc és de Girona",
+          "La noia amb qui visc és de Girona."
+        ],
+        "hint": "Recuerda 'amb qui' para personas.",
+        "es": "La chica con quien vivo es de Girona."
+      },
+      {
+        "id": "b1-u06-d3",
+        "audioText": "Aquest és el projecte en què treballem aquest mes.",
+        "accepted": [
+          "Aquest és el projecte en què treballem aquest mes",
+          "Aquest és el projecte en què treballem aquest mes."
+        ],
+        "hint": "'què' lleva acento grave porque va tras preposición.",
+        "es": "Este es el proyecto en el que trabajamos este mes."
+      },
+      {
+        "id": "b1-u06-d4",
+        "audioText": "El poble d'on vinc és molt a prop de la muntanya.",
+        "accepted": [
+          "El poble d'on vinc és molt a prop de la muntanya",
+          "El poble d'on vinc és molt a prop de la muntanya."
+        ],
+        "hint": "'de + on' se apostrofa siempre como 'd'on'.",
+        "es": "El pueblo de donde vengo está muy cerca de la montaña."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "b1-u06-rt1",
+        "es": "Lo que más valoro es la puntualidad.",
+        "accepted": [
+          "El que més valoro és la puntualitat.",
+          "Allò que més valoro és la puntualitat."
+        ],
+        "hint": "Usa 'El que' o 'Allò que'.",
+        "speak": "El que més valoro és la puntualitat."
+      },
+      {
+        "id": "b1-u06-rt2",
+        "es": "La persona con la que hablé ayer no está hoy.",
+        "accepted": [
+          "La persona amb qui vaig parlar ahir no hi és avui.",
+          "La persona amb la qual vaig parlar ahir no hi és avui.",
+          "La persona amb qui vaig parlar ahir avui no hi és."
+        ],
+        "hint": "Usa 'amb qui' (o 'amb la qual') y 'no hi és'.",
+        "speak": "La persona amb qui vaig parlar ahir no hi és avui."
+      },
+      {
+        "id": "b1-u06-rt3",
+        "es": "No sé el motivo por el cual han cambiado la fecha.",
+        "accepted": [
+          "No sé el motiu pel qual han canviat la data.",
+          "No sé el motiu per què han canviat la data."
+        ],
+        "hint": "motiu + pel qual (o per què) + data.",
+        "speak": "No sé el motiu pel qual han canviat la data."
+      },
+      {
+        "id": "b1-u06-rt4",
+        "es": "El restaurante donde cenamos el sábado era excelente.",
+        "accepted": [
+          "El restaurant on vam sopar dissabte era excel·lent.",
+          "El restaurant on vam sopar el dissabte era excel·lent."
+        ],
+        "hint": "'on' sin preposición y 'excel·lent' con ela geminada (l·l).",
+        "speak": "El restaurant on vam sopar dissabte era excel·lent."
+      },
+      {
+        "id": "b1-u06-rt5",
+        "es": "Este es el problema del que te quería hablar.",
+        "accepted": [
+          "Aquest és el problema de què et volia parlar.",
+          "Aquest és el problema del qual et volia parlar.",
+          "Aquest és el problema de què volia parlar-te."
+        ],
+        "hint": "Nunca '*del que'; usa 'de què' o 'del qual'.",
+        "speak": "Aquest és el problema de què et volia parlar."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "Hola, Jordi! Com va el pis nou on us heu mudat?",
+        "es": "¡Hola, Jordi! ¿Qué tal el piso nuevo al que os habéis mudado?",
+        "pron": "[ɔ́-lə ʒɔ́r-ði! kɔ́m bá əl pís nɔ́w ón uz ɛ́w mu-ðát?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Molt bé, estem encantats! El que més ens agrada és la llum que entra al matí.",
+        "es": "¡Muy bien, estamos encantados! Lo que más nos gusta es la luz que entra por la mañana.",
+        "pron": "[mól bé əs-tɛ́m əŋ-kən-táts! əl kə méz ənz ə-ɣrá-ðə éz lə ʎúm kə ɛ́n-trə əl mə-tí]"
+      },
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "I què tal la propietària amb qui vau fer el contracte?",
+        "es": "¿Y qué tal la propietaria con quien hicisteis el contrato?",
+        "pron": "[i kɛ́ tál lə pru-pjə-tá-rjə əm kí βáw fé əl kun-trák-tə?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "És molt correcta. Fins i tot va arreglar el forn, el qual no funcionava gaire bé.",
+        "es": "Es muy correcta. Incluso arregló el horno, el cual no funcionaba muy bien.",
+        "pron": "[éz mól ku-rɛ́k-tə. finz i tót bá ə-rə-glá əl fórn əl kwál nó fun-sju-ná-βə ɣáj-rə βé]"
+      },
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "Quina sort! El barri d'on veníeu era massa sorollós, oi?",
+        "es": "¡Qué suerte! El barrio de donde veníais era demasiado ruidoso, ¿verdad?",
+        "pron": "[kí-nə sɔ́rt! əl bá-ri ðón bə-ní-əw ɛ́-rə má-sə su-ru-ʎós ɔ́j?]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "Sí, exacte. Aquest va ser el motiu pel qual vam decidir marxar del centre.",
+        "es": "Sí, exacto. Ese fue el motivo por el cual decidimos marcharnos del centro.",
+        "pron": "[sí əg-zák-tə. ə-kɛ́t bá sé əl mu-tíw pəl kwál bám də-si-ðí mər-ʃá ðəl sɛ́n-trə]"
+      },
+      {
+        "speaker": "Marta",
+        "gender": "f",
+        "text": "Doncs el dia en què feu el sopar d'inauguració, aviseu-me!",
+        "es": "Pues el día en que hagáis la cena de inauguración, ¡avisadme!",
+        "pron": "[dɔ́ŋs əl dí-ə əŋ kɛ́ fɛ́w əl su-pá ði-nəw-ɣu-rə-sjó ə-βi-zɛ́w-mə!]"
+      },
+      {
+        "speaker": "Jordi",
+        "gender": "m",
+        "text": "I tant! Ets la primera persona a qui convidarem.",
+        "es": "¡Por supuesto! Eres la primera persona a quien invitaremos.",
+        "pron": "[i tán! éts lə pri-mɛ́-rə pər-só-nə ə kí kum-bi-ðə-rɛ́m]"
+      }
+    ],
+    "shadowingTips": "Fíjate en la música de los relativos al hacer shadowing: 'que' sin tilde se reduce casi a un susurro [kə] unido al verbo ('el que més' -> [əlkə més]), mientras que 'què' tras preposición ('en què', 'de què') y 'qui' ('amb qui', 'a qui') llevan golpe de voz claro.",
+    "ai_prompts": {
+      "roleplay": "Actúa como un agente inmobiliario de Barcelona (en catalán central natural de nivel B1). Estoy buscando piso en el Poblenou o en Sants y quiero describir lo que necesito, el barrio donde quiero vivir, la persona con quien compartiré piso y los motivos por los cuales me mudo. Hazme 6 preguntas abiertas y corrige brevemente en español si digo 'lo que', 'amb que', 'del que' o 'a on'.",
+      "bilingual_quiz": "Hazme un test rápido de 8 frases en español con oraciones de relativo (incluyendo 'lo que', 'con quien', 'del que', 'en el que', 'donde' y 'por el cual'). Dame una frase cada vez, espera mi traducción al catalán y explica la regla si cometo algún error.",
+      "spoken_glossary": "Practiquemos en voz alta estas piezas clave de relativos y vivienda: el que, allò que, en què, amb qui, el qual, on, d'on, motiu, lloguer, fiança, veïnat, propietària. Pídeme que forme una frase natural de Barcelona con cada una y corrígeme la pronunciación y la gramática."
+    }
+  }
+}

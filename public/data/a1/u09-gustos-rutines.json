@@ -1,0 +1,856 @@
+{
+  "id": "a1-u09",
+  "level": "A1",
+  "cpnlEquivalence": "CPNL · Nivell Inicial",
+  "unitNumber": 9,
+  "title": "Gustos (Agradar), Rutinas y Verbos Reflexivos",
+  "subtitle": "M'agrada / m'agraden, llevar-se, dutxar-se y adverbios de frecuencia",
+  "estimatedMinutes": 30,
+  "objective": "Expresar gustos y preferencias con el verbo agradar, describir la rutina diaria dominando los pronombres reflexivos (con y sin apóstrofe) y situar hábitos con los adverbios de frecuencia más naturales del catalán.",
+  "theory": {
+    "summary": "En catalán, 'gustar' es 'agradar' y concuerda con lo que gusta, no con la persona (m'agrada el cafè / m'agraden les tapes); además, para 'les gusta' se usa siempre 'els agrada' (nunca 'lis'). Para las rutinas, los verbos reflexivos usan 'em, et, es, ens, us, es' y se apostrofan en singular ante vocal o h (m'aixeco, s'adorm). Ojo con dos trampas clásicas: 'llevar-se' significa levantarse de la cama (no llevarse algo), y 'acostarse' es simplemente 'anar a dormir' (sin pronombre reflexivo).",
+    "phoneticFocus": {
+      "title": "Apóstrofes, consonantes mudas y sonidos de rutina en Barcelona",
+      "rule": "1) Los pronombres 'em, et, es' se funden en una sola sílaba al apostrofarse: m'agrada [mə-ɣrá-ðə], s'adorm [sə-ðɔ́rm]. 2) En 'dutxar-se' [du-tʃár-sə], 'tx' suena como 'ch' [tʃ] y la u es plena. 3) En 'sovint' [su-βín] (a menudo), la -o- inicial suena [u] y la -t final es muda. 4) En 'no m'agrada gens' [ʒɛ́ns], la g inicial suena sonora [ʒ] y la e es abierta [ɛ].",
+      "examples": [
+        {
+          "ca": "m'agrada / m'agraden",
+          "pron": "[mə-ɣrá-ðə] / [mə-ɣrá-ðən]",
+          "es": "me gusta / me gustan",
+          "note": "La g y la d entre vocales son muy suaves [ɣ] y [ð]; la única diferencia entre singular y plural es la -n final.",
+          "speak": "M'agrada molt Barcelona i m'agraden els seus mercats."
+        },
+        {
+          "ca": "em llevo / m'aixeco",
+          "pron": "[əm ʎɛ́-βu] / [mə-ʃɛ́-ku]",
+          "es": "me levanto (de la cama) / me levanto",
+          "note": "Ante consonante se escribe 'em'; ante vocal se apostrofa 'm''. Fíjate en la x de 'aixeco' [ʃ].",
+          "speak": "Cada dia em llevo a les set i m'aixeco de seguida."
+        },
+        {
+          "ca": "em dutxo / em vesteixo",
+          "pron": "[əm dú-tʃu] / [əm bəs-tɛ́-ʃu]",
+          "es": "me ducho / me visto",
+          "note": "'dutxar-se' lleva tx [tʃ]; 'vestir-se' es incoativo con -eix- [ɛ́ʃ].",
+          "speak": "Primer em dutxo amb aigua tèbia i després em vesteixo."
+        },
+        {
+          "ca": "sovint / gairebé sempre",
+          "pron": "[su-βín] / [gəj-rə-βé sɛ́m-prə]",
+          "es": "a menudo / casi siempre",
+          "note": "En 'sovint' la o átona suena [u] y la t final no se pronuncia en catalán central.",
+          "speak": "Sovint vaig al gimnàs i gairebé sempre sopo a casa."
+        },
+        {
+          "ca": "no m'agrada gens",
+          "pron": "[nó mə-ɣrá-ðə ʒɛ́ns]",
+          "es": "no me gusta nada",
+          "note": "'gens' (nada, en absoluto) sustituye a 'res' para grados o intensidad.",
+          "speak": "No m'agrada gens matinar els dilluns."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a1-u09-t1",
+        "title": "El verbo 'agradar' (gustar) y grados de preferencia",
+        "headers": ["Persona", "+ Singular / Infinitivo", "+ Plural", "Ejemplo real"],
+        "rows": [
+          {
+            "cells": ["(A mi)", "m'agrada", "m'agraden", "M'agrada la música / M'agraden els concerts."],
+            "pron": "[mə-ɣrá-ðə] / [mə-ɣrá-ðən]",
+            "es": "Me gusta / Me gustan",
+            "speak": "M'agrada la música i m'agraden els concerts."
+          },
+          {
+            "cells": ["(A tu)", "t'agrada", "t'agraden", "T'agrada cuinar? T'agraden les tapes?"],
+            "pron": "[tə-ɣrá-ðə] / [tə-ɣrá-ðən]",
+            "es": "Te gusta / Te gustan",
+            "speak": "T'agrada cuinar? T'agraden les tapes?"
+          },
+          {
+            "cells": ["(A ell/ella/vostè)", "li agrada", "li agraden", "Li agrada córrer / Li agraden les muntanyes."],
+            "pron": "[li ə-ɣrá-ðə] / [li ə-ɣrá-ðən]",
+            "es": "Le gusta / Le gustan (li nunca se apostrofa)",
+            "speak": "A la Marta li agrada córrer i li agraden les muntanyes."
+          },
+          {
+            "cells": ["(A nosaltres)", "ens agrada", "ens agraden", "Ens agrada Gràcia / Ens agraden les places."],
+            "pron": "[ənz ə-ɣrá-ðə] / [ənz ə-ɣrá-ðən]",
+            "es": "Nos gusta / Nos gustan",
+            "speak": "Ens agrada Gràcia i ens agraden les places tranquil·les."
+          },
+          {
+            "cells": ["(A vosaltres)", "us agrada", "us agraden", "Us agrada aquest bar? Us agraden les olives?"],
+            "pron": "[uz ə-ɣrá-ðə] / [uz ə-ɣrá-ðən]",
+            "es": "Os gusta / Os gustan",
+            "speak": "Us agrada aquest bar? Us agraden les olives?"
+          },
+          {
+            "cells": ["(A ells/elles)", "els agrada", "els agraden", "Els agrada viatjar / Els agraden els museus."],
+            "pron": "[əlz ə-ɣrá-ðə] / [əlz ə-ɣrá-ðən]",
+            "es": "Les gusta / Les gustan (siempre 'els')",
+            "speak": "Els agrada viatjar i els agraden els museus."
+          }
+        ]
+      },
+      {
+        "id": "a1-u09-t2",
+        "title": "Verbos reflexivos de rutina: llevar-se, aixecar-se y vestir-se",
+        "headers": ["Persona", "Ante consonante (llevar-se)", "Ante vocal (aixecar-se)", "Incoativo (vestir-se)"],
+        "rows": [
+          {
+            "cells": ["jo", "em llevo", "m'aixeco", "em vesteixo"],
+            "pron": "[əm ʎɛ́-βu] / [mə-ʃɛ́-ku] / [əm bəs-tɛ́-ʃu]",
+            "es": "me levanto / me visto",
+            "speak": "Jo em llevo, m'aixeco i em vesteixo."
+          },
+          {
+            "cells": ["tu", "et lleves", "t'aixeques", "et vesteixes"],
+            "pron": "[əd ʎɛ́-βəs] / [tə-ʃɛ́-kəs] / [əd bəs-tɛ́-ʃəs]",
+            "es": "te levantas / te vistes",
+            "speak": "Tu et lleves, t'aixeques i et vesteixes."
+          },
+          {
+            "cells": ["ell / ella", "es lleva", "s'aixeca", "es vesteix"],
+            "pron": "[əz ʎɛ́-βə] / [sə-ʃɛ́-kə] / [əz βəs-tɛ́ʃ]",
+            "es": "se levanta / se viste",
+            "speak": "Ella es lleva, s'aixeca i es vesteix."
+          },
+          {
+            "cells": ["nosaltres", "ens llevem", "ens aixequem", "ens vestim"],
+            "pron": "[ənz ʎə-βɛ́m] / [ənz ə-ʃə-kɛ́m] / [ənz βəs-tím]",
+            "es": "nos levantamos / nos vestimos",
+            "speak": "Nosaltres ens llevem, ens aixequem i ens vestim."
+          },
+          {
+            "cells": ["vosaltres", "us lleveu", "us aixequeu", "us vestiu"],
+            "pron": "[uz ʎə-βɛ́w] / [uz ə-ʃə-kɛ́w] / [uz βəs-tíw]",
+            "es": "os levantáis / os vestís",
+            "speak": "Vosaltres us lleveu, us aixequeu i us vestiu."
+          },
+          {
+            "cells": ["ells / elles", "es lleven", "s'aixequen", "es vesteixen"],
+            "pron": "[əz ʎɛ́-βən] / [sə-ʃɛ́-kən] / [əz βəs-tɛ́-ʃən]",
+            "es": "se levantan / se visten",
+            "speak": "Ells es lleven, s'aixequen i es vesteixen."
+          }
+        ]
+      },
+      {
+        "id": "a1-u09-t3",
+        "title": "Adverbios y expresiones de frecuencia (del 100% al 0%)",
+        "headers": ["Catalán", "Español", "Ejemplo"],
+        "rows": [
+          {
+            "cells": ["sempre / cada dia", "siempre / cada día", "Sempre esmorzo a casa."],
+            "pron": "[sɛ́m-prə] / [ká-ðə ðí-ə]",
+            "es": "100% de frecuencia",
+            "speak": "Sempre esmorzo a casa cada dia."
+          },
+          {
+            "cells": ["gairebé sempre / normalment", "casi siempre / normalmente", "Gairebé sempre vaig en metro."],
+            "pron": "[gəj-rə-βé sɛ́m-prə]",
+            "es": "85-90% de frecuencia",
+            "speak": "Gairebé sempre vaig a la feina en metro."
+          },
+          {
+            "cells": ["sovint / un cop per setmana", "a menudo / una vez por semana", "Sovint sopem fora un cop per setmana."],
+            "pron": "[su-βín] / [uŋ kɔ́p pər səm-má-nə]",
+            "es": "Frecuencia habitual ('cop' = vez)",
+            "speak": "Sovint vaig al cinema, un cop per setmana."
+          },
+          {
+            "cells": ["de vegades / a vegades", "a veces", "De vegades em llevo més tard."],
+            "pron": "[də βə-ɣá-ðəs]",
+            "es": "Frecuencia ocasional",
+            "speak": "De vegades em quedo a casa llegint."
+          },
+          {
+            "cells": ["gairebé mai / no ... mai", "casi nunca / nunca", "No vaig mai a dormir abans de les onze."],
+            "pron": "[gəj-rə-βé máj]",
+            "es": "0-5% de frecuencia",
+            "speak": "Gairebé mai no miro la televisió."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "M'agrada molt passejar per la Barceloneta al vespre.",
+        "es": "Me gusta mucho pasear por la Barceloneta al atardecer.",
+        "pron": "[mə-ɣrá-ðə mól pə-sə-ʒá pər lə βər-sə-lu-nɛ́-tə əl βɛ́s-prə]",
+        "context": "Gustos",
+        "note": "Con infinitivo, 'agradar' siempre va en singular ('m'agrada passejar').",
+        "speak": "M'agrada molt passejar per la Barceloneta al vespre."
+      },
+      {
+        "ca": "T'agraden les pel·lícules en versió original? — Sí, m'encanten!",
+        "es": "¿Te gustan las películas en versión original? — ¡Sí, me encantan!",
+        "pron": "[tə-ɣrá-ðən ləs pəl-lí-ku-ləz əm bər-sjó u-ri-ʒi-nál? — sí məŋ-kán-tən!]",
+        "context": "Ocio",
+        "note": "'pel·lícules' es plural, así que 't'agraden' y 'm'encanten' van en plural.",
+        "speak": "T'agraden les pel·lícules en versió original? Sí, m'encanten!"
+      },
+      {
+        "ca": "No m'agrada gens el cafè sense sucre. — A mi tampoc!",
+        "es": "No me gusta nada el café sin azúcar. — ¡A mí tampoco!",
+        "pron": "[nó mə-ɣrá-ðə ʒɛ́nz əl kə-fɛ́ sɛ́n-sə sú-krə. — ə mí təm-pɔ́k!]",
+        "context": "Cafetería",
+        "note": "Para coincidir con una frase negativa usa 'A mi tampoc!'; para contradecirla, 'A mi sí!'.",
+        "speak": "No m'agrada gens el cafè sense sucre. A mi tampoc!"
+      },
+      {
+        "ca": "Als meus veïns els agrada força la música clàssica.",
+        "es": "A mis vecinos les gusta bastante la música clásica.",
+        "pron": "[əlz mɛ́wz βə-ínz əlz ə-ɣrá-ðə fɔ́r-sə lə mú-zi-kə klá-si-kə]",
+        "context": "Vecindario",
+        "note": "Recuerda: 3.ª persona plural de complemento indirecto es siempre 'els' ('els agrada'), nunca 'lis'.",
+        "speak": "Als meus veïns els agrada força la música clàssica."
+      },
+      {
+        "ca": "Entre setmana em desperto a les set i em llevo cinc minuts després.",
+        "es": "Entre semana me despierto a las siete y me levanto cinco minutos después.",
+        "pron": "[ɛ́n-trə səm-má-nə əm dəs-pɛ́r-tu ə ləs sɛ́t i əm ʎɛ́-βu síŋ mi-núts dəs-prés]",
+        "context": "Rutina",
+        "note": "'llevar-se' significa levantarse de la cama, nunca 'llevarse' un objeto.",
+        "speak": "Entre setmana em desperto a les set i em llevo cinc minuts després."
+      },
+      {
+        "ca": "Em dutxo ràpid, em rento les dents i em vesteixo abans d'esmorzar.",
+        "es": "Me ducho rápido, me lavo los dientes y me visto antes de desayunar.",
+        "pron": "[əm dú-tʃu rá-pit əm rɛ́n-tu ləz ðɛ́nz i əm bəs-tɛ́-ʃu ə-βánz ðəz-mur-zá]",
+        "context": "Mañana",
+        "note": "Fíjate en dos detalles: 'les dents' (femenino plural en catalán) y 'em vesteixo' (incoativo).",
+        "speak": "Em dutxo ràpid, em rento les dents i em vesteixo abans d'esmorzar."
+      },
+      {
+        "ca": "El meu company de pis s'afaita cada dos dies i es pentina molta estona.",
+        "es": "Mi compañero de piso se afeita cada dos días y se peina mucho rato.",
+        "pron": "[əl mɛ́w kum-páɲ də pís sə-fáj-tə ká-ðə ðóz ðí-əz i əs pən-tí-nə mól-tə əs-tó-nə]",
+        "context": "Piso compartido",
+        "note": "'s'afaita' lleva apóstrofe ante vocal; 'es pentina' no lleva apóstrofe ante consonante.",
+        "speak": "El meu company de pis s'afaita cada dos dies i es pentina molta estona."
+      },
+      {
+        "ca": "Normalment vaig a dormir a les onze i m'adormo de seguida.",
+        "es": "Normalmente me acuesto a las once y me quedo dormido enseguida.",
+        "pron": "[nur-məl-mɛ́m bátʃ ə ður-mí ə ləz ón-zə i mə-ðɔ́r-mu ðə sə-ɣí-ðə]",
+        "context": "Noche",
+        "note": "'anar a dormir' NO es reflexivo, mientras que 'adormir-se' (quedarse dormido) SÍ lo es.",
+        "speak": "Normalment vaig a dormir a les onze i m'adormo de seguida."
+      },
+      {
+        "ca": "Sovint anem a córrer pel parc de la Ciutadella dos cops per setmana.",
+        "es": "A menudo vamos a correr por el parque de la Ciutadella dos veces por semana.",
+        "pron": "[su-βín ə-nɛ́m ə kó-rə pəl párk də lə siw-tə-ðɛ́-ʎə ðós kɔ́ps pər səm-má-nə]",
+        "context": "Deporte",
+        "note": "'dos cops per setmana' (o 'dues vegades per setmana'): 'cop' es muy idiomatico para contar veces.",
+        "speak": "Sovint anem a córrer pel parc de la Ciutadella dos cops per setmana."
+      },
+      {
+        "ca": "Els diumenges de vegades ens quedem al llit fins a les deu.",
+        "es": "Los domingos a veces nos quedamos en la cama hasta las diez.",
+        "pron": "[əlz ði-w-mɛ́n-ʒəz ðə βə-ɣá-ðəz ənz kə-ðɛ́m əl ʎít fínz ə ləz dɛ́w]",
+        "context": "Fin de semana",
+        "note": "'quedar-se' (permanecer en un lugar) sí es reflexivo, frente a 'quedar' (citarse con alguien).",
+        "speak": "Els diumenges de vegades ens quedem al llit fins a les deu."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "A ells lis agrada molt el pa amb tomàquet",
+        "correct": "A ells els agrada molt el pa amb tomàquet",
+        "explanation": "El pronombre 'lis' es incorrecto en catalán estándar. Para 3.ª persona plural usa siempre 'els' ('els agrada / els agraden').",
+        "speak": "A ells els agrada molt el pa amb tomàquet."
+      },
+      {
+        "wrong": "Em llevo el portàtil a l'oficina (falso amigo 'llevar-se')",
+        "correct": "M'emporto el portàtil a l'oficina",
+        "explanation": "¡Falso amigo clásico! 'llevar-se' significa levantarse de la cama. 'Llevarse algo consigo' es 'emportar-se' (o 'portar').",
+        "speak": "Em llevo a les set i m'emporto el portàtil a l'oficina."
+      },
+      {
+        "wrong": "Em vaig a dormir a les onze / Em rento els dents",
+        "correct": "Vaig a dormir a les onze / Em rento les dents",
+        "explanation": "'anar a dormir' no lleva pronombre reflexivo en catalán, y 'dent' es sustantivo femenino ('les dents').",
+        "speak": "Em rento les dents i vaig a dormir a les onze."
+      },
+      {
+        "wrong": "No m'agrada res aquest soroll / Me agrada la platja",
+        "correct": "No m'agrada gens aquest soroll / M'agrada la platja",
+        "explanation": "Para grado o intensidad ('nada en absoluto') usa 'gens', no 'res'. Y 'em' ante vocal se apostrofa siempre: 'm'agrada'.",
+        "speak": "No m'agrada gens aquest soroll, però m'agrada la platja."
+      },
+      {
+        "wrong": "L'agrada molt la ciutat (apostrofar 'li')",
+        "correct": "Li agrada molt la ciutat",
+        "explanation": "El pronombre 'li' NUNCA se apostrofa delante de vocal. Escribe siempre 'li agrada', 'li encanta', 'li interessa'.",
+        "speak": "A la Laura li agrada molt la ciutat."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "agradar",
+        "pron": "[ə-ɣrə-ðá]",
+        "translation": "gustar",
+        "pos": "verb",
+        "example": "Ens agrada molt aquest barri.",
+        "exampleEs": "Nos gusta mucho este barrio.",
+        "speak": "agradar",
+        "speakExample": "Ens agrada molt aquest barri."
+      },
+      {
+        "term": "llevar-se",
+        "pron": "[ʎə-βár-sə]",
+        "translation": "levantarse (de la cama)",
+        "pos": "verb pron.",
+        "example": "De dilluns a divendres em llevo a dos quarts de set.",
+        "exampleEs": "De lunes a viernes me levanto a las seis y media.",
+        "speak": "llevar-se",
+        "speakExample": "De dilluns a divendres em llevo a dos quarts de set."
+      },
+      {
+        "term": "despertar-se",
+        "pron": "[dəs-pər-tár-sə]",
+        "translation": "despertarse",
+        "pos": "verb pron.",
+        "example": "Sempre em desperto abans que soni el despertador.",
+        "exampleEs": "Siempre me despierto antes de que suene el despertador.",
+        "speak": "despertar-se",
+        "speakExample": "Sempre em desperto abans que soni el despertador."
+      },
+      {
+        "term": "dutxar-se",
+        "pron": "[du-tʃár-sə]",
+        "translation": "ducharse",
+        "pos": "verb pron.",
+        "example": "Prefereixes dutxar-te al matí o a la nit?",
+        "exampleEs": "¿Prefieres ducharte por la mañana o por la noche?",
+        "speak": "dutxar-se",
+        "speakExample": "Prefereixes dutxar-te al matí o a la nit?"
+      },
+      {
+        "term": "vestir-se",
+        "pron": "[bəs-tír-sə]",
+        "translation": "vestirse (incoativo)",
+        "pos": "verb pron.",
+        "example": "Em vesteixo en cinc minuts i surto cap al metro.",
+        "exampleEs": "Me visto en cinco minutos y salgo hacia el metro.",
+        "speak": "vestir-se",
+        "speakExample": "Em vesteixo en cinc minuts i surto cap al metro."
+      },
+      {
+        "term": "rentar-se les dents",
+        "pron": "[rən-tár-sə ləz ðɛ́ns]",
+        "translation": "lavarse los dientes",
+        "pos": "expr.",
+        "example": "Després de cada àpat em rento les dents.",
+        "exampleEs": "Después de cada comida me lavo los dientes.",
+        "speak": "rentar-se les dents",
+        "speakExample": "Després de cada àpat em rento les dents."
+      },
+      {
+        "term": "anar a dormir",
+        "pron": "[ə-ná ə ður-mí]",
+        "translation": "acostarse / irse a dormir",
+        "pos": "expr.",
+        "example": "Avui tinc son i vaig a dormir d'hora.",
+        "exampleEs": "Hoy tengo sueño y me acuesto temprano.",
+        "speak": "anar a dormir",
+        "speakExample": "Avui tinc son i vaig a dormir d'hora."
+      },
+      {
+        "term": "adormir-se",
+        "pron": "[ə-ður-mír-sə]",
+        "translation": "quedarse dormido",
+        "pos": "verb pron.",
+        "example": "Quan llegeixo al llit, m'adormo molt ràpid.",
+        "exampleEs": "Cuando leo en la cama, me quedo dormido muy rápido.",
+        "speak": "adormir-se",
+        "speakExample": "Quan llegeixo al llit, m'adormo molt ràpid."
+      },
+      {
+        "term": "sovint",
+        "pron": "[su-βín]",
+        "translation": "a menudo",
+        "pos": "adv.",
+        "example": "Sovint sopo amb els companys de feina.",
+        "exampleEs": "A menudo ceno con los compañeros de trabajo.",
+        "speak": "sovint",
+        "speakExample": "Sovint sopo amb els companys de feina."
+      },
+      {
+        "term": "gairebé",
+        "pron": "[gəj-rə-βé]",
+        "translation": "casi",
+        "pos": "adv.",
+        "example": "Gairebé sempre arribo puntual a classe.",
+        "exampleEs": "Casi siempre llego puntual a clase.",
+        "speak": "gairebé",
+        "speakExample": "Gairebé sempre arribo puntual a classe."
+      },
+      {
+        "term": "de vegades",
+        "pron": "[də βə-ɣá-ðəs]",
+        "translation": "a veces",
+        "pos": "loc. adv.",
+        "example": "De vegades treballo des d'una cafeteria del barri.",
+        "exampleEs": "A veces trabajo desde una cafetería del barrio.",
+        "speak": "de vegades",
+        "speakExample": "De vegades treballo des d'una cafeteria del barri."
+      },
+      {
+        "term": "gens",
+        "pron": "[ʒɛ́ns]",
+        "translation": "nada (en absoluto, grado)",
+        "pos": "adv.",
+        "example": "No m'agrada gens el trànsit del centre.",
+        "exampleEs": "No me gusta nada el tráfico del centro.",
+        "speak": "gens",
+        "speakExample": "No m'agrada gens el trànsit del centre."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Dues rutines molt diferents al mateix pis",
+    "context": "Piso compartido en el barrio de Sants · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "La Berta i jo compartim un pis petit a Sants, però tenim horaris i gustos ben diferents. A mi m'agrada molt matinar: de dilluns a divendres em desperto a dos quarts de set, m'aixeco de seguida i em dutxo amb aigua freda. Després em vesteixo, esmorzo tranquil·la i em rento les dents abans de sortir cap al metro.",
+        "es": "Berta y yo compartimos un piso pequeño en Sants, pero tenemos horarios y gustos bien diferentes. A mí me gusta mucho madrugar: de lunes a viernes me despierto a las seis y media, me levanto enseguida y me ducho con agua fría. Después me visto, desayuno tranquila y me lavo los dientes antes de salir hacia el metro.",
+        "speak": "La Berta i jo compartim un pis petit a Sants, però tenim horaris i gustos ben diferents. A mi m'agrada molt matinar: de dilluns a divendres em desperto a dos quarts de set, m'aixeco de seguida i em dutxo amb aigua freda. Després em vesteixo, esmorzo tranquil·la i em rento les dents abans de sortir cap al metro."
+      },
+      {
+        "ca": "En canvi, a la Berta no li agrada gens llevar-se d'hora. Ella treballa de tarda i gairebé sempre es lleva cap a les nou. Li encanten les pel·lícules antigues i sovint es queda mirant cinema fins a mitjanit. Per això va a dormir molt tard i els matins necessita dos cafès ben carregats.",
+        "es": "En cambio, a Berta no le gusta nada levantarse temprano. Ella trabaja de tarde y casi siempre se levanta hacia las nueve. Le encantan las películas antiguas y a menudo se queda viendo cine hasta medianoche. Por eso se acuesta muy tarde y por las mañanas necesita dos cafés bien cargados.",
+        "speak": "En canvi, a la Berta no li agrada gens llevar-se d'hora. Ella treballa de tarda i gairebé sempre es lleva cap a les nou. Li encanten les pel·lícules antigues i sovint es queda mirant cinema fins a mitjanit. Per això va a dormir molt tard i els matins necessita dos cafès ben carregats."
+      },
+      {
+        "ca": "Tot i això, ens portem genial i coincidim sempre els caps de setmana. A totes dues ens agraden les excursions a Collserola i els mercats de barri. De vegades cuinem juntes diumenge al migdia i ens passem hores xerrant a la cuina abans de començar una altra setmana.",
+        "es": "A pesar de ello, nos llevamos genial y coincidimos siempre los fines de semana. A las dos nos gustan las excursiones a Collserola y los mercados de barrio. A veces cocinamos juntas el domingo al mediodía y nos pasamos horas charlando en la cocina antes de empezar otra semana.",
+        "speak": "Tot i això, ens portem genial i coincidim sempre els caps de setmana. A totes dues ens agraden les excursions a Collserola i els mercats de barri. De vegades cuinem juntes diumenge al migdia i ens passem hores xerrant a la cuina abans de començar una altra setmana."
+      }
+    ],
+    "glossary": [
+      { "word": "matinar", "meaning": "madrugar", "note": "Verbo muy frecuente en catalán (derivado de 'matí')." },
+      { "word": "de seguida", "meaning": "enseguida / inmediatamente", "note": "Se escribe siempre en dos palabras en catalán." },
+      { "word": "en canvi", "meaning": "en cambio", "note": "Conector muy útil para contrastar dos hábitos o preferencias." },
+      { "word": "mitjanit", "meaning": "medianoche", "note": "Se escribe en una sola palabra (igual que 'migdia')." },
+      { "word": "tot i això", "meaning": "a pesar de eso / aun así", "note": "Conector concesivo cotidiano de uso constante." },
+      { "word": "xerrant", "meaning": "charlando", "note": "Gerundio de 'xerrar' (charlar amigablemente, con x inicial [ʃ])." }
+    ],
+    "comprehension": [
+      {
+        "id": "a1-u09-q1",
+        "question": "A quina hora es desperta la narradora de dilluns a divendres?",
+        "options": ["A les nou del matí", "A dos quarts de set", "A les set i mitja"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo dice: 'de dilluns a divendres em desperto a dos quarts de set' (6:30)."
+      },
+      {
+        "id": "a1-u09-q2",
+        "question": "Per què la Berta va a dormir molt tard sovint?",
+        "options": ["Perquè treballa fins a les dues de la matinada", "Perquè es queda mirant pel·lícules antigues fins a mitjanit", "Perquè fa esport a la nit"],
+        "correctIndex": 1,
+        "explanation": "En el segundo párrafo: 'Li encanten les pel·lícules antigues i sovint es queda mirant cinema fins a mitjanit'."
+      },
+      {
+        "id": "a1-u09-q3",
+        "question": "Què els agrada fer juntes els caps de setmana?",
+        "options": ["Anar d'excursió a Collserola, anar als mercats i de vegades cuinar juntes", "Anar al cinema de matinada", "Quedar-se al llit tot el diumenge"],
+        "correctIndex": 0,
+        "explanation": "El tercer párrafo dice: 'A totes dues ens agraden les excursions a Collserola i els mercats de barri. De vegades cuinem juntes'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a1-u09-mp1",
+        "instruction": "Escucha el contraste final entre 'm'agrada' (singular) y 'm'agraden' (plural)",
+        "pair": [
+          { "text": "m'agrada", "pron": "[mə-ɣrá-ðə]", "meaning": "me gusta (singular)", "speak": "M'agrada aquest bar" },
+          { "text": "m'agraden", "pron": "[mə-ɣrá-ðən]", "meaning": "me gustan (plural)", "speak": "M'agraden aquests bars" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Ambas terminan con vocal neutra [ə]; la clave auditiva es detectar la -n final del plural."
+      },
+      {
+        "id": "a1-u09-mp2",
+        "instruction": "Escucha la diferencia entre 'gens' (nada en absoluto) y 'gent' (gente)",
+        "pair": [
+          { "text": "gens", "pron": "[ʒɛ́ns]", "meaning": "nada (grado)", "speak": "No m'agrada gens" },
+          { "text": "gent", "pron": "[ʒɛ́n]", "meaning": "gente", "speak": "Hi ha molta gent" }
+        ],
+        "targetIndex": 0,
+        "explanation": "En Barcelona la -t de 'gent' suele ser muda [ʒɛ́n], mientras que la -s final de 'gens' suena nítida [ʒɛ́ns]."
+      },
+      {
+        "id": "a1-u09-mp3",
+        "instruction": "Escucha la x [ʃ] de 'm'aixeco' frente a la tx [tʃ] de 'em dutxo'",
+        "pair": [
+          { "text": "m'aixeco", "pron": "[mə-ʃɛ́-ku]", "meaning": "me levanto", "speak": "M'aixeco d'hora" },
+          { "text": "em dutxo", "pron": "[əm dú-tʃu]", "meaning": "me ducho", "speak": "Em dutxo ara" }
+        ],
+        "targetIndex": 1,
+        "explanation": "'ix' produce fricativa continua [ʃ]; 'tx' produce africada explosiva [tʃ] como 'ch'."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a1-u09-c1",
+        "context": "Dos amigos charlan sobre sus mañanas entre semana.",
+        "lines": [
+          {
+            "speaker": "Clàudia",
+            "gender": "f",
+            "text": "Tu a quina hora et ___ normalment entre setmana?",
+            "answer": "lleves",
+            "accepted": ["lleves", "despertes"],
+            "hint": "Verbo reflexivo 'llevar-se' en 2.ª persona singular (tu)"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "Jo ___ llevo a les set, em dutxo i em vesteixo molt ràpid.",
+            "answer": "em",
+            "accepted": ["em"],
+            "hint": "Pronombre reflexivo de 1.ª persona ante consonante"
+          },
+          {
+            "speaker": "Clàudia",
+            "gender": "f",
+            "text": "Ostres, tan d'hora! A mi no m'agrada ___ matinar.",
+            "answer": "gens",
+            "accepted": ["gens", "gaire"],
+            "hint": "Adverbio para 'nada en absoluto' (con g)"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "Ja, però jo ___ a dormir a dos quarts d'onze i m'adormo de seguida.",
+            "answer": "vaig",
+            "accepted": ["vaig"],
+            "hint": "'anar a dormir' en 1.ª persona singular (sin reflexivo)"
+          }
+        ]
+      },
+      {
+        "id": "a1-u09-c2",
+        "context": "Hablando de gustos culturales en un café de Gràcia.",
+        "lines": [
+          {
+            "speaker": "Joan",
+            "gender": "m",
+            "text": "T'___ anar als concerts de música en directe?",
+            "answer": "agrada",
+            "accepted": ["agrada"],
+            "hint": "Con infinitivo, 'agradar' siempre va en singular"
+          },
+          {
+            "speaker": "Sílvia",
+            "gender": "f",
+            "text": "Sí, m'encanta! I també m'___ molt les exposicions de fotografia.",
+            "answer": "agraden",
+            "accepted": ["agraden", "encanten", "interessen"],
+            "hint": "'les exposicions' es plural → verbo en plural"
+          },
+          {
+            "speaker": "Joan",
+            "gender": "m",
+            "text": "Als meus amics del curs també ___ agrada molt el cinema català.",
+            "answer": "els",
+            "accepted": ["els"],
+            "hint": "Pronombre de 3.ª persona plural indirecto (nunca 'lis')"
+          },
+          {
+            "speaker": "Sílvia",
+            "gender": "f",
+            "text": "Doncs hi anem ___! Gairebé un cop cada quinze dies.",
+            "answer": "sovint",
+            "accepted": ["sovint"],
+            "hint": "Adverbio que significa 'a menudo'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a1-u09-wt1",
+        "prompt": "No me gusta nada levantarme temprano los lunes.",
+        "tiles": ["llevar-me d'hora", "No m'agrada", "els dilluns.", "gens"],
+        "answer": "No m'agrada gens llevar-me d'hora els dilluns.",
+        "speak": "No m'agrada gens llevar-me d'hora els dilluns."
+      },
+      {
+        "id": "a1-u09-wt2",
+        "prompt": "Cada mañana me ducho y me visto rápido.",
+        "tiles": ["em dutxo", "i em vesteixo", "Cada matí", "ràpid."],
+        "answer": "Cada matí em dutxo i em vesteixo ràpid.",
+        "speak": "Cada matí em dutxo i em vesteixo ràpid."
+      },
+      {
+        "id": "a1-u09-wt3",
+        "prompt": "A mis padres les gustan mucho los mercados.",
+        "tiles": ["els agraden", "Als meus", "molt", "pares", "els mercats."],
+        "answer": "Als meus pares els agraden molt els mercats.",
+        "speak": "Als meus pares els agraden molt els mercats."
+      },
+      {
+        "id": "a1-u09-wt4",
+        "prompt": "Casi siempre me acuesto a las once.",
+        "tiles": ["vaig", "sempre", "Gairebé", "a les onze.", "a dormir"],
+        "answer": "Gairebé sempre vaig a dormir a les onze.",
+        "speak": "Gairebé sempre vaig a dormir a les onze."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a1-u09-es1",
+        "sentence": "Als meus amics lis agrada molt passejar per la platja.",
+        "wrongSegment": "lis",
+        "correction": "els",
+        "accepted": ["els"],
+        "explanation": "El pronombre de complemento indirecto para 'ells/elles' es siempre 'els', nunca 'lis'."
+      },
+      {
+        "id": "a1-u09-es2",
+        "sentence": "A la Laura l'agrada molt el cafè amb llet.",
+        "wrongSegment": "l'agrada",
+        "correction": "li agrada",
+        "accepted": ["li agrada"],
+        "explanation": "El pronombre 'li' no se apostrofa nunca delante de vocal: se escribe siempre 'li agrada'."
+      },
+      {
+        "id": "a1-u09-es3",
+        "sentence": "Cada nit em vaig a dormir a les onze i mitja.",
+        "wrongSegment": "em vaig a dormir",
+        "correction": "vaig a dormir",
+        "accepted": ["vaig a dormir"],
+        "explanation": "En catalán 'anar a dormir' no es reflexivo: se dice directamente 'vaig a dormir'."
+      },
+      {
+        "id": "a1-u09-es4",
+        "sentence": "Després d'esmorzar sempre em rento els dents.",
+        "wrongSegment": "els dents",
+        "correction": "les dents",
+        "accepted": ["les dents"],
+        "explanation": "En catalán 'dent' es femenino ('la dent', 'les dents'), al contrario que en español."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a1-u09-tr1",
+        "instruction": "Pasa el objeto gustado a plural ('els concerts') y ajusta el verbo",
+        "source": "M'agrada molt el concert del barri.",
+        "target": "M'agraden molt els concerts del barri.",
+        "accepted": [
+          "M'agraden molt els concerts del barri.",
+          "M'agraden molt els concerts del barri"
+        ],
+        "hint": "m'agrada → m'agraden; el concert → els concerts",
+        "speak": "M'agraden molt els concerts del barri."
+      },
+      {
+        "id": "a1-u09-tr2",
+        "instruction": "Cambia la rutina de 'Jo' a 'Ell' (atención a los pronombres y al incoativo)",
+        "source": "Em desperto a les set, m'aixeco i em vesteixo ràpid.",
+        "target": "Es desperta a les set, s'aixeca i es vesteix ràpid.",
+        "accepted": [
+          "Es desperta a les set, s'aixeca i es vesteix ràpid.",
+          "Ell es desperta a les set, s'aixeca i es vesteix ràpid."
+        ],
+        "hint": "em → es; m' → s'; vesteixo → vesteix",
+        "speak": "Es desperta a les set, s'aixeca i es vesteix ràpid."
+      },
+      {
+        "id": "a1-u09-tr3",
+        "instruction": "Cambia el sujeto de 'A mi' a 'A nosaltres'",
+        "source": "A mi m'agrada cuinar i m'agraden els mercats de barri.",
+        "target": "A nosaltres ens agrada cuinar i ens agraden els mercats de barri.",
+        "accepted": [
+          "A nosaltres ens agrada cuinar i ens agraden els mercats de barri.",
+          "Ens agrada cuinar i ens agraden els mercats de barri."
+        ],
+        "hint": "m'agrada → ens agrada; m'agraden → ens agraden",
+        "speak": "A nosaltres ens agrada cuinar i ens agraden els mercats de barri."
+      },
+      {
+        "id": "a1-u09-tr4",
+        "instruction": "Reescribe en negativo fuerte usando 'no ... gens'",
+        "source": "M'agrada molt anar en metro a hora punta.",
+        "target": "No m'agrada gens anar en metro a hora punta.",
+        "accepted": [
+          "No m'agrada gens anar en metro a hora punta.",
+          "No m'agrada gens anar en metro a hora punta"
+        ],
+        "hint": "No m'agrada gens...",
+        "speak": "No m'agrada gens anar en metro a hora punta."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a1-u09-d1",
+        "audioText": "M'agrada molt caminar per Barcelona, però no m'agrada gens el trànsit.",
+        "accepted": [
+          "M'agrada molt caminar per Barcelona, però no m'agrada gens el trànsit.",
+          "M'agrada molt caminar per Barcelona, però no m'agrada gens el trànsit",
+          "M'agrada molt caminar per Barcelona però no m'agrada gens el trànsit"
+        ],
+        "hint": "Apóstrofe en 'M'agrada', acento grave en 'però' y 'trànsit'.",
+        "es": "Me gusta mucho caminar por Barcelona, pero no me gusta nada el tráfico."
+      },
+      {
+        "id": "a1-u09-d2",
+        "audioText": "Cada matí em llevo a les set, em dutxo i em vesteixo.",
+        "accepted": [
+          "Cada matí em llevo a les set, em dutxo i em vesteixo.",
+          "Cada matí em llevo a les set, em dutxo i em vesteixo"
+        ],
+        "hint": "'em llevo', 'em dutxo' (tx) y 'em vesteixo' (incoativo).",
+        "es": "Cada mañana me levanto a las siete, me ducho y me visto."
+      },
+      {
+        "id": "a1-u09-d3",
+        "audioText": "Sovint ens quedem a casa i mirem una pel·lícula.",
+        "accepted": [
+          "Sovint ens quedem a casa i mirem una pel·lícula.",
+          "Sovint ens quedem a casa i mirem una pel·lícula"
+        ],
+        "hint": "'Sovint' con t final muda y 'pel·lícula' con ela geminada l·l.",
+        "es": "A menudo nos quedamos en casa y vemos una película."
+      },
+      {
+        "id": "a1-u09-d4",
+        "audioText": "Gairebé sempre vaig a dormir a les onze i m'adormo de seguida.",
+        "accepted": [
+          "Gairebé sempre vaig a dormir a les onze i m'adormo de seguida.",
+          "Gairebé sempre vaig a dormir a les onze i m'adormo de seguida"
+        ],
+        "hint": "'Gairebé' (aguda con é), 'vaig a dormir' sin reflexivo, 'de seguida' separado.",
+        "es": "Casi siempre me acuesto a las once y me quedo dormido enseguida."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a1-u09-rt1",
+        "es": "Me gustan mucho las tapas, pero no me gusta nada el picante.",
+        "accepted": [
+          "M'agraden molt les tapes, però no m'agrada gens el picant.",
+          "M'agraden molt les tapes, però no m'agrada gens el picant"
+        ],
+        "hint": "M'agraden (plural) + no m'agrada gens.",
+        "speak": "M'agraden molt les tapes, però no m'agrada gens el picant."
+      },
+      {
+        "id": "a1-u09-rt2",
+        "es": "¿A qué hora te levantas entre semana? Yo me levanto a las siete.",
+        "accepted": [
+          "A quina hora et lleves entre setmana? Jo em llevo a les set.",
+          "A quina hora et lleves entre setmana? Em llevo a les set.",
+          "A quina hora t'aixeques entre setmana? Jo m'aixeco a les set."
+        ],
+        "hint": "llevar-se → et lleves / em llevo.",
+        "speak": "A quina hora et lleves entre setmana? Jo em llevo a les set."
+      },
+      {
+        "id": "a1-u09-rt3",
+        "es": "A mi hermana le encanta leer y a menudo va a la biblioteca.",
+        "accepted": [
+          "A la meva germana li encanta llegir i sovint va a la biblioteca.",
+          "A la meva germana li encanta llegir i va sovint a la biblioteca."
+        ],
+        "hint": "'li encanta' (sin apóstrofe) + 'sovint'.",
+        "speak": "A la meva germana li encanta llegir i sovint va a la biblioteca."
+      },
+      {
+        "id": "a1-u09-rt4",
+        "es": "Antes de acostarme me lavo los dientes y leo un rato.",
+        "accepted": [
+          "Abans d'anar a dormir em rento les dents i llegeixo una estona.",
+          "Abans d'anar a dormir em rento les dents i llegeixo una mica."
+        ],
+        "hint": "abans d'anar a dormir + em rento les dents.",
+        "speak": "Abans d'anar a dormir em rento les dents i llegeixo una estona."
+      },
+      {
+        "id": "a1-u09-rt5",
+        "es": "Casi nunca veo la televisión, pero a veces voy al cine.",
+        "accepted": [
+          "Gairebé mai no miro la televisió, però de vegades vaig al cinema.",
+          "Gairebé mai miro la televisió, però de vegades vaig al cinema.",
+          "Gairebé mai no miro la tele, però a vegades vaig al cinema."
+        ],
+        "hint": "Gairebé mai + de vegades / a vegades.",
+        "speak": "Gairebé mai no miro la televisió, però de vegades vaig al cinema."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "Ei, Dani! T'agrada matinar o et costa molt llevar-te d'hora?",
+        "es": "¡Oye, Dani! ¿Te gusta madrugar o te cuesta mucho levantarte temprano?",
+        "pron": "[ɛ́j ðá-ni! tə-ɣrá-ðə mə-ti-ná u ət kɔ́s-tə mól ʎə-βár-tə ðɔ́-rə?]"
+      },
+      {
+        "speaker": "Dani",
+        "gender": "m",
+        "text": "Buf, no m'agrada gens matinar! Em desperto a les set i em quedo cinc minuts més al llit.",
+        "es": "¡Uf, no me gusta nada madrugar! Me despierto a las siete y me quedo cinco minutos más en la cama.",
+        "pron": "[búf nó mə-ɣrá-ðə ʒɛ́nz mə-ti-ná! əm dəs-pɛ́r-tu ə ləs sɛ́t i əŋ kɛ́-ðu síŋ mi-núts méz əl ʎít]"
+      },
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "A mi tampoc! Però un cop m'aixeco i em dutxo, ja m'espavilo de seguida.",
+        "es": "¡A mí tampoco! Pero una vez me levanto y me ducho, ya me espabilo enseguida.",
+        "pron": "[ə mí təm-pɔ́k! pə-rɔ́ uŋ kɔ́p mə-ʃɛ́-ku i əm dú-tʃu ʒá məs-pə-βí-lu ðə sə-ɣí-ðə]"
+      },
+      {
+        "speaker": "Dani",
+        "gender": "m",
+        "text": "I què fas a la tarda quan surts de la feina? Vas sovint al gimnàs?",
+        "es": "¿Y qué haces por la tarde cuando sales del trabajo? ¿Vas a menudo al gimnasio?",
+        "pron": "[i kɛ́ fáz ə lə tár-ðə kwán súrts də lə fɛ́j-nə? báz su-βín əl ʒim-nás?]"
+      },
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "No gaire, la veritat. M'agraden molt més les passejades a l'aire lliure o anar a nedar dos cops per setmana.",
+        "es": "No mucho, la verdad. Me gustan mucho más los paseos al aire libre o ir a nadar dos veces por semana.",
+        "pron": "[nó ɣáj-rə lə βə-ri-tát. mə-ɣrá-ðəm mól méz ləs pə-sə-ʒá-ðəz ə láj-rə ʎíw-rə u ə-ná ə nə-ðá ðós kɔ́ps pər səm-má-nə]"
+      },
+      {
+        "speaker": "Dani",
+        "gender": "m",
+        "text": "A mi també m'encanta nedar! De vegades vaig a la piscina de la Barceloneta.",
+        "es": "¡A mí también me encanta nadar! A veces voy a la piscina de la Barceloneta.",
+        "pron": "[ə mí təm-bé məŋ-kán-tə nə-ðá! də βə-ɣá-ðəz βátʃ ə lə pi-sí-nə ðə lə βər-sə-lu-nɛ́-tə]"
+      },
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "Quina coincidència! I a la nit, a quina hora vas a dormir normalment?",
+        "es": "¡Qué coincidencia! Y por la noche, ¿a qué hora te acuestas normalmente?",
+        "pron": "[kí-nə ku-in-si-ðɛ́n-sjə! i ə lə nít ə kí-nə ɔ́-rə βáz ə ður-mí nur-məl-mɛ́n?]"
+      },
+      {
+        "speaker": "Dani",
+        "gender": "m",
+        "text": "Gairebé sempre a les onze. Em rento les dents, llegeixo deu minuts i m'adormo al moment.",
+        "es": "Casi siempre a las once. Me lavo los dientes, leo diez minutos y me quedo dormido al momento.",
+        "pron": "[gəj-rə-βé sɛ́m-prə ə ləz ón-zə. əm rɛ́n-tu ləz ðɛ́ns ʎə-ʒɛ́-ʃu ðɛ́w mi-núts i mə-ðɔ́r-mu əl mu-mɛ́n]"
+      }
+    ],
+    "shadowingTips": "Entrena el enlace suave de los pronombres reflexivos y de 'agradar' sin cortar la frase: 'm'agrada' suena como una sola palabra [mə-ɣrá-ðə], 'm'aixeco' [mə-ʃɛ́-ku], 'em dutxo' [əm dú-tʃu]. Practica también 'sovint' sin pronunciar la -t final y el contraste de género en 'em rento les dents'.",
+    "ai_prompts": {
+      "roleplay": "Actúa como nuevo compañero de piso en Barcelona (barrio de Sants o Gràcia). Hablemos en catalán central durante 6-8 turnos para conocernos: pregunta por mis gustos (agradar/encantar), mis horarios de rutina (llevar-se, dutxar-se, anar a dormir) y frecuencia (sovint, de vegades, gairebé sempre). Corrige brevemente en español si digo 'em vaig a dormir', 'lis agrada' o confundo 'llevar-se'.",
+      "bilingual_quiz": "Hazme un quiz interactivo de 8 preguntas sobre gustos, verbos reflexivos y adverbios de frecuencia en catalán (por ejemplo: concordancia m'agrada/m'agraden, apóstrofes em/m', li sin apóstrofe, gens vs res, sovint, gairebé). Pídeme una frase o corrección por turno y dame feedback breve.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario de rutinas y gustos: agradar, llevar-se, despertar-se, dutxar-se, vestir-se, rentar-se les dents, anar a dormir, adormir-se, sovint, gairebé, de vegades, gens. Dime una palabra o adverbio en español cada vez para que yo cree una frase sobre mi día real en catalán."
+    }
+  }
+}

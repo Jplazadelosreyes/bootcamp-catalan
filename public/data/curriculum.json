@@ -1,0 +1,331 @@
+{
+  "courseId": "catala-m0-b1",
+  "title": "Curs Complet de Català — Edició Editorial",
+  "subtitle": "Estándar CPNL / MCER · Catalán Central (Barcelona) para Hispanohablantes",
+  "levels": [
+    {
+      "id": "M0",
+      "code": "M0",
+      "shortTitle": "Fonética Express",
+      "title": "Módulo 0 — Fonética del Catalán Central",
+      "cpnlLabel": "Base oral obligatoria",
+      "description": "Entrena el oído y la pronunciación real de Barcelona antes de memorizar gramática: vocal neutra [ə], abiertas/cerradas, sibilantes, geminada l·l y enlaces fonéticos.",
+      "status": "ready",
+      "units": [
+        {
+          "id": "m0-u01",
+          "number": 1,
+          "title": "El Sistema Vocálico: Vocal Neutra [ə] y Abiertas/Cerradas",
+          "subtitle": "Por qué el catalán de Barcelona tiene 8 sonidos vocálicos y cómo oírlos sin esfuerzo",
+          "file": "data/m0/u01-vocals-central.json",
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "m0-u02",
+          "number": 2,
+          "title": "Consonantes Clave, Sibilantes y la Geminada (l·l)",
+          "subtitle": "S sorda vs sonora, x/ix/tx/tg/tj, ny, ll vs l·l y ensordecimiento final",
+          "file": "data/m0/u02-consonants-sibilants.json",
+          "estimatedMinutes": 25
+        },
+        {
+          "id": "m0-u03",
+          "number": 3,
+          "title": "Acento Diacrítico, Diéresis y Ritmo Natural",
+          "subtitle": "Cómo leer en voz alta con fluidez: elisiones, enlaces y diacríticos esenciales",
+          "file": "data/m0/u03-accents-ritme.json",
+          "estimatedMinutes": 20
+        }
+      ]
+    },
+    {
+      "id": "A1",
+      "code": "A1",
+      "shortTitle": "Inicial",
+      "title": "Nivel A1 — Inicial (Supervivencia Real)",
+      "cpnlLabel": "CPNL · Nivell Inicial",
+      "description": "Cimientos completos para desenvolverte en Barcelona desde la primera semana: presentaciones, artículos con apóstrofe, presente, horas catalanas, compras y rutinas.",
+      "status": "ready",
+      "units": [
+        {
+          "id": "a1-u01",
+          "number": 1,
+          "title": "Saludos, Presentaciones y Ser vs. Estar (Básico)",
+          "subtitle": "Presentarte, decir de dónde eres, profesión y estados básicos",
+          "file": "data/a1/u01-salutacions-ser-estar.json",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "a1-u02",
+          "number": 2,
+          "title": "Artículos, Apóstrofes (l', d') y Contracciones",
+          "subtitle": "Dominar el, la, l', els, les y las fusiones del, al, pel desde el primer día",
+          "file": "data/a1/u02-articles-apostrof.json",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "a1-u03",
+          "number": 3,
+          "title": "Género, Plural, Demostrativos y Posesivos",
+          "subtitle": "Formación del femenino/plural (-es, -os), aquest/aquell y el meu/la meva",
+          "file": "data/a1/u03-genere-plural-possessius.json",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "a1-u04",
+          "number": 4,
+          "title": "Haver-hi (Hi ha) y Moverse por Barcelona",
+          "subtitle": "Describir barrios, pedir indicaciones, metro (TMB) y preposiciones de lugar",
+          "file": "data/a1/u04-haver-hi-ciutat.json",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "a1-u05",
+          "number": 5,
+          "title": "Números, Fechas y el Sistema Catalán de las Horas",
+          "subtitle": "Un quart de, dos quarts i cinc, dies de la setmana y quedar con gente",
+          "file": "data/a1/u05-nombres-hores.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "a1-u06",
+          "number": 6,
+          "title": "Presente de Indicativo Regular e Incoativos (-eix-)",
+          "subtitle": "Las 3 conjugaciones (-ar, -er/-re, -ir) y el patrón clave servir → serveixo",
+          "file": "data/a1/u06-present-regular.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "a1-u07",
+          "number": 7,
+          "title": "Verbos Irregulares Imprescindibles",
+          "subtitle": "Tenir, fer, anar, venir, dir, voler, poder y saber en el día a día",
+          "file": "data/a1/u07-verbs-irregulars.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "a1-u08",
+          "number": 8,
+          "title": "Al Forn, al Mercat i al Restaurant",
+          "subtitle": "Pedir con cortesía, comida cotidiana, precios y cantidades",
+          "file": "data/a1/u08-compres-restaurant.json",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "a1-u09",
+          "number": 9,
+          "title": "Gustos (Agradar), Rutinas y Verbos Reflexivos",
+          "subtitle": "M'agrada / m'agraden, llevar-se, dutxar-se y adverbios de frecuencia",
+          "file": "data/a1/u09-gustos-rutines.json",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "a1-u10",
+          "number": 10,
+          "title": "Preguntas, Negación Catalana y Repaso Integrador A1",
+          "subtitle": "Què/qui/on/quan/com/per què, no... pas/res/ningú/mai y consolidación A1",
+          "file": "data/a1/u10-preguntes-negacio-repas.json",
+          "estimatedMinutes": 35
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "code": "A2",
+      "shortTitle": "Bàsic",
+      "title": "Nivel A2 — Bàsic (Autonomía Cotidiana)",
+      "cpnlLabel": "CPNL · Certificat Bàsic (B1–B3)",
+      "description": "Temario oficial completo del Certificat de Nivell Bàsic: pasado perifrástico, perfecto, imperfecto, futuro, obligación, ser/estar avanzado y entrada gradual a los pronoms febles.",
+      "status": "ready",
+      "units": [
+        {
+          "id": "a2-u01",
+          "number": 1,
+          "title": "El Pasado Perifrástico (Vaig + Infinitiu)",
+          "subtitle": "Cómo contar lo que hiciste ayer sin usar el pasado simple del español",
+          "file": "data/a2/u01-passat-perifrastic.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "a2-u02",
+          "number": 2,
+          "title": "Pretérito Perfecto Compuesto y Participios",
+          "subtitle": "Avui he fet, aquesta setmana he anat y los participios irregulares clave",
+          "file": "data/a2/u02-perfet-participis.json",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "a2-u03",
+          "number": 3,
+          "title": "El Imperfecto y Contar Experiencias",
+          "subtitle": "Descripciones del pasado, hábitos antiguos y contraste con el perifrástico",
+          "file": "data/a2/u03-imperfet-experiencies.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "a2-u04",
+          "number": 4,
+          "title": "Futuro Simple y Planes Cercanos",
+          "subtitle": "Por qué en catalán no se abusa de 'vaig a + inf.' y cómo sonar natural al hacer planes",
+          "file": "data/a2/u04-futur-plans.json",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "a2-u05",
+          "number": 5,
+          "title": "Obligación y Necesidad (Haver de, Caldre)",
+          "subtitle": "Erradicar el castellanismo 'tenir que' y dominar cal / no cal / he de",
+          "file": "data/a2/u05-obligacio-caldre.json",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "a2-u06",
+          "number": 6,
+          "title": "Ser vs. Estar en Profundidad",
+          "subtitle": "Ubicación de lugares y personas (és a / està a), eventos y estados cambiantes",
+          "file": "data/a2/u06-ser-estar-avancat.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "a2-u07",
+          "number": 7,
+          "title": "Preposiciones Clave (a/en, per/per a) y Caída Preposicional",
+          "subtitle": "Evitar 'a + infinitiu' erróneo, distinguir per/per a y cuándo cae a/de/en ante que",
+          "file": "data/a2/u07-preposicions.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "a2-u08",
+          "number": 8,
+          "title": "Comparativos y Cuantificadores Catalanes",
+          "subtitle": "Força, gaire, gens, massa, prou, tan/tant y comparaciones naturales",
+          "file": "data/a2/u08-comparatius-quantificadors.json",
+          "estimatedMinutes": 30
+        },
+        {
+          "id": "a2-u09",
+          "number": 9,
+          "title": "Pronoms Febles I: Complemento Directo y 'En'",
+          "subtitle": "El, la, l', els, les para lo definido y el partitivo 'en' (en tinc dos)",
+          "file": "data/a2/u09-pronoms-febles-1.json",
+          "estimatedMinutes": 40
+        },
+        {
+          "id": "a2-u10",
+          "number": 10,
+          "title": "Pronoms Febles II: 'Hi' y el Neutro 'Ho'",
+          "subtitle": "Hi vaig, n'hi ha, no ho sé: las dos partículas que transforman tu catalán",
+          "file": "data/a2/u10-pronoms-febles-2.json",
+          "estimatedMinutes": 40
+        },
+        {
+          "id": "a2-u11",
+          "number": 11,
+          "title": "Vida Práctica: el CAP, Vivienda y Trámites",
+          "subtitle": "Pedir hora médica, explicar síntomas, alquiler de piso y gestiones cotidianas",
+          "file": "data/a2/u11-salut-habitatge-tramits.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "a2-u12",
+          "number": 12,
+          "title": "Imperativo, Cortesía y Repaso Integrador A2",
+          "subtitle": "Órdenes, consejos, prohibiciones (no + subjuntiu) y preparación Certificat Bàsic",
+          "file": "data/a2/u12-imperatiu-repas-a2.json",
+          "estimatedMinutes": 35
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "code": "B1",
+      "shortTitle": "Elemental",
+      "title": "Nivel B1 — Elemental (Usuario Independiente)",
+      "cpnlLabel": "CPNL · Certificat Elemental (E1–E3)",
+      "description": "Temario oficial del Certificat de Nivell Elemental: condicional, subjuntivo presente, pronoms febles combinados, relativos, conectores argumentativos y catalán laboral.",
+      "status": "ready",
+      "units": [
+        {
+          "id": "b1-u01",
+          "number": 1,
+          "title": "Contraste Completo de Pasados y Pluscuamperfecto",
+          "subtitle": "Narrar historias complejas articulando perifrástico, perfecto, imperfecto y havia fet",
+          "file": "data/b1/u01-contrast-passats.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "b1-u02",
+          "number": 2,
+          "title": "Condicional Simple: Hipótesis, Consejos y Cortesía",
+          "subtitle": "M'agradaria, podries, jo faria y peticiones profesionales naturales",
+          "file": "data/b1/u02-condicional.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "b1-u03",
+          "number": 3,
+          "title": "Subjuntivo Presente I: Deseos, Voluntad y Necesidad",
+          "subtitle": "Formación en -i (-i, -is, -i, -em, -eu, -in) tras vull que, cal que, espero que",
+          "file": "data/b1/u03-subjuntiu-1.json",
+          "estimatedMinutes": 40
+        },
+        {
+          "id": "b1-u04",
+          "number": 4,
+          "title": "Subjuntivo Presente II: Dudas, Valoraciones y Futuro",
+          "subtitle": "No crec que, és important que, quan arribis y condicionales temporales",
+          "file": "data/b1/u04-subjuntiu-2.json",
+          "estimatedMinutes": 40
+        },
+        {
+          "id": "b1-u05",
+          "number": 5,
+          "title": "Pronoms Febles III: Indirecto y Combinaciones Reales",
+          "subtitle": "Li / els y combinaciones de uso diario: m'ho, te'n, li ho, els ho, n'hi, se'n",
+          "file": "data/b1/u05-pronoms-febles-3.json",
+          "estimatedMinutes": 45
+        },
+        {
+          "id": "b1-u06",
+          "number": 6,
+          "title": "Oraciones de Relativo y Precisión Descriptiva",
+          "subtitle": "Que, què, qui, el qual / la qual, on y evitar errores con 'lo que' (el que / allò que)",
+          "file": "data/b1/u06-relatius.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "b1-u07",
+          "number": 7,
+          "title": "Conectores Lógicos y Argumentación",
+          "subtitle": "Doncs, per tant, tot i que, malgrat, mentre que, sinó y cohesión de opiniones",
+          "file": "data/b1/u07-connectors-argumentacio.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "b1-u08",
+          "number": 8,
+          "title": "Régimen Verbal y Falsos Amigos Avanzados",
+          "subtitle": "Adonar-se de, pensar en/a, somiar en, recordar-se de y limpieza de calcos",
+          "file": "data/b1/u08-regim-verbal-calcs.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "b1-u09",
+          "number": 9,
+          "title": "Catalán Profesional: Correos, Reuniones y Registros",
+          "subtitle": "Trato de vostè vs tu, saludos/despedidas formales y participación en equipo",
+          "file": "data/b1/u09-catala-professional.json",
+          "estimatedMinutes": 35
+        },
+        {
+          "id": "b1-u10",
+          "number": 10,
+          "title": "Fraseología Cotidiana y Repaso Integrador B1",
+          "subtitle": "Modismos reales de Cataluña (fer un cop d'ull, posar-se les piles, anar de bòlit) y cierre Elemental",
+          "file": "data/b1/u10-fraseologia-repas-b1.json",
+          "estimatedMinutes": 40
+        }
+      ]
+    }
+  ]
+}

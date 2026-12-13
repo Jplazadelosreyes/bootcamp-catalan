@@ -1,0 +1,840 @@
+{
+  "id": "a2-u06",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B2)",
+  "unitNumber": 6,
+  "title": "Ser vs. Estar en Profundidad",
+  "subtitle": "Ubicación de lugares y personas (és a / està a), eventos y estados cambiantes",
+  "estimatedMinutes": 35,
+  "objective": "Aplicar el reparto normativo IEC/CPNL de 'ser' y 'estar' para ubicar lugares fijos, objetos, eventos y personas, distinguir cualidades de estados temporales y utilizar el pronominal 'estar-se' con naturalidad.",
+  "theory": {
+    "summary": "La ubicación es la mayor diferencia entre el español y el catalán respecto a 'ser' y 'estar'. En catalán normativo (IEC/CPNL), los lugares fijos ('Barcelona és a Catalunya', 'El museu és a prop'), los eventos ('La reunió és a la sala 2') y la localización puntual ('On ets? Soc al metro!', 'La Marta no hi és') usan preferentemente 'ser'. En cambio, 'estar' se emplea para estados físicos o anímicos temporales ('Estic cansat', 'La sopa està freda') y cuando destacamos permanencia o duración en un lugar ('Estic a Barcelona des del gener', 'M'estic a casa dels pares').",
+    "phoneticFocus": {
+      "title": "Sonorización en 'és a' [éz ə] y diacríticos clave ('és', 'són' vs 'soc')",
+      "rule": "Las formas de 'ser' llevan vocal cerrada ('soc' [sók], 'ets' [éts], 'és' [és], 'som' [sóm], 'són' [són]). Cuando 'és' precede a la preposición 'a', la -s final se sonoriza a [z] y se funde con la vocal neutra: 'és a prop' [éz ə prɔ́p], 'és a Catalunya' [éz ə kə-tə-lú-ɲə]. Recuerda además la ortografía IEC vigente: 'és' y 'són' llevan acento diacrítico obligatorio, pero 'soc' (yo soy) se escribe sin tilde desde 2016.",
+      "examples": [
+        {
+          "ca": "és a Catalunya",
+          "pron": "[éz ə kə-tə-lú-ɲə]",
+          "es": "está en Cataluña",
+          "note": "Enlace sonoro [z] entre 'és' y 'a'; se usa 'ser' por ser un lugar fijo.",
+          "speak": "Barcelona és a Catalunya."
+        },
+        {
+          "ca": "són damunt la taula",
+          "pron": "[són də-mún lə táw-lə]",
+          "es": "están encima de la mesa",
+          "note": "'són' lleva o cerrada [ó] y diacrítico para diferenciarlo de 'son' (sueño, [sɔ́n]).",
+          "speak": "Les claus són damunt la taula."
+        },
+        {
+          "ca": "On ets? Soc al metro!",
+          "pron": "[ón éts? sók əl mɛ́-tru]",
+          "es": "¿Dónde estás? ¡Estoy en el metro!",
+          "note": "Localización puntual genuina en catalán; 'soc' va sin tilde.",
+          "speak": "On ets? Soc al metro!"
+        },
+        {
+          "ca": "estic esgotat",
+          "pron": "[əs-tík əz-ɣu-tát]",
+          "es": "estoy agotado",
+          "note": "La 'e' inicial átona de 'estic' y 'està' suena siempre neutra [ə].",
+          "speak": "Avui estic esgotat després de tanta feina."
+        },
+        {
+          "ca": "la reunió és a la sala dos",
+          "pron": "[lə rə-w-njó éz ə lə sá-lə ðós]",
+          "es": "la reunión es en la sala dos",
+          "note": "Los actos, citas y eventos siempre se ubican con 'ser'.",
+          "speak": "La reunió és a la sala dos."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u06-t1",
+        "title": "Ubicación en catalán normativo (IEC / CPNL): ¿'ser' o 'estar'?",
+        "headers": ["Qué ubicamos", "Verbo recomendado", "Ejemplo en Barcelona", "Equivalente español"],
+        "rows": [
+          {
+            "cells": ["Lugares fijos, edificios, calles, ciudades", "SER", "El Museu Picasso és al Born.", "El Museo Picasso está en el Born."],
+            "pron": "[əl mu-zɛ́w pi-ká-su éz əl bɔ́rn]",
+            "es": "El Museo Picasso está en el Born.",
+            "speak": "El Museu Picasso és al Born."
+          },
+          {
+            "cells": ["Eventos, reuniones, conciertos, clases", "SER", "La reunió és a la sala 2 a les deu.", "La reunión es en la sala 2 a las diez."],
+            "pron": "[lə rə-w-njó éz ə lə sá-lə ðós]",
+            "es": "La reunión es en la sala 2 a las diez.",
+            "speak": "La reunió és a la sala 2 a les deu."
+          },
+          {
+            "cells": ["Objetos y localización puntual de personas", "SER (muy genuino)", "On ets? Soc a casa! / La Paula no hi és.", "¿Dónde estás? ¡Estoy en casa! / Paula no está."],
+            "pron": "[ón éts? sók ə ká-zə]",
+            "es": "¿Dónde estás? ¡Estoy en casa! / Paula no está.",
+            "speak": "On ets? Soc a casa! La Paula no hi és."
+          },
+          {
+            "cells": ["Estancia con duración o permanencia", "ESTAR / ESTAR-SE", "Estic a l'oficina fins a les sis.", "Estoy en la oficina hasta las seis."],
+            "pron": "[əs-tík ə lu-fi-sí-nə fínz ə ləs sís]",
+            "es": "Estoy en la oficina hasta las seis.",
+            "speak": "Estic a l'oficina fins a les sis."
+          },
+          {
+            "cells": ["Alojarse o quedarse un tiempo en un sitio", "ESTAR-SE", "Aquesta setmana m'estic a casa dels pares.", "Esta semana me alojo / me quedo en casa de mis padres."],
+            "pron": "[məs-tík ə ká-zə ðəls pá-rəs]",
+            "es": "Esta semana me quedo en casa de mis padres.",
+            "speak": "Aquesta setmana m'estic a casa dels pares."
+          }
+        ]
+      },
+      {
+        "id": "a2-u06-t2",
+        "title": "Cualidades permanentes vs. estados temporales y matices clave",
+        "headers": ["Contraste", "Con SER", "Con ESTAR", "Diferencia de sentido"],
+        "rows": [
+          {
+            "cells": ["Identidad / estado de ánimo", "La Berta és molt simpàtica.", "La Berta està molt contenta avui.", "Rasgo estable vs. emoción del momento"],
+            "pron": "[éz mól sim-pá-ti-kə] / [əs-tá mól kun-tɛ́n-tə]",
+            "es": "Berta es muy simpática / Berta está muy contenta hoy",
+            "speak": "La Berta és molt simpàtica i avui està molt contenta."
+          },
+          {
+            "cells": ["Propiedad vs. cambio sufrido", "El gaspatxo és fred.", "El cafè està fred.", "Característica propia vs. se ha enfriado"],
+            "pron": "[əl ɣəs-pá-tʃu és frɛ́t] / [əs-tá frɛ́t]",
+            "es": "El gazpacho es frío / El café está frío",
+            "speak": "El gaspatxo és fred, però aquest cafè ja està fred."
+          },
+          {
+            "cells": ["Salud y cuerpo", "És una persona sana.", "Està refredat i esgotat.", "Condición habitual vs. estado físico pasajero"],
+            "pron": "[əs-tá rə-frə-ðát i əz-ɣu-tát]",
+            "es": "Es una persona sana / Está resfriado y agotado",
+            "speak": "Normalment és molt sa, però avui està refredat."
+          },
+          {
+            "cells": ["obert / tancat / ple / buit / lliure", "El forn ja és obert. / El metro és ple.", "El forn ja està obert. / El metro està ple.", "Con estos 5 adjetivos la normativa IEC acepta ambos; 'ser' suena muy tradicional."],
+            "pron": "[əl fórn ʒá éz u-βɛ́rt]",
+            "es": "La panadería ya está abierta / El metro está lleno",
+            "speak": "El forn ja és obert, però el bar encara està tancat."
+          }
+        ]
+      },
+      {
+        "id": "a2-u06-t3",
+        "title": "Conjugación rápida en presente de 'ser', 'estar' y 'estar-se'",
+        "headers": ["Persona", "ser", "estar", "estar-se (alojarse / quedarse)"],
+        "rows": [
+          {
+            "cells": ["jo", "soc (sin tilde)", "estic", "m'estic"],
+            "pron": "[sók] / [əs-tík] / [məs-tík]",
+            "es": "soy / estoy / me quedo",
+            "speak": "Soc al barri, però aquesta setmana m'estic a casa del meu germà."
+          },
+          {
+            "cells": ["tu", "ets", "estàs", "t'estàs"],
+            "pron": "[éts] / [əs-tás] / [təs-tás]",
+            "es": "eres / estás / te quedas",
+            "speak": "On ets ara? Et quedes o t'estàs una estona més?"
+          },
+          {
+            "cells": ["ell / ella / vostè", "és (con tilde)", "està", "s'està"],
+            "pron": "[és] / [əs-tá] / [səs-tá]",
+            "es": "es / está / se queda",
+            "speak": "La botiga és a la cantonada i la propietària s'està al pis de dalt."
+          },
+          {
+            "cells": ["nosaltres", "som", "estem", "ens estem"],
+            "pron": "[sóm] / [əs-tɛ́m] / [ənz əs-tɛ́m]",
+            "es": "somos / estamos / nos quedamos",
+            "speak": "Som a la porta del teatre i ens estem en un hotel a prop."
+          },
+          {
+            "cells": ["vosaltres", "sou", "esteu", "us esteu"],
+            "pron": "[sów] / [əs-tɛ́w] / [uz əs-tɛ́w]",
+            "es": "sois / estáis / os quedáis",
+            "speak": "On sou ara? Esteu preparats per sortir?"
+          },
+          {
+            "cells": ["ells / elles / vostès", "són (con tilde)", "estan", "s'estan"],
+            "pron": "[són] / [əs-tán] / [səs-tán]",
+            "es": "son / están / se quedan",
+            "speak": "Les oficines són al centre i ells estan molt contents amb el canvi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Barcelona és a la costa mediterrània i Girona és a una hora en tren.",
+        "es": "Barcelona está en la costa mediterránea y Girona está a una hora en tren.",
+        "pron": "[bər-sə-ló-nə éz ə lə kɔ́s-tə mə-ði-tə-rá-njə i ʒi-ró-nə éz ə u-nə ɔ́-rə ən trɛ́n]",
+        "context": "Geografía",
+        "note": "Todas las ciudades, países y lugares geográficos se ubican con 'ser'.",
+        "speak": "Barcelona és a la costa mediterrània i Girona és a una hora en tren."
+      },
+      {
+        "ca": "Disculpi, sap on és l'estació de metro més propera?",
+        "es": "Disculpe, ¿sabe dónde está la estación de metro más cercana?",
+        "pron": "[dis-kúl-pi sáp ón éz ləs-tə-sjó ðə mɛ́-tru més pru-pé-rə?]",
+        "context": "Pedir indicaciones",
+        "note": "Para preguntar dónde se encuentra un lugar fijo di siempre 'On és...?', nunca '*On està...?'.",
+        "speak": "Disculpi, sap on és l'estació de metro més propera?"
+      },
+      {
+        "ca": "La reunió d'equip és a la sala 2, just davant de recepció.",
+        "es": "La reunión de equipo es en la sala 2, justo delante de recepción.",
+        "pron": "[lə rə-w-njó ðə-kíp éz ə lə sá-lə ðós ʒúst də-βán də rə-səp-sjó]",
+        "context": "Oficina",
+        "note": "Los eventos y reuniones llevan 'ser' tanto para el lugar como para la hora.",
+        "speak": "La reunió d'equip és a la sala 2, just davant de recepció."
+      },
+      {
+        "ca": "On ets? Fa deu minuts que t'espero! — Perdona, ja soc a la cantonada!",
+        "es": "¿Dónde estás? ¡Hace diez minutos que te espero! — ¡Perdona, ya estoy en la esquina!",
+        "pron": "[ón éts? fá ðɛ́w mi-núts kə təs-pé-ru! — pər-ðó-nə ʒá sók ə lə kən-tu-ná-ðə]",
+        "context": "Llamada al quedar",
+        "note": "'On ets? Soc a...' es la fórmula más natural y genuina del catalán hablado.",
+        "speak": "On ets? Fa deu minuts que t'espero! Perdona, ja soc a la cantonada!"
+      },
+      {
+        "ca": "El director no hi és en aquest moment; és de viatge a Brussel·les.",
+        "es": "El director no está en este momento; está de viaje en Bruselas.",
+        "pron": "[əl ði-rək-tó nó j és ən ə-kɛ́t mu-mén; éz ðə βi-ád-ʒə ə βru-sɛ́l-ləs]",
+        "context": "Recepción / Teléfono",
+        "note": "'No hi és' = no está (presente aquí). Fíjate en la geminada de 'Brussel·les'.",
+        "speak": "El director no hi és en aquest moment; és de viatge a Brussel·les."
+      },
+      {
+        "ca": "Les claus del cotxe són damunt la taula de l'entrada.",
+        "es": "Las llaves del coche están encima de la mesa de la entrada.",
+        "pron": "[ləs kláwz ðəl kó-tʃə són də-mún lə táw-lə ðə lən-trá-ðə]",
+        "context": "Casa",
+        "note": "En catalán normativo, la localización simple de objetos utiliza 'són'.",
+        "speak": "Les claus del cotxe són damunt la taula de l'entrada."
+      },
+      {
+        "ca": "Avui estic una mica refredat i estic molt cansat, em quedaré a casa.",
+        "es": "Hoy estoy un poco resfriado y estoy muy cansado, me quedaré en casa.",
+        "pron": "[ə-βúj əs-tík u-nə mí-kə rə-frə-ðát i əs-tík mól kən-sát]",
+        "context": "Salud",
+        "note": "Estados físicos y de salud temporales requieren obligatoriamente 'estar'.",
+        "speak": "Avui estic una mica refredat i estic molt cansat, em quedaré a casa."
+      },
+      {
+        "ca": "Els meus cosins s'estan en un hotel del Raval fins diumenge.",
+        "es": "Mis primos se alojan / se quedan en un hotel del Raval hasta el domingo.",
+        "pron": "[əlz mɛ́ws ku-zíns səs-tán ən un u-tɛ́l dəl rə-βál fínz diw-mén-ʒə]",
+        "context": "Estancia / Turismo",
+        "note": "'estar-se' equivale a 'alojarse / permanecer' durante un período concreto.",
+        "speak": "Els meus cosins s'estan en un hotel del Raval fins diumenge."
+      },
+      {
+        "ca": "Aquest restaurant és molt tranquil entre setmana, però dissabte a la nit sempre és ple.",
+        "es": "Este restaurante es muy tranquilo entre semana, pero el sábado por la noche siempre está lleno.",
+        "pron": "[ə-kɛ́t rəs-təw-rán éz mól trəŋ-kíl ɛ́n-trə səm-má-nə pə-rɔ́ ði-sáp-tə ə lə nít sɛ́m-prə és plɛ́]",
+        "context": "Restauración",
+        "note": "Con 'ple/buit/obert/tancat' se admite 'és ple' (muy catalán) o 'està ple'.",
+        "speak": "Aquest restaurant és molt tranquil entre setmana, però dissabte a la nit sempre és ple."
+      },
+      {
+        "ca": "Estic a l'oficina des de les vuit del matí i encara no he acabat l'informe.",
+        "es": "Estoy en la oficina desde las ocho de la mañana y todavía no he acabado el informe.",
+        "pron": "[əs-tík ə lu-fi-sí-nə dɛ́z ðə ləz βújt dəl mə-tí]",
+        "context": "Trabajo",
+        "note": "Al subrayar duración ('des de les vuit'), 'estar' es la elección más natural.",
+        "speak": "Estic a l'oficina des de les vuit del matí i encara no he acabat l'informe."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Barcelona està a Catalunya i la Sagrada Família està a l'Eixample.",
+        "correct": "Barcelona és a Catalunya i la Sagrada Família és a l'Eixample.",
+        "explanation": "Los lugares geográficos, edificios y sitios fijos se ubican con 'ser' en catalán normativo (IEC/CPNL), nunca con 'estar'.",
+        "speak": "Barcelona és a Catalunya i la Sagrada Família és a l'Eixample."
+      },
+      {
+        "wrong": "Perdoni, on està el lavabo i on està la sala de reunions?",
+        "correct": "Perdoni, on és el lavabo i on és la sala de reunions?",
+        "explanation": "Para preguntar dónde se encuentra cualquier estancia o lugar físico usa siempre 'On és...?' / 'On són...?'.",
+        "speak": "Perdoni, on és el lavabo i on és la sala de reunions?"
+      },
+      {
+        "wrong": "Avui soc molt cansat i el meu company és refredat.",
+        "correct": "Avui estic molt cansat i el meu company està refredat.",
+        "explanation": "Cuidado con hipercorregir: los estados físicos, de salud y de ánimo temporales van SIEMPRE con 'estar'.",
+        "speak": "Avui estic molt cansat i el meu company està refredat."
+      },
+      {
+        "wrong": "Jo sóc de Xile, però ara són a Barcelona.",
+        "correct": "Jo soc de Xile, però ara soc a Barcelona.",
+        "explanation": "Dos claves: desde la reforma IEC de 2016, 'soc' (yo soy) se escribe SIN tilde, y para 'jo' es 'soc', no 'són' (que es 3.ª plural con diacrítico).",
+        "speak": "Jo soc de Xile, però ara soc a Barcelona."
+      },
+      {
+        "wrong": "El sopar d'empresa està al restaurant del carrer de Balmes.",
+        "correct": "El sopar d'empresa és al restaurant del carrer de Balmes.",
+        "explanation": "Cualquier evento, cena, clase, examen o concierto lleva obligatoriamente 'ser' para indicar lugar y fecha.",
+        "speak": "El sopar d'empresa és al restaurant del carrer de Balmes."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "és a",
+        "pron": "[éz ə]",
+        "translation": "está en (lugares fijos y eventos)",
+        "pos": "expr.",
+        "example": "El Palau de la Música és al barri de Sant Pere.",
+        "exampleEs": "El Palau de la Música está en el barrio de Sant Pere.",
+        "speak": "és a",
+        "speakExample": "El Palau de la Música és al barri de Sant Pere."
+      },
+      {
+        "term": "on ets?",
+        "pron": "[ón éts?]",
+        "translation": "¿dónde estás? (localización puntual)",
+        "pos": "expr.",
+        "example": "On ets? Ja som tots dins del bar!",
+        "exampleEs": "¿Dónde estás? ¡Ya estamos todos dentro del bar!",
+        "speak": "on ets?",
+        "speakExample": "On ets? Ja som tots dins del bar!"
+      },
+      {
+        "term": "no hi és",
+        "pron": "[nó j és]",
+        "translation": "no está (aquí / presente)",
+        "pos": "expr.",
+        "example": "Avui la doctora Serra no hi és, torna demà.",
+        "exampleEs": "Hoy la doctora Serra no está, vuelve mañana.",
+        "speak": "no hi és",
+        "speakExample": "Avui la doctora Serra no hi és, torna demà."
+      },
+      {
+        "term": "a prop de",
+        "pron": "[ə prɔ́p də]",
+        "translation": "cerca de",
+        "pos": "loc. prep.",
+        "example": "El CAP és molt a prop de la parada de metro.",
+        "exampleEs": "El ambulatorio está muy cerca de la parada de metro.",
+        "speak": "a prop de",
+        "speakExample": "El CAP és molt a prop de la parada de metro."
+      },
+      {
+        "term": "lluny de",
+        "pron": "[ʎúɲ də]",
+        "translation": "lejos de",
+        "pos": "loc. prep.",
+        "example": "L'aeroport del Prat no és gaire lluny del centre.",
+        "exampleEs": "El aeropuerto de El Prat no está muy lejos del centro.",
+        "speak": "lluny de",
+        "speakExample": "L'aeroport del Prat no és gaire lluny del centre."
+      },
+      {
+        "term": "damunt",
+        "pron": "[də-mún]",
+        "translation": "encima (de)",
+        "pos": "prep. / adv.",
+        "example": "El teu mòbil és damunt la taula de la cuina.",
+        "exampleEs": "Tu móvil está encima de la mesa de la cocina.",
+        "speak": "damunt",
+        "speakExample": "El teu mòbil és damunt la taula de la cuina."
+      },
+      {
+        "term": "estar-se",
+        "pron": "[əs-tár-sə]",
+        "translation": "quedarse / alojarse / permanecer",
+        "pos": "verb",
+        "example": "Aquest cap de setmana ens estem en una casa rural.",
+        "exampleEs": "Este fin de semana nos alojamos en una casa rural.",
+        "speak": "estar-se",
+        "speakExample": "Aquest cap de setmana ens estem en una casa rural."
+      },
+      {
+        "term": "sala",
+        "pron": "[sá-lə]",
+        "translation": "sala (de reuniones, de cine, de estar)",
+        "pos": "nom f.",
+        "example": "La presentació és a la sala 2 del tercer pis.",
+        "exampleEs": "La presentación es en la sala 2 del tercer piso.",
+        "speak": "sala",
+        "speakExample": "La presentació és a la sala 2 del tercer pis."
+      },
+      {
+        "term": "refredat / refredada",
+        "pron": "[rə-frə-ðát]",
+        "translation": "resfriado / resfriada",
+        "pos": "adj.",
+        "example": "Estic una mica refredat pel canvi de temps.",
+        "exampleEs": "Estoy un poco resfriado por el cambio de tiempo.",
+        "speak": "refredat",
+        "speakExample": "Estic una mica refredat pel canvi de temps."
+      },
+      {
+        "term": "esgotat / esgotada",
+        "pron": "[əz-ɣu-tát]",
+        "translation": "agotado / agotada",
+        "pos": "adj.",
+        "example": "Després de caminar sis hores estic esgotat.",
+        "exampleEs": "Después de caminar seis horas estoy agotado.",
+        "speak": "esgotat",
+        "speakExample": "Després de caminar sis hores estic esgotat."
+      },
+      {
+        "term": "buit / buida",
+        "pron": "[bújt] / [búj-ðə]",
+        "translation": "vacío / vacía",
+        "pos": "adj.",
+        "example": "A les vuit del matí el vagó encara és força buit.",
+        "exampleEs": "A las ocho de la mañana el vagón todavía está bastante vacío.",
+        "speak": "buit",
+        "speakExample": "A les vuit del matí el vagó encara és força buit."
+      },
+      {
+        "term": "lliure",
+        "pron": "[ʎíw-rə]",
+        "translation": "libre / disponible",
+        "pos": "adj.",
+        "example": "Perdona, aquesta cadira és lliure?",
+        "exampleEs": "Perdona, ¿esta silla está libre?",
+        "speak": "lliure",
+        "speakExample": "Perdona, aquesta cadira és lliure?"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Un dia de visites entre l'oficina i el Born",
+    "context": "Recibiendo a unos compañeros de Girona en Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Avui venen dos companys de l'oficina de Girona per treballar amb nosaltres a Barcelona. La nostra seu és a prop de la plaça d'Urquinaona, així que la parada de metro és a només tres minuts a peu. La reunió principal és a la sala 2 a les deu del matí, però els documents ja són damunt la taula preparats des d'ahir.",
+        "es": "Hoy vienen dos compañeros de la oficina de Girona para trabajar con nosotros en Barcelona. Nuestra sede está cerca de la plaça d'Urquinaona, así que la parada de metro está a solo tres minutos a pie. La reunión principal es en la sala 2 a las diez de la mañana, pero los documentos ya están encima de la mesa preparados desde ayer.",
+        "speak": "Avui venen dos companys de l'oficina de Girona per treballar amb nosaltres a Barcelona. La nostra seu és a prop de la plaça d'Urquinaona, així que la parada de metro és a només tres minuts a peu. La reunió principal és a la sala 2 a les deu del matí, però els documents ja són damunt la taula preparats des d'ahir."
+      },
+      {
+        "ca": "A dos quarts de deu rebo una trucada d'en Martí: —Ei, on ets? Nosaltres ja som a l'entrada de l'edifici! —Pugeu cap al tercer pis, jo ja soc a la sala! La Júlia avui no hi és perquè està una mica refredada i s'ha quedat teletreballant des de casa.",
+        "es": "A las nueve y media recibo una llamada de Martí: —¡Ey, dónde estás? ¡Nosotros ya estamos en la entrada del edificio! —¡Subid hacia el tercer piso, yo ya estoy en la sala! Júlia hoy no está porque está un poco resfriada y se ha quedado teletrabajando desde casa.",
+        "speak": "A dos quarts de deu rebo una trucada d'en Martí: Ei, on ets? Nosaltres ja som a l'entrada de l'edifici! Pugeu cap al tercer pis, jo ja soc a la sala! La Júlia avui no hi és perquè està una mica refredada i s'ha quedat teletreballant des de casa."
+      },
+      {
+        "ca": "Al migdia estem força cansats però contents amb la feina feta, i decidim baixar a dinar al Born. El Museu Picasso és molt a prop del restaurant que hem triat, i com que arribem d'hora, la terrassa encara és gairebé buida. Els companys s'estan en un hotel del carrer de Princesa fins demà, de manera que després de plegar farem un passeig tranquil pel barri.",
+        "es": "Al mediodía estamos bastante cansados pero contentos con el trabajo hecho, y decidimos bajar a comer al Born. El Museo Picasso está muy cerca del restaurante que hemos elegido, y como llegamos temprano, la terraza todavía está casi vacía. Los compañeros se alojan en un hotel de la calle de Princesa hasta mañana, de modo que después de salir del trabajo daremos un paseo tranquilo por el barrio.",
+        "speak": "Al migdia estem força cansats però contents amb la feina feta, i decidim baixar a dinar al Born. El Museu Picasso és molt a prop del restaurant que hem triat, i com que arribem d'hora, la terrassa encara és gairebé buida. Els companys s'estan en un hotel del carrer de Princesa fins demà, de manera que després de plegar farem un passeig tranquil pel barri."
+      }
+    ],
+    "glossary": [
+      { "word": "seu", "meaning": "sede (de una empresa o entidad)", "note": "También existe el posesivo 'seu', aquí es sustantivo femenino ('la nostra seu')." },
+      { "word": "damunt la taula", "meaning": "encima de la mesa", "note": "Con 'són' para localizar objetos en normativa catalana." },
+      { "word": "on ets", "meaning": "dónde estás", "note": "Localización puntual genuina con el verbo 'ser'." },
+      { "word": "no hi és", "meaning": "no está (presente aquí)", "note": "Forma imprescindible para hablar de ausencia puntual de una persona." },
+      { "word": "refredada", "meaning": "resfriada", "note": "Estado de salud temporal: exige obligatoriamente 'estar'." },
+      { "word": "s'estan", "meaning": "se alojan / permanecen", "note": "Presente de 'estar-se' para estancia temporal en un hotel o casa." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u06-q1",
+        "question": "On és la reunió principal del matí?",
+        "options": ["Al barri del Born", "A la sala 2 de l'oficina", "A l'hotel del carrer de Princesa"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo dice: 'La reunió principal és a la sala 2 a les deu del matí'."
+      },
+      {
+        "id": "a2-u06-q2",
+        "question": "Per què no hi és la Júlia a l'oficina?",
+        "options": ["Perquè és de viatge a Girona", "Perquè està una mica refredada i teletreballa", "Perquè ha anat al Museu Picasso"],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo explica: 'La Júlia avui no hi és perquè està una mica refredada i s'ha quedat teletreballant des de casa'."
+      },
+      {
+        "id": "a2-u06-q3",
+        "question": "On s'estan allotjats els companys de Girona fins demà?",
+        "options": ["A casa del narrador", "En un hotel del carrer de Princesa", "Prop de la plaça d'Urquinaona"],
+        "correctIndex": 1,
+        "explanation": "El tercer párrafo indica: 'Els companys s'estan en un hotel del carrer de Princesa fins demà'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u06-mp1",
+        "instruction": "Distingue el verbo 'són' (o cerrada, con tilde) del sustantivo 'son' (sueño, o abierta)",
+        "pair": [
+          { "text": "són a casa", "pron": "[són ə ká-zə]", "meaning": "están en casa (verbo ser, o cerrada)", "speak": "Les claus són a casa" },
+          { "text": "tinc son", "pron": "[tíŋ sɔ́n]", "meaning": "tengo sueño (sustantivo, o abierta)", "speak": "Avui tinc molta son" }
+        ],
+        "targetIndex": 0,
+        "explanation": "'són' (3.ª plural de ser) lleva o cerrada [ó] y conserva el acento diacrítico IEC; 'son' (sueño) lleva o abierta [ɔ́] sin tilde."
+      },
+      {
+        "id": "a2-u06-mp2",
+        "instruction": "Escucha el contraste entre 'és' tónico (verbo ser) y 'es' átono (pronombre reflexivo)",
+        "pair": [
+          { "text": "és obert", "pron": "[éz u-βɛ́rt]", "meaning": "está abierto (verbo ser, e tónica cerrada)", "speak": "El forn és obert" },
+          { "text": "es queda", "pron": "[əs ké-ðə]", "meaning": "se queda (pronombre átono, vocal neutra)", "speak": "Avui es queda a casa" }
+        ],
+        "targetIndex": 0,
+        "explanation": "'és' (con acento diacrítico) suena pleno con e cerrada [é]; el pronombre 'es' es átono y suena como vocal neutra [ə]."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u06-c1",
+        "context": "Un turista pregunta indicaciones en el centro de Barcelona.",
+        "lines": [
+          {
+            "speaker": "Visitant",
+            "gender": "m",
+            "text": "Perdoni, em pot dir on ___ el Museu Picasso?",
+            "answer": "és",
+            "accepted": ["és"],
+            "hint": "Ubicación de lugar fijo en normativa IEC (con acento diacrítico)"
+          },
+          {
+            "speaker": "Veïna",
+            "gender": "f",
+            "text": "Sí, és molt fàcil! ___ al carrer de Montcada, al barri del Born.",
+            "answer": "És",
+            "accepted": ["És"],
+            "hint": "Verbo 'ser' para ubicación fija (3.ª sg.)"
+          },
+          {
+            "speaker": "Visitant",
+            "gender": "m",
+            "text": "I ___ gaire lluny d'aquí? Avui estic força cansat de caminar.",
+            "answer": "és",
+            "accepted": ["és"],
+            "hint": "Distancia de un lugar fijo: 'ser'"
+          },
+          {
+            "speaker": "Veïna",
+            "gender": "f",
+            "text": "Gens! Hi arribarà en cinc minuts. I si ___ obert, aprofiti perquè a aquesta hora no hi ha cua.",
+            "answer": "és",
+            "accepted": ["és", "està"],
+            "hint": "Con 'obert' se acepta 'és' (muy catalán) o 'està'"
+          }
+        ]
+      },
+      {
+        "id": "a2-u06-c2",
+        "context": "Llamada de teléfono entre dos amigos antes de una reunión.",
+        "lines": [
+          {
+            "speaker": "Clara",
+            "gender": "f",
+            "text": "Ei, Marc! On ___? La reunió comença d'aquí a cinc minuts!",
+            "answer": "ets",
+            "accepted": ["ets"],
+            "hint": "Localización puntual genuina con 'ser' para 'tu'"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Tranquil·la, ja ___ al portal de l'edifici! Ara mateix pujo.",
+            "answer": "soc",
+            "accepted": ["soc"],
+            "hint": "1.ª persona de 'ser' sin tilde (normativa IEC 2016)"
+          },
+          {
+            "speaker": "Clara",
+            "gender": "f",
+            "text": "Perfecte! Recorda que la reunió ___ a la sala 2, no a la sala 1.",
+            "answer": "és",
+            "accepted": ["és"],
+            "hint": "Eventos y reuniones siempre van con 'ser'"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Entesos! I l'Arnau hi és? — No, avui no hi és perquè ___ malalt.",
+            "answer": "està",
+            "accepted": ["està"],
+            "hint": "Estado de salud temporal: siempre 'estar'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u06-wt1",
+        "prompt": "Barcelona está en Cataluña y el museo está cerca.",
+        "tiles": ["a Catalunya", "i el museu", "és a prop.", "Barcelona és"],
+        "answer": "Barcelona és a Catalunya i el museu és a prop.",
+        "speak": "Barcelona és a Catalunya i el museu és a prop."
+      },
+      {
+        "id": "a2-u06-wt2",
+        "prompt": "La reunión es en la sala 2 del tercer piso.",
+        "tiles": ["a la sala 2", "La reunió és", "del tercer pis."],
+        "answer": "La reunió és a la sala 2 del tercer pis.",
+        "speak": "La reunió és a la sala 2 del tercer pis."
+      },
+      {
+        "id": "a2-u06-wt3",
+        "prompt": "Hoy estoy agotado y un poco resfriado.",
+        "tiles": ["i una mica", "Avui estic", "refredat.", "esgotat"],
+        "answer": "Avui estic esgotat i una mica refredat.",
+        "speak": "Avui estic esgotat i una mica refredat."
+      },
+      {
+        "id": "a2-u06-wt4",
+        "prompt": "Esta semana me alojo en casa de mis padres.",
+        "tiles": ["m'estic", "dels meus pares.", "a casa", "Aquesta setmana"],
+        "answer": "Aquesta setmana m'estic a casa dels meus pares.",
+        "speak": "Aquesta setmana m'estic a casa dels meus pares."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u06-es1",
+        "sentence": "El Museu Nacional d'Art de Catalunya està a Montjuïc.",
+        "wrongSegment": "està",
+        "correction": "és",
+        "accepted": ["és"],
+        "explanation": "Los museos, monumentos y lugares fijos se ubican en catalán normativo con 'ser' ('és a Montjuïc')."
+      },
+      {
+        "id": "a2-u06-es2",
+        "sentence": "Disculpi, sap on està la parada d'autobús cap a l'aeroport?",
+        "wrongSegment": "on està",
+        "correction": "on és",
+        "accepted": ["on és"],
+        "explanation": "Para preguntar la ubicación de un lugar fijo (una parada, una calle, una estación) se usa siempre 'on és'."
+      },
+      {
+        "id": "a2-u06-es3",
+        "sentence": "Avui no puc venir al sopar perquè soc molt refredat.",
+        "wrongSegment": "soc molt refredat",
+        "correction": "estic molt refredat",
+        "accepted": ["estic molt refredat"],
+        "explanation": "Los estados pasajeros de salud ('refredat', 'malalt', 'cansat') requieren siempre 'estar'."
+      },
+      {
+        "id": "a2-u06-es4",
+        "sentence": "El concert de divendres està al Palau de la Música.",
+        "wrongSegment": "està",
+        "correction": "és",
+        "accepted": ["és"],
+        "explanation": "Todos los eventos y espectáculos (conciertos, reuniones, clases) llevan obligatoriamente 'ser'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u06-tr1",
+        "instruction": "Corrige el castellanismo de ubicación cambiando 'estar' por 'ser' según la normativa IEC",
+        "source": "El CAP del barri està a prop de l'estació i les farmàcies estan a la cantonada.",
+        "target": "El CAP del barri és a prop de l'estació i les farmàcies són a la cantonada.",
+        "accepted": [
+          "El CAP del barri és a prop de l'estació i les farmàcies són a la cantonada.",
+          "El CAP del barri és a prop de l'estació i les farmàcies són a la cantonada"
+        ],
+        "hint": "és a prop ... són a la cantonada (ambos con diacrítico)",
+        "speak": "El CAP del barri és a prop de l'estació i les farmàcies són a la cantonada."
+      },
+      {
+        "id": "a2-u06-tr2",
+        "instruction": "Pasa esta frase de característica general ('ser') a estado puntual después de enfriarse ('estar')",
+        "source": "Aquest cafè és molt calent.",
+        "target": "Ara aquest cafè està fred.",
+        "accepted": [
+          "Ara aquest cafè està fred.",
+          "Aquest cafè està fred.",
+          "Ara aquest cafè està fred",
+          "Aquest cafè està fred"
+        ],
+        "hint": "Usa 'està fred' para el resultado de un cambio de temperatura.",
+        "speak": "Ara aquest cafè està fred."
+      },
+      {
+        "id": "a2-u06-tr3",
+        "instruction": "Reescribe usando el pronominal 'estar-se' para expresar alojamiento temporal",
+        "source": "Durant el congrés ens allotgem en un hotel de l'Eixample.",
+        "target": "Durant el congrés ens estem en un hotel de l'Eixample.",
+        "accepted": [
+          "Durant el congrés ens estem en un hotel de l'Eixample.",
+          "Durant el congrés ens estem en un hotel de l'Eixample"
+        ],
+        "hint": "nosaltres + estar-se -> ens estem",
+        "speak": "Durant el congrés ens estem en un hotel de l'Eixample."
+      },
+      {
+        "id": "a2-u06-tr4",
+        "instruction": "Responde negando la presencia de Anna usando la fórmula genuina 'no hi és' y explica que está enferma",
+        "source": "És a l'oficina l'Anna? (No / malalta)",
+        "target": "No, no hi és perquè està malalta.",
+        "accepted": [
+          "No, no hi és perquè està malalta.",
+          "No, avui no hi és perquè està malalta.",
+          "No, no hi és perquè està malalta"
+        ],
+        "hint": "no hi és + perquè està malalta",
+        "speak": "No, no hi és perquè està malalta."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u06-d1",
+        "audioText": "Barcelona és a Catalunya i Girona és a prop.",
+        "accepted": [
+          "Barcelona és a Catalunya i Girona és a prop.",
+          "Barcelona és a Catalunya i Girona és a prop"
+        ],
+        "hint": "Recuerda el acento diacrítico en 'és'.",
+        "es": "Barcelona está en Cataluña y Girona está cerca."
+      },
+      {
+        "id": "a2-u06-d2",
+        "audioText": "La reunió és a la sala dos a les deu.",
+        "accepted": [
+          "La reunió és a la sala dos a les deu.",
+          "La reunió és a la sala 2 a les deu.",
+          "La reunió és a la sala dos a les deu"
+        ],
+        "hint": "Eventos siempre con 'és'.",
+        "es": "La reunión es en la sala dos a las diez."
+      },
+      {
+        "id": "a2-u06-d3",
+        "audioText": "Les claus són damunt la taula de l'entrada.",
+        "accepted": [
+          "Les claus són damunt la taula de l'entrada.",
+          "Les claus són damunt la taula de l'entrada"
+        ],
+        "hint": "Acento diacrítico en 'són'.",
+        "es": "Las llaves están encima de la mesa de la entrada."
+      },
+      {
+        "id": "a2-u06-d4",
+        "audioText": "Avui estic esgotat i m'estic a casa.",
+        "accepted": [
+          "Avui estic esgotat i m'estic a casa.",
+          "Avui estic esgotat i m'estic a casa"
+        ],
+        "hint": "Estado temporal ('estic') + permanencia ('m'estic').",
+        "es": "Hoy estoy agotado y me quedo en casa."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u06-rt1",
+        "es": "¿Dónde está la estación de metro más cercana?",
+        "accepted": [
+          "On és l'estació de metro més propera?",
+          "On és la parada de metro més propera?",
+          "On és l'estació de metro més propera"
+        ],
+        "hint": "Lugar fijo: 'On és...?'",
+        "speak": "On és l'estació de metro més propera?"
+      },
+      {
+        "id": "a2-u06-rt2",
+        "es": "¿Dónde estás? ¡Ya estoy en la esquina!",
+        "accepted": [
+          "On ets? Ja soc a la cantonada!",
+          "On ets? Ja soc a la cantonada.",
+          "On ets? Ja soc a la cantonada"
+        ],
+        "hint": "On ets? Ja soc (sin tilde)...",
+        "speak": "On ets? Ja soc a la cantonada!"
+      },
+      {
+        "id": "a2-u06-rt3",
+        "es": "La doctora hoy no está porque está de viaje.",
+        "accepted": [
+          "La doctora avui no hi és perquè és de viatge.",
+          "Avui la doctora no hi és perquè és de viatge.",
+          "La doctora avui no hi és perquè està de viatge."
+        ],
+        "hint": "no hi és + perquè és de viatge",
+        "speak": "La doctora avui no hi és perquè és de viatge."
+      },
+      {
+        "id": "a2-u06-rt4",
+        "es": "Este café está frío y el bar está lleno.",
+        "accepted": [
+          "Aquest cafè està fred i el bar és ple.",
+          "Aquest cafè està fred i el bar està ple.",
+          "Aquest cafè està fred i el bar és ple"
+        ],
+        "hint": "està fred + és ple (o està ple)",
+        "speak": "Aquest cafè està fred i el bar és ple."
+      },
+      {
+        "id": "a2-u06-rt5",
+        "es": "Mis amigos se alojan en un hotel del centro hasta el domingo.",
+        "accepted": [
+          "Els meus amics s'estan en un hotel del centre fins diumenge.",
+          "Els meus amics s'estan en un hotel del centre fins a diumenge.",
+          "Els meus amics s'estan a un hotel del centre fins diumenge."
+        ],
+        "hint": "estar-se -> s'estan",
+        "speak": "Els meus amics s'estan en un hotel del centre fins diumenge."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Sònia",
+        "gender": "f",
+        "text": "Hola, Oriol! On ets? Et busco per l'oficina i no et trobo.",
+        "es": "¡Hola, Oriol! ¿Dónde estás? Te busco por la oficina y no te encuentro.",
+        "pron": "[ɔ́-lə u-ri-ɔ́l! ón éts? ət βús-ku pər lu-fi-sí-nə i nó t trɔ́-βu]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Ei! Ja soc a la sala 2 preparant el projector. La reunió amb el client és aquí, oi?",
+        "es": "¡Ey! Ya estoy en la sala 2 preparando el proyector. La reunión con el cliente es aquí, ¿verdad?",
+        "pron": "[éj! ʒá sók ə lə sá-lə ðós prə-pə-rán əl pru-ʒək-tó. lə rə-w-njó əm əl kli-ɛ́n éz ə-kí ɔ́j?]"
+      },
+      {
+        "speaker": "Sònia",
+        "gender": "f",
+        "text": "Sí, exacte! I en Pau ja hi és o encara no ha arribat?",
+        "es": "¡Sí, exacto! ¿Y Pau ya está o todavía no ha llegado?",
+        "pron": "[sí əg-zák-tə! i əm páw ʒá j és u əŋ-ká-rə nó á ə-ri-βát?]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Avui no hi és! M'ha escrit fa una hora que està força refredat i es queda descansant.",
+        "es": "¡Hoy no está! Me ha escrito hace una hora que está bastante resfriado y se queda descansando.",
+        "pron": "[ə-βúj nó j és! má əs-krít fá u-nə ɔ́-rə kə əs-tá fɔ́r-sə rə-frə-ðát i əs ké-ðə ðəs-kən-sán]"
+      },
+      {
+        "speaker": "Sònia",
+        "gender": "f",
+        "text": "Vaja, pobre! Doncs després de la reunió anirem a dinar a prop? El restaurant nou és al carrer del costat.",
+        "es": "¡Vaya, pobre! ¿Entonces después de la reunión iremos a comer cerca? El restaurante nuevo está en la calle de al lado.",
+        "pron": "[bá-ʒə pɔ́-βrə! dóŋz dəs-prɛ́z ðə lə rə-w-njó ə-ni-rɛ́m ə ði-ná ə prɔ́p? əl rəs-təw-rán nɔ́w éz əl kə-ré ðəl kus-tát]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "I tant! A més, la nostra companya de València s'està en un hotel d'aquí a la vora i vindrà amb nosaltres.",
+        "es": "¡Claro que sí! Además, nuestra compañera de Valencia se aloja en un hotel de por aquí cerca y vendrá con nosotros.",
+        "pron": "[i tán! ə més lə nɔ́s-trə kum-pá-ɲə ðə βə-lɛ́n-sjə səs-tá ən un u-tɛ́l də-kí ə lə βɔ́-rə]"
+      },
+      {
+        "speaker": "Sònia",
+        "gender": "f",
+        "text": "Genial! Aquesta setmana estic una mica esgotada, així que un bon dinar tranquil ens anirà molt bé.",
+        "es": "¡Genial! Esta semana estoy un poco agotada, así que una buena comida tranquila nos vendrá muy bien.",
+        "pron": "[ʒə-njál! ə-kɛ́s-tə səm-má-nə əs-tík u-nə mí-kə əz-ɣu-tá-ðə]"
+      },
+      {
+        "speaker": "Oriol",
+        "gender": "m",
+        "text": "Totalment! Baixa cap a la sala quan puguis; els cafès ja són damunt la taula i encara estan calents.",
+        "es": "¡Totalmente! Baja hacia la sala cuando puedas; los cafés ya están encima de la mesa y todavía están calientes.",
+        "pron": "[tu-təl-mén! bá-ʃə káp ə lə sá-lə kwám pú-ɣis; əls kə-fɛ́z ʒá són də-mún lə táw-lə i əŋ-ká-rə əs-táŋ kə-lɛ́ns]"
+      }
+    ],
+    "shadowingTips": "Fíjate en la última frase del diálogo, que resume toda la unidad en una línea: 'els cafès ja SÓN damunt la taula' (ubicación) 'i encara ESTAN calents' (estado temporal de temperatura). Practica el enlace sonoro 'és aquí' [éz ə-kí] y 'és al carrer' [éz əl kə-ré].",
+    "ai_prompts": {
+      "roleplay": "Actúa como un compañero de oficina en Barcelona preparando una reunión y recomendando sitios del barrio a un visitante. Hazme preguntas donde tenga que ubicar edificios, salas, eventos, personas y describir cómo me siento hoy. Corrígeme inmediatamente si digo '*està a Barcelona', '*on està el museu' o '*soc cansat'.",
+      "bilingual_quiz": "Hazme un quiz contrastivo de 10 frases cortas en español donde el verbo sea 'estar' o 'ser' (ubicaciones fijas, eventos, llamadas '¿Dónde estás?', estados de ánimo, temperatura de comidas y estancias con 'estar-se'). Pídeme traducir cada una al catalán normativo IEC/CPNL una a una.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario de ubicación y estados: és a, on ets?, no hi és, a prop de, lluny de, damunt, estar-se, sala, refredat, esgotat, buit, lliure. Dame un elemento cada vez para construir una frase real sobre Barcelona."
+    }
+  }
+}

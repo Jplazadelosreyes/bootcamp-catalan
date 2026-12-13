@@ -1,0 +1,653 @@
+{
+  "id": "m0-u01",
+  "level": "M0",
+  "cpnlEquivalence": "Mòdul 0 · Fonètica central",
+  "unitNumber": 1,
+  "title": "El Sistema Vocálico: Vocal Neutra [ə] y Abiertas/Cerradas",
+  "subtitle": "Por qué el catalán de Barcelona tiene 8 sonidos vocálicos y cómo oírlos sin esfuerzo",
+  "estimatedMinutes": 25,
+  "objective": "Distinguir de oído y producir las 3 reglas que definen el acento de Barcelona: a/e átonas → vocal neutra [ə], o átona → [u], y vocales tónicas abiertas (è, ò) frente a cerradas (é, ó).",
+  "theory": {
+    "summary": "A diferencia del español (5 vocales fijas), el catalán central (Barcelona, Girona, Tarragona) tiene 7 vocales tónicas y 3 átonas. Cuando 'a' o 'e' no llevan golpe de voz, suenan como una vocal neutra relajada [ə] (entre 'a' y 'e'); cuando 'o' es átona, suena [u]. Dominar esto elimina el 70% del acento castellanizado y te permite entender a los hablantes nativos a velocidad normal.",
+    "phoneticFocus": {
+      "title": "Las 3 llaves sonoras de Barcelona",
+      "rule": "1) a / e átonas → [ə] (casa = [kázə], pare = [párə]). 2) o átona → [u] (portar = [purtá], Barcelona = [bərsəlónə]). 3) Tónicas abiertas è/ò (boca más abierta: cafè, bo) vs cerradas é/ó (boca tensa: té, món).",
+      "examples": [
+        {
+          "ca": "Barcelona",
+          "pron": "[bər-sə-ló-nə]",
+          "es": "Barcelona",
+          "note": "Las tres a/e átonas se reducen a [ə]; solo la ó tónica suena plena.",
+          "speak": "Barcelona"
+        },
+        {
+          "ca": "cafè",
+          "pron": "[kə-fɛ́]",
+          "es": "café",
+          "note": "La 'a' inicial es neutra [ə] y la 'è' tónica es muy abierta [ɛ].",
+          "speak": "cafè"
+        },
+        {
+          "ca": "molt bo",
+          "pron": "[mól bɔ́]",
+          "es": "muy bueno",
+          "note": "'molt' lleva o cerrada [o]; 'bo' lleva o abierta [ɔ].",
+          "speak": "molt bo"
+        },
+        {
+          "ca": "portar",
+          "pron": "[pur-tá]",
+          "es": "llevar / traer",
+          "note": "La 'o' átona suena como [u] y la 'r' final del infinitivo es muda.",
+          "speak": "portar"
+        },
+        {
+          "ca": "dona / dóna",
+          "pron": "[dɔ́-nə] vs [dó-nə]",
+          "es": "mujer vs (él/ella) da",
+          "note": "O abierta en 'dona' (mujer) frente a o cerrada en el verbo 'dona' (da).",
+          "speak": "La dona em dona un llibre."
+        },
+        {
+          "ca": "set",
+          "pron": "[sɛ́t] vs [sét]",
+          "es": "siete vs sed",
+          "note": "E abierta = número 7; e cerrada = tener sed.",
+          "speak": "A les set tinc molta set."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "m0-u01-t1",
+        "title": "Reducción vocálica en sílaba átona (Catalán Central)",
+        "headers": ["Letra escrita (átona)", "Sonido real", "Ejemplo", "Cómo suena"],
+        "rows": [
+          {
+            "cells": ["a átona", "[ə] (neutra)", "casa / taula", "[ká-zə] / [táw-lə]"],
+            "es": "casa / mesa",
+            "speak": "La casa té una taula gran."
+          },
+          {
+            "cells": ["e átona", "[ə] (neutra)", "pare / carrer", "[pá-rə] / [kə-ré]"],
+            "es": "padre / calle",
+            "speak": "El meu pare viu en aquest carrer."
+          },
+          {
+            "cells": ["o átona", "[u]", "portar / dormir / cotxe", "[pur-tá] / [dur-mí] / [kó-tʃə]"],
+            "es": "llevar / dormir / coche",
+            "speak": "He de portar el cotxe al taller."
+          },
+          {
+            "cells": ["i / u átonas", "[i] / [u]", "minuts / música", "[mi-núts] / [mú-zi-kə]"],
+            "es": "minutos / música",
+            "speak": "En cinc minuts poso música."
+          }
+        ]
+      },
+      {
+        "id": "m0-u01-t2",
+        "title": "Vocales tónicas abiertas vs. cerradas",
+        "headers": ["Sonido", "Acento gráfico", "Ejemplos frecuentes"],
+        "rows": [
+          {
+            "cells": ["è abierta [ɛ]", "grave (`)", "cafè, però, perquè, temps, set (7)"],
+            "pron": "[kə-fɛ́], [pə-rɔ́]",
+            "es": "café, pero, porque, tiempo, siete",
+            "speak": "Vull un cafè, però sense sucre."
+          },
+          {
+            "cells": ["é cerrada [e]", "agudo (´)", "bé, té, també, només, set (sed)"],
+            "pron": "[bé], [təm-bé]",
+            "es": "bien, tiene, también, solo, sed",
+            "speak": "Està molt bé, però també tinc set."
+          },
+          {
+            "cells": ["ò abierta [ɔ]", "grave (`)", "això, però, bo, escola, hora"],
+            "pron": "[ə-ʃɔ́], [əs-kɔ́-lə]",
+            "es": "esto, pero, bueno, escuela, hora",
+            "speak": "Això és molt bo, a quina hora obren?"
+          },
+          {
+            "cells": ["ó cerrada [o]", "agudo (´)", "món, cançó, sóc/soc, telèfon"],
+            "pron": "[món], [kən-só]",
+            "es": "mundo, canción, soy, teléfono",
+            "speak": "Aquesta cançó agrada a tot el món."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Viu a Barcelona des de fa dos anys.",
+        "es": "Vive en Barcelona desde hace dos años.",
+        "pron": "[bíw ə bər-sə-ló-nə dɛ́z də fá dóz áɲs]",
+        "context": "Presentación",
+        "note": "Escucha las 4 vocales neutras [ə] en 'a Barcelona de'.",
+        "speak": "Viu a Barcelona des de fa dos anys."
+      },
+      {
+        "ca": "Un cafè amb llet, si us plau.",
+        "es": "Un café con leche, por favor.",
+        "pron": "[uŋ kə-fɛ́ əm ʎét siws pláw]",
+        "context": "Bar / Cafetería",
+        "note": "La 'a' de 'cafè' y 'amb' suena neutra [ə]; la 'è' es muy abierta.",
+        "speak": "Un cafè amb llet, si us plau."
+      },
+      {
+        "ca": "Pots portar una mica d'aigua?",
+        "es": "¿Puedes traer un poco de agua?",
+        "pron": "[pɔ́ts pur-tá u-nə mí-kə ðáj-ɣwə]",
+        "context": "Restaurante",
+        "note": "'portar' suena [purtá]: o → u, r final muda.",
+        "speak": "Pots portar una mica d'aigua?"
+      },
+      {
+        "ca": "Aquest cotxe és molt còmode.",
+        "es": "Este coche es muy cómodo.",
+        "pron": "[ə-kɛ́t kó-tʃə éz mól kɔ́-mu-ðə]",
+        "context": "Transporte",
+        "note": "En 'còmode', la primera ò es abierta, la segunda o es átona [u] y la e final es [ə].",
+        "speak": "Aquest cotxe és molt còmode."
+      },
+      {
+        "ca": "Avui tinc molta son i vull dormir d'hora.",
+        "es": "Hoy tengo mucho sueño y quiero dormir temprano.",
+        "pron": "[ə-βúj tíŋ mól-tə sɔ́n i βúʎ dur-mí ðɔ́-rə]",
+        "context": "Casa",
+        "note": "'dormir' → [durmí]; 'd'hora' (temprano) lleva o abierta.",
+        "speak": "Avui tinc molta son i vull dormir d'hora."
+      },
+      {
+        "ca": "L'escola està a prop de l'estació de metro.",
+        "es": "La escuela está cerca de la estación de metro.",
+        "pron": "[ləs-kɔ́-lə əs-tá ə prɔ́p də ləs-tə-sjó ðə mɛ́-tru]",
+        "context": "Barrio",
+        "note": "Fíjate en 'metro' → [mɛ́tru] con -o final sonando [u].",
+        "speak": "L'escola està a prop de l'estació de metro."
+      },
+      {
+        "ca": "Això no és fàcil, però és molt útil.",
+        "es": "Esto no es fácil, pero es muy útil.",
+        "pron": "[ə-ʃɔ́ nó és fá-sil pə-rɔ́ éz mól ú-til]",
+        "context": "Estudio",
+        "note": "Contraste claro de ò abierta en 'això' y 'però'.",
+        "speak": "Això no és fàcil, però és molt útil."
+      },
+      {
+        "ca": "El pare compra pa al forn cada matí.",
+        "es": "El padre compra pan en la panadería cada mañana.",
+        "pron": "[əl pá-rə kóm-prə pá əl fórn ká-ðə mə-tí]",
+        "context": "Forn de pa",
+        "note": "'pare' y 'compra' terminan en el mismo sonido [ə].",
+        "speak": "El pare compra pa al forn cada matí."
+      },
+      {
+        "ca": "Només necessito cinc minuts més.",
+        "es": "Solo necesito cinco minutos más.",
+        "pron": "[nu-més nə-sə-sí-tu síŋ mi-núts més]",
+        "context": "Oficina",
+        "note": "En 'només' y 'necessito', las o átonas suenan [u].",
+        "speak": "Només necessito cinc minuts més."
+      },
+      {
+        "ca": "Anem a caminar pel passeig de Gràcia.",
+        "es": "Vamos a caminar por el paseo de Gràcia.",
+        "pron": "[ə-nɛ́m ə kə-mi-ná pəl pə-sɛ́dʒ də ɣrá-sjə]",
+        "context": "Barcelona",
+        "note": "Casi todas las sílabas átonas llevan [ə]: escucha al 50% para oír el ritmo.",
+        "speak": "Anem a caminar pel passeig de Gràcia."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Pronunciar 'Barcelona' con cinco vocales puras [bar-se-lo-na]",
+        "correct": "Barcelona [bər-sə-ló-nə]",
+        "explanation": "En catalán central, pronunciar la 'a' y la 'e' átonas con fuerza delata enseguida el acento español. Relaja la lengua al centro de la boca.",
+        "speak": "Barcelona"
+      },
+      {
+        "wrong": "Pronunciar la 'o' átona de 'dormir' o 'portar' como [o]",
+        "correct": "dormir [dur-mí] / portar [pur-tá]",
+        "explanation": "En Barcelona y todo el catalán oriental, toda 'o' átona se cierra a [u] (salvo excepciones cultas).",
+        "speak": "Vull dormir i portar el cotxe."
+      },
+      {
+        "wrong": "Pronunciar la -r final de todos los infinitivos (parlar, menjar)",
+        "correct": "parlar [pər-lá] / menjar [mən-ʒá]",
+        "explanation": "La -r final de infinitivos y muchos sustantivos (carrer, primer, sopar) es muda en catalán central.",
+        "speak": "M'agrada parlar i menjar bé."
+      },
+      {
+        "wrong": "Confundir 'sóc' (soy, o cerrada) con 'soc' (tronco/zueco, o abierta)",
+        "correct": "Jo soc de Xile [sók] / Un soc de fusta [sɔ́k]",
+        "explanation": "Aunque la reforma IEC de 2016 quitó la tilde a 'soc', la pronunciación cerrada [ó] vs abierta [ɔ́] sigue viva.",
+        "speak": "Jo soc de Xile."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "cafè",
+        "pron": "[kə-fɛ́]",
+        "translation": "café",
+        "pos": "nom m.",
+        "example": "Prenc un cafè curt cada matí.",
+        "exampleEs": "Tomo un café corto cada mañana.",
+        "speak": "cafè",
+        "speakExample": "Prenc un cafè curt cada matí."
+      },
+      {
+        "term": "forn de pa",
+        "pron": "[fórn də pá]",
+        "translation": "panadería",
+        "pos": "nom m.",
+        "example": "Baixo al forn de pa a comprar una barra.",
+        "exampleEs": "Bajo a la panadería a comprar una barra.",
+        "speak": "forn de pa",
+        "speakExample": "Baixo al forn de pa a comprar una barra."
+      },
+      {
+        "term": "carrer",
+        "pron": "[kə-ré]",
+        "translation": "calle",
+        "pos": "nom m.",
+        "example": "Aquest carrer és molt tranquil.",
+        "exampleEs": "Esta calle es muy tranquila.",
+        "speak": "carrer",
+        "speakExample": "Aquest carrer és molt tranquil."
+      },
+      {
+        "term": "d'hora",
+        "pron": "[dɔ́-rə]",
+        "translation": "temprano",
+        "pos": "adv.",
+        "example": "Demà m'he de llevar molt d'hora.",
+        "exampleEs": "Mañana me tengo que levantar muy temprano.",
+        "speak": "d'hora",
+        "speakExample": "Demà m'he de llevar molt d'hora."
+      },
+      {
+        "term": "només",
+        "pron": "[nu-més]",
+        "translation": "solo / solamente",
+        "pos": "adv.",
+        "example": "Només vull practicar deu minuts.",
+        "exampleEs": "Solo quiero practicar diez minutos.",
+        "speak": "només",
+        "speakExample": "Només vull practicar deu minuts."
+      },
+      {
+        "term": "això",
+        "pron": "[ə-ʃɔ́]",
+        "translation": "esto",
+        "pos": "pron.",
+        "example": "Això sona molt millor ara.",
+        "exampleEs": "Esto suena mucho mejor ahora.",
+        "speak": "això",
+        "speakExample": "Això sona molt millor ara."
+      },
+      {
+        "term": "però",
+        "pron": "[pə-rɔ́]",
+        "translation": "pero",
+        "pos": "conj.",
+        "example": "Ho entenc tot, però parlo a poc a poc.",
+        "exampleEs": "Lo entiendo todo, pero hablo despacio.",
+        "speak": "però",
+        "speakExample": "Ho entenc tot, però parlo a poc a poc."
+      },
+      {
+        "term": "portar",
+        "pron": "[pur-tá]",
+        "translation": "llevar / traer",
+        "pos": "verb",
+        "example": "Pots portar les claus, si us plau?",
+        "exampleEs": "¿Puedes traer las llaves, por favor?",
+        "speak": "portar",
+        "speakExample": "Pots portar les claus, si us plau?"
+      },
+      {
+        "term": "dormir",
+        "pron": "[dur-mí]",
+        "translation": "dormir",
+        "pos": "verb",
+        "example": "Aquesta nit vull dormir vuit hores.",
+        "exampleEs": "Esta noche quiero dormir ocho horas.",
+        "speak": "dormir",
+        "speakExample": "Aquesta nit vull dormir vuit hores."
+      },
+      {
+        "term": "còmode / còmoda",
+        "pron": "[kɔ́-mu-ðə]",
+        "translation": "cómodo / cómoda",
+        "pos": "adj.",
+        "example": "Aquesta cadira és molt còmoda.",
+        "exampleEs": "Esta silla es muy cómoda.",
+        "speak": "còmode",
+        "speakExample": "Aquesta cadira és molt còmoda."
+      },
+      {
+        "term": "a poc a poc",
+        "pron": "[ə pɔ́k ə pɔ́k]",
+        "translation": "despacio / poco a poco",
+        "pos": "expr.",
+        "example": "Pots parlar una mica més a poc a poc?",
+        "exampleEs": "¿Puedes hablar un poco más despacio?",
+        "speak": "a poc a poc",
+        "speakExample": "Pots parlar una mica més a poc a poc?"
+      },
+      {
+        "term": "son",
+        "pron": "[sɔ́n]",
+        "translation": "sueño (ganas de dormir)",
+        "pos": "nom f.",
+        "example": "Tinc molta son avui.",
+        "exampleEs": "Tengo mucho sueño hoy.",
+        "speak": "son",
+        "speakExample": "Tinc molta son avui."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Un matí tranquil a Gràcia",
+    "context": "Barrio de Gràcia · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Cada matí em llevo d'hora i baixo al forn de pa del meu carrer. A les vuit, Barcelona encara està força tranquila i el sol comença a il·luminar les places de Gràcia.",
+        "es": "Cada mañana me levanto temprano y bajo a la panadería de mi calle. A las ocho, Barcelona todavía está bastante tranquila y el sol empieza a iluminar las plazas de Gràcia.",
+        "speak": "Cada matí em llevo d'hora i baixo al forn de pa del meu carrer. A les vuit, Barcelona encara està força tranquila i el sol comença a il·luminar les places de Gràcia."
+      },
+      {
+        "ca": "Al bar de la cantonada sempre demano un cafè amb llet i una pasta. El cambrer parla molt ràpid, però jo ja entenc la vocal neutra i les o àtones. A poc a poc, tot sona molt més clar i còmode.",
+        "es": "En el bar de la esquina siempre pido un café con leche y un bollo. El camarero habla muy rápido, pero yo ya entiendo la vocal neutra y las o átonas. Poco a poco, todo suena mucho más claro y cómodo.",
+        "speak": "Al bar de la cantonada sempre demano un cafè amb llet i una pasta. El cambrer parla molt ràpid, però jo ja entenc la vocal neutra i les o àtones. A poc a poc, tot sona molt més clar i còmode."
+      },
+      {
+        "ca": "Després torno a casa, agafo el portàtil i camino deu minuts fins al metro. Només necessito escoltar cada dia una mica per agafar el ritme real de la ciutat.",
+        "es": "Después vuelvo a casa, cojo el portátil y camino diez minutos hasta el metro. Solo necesito escuchar cada día un poco para coger el ritmo real de la ciudad.",
+        "speak": "Després torno a casa, agafo el portàtil i camino deu minuts fins al metro. Només necessito escoltar cada dia una mica per agafar el ritme real de la ciutat."
+      }
+    ],
+    "glossary": [
+      { "word": "d'hora", "meaning": "temprano", "note": "O abierta [ɔ]; no confundir con 'de hora'." },
+      { "word": "forn de pa", "meaning": "panadería", "note": "En Cataluña es más común decir 'forn' que 'fleca' en conversación diaria." },
+      { "word": "força", "meaning": "bastante / muy", "note": "Adverbio muy catalán (invariable)." },
+      { "word": "cantonada", "meaning": "esquina", "note": "Palabra clave para dar direcciones en el Eixample y Gràcia." },
+      { "word": "a poc a poc", "meaning": "despacio / poco a poco", "note": "Con ò abierta en ambos 'poc'." },
+      { "word": "només", "meaning": "solo / solamente", "note": "La o inicial átona suena [u]: [numés]." }
+    ],
+    "comprehension": [
+      {
+        "id": "m0-u01-q1",
+        "question": "On compra el pa cada matí el protagonista?",
+        "options": ["Al supermercat del metro", "Al forn de pa del seu carrer", "A una plaça del centre"],
+        "correctIndex": 1,
+        "explanation": "El texto dice: 'baixo al forn de pa del meu carrer'."
+      },
+      {
+        "id": "m0-u01-q2",
+        "question": "Què fa després de prendre el cafè amb llet?",
+        "options": ["Es queda al bar treballant", "Torna a casa, agafa el portàtil i va al metro", "Se'n va a dormir"],
+        "correctIndex": 1,
+        "explanation": "En el tercer párrafo: 'torno a casa, agafo el portàtil i camino deu minuts fins al metro'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "m0-u01-mp1",
+        "instruction": "Escucha la vocal tónica (abierta [ɛ] vs cerrada [e])",
+        "pair": [
+          { "text": "deu (10)", "pron": "[dɛ́w]", "meaning": "número diez (e abierta)", "speak": "deu euros" },
+          { "text": "Déu", "pron": "[déw]", "meaning": "Dios (e cerrada)", "speak": "Gràcies a Déu" }
+        ],
+        "targetIndex": 0,
+        "explanation": "En 'deu' (número 10) la boca se abre más [ɛ]; en 'Déu' (y el verbo 'deu' de deber) la e es cerrada [e]."
+      },
+      {
+        "id": "m0-u01-mp2",
+        "instruction": "Escucha la vocal tónica (o abierta [ɔ] vs o cerrada [o])",
+        "pair": [
+          { "text": "ós", "pron": "[ós]", "meaning": "oso (o cerrada)", "speak": "Un ós gran" },
+          { "text": "os", "pron": "[ɔ́s]", "meaning": "hueso (o abierta)", "speak": "Un os blanc" }
+        ],
+        "targetIndex": 1,
+        "explanation": "'os' (hueso) suena muy abierto [ɔs]; 'ós' (oso) suena cerrado y tenso [os]."
+      },
+      {
+        "id": "m0-u01-mp3",
+        "instruction": "Escucha el contraste de e abierta vs cerrada",
+        "pair": [
+          { "text": "cafè", "pron": "[kə-fɛ́]", "meaning": "café (è abierta)", "speak": "cafè" },
+          { "text": "també", "pron": "[təm-bé]", "meaning": "también (é cerrada)", "speak": "també" }
+        ],
+        "targetIndex": 0,
+        "explanation": "El acento grave (`) siempre marca vocal abierta (è, ò); el agudo (´) marca cerrada (é, ó)."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "m0-u01-c1",
+        "context": "Pidiendo en una cafetería de Barcelona.",
+        "lines": [
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Bon dia! Em pots posar un ___ amb llet?",
+            "answer": "cafè",
+            "accepted": ["cafè"],
+            "hint": "Lleva acento grave porque la è es abierta"
+          },
+          {
+            "speaker": "Laia",
+            "gender": "f",
+            "text": "I tant! Vols alguna cosa més? Alguna pasta del ___?",
+            "answer": "forn",
+            "accepted": ["forn"],
+            "hint": "Panadería / horno"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "No, gràcies, ___ el cafè. Tinc una mica de pressa.",
+            "answer": "només",
+            "accepted": ["només"],
+            "hint": "Solo / solamente (acento agudo en la é cerrada)"
+          },
+          {
+            "speaker": "Laia",
+            "gender": "f",
+            "text": "Cap problema! Ara mateix te'l porto, a ___ a poc que crema.",
+            "answer": "poc",
+            "accepted": ["poc"],
+            "hint": "Expresión 'a poc a poc'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "m0-u01-wt1",
+        "prompt": "Solo necesito cinco minutos más.",
+        "tiles": ["cinc", "Només", "més.", "minuts", "necessito"],
+        "answer": "Només necessito cinc minuts més.",
+        "speak": "Només necessito cinc minuts més."
+      },
+      {
+        "id": "m0-u01-wt2",
+        "prompt": "¿Puedes hablar un poco más despacio?",
+        "tiles": ["parlar", "a poc?", "Pots", "més a poc", "una mica"],
+        "answer": "Pots parlar una mica més a poc a poc?",
+        "speak": "Pots parlar una mica més a poc a poc?"
+      },
+      {
+        "id": "m0-u01-wt3",
+        "prompt": "Quiero un café, pero sin azúcar.",
+        "tiles": ["però", "un cafè,", "Vull", "sucre.", "sense"],
+        "answer": "Vull un cafè, però sense sucre.",
+        "speak": "Vull un cafè, però sense sucre."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "m0-u01-es1",
+        "sentence": "Vull un café amb llet, si us plau.",
+        "wrongSegment": "café",
+        "correction": "cafè",
+        "accepted": ["cafè"],
+        "explanation": "En catalán la 'è' de cafè es abierta y siempre lleva acento grave (`)."
+      },
+      {
+        "id": "m0-u01-es2",
+        "sentence": "Això és fàcil, pero necessito practicar.",
+        "wrongSegment": "pero",
+        "correction": "però",
+        "accepted": ["però"],
+        "explanation": "'però' es aguda acabada en vocal con ò abierta: siempre lleva tilde grave."
+      },
+      {
+        "id": "m0-u01-es3",
+        "sentence": "Solo vull practicar deu minuts avui.",
+        "wrongSegment": "Solo",
+        "correction": "Només",
+        "accepted": ["Només", "només"],
+        "explanation": "Para 'solo/solamente' se usa 'només' (con é cerrada y o inicial átona [u])."
+      }
+    ],
+    "transform": [
+      {
+        "id": "m0-u01-tr1",
+        "instruction": "Pasa la frase a catalán corrigiendo el acento abierto en 'però' y 'això'",
+        "source": "Aixo es bo, pero car.",
+        "target": "Això és bo, però car.",
+        "accepted": ["Això és bo, però car.", "Això és bo, però car"],
+        "hint": "això (ò), és (é), però (ò)",
+        "speak": "Això és bo, però car."
+      },
+      {
+        "id": "m0-u01-tr2",
+        "instruction": "Reescribe usando 'només' en lugar de 'solament' y añade 'd'hora'",
+        "source": "Solament dormo sis hores perquè em llevo molt aviat.",
+        "target": "Només dormo sis hores perquè em llevo molt d'hora.",
+        "accepted": ["Només dormo sis hores perquè em llevo molt d'hora."],
+        "hint": "Només + dormo sis hores perquè em llevo molt d'hora.",
+        "speak": "Només dormo sis hores perquè em llevo molt d'hora."
+      },
+      {
+        "id": "m0-u01-tr3",
+        "instruction": "Cambia el adjetivo 'còmode' al femenino concordando con 'cadira'",
+        "source": "Aquest sofà és molt còmode.",
+        "target": "Aquesta cadira és molt còmoda.",
+        "accepted": ["Aquesta cadira és molt còmoda."],
+        "hint": "Aquesta cadira... còmoda (en Barcelona ambas acaban en [ə]).",
+        "speak": "Aquesta cadira és molt còmoda."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "m0-u01-d1",
+        "audioText": "Un cafè amb llet, si us plau.",
+        "accepted": ["Un cafè amb llet, si us plau", "Un cafè amb llet si us plau"],
+        "hint": "Fíjate en el acento grave de cafè.",
+        "es": "Un café con leche, por favor."
+      },
+      {
+        "id": "m0-u01-d2",
+        "audioText": "Només necessito cinc minuts més.",
+        "accepted": ["Només necessito cinc minuts més"],
+        "hint": "Escucha al 50% cómo la 'o' inicial suena [u].",
+        "es": "Solo necesito cinco minutos más."
+      },
+      {
+        "id": "m0-u01-d3",
+        "audioText": "Això no és fàcil, però és molt útil.",
+        "accepted": ["Això no és fàcil, però és molt útil", "Això no és fàcil però és molt útil"],
+        "hint": "Atento a las dos ò abiertas: això y però.",
+        "es": "Esto no es fácil, pero es muy útil."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "m0-u01-rt1",
+        "es": "Quiero un café con leche, por favor.",
+        "accepted": ["Vull un cafè amb llet, si us plau.", "Vull un cafè amb llet, si us plau"],
+        "hint": "Vull + un cafè amb llet, si us plau.",
+        "speak": "Vull un cafè amb llet, si us plau."
+      },
+      {
+        "id": "m0-u01-rt2",
+        "es": "¿Puedes hablar un poco más despacio?",
+        "accepted": ["Pots parlar una mica més a poc a poc?"],
+        "hint": "una mica més a poc a poc",
+        "speak": "Pots parlar una mica més a poc a poc?"
+      },
+      {
+        "id": "m0-u01-rt3",
+        "es": "Esta calle es muy tranquila.",
+        "accepted": ["Aquest carrer és molt tranquil."],
+        "hint": "carrer es masculino en catalán.",
+        "speak": "Aquest carrer és molt tranquil."
+      },
+      {
+        "id": "m0-u01-rt4",
+        "es": "Tengo mucho sueño hoy, quiero dormir temprano.",
+        "accepted": ["Tinc molta son avui, vull dormir d'hora.", "Avui tinc molta son, vull dormir d'hora."],
+        "hint": "son es femenino (molta son); temprano = d'hora.",
+        "speak": "Tinc molta son avui, vull dormir d'hora."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Bon dia! Què et poso avui?",
+        "es": "¡Buenos días! ¿Qué te pongo hoy?",
+        "pron": "[bɔ́n dí-ə! kɛ́t pɔ́-zu ə-βúj?]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "Bon dia! Un cafè amb llet i una pasta, si us plau.",
+        "es": "¡Buenos días! Un café con leche y un bollo, por favor.",
+        "pron": "[bɔ́n dí-ə! uŋ kə-fɛ́ əm ʎét i u-nə pás-tə siws pláw]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Molt bé! El vols per prendre aquí o per emportar?",
+        "es": "¡Muy bien! ¿Lo quieres para tomar aquí o para llevar?",
+        "pron": "[mól bé! əl βɔ́ls pər prɛ́n-drə ə-kí u pər əm-pur-tá?]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "Per emportar, gràcies. Avui m'he llevat una mica tard.",
+        "es": "Para llevar, gracias. Hoy me he levantado un poco tarde.",
+        "pron": "[pər əm-pur-tá ɣrá-sjəs. ə-βúj mɛ ʎə-βát u-nə mí-kə tárt]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Cap problema, te'l preparo en un minut.",
+        "es": "Sin problema, te lo preparo en un minuto.",
+        "pron": "[káp pru-βlɛ́-mə təl prə-pá-ru ən um mi-nút]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "Gràcies! A poc a poc vaig millorant el meu català.",
+        "es": "¡Gracias! Poco a poco voy mejorando mi catalán.",
+        "pron": "[ɣrá-sjəs! ə pɔ́k ə pɔ́k bádʒ mi-ʎu-rán əl mɛ́w kə-tə-lá]"
+      }
+    ],
+    "shadowingTips": "Activa el Modo Shadowing al 50% primero: concéntrate en relajar las 'a/e' átonas hacia [ə] y en cerrar las 'o' átonas hacia [u] ('emportar', 'problema'). Luego repite al 80% y grábate para compararte.",
+    "ai_prompts": {
+      "roleplay": "Actúa como camarera en un bar de Gràcia (Barcelona) que habla catalán central natural pero pausado. Practiquemos un diálogo corto de 6 turnos pidiendo café, desayuno y hablando del barrio. Tras cada respuesta mía, corrige brevemente en español solo si uso un castellanismo evidente o confundo el acento abierto/cerrado.",
+      "bilingual_quiz": "Hazme un quiz interactivo de 6 palabras del catalán central sobre vocales neutras [ə], o átona [u] y vocales abiertas/cerradas (è/é, ò/ó). Dime una palabra a la vez, pregúntame cómo suena en Barcelona y qué significa, espera mi respuesta y dame feedback breve.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario de catalán: cafè, forn de pa, carrer, d'hora, només, això, però, portar, dormir, còmode, a poc a poc, son. Dime una palabra en español cada vez, espera a que yo construya una frase en catalán en voz alta y corrige suavemente."
+    }
+  }
+}

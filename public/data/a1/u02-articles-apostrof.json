@@ -1,0 +1,774 @@
+{
+  "id": "a1-u02",
+  "level": "A1",
+  "cpnlEquivalence": "CPNL · Nivell Inicial (A1)",
+  "unitNumber": 2,
+  "title": "Artículos, Apóstrofes (l', d') y Contracciones",
+  "subtitle": "Dominar el, la, l', els, les y las fusiones del, al, pel desde el primer día",
+  "estimatedMinutes": 30,
+  "objective": "Usar con precisión los artículos catalanes (el, la, l', els, les), aplicar correctamente el apóstrofe en l' y d' (incluyendo la excepción de i/u átonas femeninas) y dominar las contracciones al, del y pel sin caer en falsos híbridos.",
+  "theory": {
+    "summary": "En español solo existen dos contracciones ('al' y 'del') y ningún apóstrofe. En catalán hay una tercera contracción muy frecuente ('per + el = pel') y el apóstrofe (l', d') es obligatorio ante vocal o hache muda. La regla de oro que te ahorrará cientos de errores es: el apóstrofe SIEMPRE gana a la contracción ('de l'aeroport', jamás '*del aeroport') y el femenino 'la' no se apostrofa ante 'i, u, hi, hu' átonas ('la universitat', 'la història').",
+    "phoneticFocus": {
+      "title": "Cómo suenan los apóstrofes y las contracciones al hablar",
+      "rule": "1) El apóstrofe fusiona artículo/preposición y palabra en una sola sílaba continua: l'amic [lə-mík], d'aigua [dáj-ɣwə]. 2) En catalán central, 'el, els, al, del, pel' llevan vocal neutra [əl, əlz, əl, dəl, pəl]. 3) 'els' y 'les' enlazan con [z] sonora ante vocal: els amics [əlz ə-míks], les hores [ləz ɔ́-rəs].",
+      "examples": [
+        {
+          "ca": "l'amic / l'amiga",
+          "pron": "[lə-mík] / [lə-mí-ɣə]",
+          "es": "el amigo / la amiga",
+          "note": "No hagas ninguna pausa tras la ele: se pronuncian como una sola palabra.",
+          "speak": "L'amic i l'amiga arriben junts."
+        },
+        {
+          "ca": "a l'hospital / de l'aeroport",
+          "pron": "[ə lus-pi-tál] / [də lə-ə-ru-pɔ́rt]",
+          "es": "al hospital / del aeropuerto",
+          "note": "El apóstrofe gana a la contracción: se pronuncia [ə lus-pi-tál], nunca '*al hospital'.",
+          "speak": "Vaig de l'aeroport a l'hospital."
+        },
+        {
+          "ca": "la universitat / d'universitat",
+          "pron": "[lə u-ni-βər-si-tát] / [du-ni-βər-si-tát]",
+          "es": "la universidad / de universidad",
+          "note": "'la' NO se apostrofa ante 'u' átona, pero 'de' SÍ se apostrofa siempre: 'd'universitat'.",
+          "speak": "La universitat és molt a prop d'aquí."
+        },
+        {
+          "ca": "pel carrer / pels carrers",
+          "pron": "[pəl kə-ré] / [pəls kə-rés]",
+          "es": "por la calle / por las calles",
+          "note": "'per + el = pel' y 'per + els = pels' son obligatorias siempre que no haya apóstrofe.",
+          "speak": "Camino pel carrer i pels parcs."
+        },
+        {
+          "ca": "l'hora / les hores",
+          "pron": "[lɔ́-rə] / [ləz ɔ́-rəs]",
+          "es": "la hora / las horas",
+          "note": "La 'h' es muda: en singular apostrofa ('l'hora') y en plural sonoriza la '-s' ('les hores').",
+          "speak": "Mira l'hora, que passen les hores molt ràpid."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a1-u02-t1",
+        "title": "Artículos definidos, indefinidos y regla del apóstrofe",
+        "headers": ["Género y número", "Definido", "Indefinido", "Ejemplos clave"],
+        "rows": [
+          {
+            "cells": ["Masc. sing. (cons.)", "el", "un", "el pis, el metro, un forn, un bar"],
+            "pron": "[əl pís], [um bár]",
+            "es": "el piso, el metro, una panadería, un bar",
+            "speak": "El pis és a prop del metro."
+          },
+          {
+            "cells": ["Fem. sing. (cons.)", "la", "una", "la plaça, la feina, una casa, una taula"],
+            "pron": "[lə plá-sə], [u-nə táw-lə]",
+            "es": "la plaza, el trabajo, una casa, una mesa",
+            "speak": "La plaça té una terrassa gran."
+          },
+          {
+            "cells": ["Sing. (vocal o h)", "l' (m. y f.)", "un / una (NUNCA apóstrofe)", "l'amic, l'home, l'escola, l'hora, una amiga"],
+            "pron": "[lə-mík], [lɔ́-mə], [ləs-kɔ́-lə]",
+            "es": "el amigo, el hombre, la escuela, la hora, una amiga",
+            "speak": "L'home i una amiga entren a l'escola."
+          },
+          {
+            "cells": ["Excepción fem. (i/u/hi/hu átonas)", "la (SIN apóstrofe)", "una", "la universitat, la història, la idea, la informació"],
+            "pron": "[lə u-ni-βər-si-tát], [lə is-tɔ́-rjə]",
+            "es": "la universidad, la historia, la idea, la información",
+            "speak": "La informació de la universitat és clara."
+          },
+          {
+            "cells": ["Plural (m. / f.)", "els / les", "uns / unes", "els amics, els dies, les claus, les hores"],
+            "pron": "[əlz ə-míks], [ləs kláws]",
+            "es": "los amigos, los días, las llaves, las horas",
+            "speak": "Els amics porten les claus del pis."
+          }
+        ]
+      },
+      {
+        "id": "a1-u02-t2",
+        "title": "Contracciones obligatorias vs. prioridad del apóstrofe",
+        "headers": ["Preposición", "+ el / els (Contracción)", "+ l' (¡Apóstrofe GANA!)", "+ la / les (Sin cambio)"],
+        "rows": [
+          {
+            "cells": ["a", "al / als", "a l'", "a la / a les"],
+            "pron": "[əl], [əls], [ə l...]",
+            "es": "al mercat · als parcs · a l'hospital · a la platja",
+            "speak": "Vaig al mercat i després a l'hospital."
+          },
+          {
+            "cells": ["de", "del / dels", "de l'", "de la / de les"],
+            "pron": "[dəl], [dəls], [də l...]",
+            "es": "del barri · dels veïns · de l'aeroport · de la ciutat",
+            "speak": "Venen de l'aeroport fins al centre del barri."
+          },
+          {
+            "cells": ["per", "pel / pels", "per l'", "per la / per les"],
+            "pron": "[pəl], [pəls], [pər l...]",
+            "es": "pel carrer · pels carrers · per l'Eixample · per la rambla",
+            "speak": "Passejo pel carrer i per l'Eixample."
+          },
+          {
+            "cells": ["de + palabra sin artículo", "d' + vocal/h (SIEMPRE)", "Incluso ante i/u/hi/hu átonas", "d'aigua, d'hora, d'universitat, d'història"],
+            "pron": "[dáj-ɣwə], [du-ni-βər-si-tát]",
+            "es": "de agua, temprano, de universidad, de historia",
+            "speak": "És un llibre d'història i una ampolla d'aigua."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "L'estació de tren és al costat de l'hotel.",
+        "es": "La estación de tren está al lado del hotel.",
+        "pron": "[ləs-tə-sjó ðə trɛ́n éz əl kus-tát də lu-tɛ́l]",
+        "context": "Direcciones",
+        "note": "Contraste en una frase: 'al costat' (contracción) frente a 'de l'hotel' (apóstrofe).",
+        "speak": "L'estació de tren és al costat de l'hotel."
+      },
+      {
+        "ca": "Vaig a l'oficina amb l'autobús de les vuit.",
+        "es": "Voy a la oficina en el autobús de las ocho.",
+        "pron": "[bátʃ ə lu-fi-sí-nə əm ləw-tu-βúz də ləz βújt]",
+        "context": "Transporte diario",
+        "note": "'a l'oficina' (femenino con o → apóstrofe) y 'l'autobús' (masculino con a → apóstrofe).",
+        "speak": "Vaig a l'oficina amb l'autobús de les vuit."
+      },
+      {
+        "ca": "La universitat és molt gran i la biblioteca té molta informació.",
+        "es": "La universidad es muy grande y la biblioteca tiene mucha información.",
+        "pron": "[lə u-ni-βər-si-tát éz mól grán i lə βi-βlju-tɛ́-kə té mól-tə iɱ-fur-mə-sjó]",
+        "context": "Estudios",
+        "note": "'la universitat' NO se apostrofa porque la 'u' inicial es átona.",
+        "speak": "La universitat és molt gran i la biblioteca té molta informació."
+      },
+      {
+        "ca": "M'encanta la història de Catalunya i els llibres d'història.",
+        "es": "Me encanta la historia de Cataluña y los libros de historia.",
+        "pron": "[məŋ-kán-tə lə is-tɔ́-rjə ðə kə-tə-lú-ɲə i əlz ʎí-βrəz dis-tɔ́-rjə]",
+        "context": "Cultura",
+        "note": "Observa la pareja estrella: 'la història' (sin apóstrofe) vs 'd'història' (con apóstrofe).",
+        "speak": "M'encanta la història de Catalunya i els llibres d'història."
+      },
+      {
+        "ca": "Caminem pel passeig de Gràcia i per l'Eixample.",
+        "es": "Caminamos por el paseo de Gràcia y por el Eixample.",
+        "pron": "[kə-mi-nɛ́m pəl pə-sɛ́tʃ də ɣrá-sjə i pər lə-ʃám-plə]",
+        "context": "Barcelona",
+        "note": "'per + el passeig = pel passeig'; 'per + l'Eixample = per l'Eixample' (apóstrofe gana).",
+        "speak": "Caminem pel passeig de Gràcia i per l'Eixample."
+      },
+      {
+        "ca": "L'illa de Menorca té unes platges espectaculars.",
+        "es": "La isla de Menorca tiene unas playas espectaculares.",
+        "pron": "[lí-ʎə ðə mə-nɔ́r-kə té u-nəs plá-dʒəz əs-pək-tə-ku-lárs]",
+        "context": "Viajes",
+        "note": "'l'illa' SÍ se apostrofa porque la 'i' es tónica [í-ʎə], al contrario que 'la idea' [lə i-ðɛ́-ə].",
+        "speak": "L'illa de Menorca té unes platges espectaculars."
+      },
+      {
+        "ca": "Vull una ampolla d'aigua freda i un got d'oli d'oliva.",
+        "es": "Quiero una botella de agua fría y un vaso de aceite de oliva.",
+        "pron": "[búʎ u-nə əm-pó-ʎə ðáj-ɣwə frɛ́-ðə i uŋ gɔ́t dɔ́-li ðu-lí-βə]",
+        "context": "Tienda / Mesa",
+        "note": "'una' nunca se apostrofa ('una ampolla'); 'de' siempre se apostrofa ante vocal ('d'aigua', 'd'oli', 'd'oliva').",
+        "speak": "Vull una ampolla d'aigua freda i un got d'oli d'oliva."
+      },
+      {
+        "ca": "El pis dels meus pares és a prop de l'hospital Clínic.",
+        "es": "El piso de mis padres está cerca del hospital Clínic.",
+        "pron": "[əl píz dəlz mɛ́ws pá-rəz éz ə prɔ́p də lus-pi-tál klí-nik]",
+        "context": "Barrio",
+        "note": "'dels meus pares' (contracción plural) frente a 'de l'hospital' (apóstrofe singular).",
+        "speak": "El pis dels meus pares és a prop de l'hospital Clínic."
+      },
+      {
+        "ca": "En Marc i l'Anna arriben de l'aeroport amb el tren.",
+        "es": "Marc y Anna llegan del aeropuerto en tren.",
+        "pron": "[əm márk i lán-nə ə-rí-βən də lə-ə-ru-pɔ́rt əm əl trɛ́n]",
+        "context": "Amigos",
+        "note": "Artículo personal delante de nombres propios: 'en Marc' (cons.), 'l'Anna' (vocal).",
+        "speak": "En Marc i l'Anna arriben de l'aeroport amb el tren."
+      },
+      {
+        "ca": "La infermera del CAP em dona tota la informació en català.",
+        "es": "La enfermera del CAP me da toda la información en catalán.",
+        "pron": "[lə iɱ-fər-mé-rə ðəl káp əm dó-nə tó-tə lə iɱ-fur-mə-sjó əŋ kə-tə-lá]",
+        "context": "CAP / Salud",
+        "note": "'la infermera' y 'la informació' llevan 'i' átona inicial → no se apostrofan.",
+        "speak": "La infermera del CAP em dona tota la informació en català."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "*Vaig al hospital / *Vinc del aeroport / *Camino pel Eixample",
+        "correct": "Vaig a l'hospital / Vinc de l'aeroport / Camino per l'Eixample",
+        "explanation": "Cuando el sustantivo masculino singular empieza por vocal o 'h', el apóstrofe SIEMPRE rompe la contracción. Nunca escribas 'al/del/pel' ante vocal o 'h'.",
+        "speak": "Vaig a l'hospital i després a l'aeroport."
+      },
+      {
+        "wrong": "*l'universitat / *l'història / *l'informació / *l'idea",
+        "correct": "la universitat / la història / la informació / la idea",
+        "explanation": "El artículo femenino 'la' NO se apostrofa delante de 'i, u, hi, hu' átonas. Comprueba si la primera sílaba lleva golpe de voz: en 'u-ni-ver-si-TAT' la 'u' es átona → 'la'.",
+        "speak": "La història i la informació de la universitat."
+      },
+      {
+        "wrong": "*un'amiga / *un'hora (apostrofando el artículo indefinido)",
+        "correct": "una amiga / una hora",
+        "explanation": "El artículo indefinido 'una' jamás se apostrofa en catalán normativo (a diferencia del italiano).",
+        "speak": "Tinc una amiga i arribo en una hora."
+      },
+      {
+        "wrong": "*per el carrer / *a els amics / *de els veïns (sin contraer)",
+        "correct": "pel carrer / als amics / dels veïns",
+        "explanation": "Las contracciones al/als, del/dels y pel/pels son 100% obligatorias delante de consonante.",
+        "speak": "Passo pel carrer dels veïns."
+      },
+      {
+        "wrong": "*de universitat / *de informació (olvidando apostrofar 'de' ante i/u átonas)",
+        "correct": "d'universitat / d'informació / d'història",
+        "explanation": "La excepción de 'i/u/hi/hu' átonas SOLO afecta al artículo femenino 'la', NO a la preposición 'de'. 'de' se apostrofa siempre ante vocal o hache muda.",
+        "speak": "És un punt d'informació d'història local."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "aeroport",
+        "pron": "[ə-ə-ru-pɔ́rt]",
+        "translation": "aeropuerto",
+        "pos": "nom m.",
+        "example": "El bus a l'aeroport surt de plaça de Catalunya.",
+        "exampleEs": "El bus al aeropuerto sale de plaza de Catalunya.",
+        "speak": "l'aeroport",
+        "speakExample": "El bus a l'aeroport surt de plaça de Catalunya."
+      },
+      {
+        "term": "hospital",
+        "pron": "[us-pi-tál]",
+        "translation": "hospital",
+        "pos": "nom m.",
+        "example": "L'hospital Clínic és molt a prop de casa meva.",
+        "exampleEs": "El hospital Clínic está muy cerca de mi casa.",
+        "speak": "l'hospital",
+        "speakExample": "L'hospital Clínic és molt a prop de casa meva."
+      },
+      {
+        "term": "universitat",
+        "pron": "[u-ni-βər-si-tát]",
+        "translation": "universidad",
+        "pos": "nom f.",
+        "example": "Estudio català a prop de la universitat.",
+        "exampleEs": "Estudio catalán cerca de la universidad.",
+        "speak": "la universitat",
+        "speakExample": "Estudio català a prop de la universitat."
+      },
+      {
+        "term": "història",
+        "pron": "[is-tɔ́-rjə]",
+        "translation": "historia",
+        "pos": "nom f.",
+        "example": "La història del Barri Gòtic és fascinant.",
+        "exampleEs": "La historia del Barrio Gótico es fascinante.",
+        "speak": "la història",
+        "speakExample": "La història del Barri Gòtic és fascinant."
+      },
+      {
+        "term": "informació",
+        "pron": "[iɱ-fur-mə-sjó]",
+        "translation": "información",
+        "pos": "nom f.",
+        "example": "Busco la informació sobre els horaris del metro.",
+        "exampleEs": "Busco la información sobre los horarios del metro.",
+        "speak": "la informació",
+        "speakExample": "Busco la informació sobre els horaris del metro."
+      },
+      {
+        "term": "infermera / infermer",
+        "pron": "[iɱ-fər-mé-rə] / [iɱ-fər-mé]",
+        "translation": "enfermera / enfermero",
+        "pos": "nom f./m.",
+        "example": "La infermera m'ha atès molt ràpidament.",
+        "exampleEs": "La enfermera me ha atendido muy rápidamente.",
+        "speak": "la infermera",
+        "speakExample": "La infermera m'ha atès molt ràpidament."
+      },
+      {
+        "term": "illa",
+        "pron": "[í-ʎə]",
+        "translation": "isla / manzana de casas",
+        "pos": "nom f.",
+        "example": "L'illa és petita però molt bonica.",
+        "exampleEs": "La isla es pequeña pero muy bonita.",
+        "speak": "l'illa",
+        "speakExample": "L'illa és petita però molt bonica."
+      },
+      {
+        "term": "ampolla",
+        "pron": "[əm-pó-ʎə]",
+        "translation": "botella",
+        "pos": "nom f.",
+        "example": "Porta una ampolla d'aigua per al camí.",
+        "exampleEs": "Lleva una botella de agua para el camino.",
+        "speak": "l'ampolla",
+        "speakExample": "Porta una ampolla d'aigua per al camí."
+      },
+      {
+        "term": "aigua",
+        "pron": "[áj-ɣwə]",
+        "translation": "agua",
+        "pos": "nom f.",
+        "example": "L'aigua del mar avui és molt clara.",
+        "exampleEs": "El agua del mar hoy está muy clara.",
+        "speak": "l'aigua",
+        "speakExample": "L'aigua del mar avui és molt clara."
+      },
+      {
+        "term": "ordinador",
+        "pron": "[ur-ði-nə-ðó]",
+        "translation": "ordenador / computadora",
+        "pos": "nom m.",
+        "example": "Deixo l'ordinador a l'oficina els divendres.",
+        "exampleEs": "Dejo el ordenador en la oficina los viernes.",
+        "speak": "l'ordinador",
+        "speakExample": "Deixo l'ordinador a l'oficina els divendres."
+      },
+      {
+        "term": "escola",
+        "pron": "[əs-kɔ́-lə]",
+        "translation": "escuela",
+        "pos": "nom f.",
+        "example": "L'escola d'idiomes obre a les nou del matí.",
+        "exampleEs": "La escuela de idiomas abre a las nueve de la mañana.",
+        "speak": "l'escola",
+        "speakExample": "L'escola d'idiomes obre a les nou del matí."
+      },
+      {
+        "term": "autobús",
+        "pron": "[əw-tu-βús]",
+        "translation": "autobús",
+        "pos": "nom m.",
+        "example": "L'autobús passa pel passeig cada deu minuts.",
+        "exampleEs": "El autobús pasa por el paseo cada diez minutos.",
+        "speak": "l'autobús",
+        "speakExample": "L'autobús passa pel passeig cada deu minuts."
+      }
+    ]
+  },
+  "reading": {
+    "title": "De l'aeroport al centre de Barcelona",
+    "context": "Llegada a Barcelona · TMB y Eixample",
+    "paragraphs": [
+      {
+        "ca": "Quan els amics arriben de l'aeroport del Prat, sempre els recomano agafar l'autobús fins a la plaça de Catalunya o el metro fins a la zona de la universitat. El trajecte dura uns trenta minuts i és una manera molt còmoda d'entrar a la ciutat.",
+        "es": "Cuando los amigos llegan del aeropuerto del Prat, siempre les recomiendo coger el autobús hasta la plaza de Catalunya o el metro hasta la zona de la universidad. El trayecto dura unos treinta minutos y es una manera muy cómoda de entrar en la ciudad.",
+        "speak": "Quan els amics arriben de l'aeroport del Prat, sempre els recomano agafar l'autobús fins a la plaça de Catalunya o el metro fins a la zona de la universitat. El trajecte dura uns trenta minuts i és una manera molt còmoda d'entrar a la ciutat."
+      },
+      {
+        "ca": "Des del centre podem caminar pel passeig de Gràcia i per l'Eixample sense pressa. Al costat de l'oficina de turisme hi ha un punt d'informació amb mapes gratuïts i rutes d'història moderna. Sempre porto una ampolla d'aigua a la motxilla perquè al migdia fa calor.",
+        "es": "Desde el centro podemos caminar por el paseo de Gràcia y por el Eixample sin prisa. Al lado de la oficina de turismo hay un punto de información con mapas gratuitos y rutas de historia moderna. Siempre llevo una botella de agua en la mochila porque al mediodía hace calor.",
+        "speak": "Des del centre podem caminar pel passeig de Gràcia i per l'Eixample sense pressa. Al costat de l'oficina de turisme hi ha un punt d'informació amb mapes gratuïts i rutes d'història moderna. Sempre porto una ampolla d'aigua a la motxilla perquè al migdia fa calor."
+      },
+      {
+        "ca": "A la tarda, l'Anna i en Marc ens esperen davant de l'escola d'idiomes per fer un cafè. Ens agrada passar pels carrers tranquils del barri abans de tornar al pis dels nostres amics.",
+        "es": "Por la tarde, Anna y Marc nos esperan delante de la escuela de idiomas para tomar un café. Nos gusta pasar por las calles tranquilas del barrio antes de volver al piso de nuestros amigos.",
+        "speak": "A la tarda, l'Anna i en Marc ens esperen davant de l'escola d'idiomes per fer un cafè. Ens agrada passar pels carrers tranquils del barri abans de tornar al pis dels nostres amics."
+      }
+    ],
+    "glossary": [
+      { "word": "de l'aeroport", "meaning": "del aeropuerto", "note": "El apóstrofe impide la contracción (*del aeroport)." },
+      { "word": "la universitat", "meaning": "la universidad", "note": "Femenino con 'u' átona: NO se apostrofa." },
+      { "word": "pel passeig", "meaning": "por el paseo", "note": "Contracción obligatoria de 'per + el'." },
+      { "word": "d'informació", "meaning": "de información", "note": "'de' SÍ se apostrofa ante 'i' átona." },
+      { "word": "ampolla", "meaning": "botella", "note": "Con 'una' nunca se apostrofa: 'una ampolla'." },
+      { "word": "pels carrers", "meaning": "por las calles", "note": "Contracción plural de 'per + els'." }
+    ],
+    "comprehension": [
+      {
+        "id": "a1-u02-q1",
+        "question": "Quant dura el trajecte de l'aeroport fins al centre?",
+        "options": ["Uns quinze minuts", "Uns trenta minuts", "Una hora sencera"],
+        "correctIndex": 1,
+        "explanation": "En el primer párrafo dice: 'El trajecte dura uns trenta minuts'."
+      },
+      {
+        "id": "a1-u02-q2",
+        "question": "Què hi ha al costat de l'oficina de turisme?",
+        "options": ["L'escola d'idiomes", "Un punt d'informació amb mapes gratuïts", "L'hospital Clínic"],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo explica: 'Al costat de l'oficina de turisme hi ha un punt d'informació amb mapes gratuïts'."
+      },
+      {
+        "id": "a1-u02-q3",
+        "question": "On esperen l'Anna i en Marc a la tarda?",
+        "options": ["Davant de l'escola d'idiomes", "A l'estació de l'aeroport", "Dins de la universitat"],
+        "correctIndex": 0,
+        "explanation": "En el tercer párrafo: 'l'Anna i en Marc ens esperen davant de l'escola d'idiomes per fer un cafè'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a1-u02-mp1",
+        "instruction": "Escucha la diferencia entre el artículo femenino con apóstrofe ('l'illa') y sin apóstrofe ('la idea')",
+        "pair": [
+          { "text": "l'illa", "pron": "[lí-ʎə]", "meaning": "la isla (i tónica → apóstrofe)", "speak": "l'illa" },
+          { "text": "la idea", "pron": "[lə i-ðɛ́-ə]", "meaning": "la idea (i átona → sin apóstrofe)", "speak": "la idea" }
+        ],
+        "targetIndex": 0,
+        "explanation": "En 'illa' el golpe de voz cae en la 'i' (tónica), por eso apostrofa ('l'illa'); en 'idea' la 'i' es átona y se mantiene 'la'."
+      },
+      {
+        "id": "a1-u02-mp2",
+        "instruction": "Distingue la contracción 'pel' frente a 'per l'' (donde gana el apóstrofe)",
+        "pair": [
+          { "text": "pel barri", "pron": "[pəl βá-ri]", "meaning": "por el barrio (cons. → contracción)", "speak": "Camino pel barri" },
+          { "text": "per l'Eixample", "pron": "[pər lə-ʃám-plə]", "meaning": "por el Eixample (vocal → apóstrofe)", "speak": "Camino per l'Eixample" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Ante consonante es obligatorio contraer ('pel barri'); ante vocal o 'h', el apóstrofe gana ('per l'Eixample')."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a1-u02-c1",
+        "context": "Pidiendo indicaciones para llegar a la universidad y al hospital.",
+        "lines": [
+          {
+            "speaker": "Sara",
+            "gender": "f",
+            "text": "Perdona, quin autobús va cap a ___ universitat?",
+            "answer": "la",
+            "accepted": ["la"],
+            "hint": "Femenino singular con 'u' átona → NO se apostrofa"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Pots agafar ___ H12 o caminar deu minuts.",
+            "answer": "l'autobús",
+            "accepted": ["l'autobús"],
+            "hint": "Artículo con apóstrofe + autobús (todo junto sin espacio)"
+          },
+          {
+            "speaker": "Sara",
+            "gender": "f",
+            "text": "I passa a prop ___ Clínic?",
+            "answer": "de l'hospital",
+            "accepted": ["de l'hospital"],
+            "hint": "de + l'hospital (el apóstrofe gana a la contracción)"
+          },
+          {
+            "speaker": "David",
+            "gender": "m",
+            "text": "Sí! Baixa ___ carrer de Villarroel i ho trobaràs de seguida.",
+            "answer": "pel",
+            "accepted": ["pel"],
+            "hint": "Contracción obligatoria de 'per + el'"
+          }
+        ]
+      },
+      {
+        "id": "a1-u02-c2",
+        "context": "Preparando una excursión de fin de semana.",
+        "lines": [
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "Ja tens tota ___ informació sobre els horaris del tren?",
+            "answer": "la",
+            "accepted": ["la"],
+            "hint": "Femenino con 'i' átona inicial → sin apóstrofe"
+          },
+          {
+            "speaker": "Mireia",
+            "gender": "f",
+            "text": "Sí, surt ___ de Sants a les nou del matí.",
+            "answer": "de l'estació",
+            "accepted": ["de l'estació"],
+            "hint": "de + l'estació (apóstrofe obligatorio)"
+          },
+          {
+            "speaker": "Roger",
+            "gender": "m",
+            "text": "Perfecte! Jo porto una ampolla ___ i el dinar.",
+            "answer": "d'aigua",
+            "accepted": ["d'aigua"],
+            "hint": "'de' con apóstrofe + agua (sin espacio)"
+          },
+          {
+            "speaker": "Mireia",
+            "gender": "f",
+            "text": "Genial! Ens veiem ___ bar del costat de la porta principal.",
+            "answer": "al",
+            "accepted": ["al"],
+            "hint": "Contracción obligatoria de 'a + el'"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a1-u02-wt1",
+        "prompt": "La estación de tren está al lado del hotel.",
+        "tiles": ["al costat", "de tren", "de l'hotel.", "L'estació", "és"],
+        "answer": "L'estació de tren és al costat de l'hotel.",
+        "speak": "L'estació de tren és al costat de l'hotel."
+      },
+      {
+        "id": "a1-u02-wt2",
+        "prompt": "Caminamos por el paseo y por el Eixample.",
+        "tiles": ["pel passeig", "Caminem", "l'Eixample.", "i per"],
+        "answer": "Caminem pel passeig i per l'Eixample.",
+        "speak": "Caminem pel passeig i per l'Eixample."
+      },
+      {
+        "id": "a1-u02-wt3",
+        "prompt": "La universidad tiene un punto de información.",
+        "tiles": ["un punt", "universitat", "d'informació.", "té", "La"],
+        "answer": "La universitat té un punt d'informació.",
+        "speak": "La universitat té un punt d'informació."
+      },
+      {
+        "id": "a1-u02-wt4",
+        "prompt": "Quiero una botella de agua fría.",
+        "tiles": ["d'aigua", "una ampolla", "freda.", "Vull"],
+        "answer": "Vull una ampolla d'aigua freda.",
+        "speak": "Vull una ampolla d'aigua freda."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a1-u02-es1",
+        "sentence": "Aquesta tarda vaig al hospital a visitar el meu avi.",
+        "wrongSegment": "al hospital",
+        "correction": "a l'hospital",
+        "accepted": ["a l'hospital"],
+        "explanation": "Ante vocal o 'h' muda, el apóstrofe siempre gana a la contracción: 'a l'hospital', nunca '*al hospital'."
+      },
+      {
+        "id": "a1-u02-es2",
+        "sentence": "M'agrada molt estudiar a l'universitat de Barcelona.",
+        "wrongSegment": "l'universitat",
+        "correction": "la universitat",
+        "accepted": ["la universitat"],
+        "explanation": "El femenino 'la' no se apostrofa delante de 'u' átona: 'la universitat'."
+      },
+      {
+        "id": "a1-u02-es3",
+        "sentence": "Sempre caminem per el carrer del mercat.",
+        "wrongSegment": "per el",
+        "correction": "pel",
+        "accepted": ["pel"],
+        "explanation": "'per + el' ante consonante se contrae obligatoriamente en 'pel'."
+      },
+      {
+        "id": "a1-u02-es4",
+        "sentence": "Tinc un'amiga que viu a prop del mar.",
+        "wrongSegment": "un'amiga",
+        "correction": "una amiga",
+        "accepted": ["una amiga"],
+        "explanation": "El artículo indefinido 'una' jamás se apostrofa en catalán: 'una amiga'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a1-u02-tr1",
+        "instruction": "Pasa 'el pis' y 'l'amic' al plural haciendo las contracciones necesarias",
+        "source": "Vaig al pis de l'amic.",
+        "target": "Vaig als pisos dels amics.",
+        "accepted": [
+          "Vaig als pisos dels amics.",
+          "Vaig als pisos dels amics"
+        ],
+        "hint": "al pis → als pisos; de l'amic → dels amics",
+        "speak": "Vaig als pisos dels amics."
+      },
+      {
+        "id": "a1-u02-tr2",
+        "instruction": "Sustituye 'el barri' por 'l'Eixample' (atento a la prioridad del apóstrofe)",
+        "source": "Camino pel barri cada tarda.",
+        "target": "Camino per l'Eixample cada tarda.",
+        "accepted": [
+          "Camino per l'Eixample cada tarda.",
+          "Camino per l'Eixample cada tarda"
+        ],
+        "hint": "pel + consonante → per l' + vocal",
+        "speak": "Camino per l'Eixample cada tarda."
+      },
+      {
+        "id": "a1-u02-tr3",
+        "instruction": "Cambia el sustantivo masculino 'l'infermer' al femenino (cuidado con la 'i' átona)",
+        "source": "L'infermer del CAP és molt amable.",
+        "target": "La infermera del CAP és molt amable.",
+        "accepted": [
+          "La infermera del CAP és molt amable.",
+          "La infermera del CAP és molt amable"
+        ],
+        "hint": "infermera es femenino con 'i' átona → 'La infermera' (sin apóstrofe)",
+        "speak": "La infermera del CAP és molt amable."
+      },
+      {
+        "id": "a1-u02-tr4",
+        "instruction": "Une las preposiciones y artículos correctamente aplicando contracciones y apóstrofes",
+        "source": "Vinc de + el aeroport i vaig a + el centre per + el passeig.",
+        "target": "Vinc de l'aeroport i vaig al centre pel passeig.",
+        "accepted": [
+          "Vinc de l'aeroport i vaig al centre pel passeig.",
+          "Vinc de l'aeroport i vaig al centre pel passeig"
+        ],
+        "hint": "de l'aeroport (apóstrofe), al centre (contracción), pel passeig (contracción).",
+        "speak": "Vinc de l'aeroport i vaig al centre pel passeig."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a1-u02-d1",
+        "audioText": "Vinc de l'aeroport i vaig a l'hotel.",
+        "accepted": [
+          "Vinc de l'aeroport i vaig a l'hotel",
+          "Vinc de l'aeroport i vaig a l'hotel."
+        ],
+        "hint": "El apóstrofe gana a la contracción en ambos casos.",
+        "es": "Vengo del aeropuerto y voy al hotel."
+      },
+      {
+        "id": "a1-u02-d2",
+        "audioText": "La història de la universitat és molt interessant.",
+        "accepted": [
+          "La història de la universitat és molt interessant",
+          "La història de la universitat és molt interessant."
+        ],
+        "hint": "Ni 'la història' ni 'la universitat' se apostrofan.",
+        "es": "La historia de la universidad es muy interesante."
+      },
+      {
+        "id": "a1-u02-d3",
+        "audioText": "Deixo l'ordinador a l'oficina els divendres.",
+        "accepted": [
+          "Deixo l'ordinador a l'oficina els divendres",
+          "Deixo l'ordinador a l'oficina els divendres."
+        ],
+        "hint": "Dos apóstrofes con 'l'': l'ordinador y l'oficina.",
+        "es": "Dejo el ordenador en la oficina los viernes."
+      },
+      {
+        "id": "a1-u02-d4",
+        "audioText": "Passejo pel carrer i pels parcs del barri.",
+        "accepted": [
+          "Passejo pel carrer i pels parcs del barri",
+          "Passejo pel carrer i pels parcs del barri."
+        ],
+        "hint": "Tres contracciones obligatorias: pel, pels y del.",
+        "es": "Paseo por la calle y por los parques del barrio."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a1-u02-rt1",
+        "es": "El autobús del aeropuerto llega al centro.",
+        "accepted": [
+          "L'autobús de l'aeroport arriba al centre.",
+          "L'autobús de l'aeroport arriba al centre"
+        ],
+        "hint": "L'autobús + de l'aeroport + al centre.",
+        "speak": "L'autobús de l'aeroport arriba al centre."
+      },
+      {
+        "id": "a1-u02-rt2",
+        "es": "Busco la información de la universidad.",
+        "accepted": [
+          "Busco la informació de la universitat.",
+          "Busco la informació de la universitat"
+        ],
+        "hint": "'la informació' y 'la universitat' van sin apóstrofe.",
+        "speak": "Busco la informació de la universitat."
+      },
+      {
+        "id": "a1-u02-rt3",
+        "es": "La enfermera trabaja en el hospital Clínic.",
+        "accepted": [
+          "La infermera treballa a l'hospital Clínic.",
+          "La infermera treballa a l'hospital Clínic"
+        ],
+        "hint": "'La infermera' (sin apóstrofe) y 'a l'hospital' (apóstrofe).",
+        "speak": "La infermera treballa a l'hospital Clínic."
+      },
+      {
+        "id": "a1-u02-rt4",
+        "es": "Caminamos por las calles del Barrio Gótico.",
+        "accepted": [
+          "Caminem pels carrers del Barri Gòtic.",
+          "Caminem pels carrers del Barri Gòtic"
+        ],
+        "hint": "'pels carrers' (per+els) y 'del Barri Gòtic' (de+el).",
+        "speak": "Caminem pels carrers del Barri Gòtic."
+      },
+      {
+        "id": "a1-u02-rt5",
+        "es": "Tengo un libro de historia y una botella de agua.",
+        "accepted": [
+          "Tinc un llibre d'història i una ampolla d'aigua.",
+          "Tinc un llibre d'història i una ampolla d'aigua"
+        ],
+        "hint": "'d'història' y 'd'aigua' llevan apóstrofe; 'una ampolla' no.",
+        "speak": "Tinc un llibre d'història i una ampolla d'aigua."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "Hola Marc! Ja has arribat de l'aeroport?",
+        "es": "¡Hola Marc! ¿Ya has llegado del aeropuerto?",
+        "pron": "[ɔ́-lə márk! ʒá əz ə-ri-βát də lə-ə-ru-pɔ́rt?]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "Sí, acabo de baixar de l'autobús a la plaça de Catalunya.",
+        "es": "Sí, acabo de bajar del autobús en la plaza de Catalunya.",
+        "pron": "[sí, ə-ká-βu ðə βə-ʃá ðə ləw-tu-βúz ə lə plá-sə ðə kə-tə-lú-ɲə]"
+      },
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "Genial! Pots pujar pel passeig de Gràcia o agafar el metro fins a la universitat.",
+        "es": "¡Genial! Puedes subir por el paseo de Gràcia o coger el metro hasta la universidad.",
+        "pron": "[ʒə-njál! pɔ́ts pu-ʒá pəl pə-sɛ́tʃ də ɣrá-sjə u ə-ɣə-fá əl mɛ́-tru finz ə lə u-ni-βər-si-tát]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "Prefereixo caminar per l'Eixample, que fa un dia molt bo. Necessites alguna cosa?",
+        "es": "Prefiero caminar por el Eixample, que hace un día muy bueno. ¿Necesitas alguna cosa?",
+        "pron": "[prə-fə-rɛ́-ʃu kə-mi-ná pər lə-ʃám-plə, kə fá un dí-ə mól bɔ́. nə-sə-sí-təz əl-ɣú-nə kɔ́-zə?]"
+      },
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "Si passes pel forn del barri, porta una barra de pa i una ampolla d'aigua, si us plau.",
+        "es": "Si pasas por la panadería del barrio, trae una barra de pan y una botella de agua, por favor.",
+        "pron": "[si pá-səs pəl fórn dəl βá-ri, pɔ́r-tə u-nə βá-rə ðə pá i u-nə əm-pó-ʎə ðáj-ɣwə, siws pláw]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "I tant! En vint minuts soc a la porta de l'edifici. Fins ara!",
+        "es": "¡Por supuesto! En veinte minutos estoy en la puerta del edificio. ¡Hasta ahora!",
+        "pron": "[i tán! əm bím mi-núts sók ə lə pɔ́r-tə ðə lə-ði-fí-si. finz á-rə!]"
+      }
+    ],
+    "shadowingTips": "En Shadowing fíjate en no cortar nunca la 'l' del apóstrofe: pronuncia 'de l'aeroport' como [də-lə-ə-ru-pɔ́rt] y 'a l'edifici' como [ə-lə-ði-fí-si], de un solo impulso. Practica también la diferencia rítmica entre 'pel passeig' [pəl] y 'per l'Eixample' [pər lə].",
+    "ai_prompts": {
+      "roleplay": "Actúa como una amiga barcelonesa que me da indicaciones por teléfono para ir desde el aeropuerto hasta su piso en l'Eixample pasando por la universidad y un forn de pa. Hagamos 6 turnos y corrígeme en español cada vez que olvide un apóstrofe o haga una contracción incorrecta.",
+      "bilingual_quiz": "Hazme un quiz rápido de 8 sustantivos y frases con preposición en catalán (mezclando hospital, aeroport, universitat, història, illa, amiga, passeig, Eixample) donde yo deba poner el artículo/preposición correcta (al, a l', del, de l', pel, per l', la, l', d'). Corrígeme explicando la regla.",
+      "spoken_glossary": "Practiquemos en voz alta estos términos siempre con su artículo y preposición correcta: aeroport, hospital, universitat, història, informació, infermera, illa, ampolla, aigua, ordinador, escola, autobús. Dame una situación breve en español y pídeme la frase en catalán."
+    }
+  }
+}

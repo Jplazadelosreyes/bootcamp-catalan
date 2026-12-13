@@ -1,0 +1,786 @@
+{
+  "id": "a2-u12",
+  "level": "A2",
+  "cpnlEquivalence": "CPNL · Certificat Bàsic (B3 · Repàs integrador)",
+  "unitNumber": 12,
+  "title": "Imperativo, Cortesía y Repaso Integrador A2",
+  "subtitle": "Órdenes, consejos, prohibiciones (no + subjuntiu) y preparación Certificat Bàsic",
+  "estimatedMinutes": 35,
+  "objective": "Formar el imperativo afirmativo (regular e irregular) y negativo (no + presente de subjuntivo en -i/-is), colocar correctamente los pronoms febles detrás del afirmativo y delante del negativo, y consolidar todos los pilares del nivel A2.",
+  "theory": {
+    "summary": "El imperativo catalán tiene dos reglas de oro para hispanohablantes: 1) En negativo se forma siempre con 'no + present de subjuntiu', cuya 2.ª persona ('tu') termina casi siempre en '-is' ('No parlis', 'No vinguis', 'No facis', 'No diguis', nunca en '-es' ni '-as'). 2) Los pronoms febles van DETRÁS del verbo en afirmativo con guion o apóstrofe ('Dona'm', 'Fes-ho', 'Digues-me', 'Ves-hi') y saltan DELANTE en negativo ('No m'ho diguis', 'No ho facis', 'No hi vagis'). Además, con esta unidad integramos todo el bloque A2 para superar con soltura el Certificat Bàsic.",
+    "phoneticFocus": {
+      "title": "Sonorización de '-s' ante pronombre y timbre de '-is'",
+      "rule": "Cuando un imperativo acabado en '-s' lleva detrás un pronombre que empieza por vocal o consonante sonora, esa 's' se sonoriza en [z]: 'fes-ho' = [fé-zu], 'ves-hi' = [bé-zi], 'digues-me' = [dí-ɣəz-mə]. Además, recuerda que tras la reforma IEC 2016, 'dona', 'ves' y 'seu' se escriben SIN tilde.",
+      "examples": [
+        {
+          "ca": "dona'm",
+          "pron": "[dó-nəm]",
+          "es": "dame",
+          "note": "O cerrada [o] (sin tilde desde 2016) y vocal neutra antes de la -m.",
+          "speak": "Dona'm un moment, si us plau."
+        },
+        {
+          "ca": "fes-ho",
+          "pron": "[fé-zu]",
+          "es": "hazlo (eso)",
+          "note": "La 's' de 'fes' suena sonora [z] delante del neutro 'ho' [u].",
+          "speak": "Fes-ho ara mateix que després ho oblidaràs."
+        },
+        {
+          "ca": "digues-me",
+          "pron": "[dí-ɣəz-mə]",
+          "es": "dime",
+          "note": "Imperativo irregular de 'dir'; la 's' se sonoriza en [z] ante 'm'.",
+          "speak": "Digues-me a quina hora arribes a Sants."
+        },
+        {
+          "ca": "ves-hi",
+          "pron": "[bé-zi]",
+          "es": "ve (allí)",
+          "note": "Sin tilde ('ves'), con 's' sonora [z] enlazada con 'hi' [i].",
+          "speak": "Ves-hi d'hora si no vols fer cua."
+        },
+        {
+          "ca": "no vinguis / no ho facis",
+          "pron": "[nó βíŋ-gis] / [nów fá-sis]",
+          "es": "no vengas / no lo hagas",
+          "note": "La desinencia '-is' suena clara y aguda al oído, diferenciando el negativo del afirmativo.",
+          "speak": "No vinguis sol i no ho facis amb pressa."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a2-u12-t1",
+        "title": "Imperativo afirmativo: regulares e irregulares imprescindibles",
+        "headers": ["Verbo", "tu", "vosaltres", "vostè (cortesía)", "Ejemplo"],
+        "rows": [
+          {
+            "cells": ["parlar (regular -ar)", "parla", "parleu", "parli", "Parla una mica més a poc a poc."],
+            "pron": "[pár-lə] / [pər-lɛ́w] / [pár-li]",
+            "es": "habla / hablad / hable",
+            "speak": "Parla una mica més a poc a poc, si us plau."
+          },
+          {
+            "cells": ["obrir / servir (-ir)", "obre / serveix", "obriu / serviu", "obri / serveixi", "Obre la finestra; serveix el cafè."],
+            "pron": "[ɔ́-βrə] / [sər-βɛ́ʃ]",
+            "es": "abre / sirve",
+            "speak": "Obre la finestra que fa molta calor."
+          },
+          {
+            "cells": ["fer / dir", "fes / digues", "feu / digueu", "faci / digui", "Fes-ho així; digues-me la veritat."],
+            "pron": "[fés] / [dí-ɣəs]",
+            "es": "haz / di (nunca '*di' en catalán)",
+            "speak": "Fes-ho amb calma i digues-me què en penses."
+          },
+          {
+            "cells": ["anar / venir", "ves / vine", "aneu / veniu", "vagi / vingui", "Ves-hi aviat; vine cap aquí."],
+            "pron": "[bés] / [bí-nə]",
+            "es": "ve / ven ('ves' sin tilde post-2016)",
+            "speak": "Vine a casa a les vuit i ves-hi en metro."
+          },
+          {
+            "cells": ["donar / seure / ser / estar", "dona / seu / sigues / estigues", "doneu / seieu / sigueu / estigueu", "doni / segui / sigui / estigui", "Dona'm les claus; seu aquí; sigues puntual."],
+            "pron": "[dó-nə] / [sɛ́w] / [sí-ɣəs]",
+            "es": "da / siéntate / sé / estate ('dona' y 'seu' sin tilde)",
+            "speak": "Passa, seu aquí i dona'm l'abric."
+          }
+        ]
+      },
+      {
+        "id": "a2-u12-t2",
+        "title": "Imperativo afirmativo vs. negativo (no + subjuntiu) y pronoms febles",
+        "headers": ["Afirmativo (pronombre DETRÁS)", "Negativo (pronombre DELANTE + subjuntiu)", "Traducción"],
+        "rows": [
+          {
+            "cells": ["Dona'm el mòbil.", "No em donis el mòbil.", "Dame el móvil. / No me des el móvil."],
+            "pron": "[dó-nəm] / [nó əm dó-nis]",
+            "es": "Tras vocal: 'm, 't, 'l, 'n",
+            "speak": "Dona'm el mòbil, però no em donis les claus."
+          },
+          {
+            "cells": ["Digues-me què passa.", "No em diguis res ara.", "Dime qué pasa. / No me digas nada ahora."],
+            "pron": "[dí-ɣəz-mə] / [nó əm dí-ɣiz rɛ́s]",
+            "es": "Tras consonante: -me, -te, -lo, -ne, -ho, -hi",
+            "speak": "Digues-me la veritat i no em diguis mentides."
+          },
+          {
+            "cells": ["Fes-ho avui mateix.", "No ho facis amb pressa.", "Hazlo hoy mismo. / No lo hagas con prisa."],
+            "pron": "[fé-zu] / [nów fá-sis]",
+            "es": "El neutro '-ho' salta delante como 'ho'",
+            "speak": "Fes-ho avui, però no ho facis amb pressa."
+          },
+          {
+            "cells": ["Ves-hi demà al matí.", "No hi vagis tan tard.", "Ve mañana por la mañana. / No vayas tan tarde."],
+            "pron": "[bé-zi] / [nó i βá-ʒis]",
+            "es": "Lugar: '-hi' detrás en afirmativo, 'hi' delante en negativo",
+            "speak": "Ves-hi d'hora i no hi vagis tan tard."
+          },
+          {
+            "cells": ["Porta'n dues caixes.", "No en portis més!", "Trae dos cajas. / ¡No traigas más!"],
+            "pron": "[pɔ́r-tən] / [nó əm pɔ́r-tiz més]",
+            "es": "Partitivo: ''n' / '-ne' detrás, 'en' delante",
+            "speak": "Porta'n una caixa, però no en portis més."
+          }
+        ]
+      },
+      {
+        "id": "a2-u12-t3",
+        "title": "Mapa de repaso integrador — Nivel A2 (Certificat Bàsic)",
+        "headers": ["Bloque A2", "Regla esencial", "Frase modelo"],
+        "rows": [
+          {
+            "cells": ["Pasados y futuro", "Perifrástico (vaig + inf.), perfecto (avui he + part.), futuro simple", "Ahir vaig anar al CAP, avui he descansat i demà tornaré a la feina."],
+            "pron": "[ə-í βátʃ ə-ná əl káp]",
+            "es": "Ayer fui al CAP, hoy he descansado y mañana volveré al trabajo.",
+            "speak": "Ahir vaig anar al CAP, avui he descansat i demà tornaré a la feina."
+          },
+          {
+            "cells": ["Obligación y ubicación", "haver de / caldre (nunca '*tenir que'); ser vs. estar", "He de demanar hora i cal portar la targeta; el CAP és a Gràcia."],
+            "pron": "[é ðə ðə-mə-ná ɔ́-rə]",
+            "es": "Tengo que pedir cita y hay que llevar la tarjeta; el CAP está en Gràcia.",
+            "speak": "He de demanar hora i cal portar la targeta sanitària."
+          },
+          {
+            "cells": ["Preposiciones y cuantificadores", "a/en, per/per a, caída ante 'que'; força, gaire, gens, prou, massa", "Estic segur que no hi ha gaire cua i tenim prou temps."],
+            "pron": "[əs-tík sə-ɣú kə nó i á ɣáj-rə kú-ə]",
+            "es": "Estoy seguro de que no hay mucha cola y tenemos suficiente tiempo.",
+            "speak": "Estic segur que no hi ha gaire cua i tenim prou temps."
+          },
+          {
+            "cells": ["Pronoms febles + Imperativo", "el/la/els/les, en, hi, ho + afirmativo/negativo", "No t'oblidis les claus: agafa-les i fes-ho amb calma!"],
+            "pron": "[nó tu-βlí-ðiz ləs kláws]",
+            "es": "¡No te olvides las llaves: cógelas y hazlo con calma!",
+            "speak": "No t'oblidis les claus: agafa-les i fes-ho amb calma!"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Dona'm la bossa, si us plau, que pesa massa per portar-la tu sola.",
+        "es": "Dame la bolsa, por favor, que pesa demasiado para llevarla tú sola.",
+        "pron": "[dó-nəm lə βɔ́-sə siws pláw kə pɛ́-zə má-sə pər pur-tár-lə tú sɔ́-lə]",
+        "context": "Casa / Compras",
+        "note": "Imperativo 'dona' (sin tilde) + ''m' + repaso de 'massa' y '-la'.",
+        "speak": "Dona'm la bossa, si us plau, que pesa massa per portar-la tu sola."
+      },
+      {
+        "ca": "Digues-me a quina hora arribes a Sants i et passo a buscar.",
+        "es": "Dime a qué hora llegas a Sants y paso a buscarte.",
+        "pron": "[dí-ɣəz-mə ə kí-nə ɔ́-rə ə-rí-βəz ə sánz i ət pá-su ə βus-ká]",
+        "context": "Estación de Sants",
+        "note": "'digues' (imperativo irregular de 'dir') + '-me' con guion.",
+        "speak": "Digues-me a quina hora arribes a Sants i et passo a buscar."
+      },
+      {
+        "ca": "No et preocupis per l'examen d'ahir; estic segur que l'has aprovat.",
+        "es": "No te preocupes por el examen de ayer; estoy seguro de que lo has aprobado.",
+        "pron": "[nó ət prə-u-kú-pis pər ləg-zá-mən də-í əs-tík sə-ɣú kə láz ə-pru-βát]",
+        "context": "CPNL / Ánimo",
+        "note": "Imperativo negativo 'no et preocupis' + caída de 'de' en 'segur que' + 'l''.",
+        "speak": "No et preocupis per l'examen d'ahir; estic segur que l'has aprovat."
+      },
+      {
+        "ca": "No vinguis en cotxe al centre perquè avui no hi ha gaire aparcament.",
+        "es": "No vengas en coche al centro porque hoy no hay mucho aparcamiento.",
+        "pron": "[nó βíŋ-giz əŋ kó-tʃə əl sɛ́n-trə pər-kɛ́ ə-βúj nó i á ɣáj-rə ə-pər-kə-mén]",
+        "context": "Barcelona",
+        "note": "Subjuntivo irregular 'vinguis' + 'en cotxe' + 'no hi ha gaire'.",
+        "speak": "No vinguis en cotxe al centre perquè avui no hi ha gaire aparcament."
+      },
+      {
+        "ca": "Fes-ho ara mateix i així demà tindràs tota la tarda lliure.",
+        "es": "Hazlo ahora mismo y así mañana tendrás toda la tarde libre.",
+        "pron": "[fé-zu á-rə mə-tɛ́ʃ i ə-ʃí ðə-má tin-drás tó-tə lə tár-ðə ʎíw-rə]",
+        "context": "Organización",
+        "note": "Imperativo 'fes' + neutro '-ho' + futuro simple 'tindràs'.",
+        "speak": "Fes-ho ara mateix i així demà tindràs tota la tarda lliure."
+      },
+      {
+        "ca": "No ho facis així, escolta primer les instruccions amb atenció.",
+        "es": "No lo hagas así, escucha primero las instrucciones con atención.",
+        "pron": "[nów fá-siz ə-ʃí əs-kól-tə pri-mé ləz ins-truk-sjónz əmb ə-tən-sjó]",
+        "context": "Clase / Oficina",
+        "note": "En negativo, 'ho' pasa delante y 'fes' cambia a subjuntivo 'facis'.",
+        "speak": "No ho facis així, escolta primer les instruccions amb atenció."
+      },
+      {
+        "ca": "Ves-hi d'hora si vols trobar taula a la terrassa, que els divendres s'omple força.",
+        "es": "Ve temprano si quieres encontrar mesa en la terraza, que los viernes se llena bastante.",
+        "pron": "[bé-zi ðɔ́-rə si βɔ́ls tru-βá táw-lə ə lə tə-rá-sə kə əlz ði-βɛ́n-drəs sóm-plə fɔ́r-sə]",
+        "context": "Ocio",
+        "note": "'ves-hi' (sin tilde) + 'força' (cuantificador invariable).",
+        "speak": "Ves-hi d'hora si vols trobar taula a la terrassa, que els divendres s'omple força."
+      },
+      {
+        "ca": "No t'oblidis la targeta sanitària ni el contracte per a la cita prèvia!",
+        "es": "¡No te olvides la tarjeta sanitaria ni el contrato para la cita previa!",
+        "pron": "[nó tu-βlí-ðiz lə tər-ʒɛ́-tə sə-ni-tá-ri-ə ni əl kun-trák-tə pə-rə lə sí-tə prɛ́-βi-ə]",
+        "context": "Trámites",
+        "note": "Imperativo negativo reflexivo 'no t'oblidis' + léxico práctico de U11.",
+        "speak": "No t'oblidis la targeta sanitària ni el contracte per a la cita prèvia!"
+      },
+      {
+        "ca": "Passeu, seieu a la taula i serviu-vos vosaltres mateixos: n'hi ha prou per a tothom.",
+        "es": "Pasad, sentaos a la mesa y servíos vosotros mismos: hay suficiente para todos.",
+        "pron": "[pə-sɛ́w sə-jɛ́w ə lə táw-lə i sər-βíw-βus bu-zál-trəz mə-tɛ́-ʃus ni á prɔ́w pə-rə tu-tɔ́m]",
+        "context": "Cena con amigos",
+        "note": "Imperativo plural ('vosaltres') + pronombre '-vos' + 'n'hi ha prou'.",
+        "speak": "Passeu, seieu a la taula i serviu-vos vosaltres mateixos: n'hi ha prou per a tothom."
+      },
+      {
+        "ca": "Disculpi, ompli aquesta sol·licitud i signi al final de la pàgina, si us plau.",
+        "es": "Disculpe, rellene esta solicitud y firme al final de la página, por favor.",
+        "pron": "[dis-kúl-pi óm-pli ə-kɛ́s-tə su-li-si-tút i síŋ-ni əl fi-nál də lə pá-ʒi-nə siws pláw]",
+        "context": "Oficina pública (vostè)",
+        "note": "Imperativo de cortesía ('vostè') en '-i': disculpi, ompli, signi.",
+        "speak": "Disculpi, ompli aquesta sol·licitud i signi al final de la pàgina, si us plau."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "No venguis massa tard i no hables tan fort!",
+        "correct": "No vinguis massa tard i no parlis tan fort!",
+        "explanation": "El imperativo negativo usa el presente de subjuntivo catalán, casi siempre terminado en '-is' para 'tu' ('parlis', 'vinguis', 'facis', 'diguis'), nunca en '-es' ni con la raíz castellana '*veng-'.",
+        "speak": "No vinguis massa tard i no parlis tan fort!"
+      },
+      {
+        "wrong": "Di-me què necessites i ves-te aviat al mercat.",
+        "correct": "Digues-me què necessites i ves-hi aviat.",
+        "explanation": "El imperativo afirmativo de 'dir' es 'digues' (nunca '*di'). Para 've allí' se usa 'ves-hi' (sin tilde post-2016).",
+        "speak": "Digues-me què necessites i ves-hi aviat."
+      },
+      {
+        "wrong": "No fes-ho així, que et faràs mal!",
+        "correct": "No ho facis així, que et faràs mal!",
+        "explanation": "En el imperativo negativo ocurren dos cambios obligatorios a la vez: el pronombre pasa DELANTE del verbo ('ho') y el verbo cambia a subjuntivo ('facis').",
+        "speak": "No ho facis així, que et faràs mal!"
+      },
+      {
+        "wrong": "Dóna-me el llibre i obra la porta, si us plau.",
+        "correct": "Dona'm el llibre i obre la porta, si us plau.",
+        "explanation": "Tras la reforma IEC 2016, 'dona' va sin tilde; tras vocal se apostrofa ('dona'm'); y el imperativo de 'obrir' es 'obre' (no '*obra').",
+        "speak": "Dona'm el llibre i obre la porta, si us plau."
+      },
+      {
+        "wrong": "No digues res abans d'escoltar tota la història.",
+        "correct": "No diguis res abans d'escoltar tota la història.",
+        "explanation": "No confundas el afirmativo 'digues' con el negativo 'no diguis': en negativo el verbo adopta la forma de subjuntivo acabada en '-is'.",
+        "speak": "No diguis res abans d'escoltar tota la història."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "dona'm",
+        "pron": "[dó-nəm]",
+        "translation": "dame",
+        "pos": "imperatiu",
+        "example": "Dona'm cinc minuts i baixem junts al metro.",
+        "exampleEs": "Dame cinco minutos y bajamos juntos al metro.",
+        "speak": "dona'm",
+        "speakExample": "Dona'm cinc minuts i baixem junts al metro."
+      },
+      {
+        "term": "digues-me",
+        "pron": "[dí-ɣəz-mə]",
+        "translation": "dime",
+        "pos": "imperatiu",
+        "example": "Digues-me si necessites ajuda amb la mudança.",
+        "exampleEs": "Dime si necesitas ayuda con la mudanza.",
+        "speak": "digues-me",
+        "speakExample": "Digues-me si necessites ajuda amb la mudança."
+      },
+      {
+        "term": "fes-ho",
+        "pron": "[fé-zu]",
+        "translation": "hazlo (eso)",
+        "pos": "imperatiu",
+        "example": "No ho deixis per a última hora, fes-ho avui!",
+        "exampleEs": "No lo dejes para última hora, ¡hazlo hoy!",
+        "speak": "fes-ho",
+        "speakExample": "No ho deixis per a última hora, fes-ho avui!"
+      },
+      {
+        "term": "ves-hi",
+        "pron": "[bé-zi]",
+        "translation": "ve (allí)",
+        "pos": "imperatiu",
+        "example": "L'exposició és gratuïta; ves-hi aquest diumenge.",
+        "exampleEs": "La exposición es gratuita; ve este domingo.",
+        "speak": "ves-hi",
+        "speakExample": "L'exposició és gratuïta; ves-hi aquest diumenge."
+      },
+      {
+        "term": "vine",
+        "pron": "[bí-nə]",
+        "translation": "ven",
+        "pos": "imperatiu",
+        "example": "Vine cap aquí i mira les fotos del viatge.",
+        "exampleEs": "Ven hacia aquí y mira las fotos del viaje.",
+        "speak": "vine",
+        "speakExample": "Vine cap aquí i mira les fotos del viatge."
+      },
+      {
+        "term": "seu",
+        "pron": "[sɛ́w]",
+        "translation": "siéntate",
+        "pos": "imperatiu",
+        "example": "Passa, seu al sofà que ara porto cafè.",
+        "exampleEs": "Pasa, siéntate en el sofá que ahora traigo café.",
+        "speak": "seu",
+        "speakExample": "Passa, seu al sofà que ara porto cafè."
+      },
+      {
+        "term": "no et preocupis",
+        "pron": "[nó ət prə-u-kú-pis]",
+        "translation": "no te preocupes",
+        "pos": "expr.",
+        "example": "No et preocupis, ja hi arribo a temps.",
+        "exampleEs": "No te preocupes, ya llego a tiempo.",
+        "speak": "no et preocupis",
+        "speakExample": "No et preocupis, ja hi arribo a temps."
+      },
+      {
+        "term": "no t'oblidis",
+        "pron": "[nó tu-βlí-ðis]",
+        "translation": "no te olvides",
+        "pos": "expr.",
+        "example": "No t'oblidis d'agafar el paraigua que plourà.",
+        "exampleEs": "No te olvides de coger el paraguas que lloverá.",
+        "speak": "no t'oblidis",
+        "speakExample": "No t'oblidis d'agafar el paraigua que plourà."
+      },
+      {
+        "term": "no ho facis",
+        "pron": "[nów fá-sis]",
+        "translation": "no lo hagas",
+        "pos": "expr.",
+        "example": "No ho facis sol, espera'm que t'ajudo.",
+        "exampleEs": "No lo hagas solo, espérame que te ayudo.",
+        "speak": "no ho facis",
+        "speakExample": "No ho facis sol, espera'm que t'ajudo."
+      },
+      {
+        "term": "no vinguis",
+        "pron": "[nó βíŋ-gis]",
+        "translation": "no vengas",
+        "pos": "expr.",
+        "example": "Si tens febre, no vinguis a l'oficina i queda't a casa.",
+        "exampleEs": "Si tienes fiebre, no vengas a la oficina y quédate en casa.",
+        "speak": "no vinguis",
+        "speakExample": "Si tens febre, no vinguis a l'oficina i queda't a casa."
+      },
+      {
+        "term": "escolta",
+        "pron": "[əs-kól-tə]",
+        "translation": "escucha / oye",
+        "pos": "imperatiu",
+        "example": "Escolta, tens plans per a dissabte a la nit?",
+        "exampleEs": "Oye, ¿tienes planes para el sábado por la noche?",
+        "speak": "escolta",
+        "speakExample": "Escolta, tens plans per a dissabte a la nit?"
+      },
+      {
+        "term": "sigues",
+        "pron": "[sí-ɣəs]",
+        "translation": "sé (del verbo 'ser')",
+        "pos": "imperatiu",
+        "example": "Sigues pacient, que aprendre una llengua porta temps.",
+        "exampleEs": "Sé paciente, que aprender una lengua lleva tiempo.",
+        "speak": "sigues",
+        "speakExample": "Sigues pacient, que aprendre una llengua porta temps."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Consells finals per al Certificat Bàsic (A2)",
+    "context": "Preparación oficial CPNL · Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Enhorabona! Has arribat al final del nivell A2 i ja tens totes les eines per comunicar-te amb autonomia a Catalunya. Si la setmana que ve fas la prova del Certificat Bàsic, no et preocupis massa i confia en tota la feina que has fet aquests mesos. Ahir potser encara dubtaves amb els passats o les preposicions, però avui ja saps explicar què vas fer ahir, què has fet avui i què faràs demà.",
+        "es": "¡Enhorabuena! Has llegado al final del nivel A2 y ya tienes todas las herramientas para comunicarte con autonomía en Cataluña. Si la semana que viene haces la prueba del Certificat Bàsic, no te preocupes demasiado y confía en todo el trabajo que has hecho estos meses. Ayer quizá todavía dudabas con los pasados o las preposiciones, pero hoy ya sabes explicar qué hiciste ayer, qué has hecho hoy y qué harás mañana.",
+        "speak": "Enhorabona! Has arribat al final del nivell A2 i ja tens totes les eines per comunicar-te amb autonomia a Catalunya. Si la setmana que ve fas la prova del Certificat Bàsic, no et preocupis massa i confia en tota la feina que has fet aquests mesos. Ahir potser encara dubtaves amb els passats o les preposicions, però avui ja saps explicar què vas fer ahir, què has fet avui i què faràs demà."
+      },
+      {
+        "ca": "El dia de l'examen, ves-hi amb temps i no t'oblidis el document d'identitat ni un bolígraf. Quan llegeixis les preguntes, fes-ho amb calma i no corris: no cal que ho escriguis tot molt ràpid, sinó ben estructurat. Revisa que no hi hagi cap calco del castellà, com ara '*tenir que' o '*segur de que', i recorda d'utilitzar els pronoms 'en', 'hi' i 'ho' quan toqui.",
+        "es": "El día del examen, ve con tiempo y no te olvides el documento de identidad ni un bolígrafo. Cuando leas las preguntas, hazlo con calma y no corras: no hace falta que lo escribas todo muy rápido, sino bien estructurado. Revisa que no haya ningún calco del castellano, como '*tenir que' o '*segur de que', y acuérdate de utilizar los pronombres 'en', 'hi' y 'ho' cuando toque.",
+        "speak": "El dia de l'examen, ves-hi amb temps i no t'oblidis el document d'identitat ni un bolígraf. Quan llegeixis les preguntes, fes-ho amb calma i no corris: no cal que ho escriguis tot molt ràpid, sinó ben estructurat. Revisa que no hi hagi cap calco del castellà i recorda d'utilitzar els pronoms en, hi i ho quan toqui."
+      },
+      {
+        "ca": "A la prova oral, escolta bé el teu company, parla clar i sigues natural: si no entens alguna pregunta, digues-me què faries! Doncs demana amb cortesia que la repeteixin una mica més a poc a poc. Ara ja estàs prou preparat per fer el salt al nivell B1 i parlar català al forn, a la feina, al CAP i amb els amics cada dia.",
+        "es": "En la prueba oral, escucha bien a tu compañero, habla claro y sé natural: si no entiendes alguna pregunta, ¡dime qué harías! Pues pide con cortesía que la repitan un poco más despacio. Ahora ya estás suficientemente preparado para dar el salto al nivel B1 y hablar catalán en la panadería, en el trabajo, en el CAP y con los amigos cada día.",
+        "speak": "A la prova oral, escolta bé el teu company, parla clar i sigues natural: si no entens alguna pregunta, digues-me què faries! Doncs demana amb cortesia que la repeteixin una mica més a poc a poc. Ara ja estàs prou preparat per fer el salt al nivell B1 i parlar català al forn, a la feina, al CAP i amb els amics cada dia."
+      }
+    ],
+    "glossary": [
+      { "word": "no et preocupis", "meaning": "no te preocupes", "note": "Imperativo negativo con subjuntivo en '-is' y pronombre delante." },
+      { "word": "ves-hi", "meaning": "ve (allí)", "note": "Imperativo de 'anar' (sin tilde) + pronombre de lugar '-hi'." },
+      { "word": "no t'oblidis", "meaning": "no te olvides", "note": "Reflexivo en imperativo negativo: pronombre elidido delante del verbo." },
+      { "word": "fes-ho", "meaning": "hazlo (eso)", "note": "Imperativo irregular de 'fer' + neutro '-ho', pronunciado [fé-zu]." },
+      { "word": "no cal", "meaning": "no hace falta", "note": "Verbo impersonal clave del nivel A2 ('caldre')." },
+      { "word": "digues-me", "meaning": "dime", "note": "Imperativo irregular de 'dir' + pronombre enclítico con guion." }
+    ],
+    "comprehension": [
+      {
+        "id": "a2-u12-q1",
+        "question": "Què recomana el text portar el dia de l'examen del Certificat Bàsic?",
+        "options": ["Un diccionari i els apunts del curs", "El document d'identitat i un bolígraf", "La targeta sanitària i el contracte de lloguer"],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo aconseja: 'no t'oblidis el document d'identitat ni un bolígraf'."
+      },
+      {
+        "id": "a2-u12-q2",
+        "question": "Quin consell dona el text per a la part escrita de la prova?",
+        "options": ["Escriure tan ràpid com sigui possible", "Llegir amb calma, estructurar bé el text i revisar que no hi hagi calcos", "Evitar utilitzar pronoms febles"],
+        "correctIndex": 1,
+        "explanation": "En el segundo párrafo: 'fes-ho amb calma i no corris: no cal que ho escriguis tot molt ràpid, sinó ben estructurat. Revisa que no hi hagi cap calco del castellà'."
+      },
+      {
+        "id": "a2-u12-q3",
+        "question": "Què convé fer a la prova oral si no entens una pregunta?",
+        "options": ["Canviar al castellà un moment", "Demanar amb cortesia que la repeteixin més a poc a poc", "Quedar-se en silenci i passar a la següent"],
+        "correctIndex": 1,
+        "explanation": "El tercer párrafo dice: 'demana amb cortesia que la repeteixin una mica més a poc a poc'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a2-u12-mp1",
+        "instruction": "Distingue el neutro 'fes-ho' [fé-zu] (haz eso) del masculino concreto 'fes-lo' [féz-lu] (hazlo, ej. el cafè)",
+        "pair": [
+          { "text": "Fes-ho ara!", "pron": "[fé-zu á-rə]", "meaning": "Hazlo ahora (eso / una acción)", "speak": "Fes-ho ara!" },
+          { "text": "Fes-lo curt!", "pron": "[féz-lu kúrt]", "meaning": "Hazlo corto (ej. el cafè)", "speak": "Fes-lo curt!" }
+        ],
+        "targetIndex": 0,
+        "explanation": "En 'fes-ho' la 's' sonorizada enlaza directo con [u]; en 'fes-lo' se oye claramente la consonante [l] antes de [u]."
+      },
+      {
+        "id": "a2-u12-mp2",
+        "instruction": "Escucha el contraste entre el imperativo afirmativo 'digues' [-əs] y el negativo 'no diguis' [-is]",
+        "pair": [
+          { "text": "Digues la veritat.", "pron": "[dí-ɣəz lə βə-ri-tát]", "meaning": "Di la verdad (afirmativo)", "speak": "Digues la veritat." },
+          { "text": "No diguis res.", "pron": "[nó ðí-ɣiz rɛ́s]", "meaning": "No digas nada (negativo: subjuntivo)", "speak": "No diguis res." }
+        ],
+        "targetIndex": 1,
+        "explanation": "El afirmativo termina en vocal neutra [ə] ('digues'), mientras el negativo cambia al subjuntivo nítido en [i] ('no diguis')."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a2-u12-c1",
+        "context": "Preparando una cena rápida en casa con un amigo.",
+        "lines": [
+          {
+            "speaker": "Anna",
+            "gender": "f",
+            "text": "Escolta, Biel, ___ la sal i l'oli, que ara amaneixo l'amanida.",
+            "answer": "dona'm",
+            "accepted": ["dona'm", "porta'm"],
+            "hint": "Imperativo de 'donar' + pronombre 'me' enclítico ('dame')"
+          },
+          {
+            "speaker": "Biel",
+            "gender": "m",
+            "text": "Té! I el pa, el tallo ara o prefereixes que ho faci després? — ___-ho ara mateix!",
+            "answer": "Fes",
+            "accepted": ["Fes", "fes"],
+            "hint": "Imperativo irregular de 'fer' para 'tu'"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "f",
+            "text": "I no et ___ per les postres, que ahir vaig comprar un pastís al forn.",
+            "answer": "preocupis",
+            "accepted": ["preocupis"],
+            "hint": "Imperativo negativo de 'preocupar-se' (acabado en -is)"
+          },
+          {
+            "speaker": "Biel",
+            "gender": "m",
+            "text": "Fantàstic! ___-me si falta alguna cosa més abans que arribin els convidats.",
+            "answer": "Digues",
+            "accepted": ["Digues", "digues"],
+            "hint": "Imperativo irregular de 'dir' para 'tu'"
+          }
+        ]
+      },
+      {
+        "id": "a2-u12-c2",
+        "context": "Repaso integrador A2: hablando antes del examen oficial de catalán.",
+        "lines": [
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "Ahir ___ repassar tots els pronoms febles i ara ja els entenc força bé.",
+            "answer": "vaig",
+            "accepted": ["vaig"],
+            "hint": "Auxiliar del pasado perifrástico para 'jo'"
+          },
+          {
+            "speaker": "Pau",
+            "gender": "m",
+            "text": "Molt bé! Jo no tinc ___ de nervis, però avui he d'arribar d'hora a l'aula.",
+            "answer": "gens",
+            "accepted": ["gens"],
+            "hint": "Cuantificador negativo delante de 'de' ('nada de')"
+          },
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "No ___ tard! Si agafes el metro L3, hi arribaràs en quinze minuts.",
+            "answer": "vinguis",
+            "accepted": ["vinguis"],
+            "hint": "Imperativo negativo de 'venir' ('no vengas')"
+          },
+          {
+            "speaker": "Pau",
+            "gender": "m",
+            "text": "Tranquil·la, no ___ que pateixis: estic segur que tots dos aprovarem!",
+            "answer": "cal",
+            "accepted": ["cal"],
+            "hint": "Verbo impersonal de necesidad del nivel A2 ('no hace falta')"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a2-u12-wt1",
+        "prompt": "Dame el bolígrafo y siéntate aquí, por favor.",
+        "tiles": ["aquí,", "el bolígraf", "Dona'm", "si us plau.", "i seu"],
+        "answer": "Dona'm el bolígraf i seu aquí, si us plau.",
+        "speak": "Dona'm el bolígraf i seu aquí, si us plau."
+      },
+      {
+        "id": "a2-u12-wt2",
+        "prompt": "No lo hagas con prisa, hazlo con calma.",
+        "tiles": ["amb pressa,", "No ho", "fes-ho", "amb calma.", "facis"],
+        "answer": "No ho facis amb pressa, fes-ho amb calma.",
+        "speak": "No ho facis amb pressa, fes-ho amb calma."
+      },
+      {
+        "id": "a2-u12-wt3",
+        "prompt": "No vengas en coche, ve en metro.",
+        "tiles": ["en metro.", "No vinguis", "ves-hi", "en cotxe,"],
+        "answer": "No vinguis en cotxe, ves-hi en metro.",
+        "speak": "No vinguis en cotxe, ves-hi en metro."
+      },
+      {
+        "id": "a2-u12-wt4",
+        "prompt": "No te olvides de coger las llaves antes de salir.",
+        "tiles": ["d'agafar", "abans de sortir.", "No t'oblidis", "les claus"],
+        "answer": "No t'oblidis d'agafar les claus abans de sortir.",
+        "speak": "No t'oblidis d'agafar les claus abans de sortir."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a2-u12-es1",
+        "sentence": "No venguis tan tard a l'estació que perdràs el tren!",
+        "wrongSegment": "No venguis",
+        "correction": "No vinguis",
+        "accepted": ["No vinguis", "vinguis"],
+        "explanation": "El subjuntivo de 'venir' en catalán cambia la vocal a 'i': 'no vinguis' (nunca '*no venguis')."
+      },
+      {
+        "id": "a2-u12-es2",
+        "sentence": "Di-me a quina hora quedem davant del metro de Gràcia.",
+        "wrongSegment": "Di-me",
+        "correction": "Digues-me",
+        "accepted": ["Digues-me"],
+        "explanation": "El imperativo afirmativo de 'dir' en 2.ª persona singular es siempre 'digues' ('digues-me')."
+      },
+      {
+        "id": "a2-u12-es3",
+        "sentence": "Això és massa complicat: no fes-ho sol sense ajuda.",
+        "wrongSegment": "no fes-ho",
+        "correction": "no ho facis",
+        "accepted": ["no ho facis"],
+        "explanation": "En el imperativo negativo el pronombre pasa delante del verbo y el verbo va en subjuntivo: 'no ho facis'."
+      },
+      {
+        "id": "a2-u12-es4",
+        "sentence": "Dona-me un moment que ara mateix baixo al portal.",
+        "wrongSegment": "Dona-me",
+        "correction": "Dona'm",
+        "accepted": ["Dona'm"],
+        "explanation": "Detrás de un verbo acabado en vocal (a, e, i, o) como 'dona', el pronombre se reduce y se apostrofa: 'Dona'm'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a2-u12-tr1",
+        "instruction": "Pasa la orden a imperativo negativo (recuerda mover el pronombre delante y usar subjuntivo)",
+        "source": "Fes-ho aquesta nit abans de dormir.",
+        "target": "No ho facis aquesta nit abans de dormir.",
+        "accepted": ["No ho facis aquesta nit abans de dormir.", "No ho facis aquesta nit abans de dormir"],
+        "hint": "Fes-ho → No ho facis.",
+        "speak": "No ho facis aquesta nit abans de dormir."
+      },
+      {
+        "id": "a2-u12-tr2",
+        "instruction": "Pasa la frase a imperativo negativo cambiando 'digues-me' a subjuntivo",
+        "source": "Digues-me el final de la pel·lícula.",
+        "target": "No em diguis el final de la pel·lícula.",
+        "accepted": ["No em diguis el final de la pel·lícula.", "No em diguis el final de la pel·lícula"],
+        "hint": "Digues-me → No em diguis.",
+        "speak": "No em diguis el final de la pel·lícula."
+      },
+      {
+        "id": "a2-u12-tr3",
+        "instruction": "Pasa el imperativo con pronombre de lugar a negativo",
+        "source": "Ves-hi sol aquesta nit.",
+        "target": "No hi vagis sol aquesta nit.",
+        "accepted": ["No hi vagis sol aquesta nit.", "No hi vagis sol aquesta nit"],
+        "hint": "Ves-hi → No hi vagis.",
+        "speak": "No hi vagis sol aquesta nit."
+      },
+      {
+        "id": "a2-u12-tr4",
+        "instruction": "Pasa esta petición de trato informal ('tu') a cortesía formal ('vostè')",
+        "source": "Passa, seu aquí i omple la sol·licitud.",
+        "target": "Passi, segui aquí i ompli la sol·licitud.",
+        "accepted": ["Passi, segui aquí i ompli la sol·licitud.", "Passi, segui aquí i ompli la sol·licitud"],
+        "hint": "passa → passi; seu → segui; omple → ompli.",
+        "speak": "Passi, segui aquí i ompli la sol·licitud."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a2-u12-d1",
+        "audioText": "Dona'm les claus i ves-hi en metro.",
+        "accepted": ["Dona'm les claus i ves-hi en metro.", "Dona'm les claus i ves-hi en metro"],
+        "hint": "Sin tilde en 'dona' ni en 'ves': Dona'm / ves-hi.",
+        "es": "Dame las llaves y ve en metro."
+      },
+      {
+        "id": "a2-u12-d2",
+        "audioText": "No et preocupis i no ho facis amb pressa.",
+        "accepted": ["No et preocupis i no ho facis amb pressa.", "No et preocupis i no ho facis amb pressa"],
+        "hint": "Dos imperativos negativos en '-is': preocupis / facis.",
+        "es": "No te preocupes y no lo hagas con prisa."
+      },
+      {
+        "id": "a2-u12-d3",
+        "audioText": "Digues-me si vols cafè, però no vinguis tard.",
+        "accepted": ["Digues-me si vols cafè, però no vinguis tard.", "Digues-me si vols cafè, però no vinguis tard"],
+        "hint": "Digues-me (con guion) / no vinguis.",
+        "es": "Dime si quieres café, pero no vengas tarde."
+      },
+      {
+        "id": "a2-u12-d4",
+        "audioText": "Ahir vaig anar al CAP i demà tornaré a la feina.",
+        "accepted": ["Ahir vaig anar al CAP i demà tornaré a la feina.", "Ahir vaig anar al CAP i demà tornaré a la feina"],
+        "hint": "Repaso A2: perifrástico 'vaig anar' + futuro 'tornaré'.",
+        "es": "Ayer fui al CAP y mañana volveré al trabajo."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a2-u12-rt1",
+        "es": "Dime la verdad y no te preocupes.",
+        "accepted": ["Digues-me la veritat i no et preocupis.", "Digues-me la veritat i no et preocupis"],
+        "hint": "Digues-me / no et preocupis",
+        "speak": "Digues-me la veritat i no et preocupis."
+      },
+      {
+        "id": "a2-u12-rt2",
+        "es": "Hazlo ahora mismo, no lo dejes para mañana.",
+        "accepted": ["Fes-ho ara mateix, no ho deixis per a demà.", "Fes-ho ara mateix, no ho deixis per a demà"],
+        "hint": "Fes-ho / no ho deixis per a demà",
+        "speak": "Fes-ho ara mateix, no ho deixis per a demà."
+      },
+      {
+        "id": "a2-u12-rt3",
+        "es": "No vengas tarde y no te olvides las llaves.",
+        "accepted": ["No vinguis tard i no t'oblidis les claus.", "No vinguis tard i no t'oblidis de les claus.", "No vinguis tard i no t'oblidis les claus"],
+        "hint": "No vinguis / no t'oblidis",
+        "speak": "No vinguis tard i no t'oblidis les claus."
+      },
+      {
+        "id": "a2-u12-rt4",
+        "es": "Dame un minuto, siéntate aquí y escucha esto.",
+        "accepted": ["Dona'm un minut, seu aquí i escolta això.", "Dona'm un minut, seu aquí i escolta això"],
+        "hint": "Dona'm / seu / escolta això (dona y seu sin tilde)",
+        "speak": "Dona'm un minut, seu aquí i escolta això."
+      },
+      {
+        "id": "a2-u12-rt5",
+        "es": "Ayer fui al mercado, compré suficiente fruta y estoy seguro de que hoy nos sobrará.",
+        "accepted": ["Ahir vaig anar al mercat, vaig comprar prou fruita i estic segur que avui ens en sobrarà.", "Ahir vaig anar al mercat, vaig comprar prou fruita i estic segur que avui ens sobrarà.", "Ahir vaig anar al mercat, vaig comprar prou fruita i estic segura que avui ens en sobrarà."],
+        "hint": "Repaso A2: vaig anar / prou fruita / estic segur que",
+        "speak": "Ahir vaig anar al mercat, vaig comprar prou fruita i estic segur que avui ens en sobrarà."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "Vine a la cuina un moment, Biel! Dona'm una mà per parar la taula abans que arribin els amics.",
+        "es": "¡Ven a la cocina un momento, Biel! Échame una mano para poner la mesa antes de que lleguen los amigos.",
+        "pron": "[bí-nə ə lə kúj-nə um mu-mén bi-ɛ́l! dó-nəm u-nə má pər pə-rá lə táw-lə]"
+      },
+      {
+        "speaker": "Biel",
+        "gender": "m",
+        "text": "I tant! Digues-me on has guardat les copes i els tovallons.",
+        "es": "¡Claro! Dime dónde has guardado las copas y las servilletas.",
+        "pron": "[i tán! dí-ɣəz-mə ón áz ɣwər-ðát ləs kó-pəz i əls tu-βə-ʎóns]"
+      },
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "Són a l'armari de dalt. Obre'l amb compte, que hi ha força gots i no vull que en caigui cap.",
+        "es": "Están en el armario de arriba. Ábrelo con cuidado, que hay bastantes vasos y no quiero que se caiga ninguno.",
+        "pron": "[són ə lər-má-ri ðə ðált. ɔ́-βrəl əm kóm-tə kə i á fɔ́r-sə ɣɔ́ts]"
+      },
+      {
+        "speaker": "Biel",
+        "gender": "m",
+        "text": "No et preocupis, ja ho faig a poc a poc. Vols que baixi al forn a comprar més pa?",
+        "es": "No te preocupes, ya lo hago despacio. ¿Quieres que baje a la panadería a comprar más pan?",
+        "pron": "[nó ət prə-u-kú-pis ʒáw fátʃ ə pɔ́k ə pɔ́k. bɔ́ls kə βá-ʃi əl fórn ə kum-prá més pá?]"
+      },
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "No hi vagis, que ahir en vaig comprar dues barres i encara n'hi ha prou! Només talla'l a llesques.",
+        "es": "¡No vayas, que ayer compré dos barras y todavía hay suficiente! Solo córtalo en rebanadas.",
+        "pron": "[nó i βá-ʒis kə ə-í əm bátʃ kum-prá ðú-əz βá-rəz i əŋ-ká-rə ni á prɔ́w! nu-més tá-ʎəl]"
+      },
+      {
+        "speaker": "Biel",
+        "gender": "m",
+        "text": "Perfecte, ara mateix ho faig! Per cert, demà tens l'examen oral d'A2, oi?",
+        "es": "¡Perfecto, ahora mismo lo hago! Por cierto, mañana tienes el examen oral de A2, ¿verdad?",
+        "pron": "[pər-fɛ́k-tə á-rə mə-tɛ́ʃ u fátʃ! pər sɛ́rt də-má tɛ́nz ləg-zá-mən u-rál də ðós ɔ́j?]"
+      },
+      {
+        "speaker": "Anna",
+        "gender": "f",
+        "text": "Sí, a les deu! Estic una mica nerviosa, però he estudiat força i no tinc gaires dubtes.",
+        "es": "¡Sí, a las diez! Estoy un poco nerviosa, pero he estudiado bastante y no tengo muchas dudas.",
+        "pron": "[sí ə ləz ðɛ́w! əs-tík u-nə mí-kə nər-βi-ó-zə pə-rɔ́ é əs-tu-ði-át fɔ́r-sə]"
+      },
+      {
+        "speaker": "Biel",
+        "gender": "m",
+        "text": "Doncs no t'oblidis el DNI, ves-hi tranquil·la i sigues tu mateixa: estic segur que l'aprovaràs!",
+        "es": "Pues no te olvides el DNI, ve tranquila y sé tú misma: ¡estoy seguro de que lo aprobarás!",
+        "pron": "[dɔ́ns nó tu-βlí-ðiz əl de-ə-nə-í bé-zi trəŋ-kí-lə i sí-ɣəs tú mə-tɛ́-ʃə əs-tík sə-ɣú kə lə-pru-βə-rás]"
+      }
+    ],
+    "shadowingTips": "Alterna en voz alta pares afirmativo/negativo para fijar el cambio automático de posición del pronombre: 'Fes-ho / No ho facis', 'Digues-me / No em diguis', 'Ves-hi / No hi vagis'. Escucha cómo sonoriza la 's' en [fé-zu] y [bé-zi].",
+    "ai_prompts": {
+      "roleplay": "Actúa como examinador del Certificat Bàsic (A2) del CPNL en Barcelona. Hazme un simulacro oral de 8 turnos donde combinemos consejos e instrucciones con imperativo afirmativo y negativo (dona'm, fes-ho, ves-hi, no vinguis, no ho facis) junto con preguntas sobre mi rutina pasada (vaig + inf.), planes futuros, vivienda y vida diaria en Barcelona. Al final dame una nota orientativa y 2 puntos concretos de mejora.",
+      "bilingual_quiz": "Hazme un test final de nivel A2 con 10 preguntas variadas: 4 de imperativo afirmativo/negativo con pronombres y 6 de repaso integrador (perifrástico, haver de/caldre, a/en y per/per a, gaire/gens/força, en/hi/ho). Pregunta una a una y corrige brevemente en español.",
+      "spoken_glossary": "Practiquemos en voz alta estos imperativos clave: dona'm, digues-me, fes-ho, ves-hi, vine, seu, escolta, sigues, no et preocupis, no t'oblidis, no ho facis, no vinguis. Dime una situación cotidiana (en la cocina, en el metro, en el trabajo o en el CAP) y yo reacciono en voz alta con la orden o consejo adecuado en catalán."
+    }
+  }
+}

@@ -1,0 +1,830 @@
+{
+  "id": "a1-u10",
+  "level": "A1",
+  "cpnlEquivalence": "CPNL · Nivell Inicial",
+  "unitNumber": 10,
+  "title": "Preguntas, Negación Catalana y Repaso Integrador A1",
+  "subtitle": "Què/qui/on/quan/com/per què, no... pas/res/ningú/mai y consolidación A1",
+  "estimatedMinutes": 35,
+  "objective": "Formular cualquier pregunta evitando las tildes innecesarias del español y el error 'què + sustantivo', construir negaciones naturales con 'no... pas', 'res', 'ningú', 'mai', 'enlloc' y 'cap', y consolidar de forma integrada todos los contenidos del nivel A1.",
+  "theory": {
+    "summary": "En catalán las preguntas solo llevan signo de cierre (?) y los interrogativos NO se acentúan como en español (qui, on, quan, com, quin, quant), salvo 'què' y 'per què' (con acento grave). Además, delante de un sustantivo nunca se usa 'què', sino 'quin/quina' ('Quina hora és?'). En la negación, el catalán combina 'no' con partículas muy expresivas: 'res' (nada), 'ningú' (nadie), 'mai' (nunca), 'enlloc' (en ningún sitio), 'cap' (ningún) y el refuerzo genuino 'no ... pas' ('No és pas lluny!').",
+    "phoneticFocus": {
+      "title": "Entonación interrogativa y contrastes clave de preguntas y negación",
+      "rule": "1) 'què' [kɛ́] y 'per què' [pər kɛ́] llevan e abierta tónica, frente a 'que' átono [kə] (como en las preguntas 'Que vens?'). 2) 'quan' (cuándo) y 'quant' (cuánto) suenan igual en Barcelona [kwán] porque la -t final tras n es muda; fíjate en el contexto y la escritura. 3) En 'enlloc' [ən-ʎɔ́k], la o es abierta [ɔ] y la ll es palatal [ʎ]. 4) En 'no ... pas' [nó ... pás], 'pas' pronuncia siempre su -s final sorda.",
+      "examples": [
+        {
+          "ca": "Què fas? / Que vens?",
+          "pron": "[kɛ́ fás?] / [kə βɛ́ns?]",
+          "es": "¿Qué haces? / ¿Vienes?",
+          "note": "'Què' interrogativo es tónico abierto [kɛ́]; el 'Que' inicial de preguntas sí/no es átono [kə].",
+          "speak": "Què fas aquesta tarda? Que vens amb nosaltres?"
+        },
+        {
+          "ca": "Per què? / Perquè...",
+          "pron": "[pər kɛ́?] / [pər-kɛ́]",
+          "es": "¿Por qué? / Porque...",
+          "note": "Suenan igual con è abierta, pero en pregunta se escribe separado ('per què') y en respuesta junto ('perquè').",
+          "speak": "Per què arribes tard? Perquè el metro va ple."
+        },
+        {
+          "ca": "No és pas lluny!",
+          "pron": "[nó és páz ʎúɲ!]",
+          "es": "¡No está nada lejos! / ¡Que no está lejos!",
+          "note": "'no ... pas' refuerza la negación o descarta una duda del interlocutor. Suena muy natural en Cataluña.",
+          "speak": "Podem anar-hi caminant, no és pas lluny!"
+        },
+        {
+          "ca": "quan / quant",
+          "pron": "[kwán] / [kwán]",
+          "es": "cuándo / cuánto",
+          "note": "Homófonos en habla normal de Barcelona: 'quan' nunca lleva -d ni -t; 'quant' sí lleva -t (quanta, quants).",
+          "speak": "Quan obre el mercat i quant val el quilo de pomes?"
+        },
+        {
+          "ca": "res / ningú / enlloc",
+          "pron": "[rɛ́s] / [niŋ-gú] / [ən-ʎɔ́k]",
+          "es": "nada / nadie / en ningún sitio",
+          "note": "Vocal abierta en 'res' [ɛ] y 'enlloc' [ɔ]; aguda en 'ningú' [ú].",
+          "speak": "No hi ha ningú aquí, no passa res i no trobo les claus enlloc."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "a1-u10-t1",
+        "title": "Los interrogativos en catalán (fíjate en qué lleva tilde y qué NO)",
+        "headers": ["Interrogativo", "Español", "Regla clave", "Ejemplo"],
+        "rows": [
+          {
+            "cells": ["què", "qué (sin sustantivo)", "Lleva tilde grave (`) diacrítica.", "Què vols menjar avui?"],
+            "pron": "[kɛ́]",
+            "es": "¿Qué quieres comer hoy?",
+            "speak": "Què vols menjar avui?"
+          },
+          {
+            "cells": ["quin / quina / quins / quines", "qué + sustantivo / cuál", "Sin tilde. Obligatorio ante nombre.", "Quina hora és? Quin metro agafes?"],
+            "pron": "[kín] / [kí-nə]",
+            "es": "¿Qué hora es? ¿Qué metro coges?",
+            "speak": "Quina hora és? Quin metro agafes per anar a Sants?"
+          },
+          {
+            "cells": ["qui / on / com", "quién / dónde / cómo", "Sin tilde (nunca *quí, *ón, *cóm).", "Qui ve? On vius? Com et dius?"],
+            "pron": "[kí] / [ón] / [kóm]",
+            "es": "¿Quién viene? ¿Dónde vives? ¿Cómo te llamas?",
+            "speak": "Qui ve al sopar, on és el restaurant i com hi anem?"
+          },
+          {
+            "cells": ["quan", "cuándo", "Sin tilde y sin -d final.", "Quan comences les vacances?"],
+            "pron": "[kwán]",
+            "es": "¿Cuándo empiezas las vacaciones?",
+            "speak": "Quan comences les vacances?"
+          },
+          {
+            "cells": ["per què (vs perquè)", "por qué (vs porque)", "Separado en pregunta; junto en respuesta.", "Per què estudies català? Perquè visc aquí."],
+            "pron": "[pər kɛ́]",
+            "es": "¿Por qué estudias catalán? Porque vivo aquí.",
+            "speak": "Per què estudies català? Perquè visc i treballo aquí."
+          },
+          {
+            "cells": ["quant / quanta / quants / quantes", "cuánto / a / os / as", "Sin tilde; concuerda en género y número.", "Quant costa? Quants dies et quedes?"],
+            "pron": "[kwán] / [kwán-tə]",
+            "es": "¿Cuánto cuesta? ¿Cuántos días te quedas?",
+            "speak": "Quant costa aquest menú i quants dies et quedes a Barcelona?"
+          },
+          {
+            "cells": ["Que + verb...? (opcional)", "¿...? (pregunta sí/no)", "Partícula átona muy catalana sin tilde.", "Que tens hora? Que vens demà?"],
+            "pron": "[kə]",
+            "es": "¿Tienes hora? ¿Vienes mañana?",
+            "speak": "Que tens hora? Que vens demà al curs?"
+          }
+        ]
+      },
+      {
+        "id": "a1-u10-t2",
+        "title": "La negación catalana: no... pas, res, ningú, mai, enlloc, cap",
+        "headers": ["Estructura", "Significado", "Ejemplo en contexto"],
+        "rows": [
+          {
+            "cells": ["no + verb + pas", "no... en absoluto / pues no (énfasis)", "No tinc pas pressa. / No és pas difícil."],
+            "pron": "[nó tíŋ pás prɛ́-sə]",
+            "es": "No tengo ninguna prisa. / No es nada difícil.",
+            "speak": "No tinc pas pressa, podem parlar una estona."
+          },
+          {
+            "cells": ["no ... res", "no ... nada (cosas)", "No vull res més, gràcies. / No passa res."],
+            "pron": "[nó βúʎ rɛ́z més]",
+            "es": "No quiero nada más, gracias. / No pasa nada.",
+            "speak": "No passa res, avui no necessito res més."
+          },
+          {
+            "cells": ["no ... ningú / ningú no", "no ... nadie", "No hi ha ningú a l'oficina. / Ningú no ho sap."],
+            "pron": "[nó j á niŋ-gú]",
+            "es": "No hay nadie en la oficina. / Nadie lo sabe.",
+            "speak": "Avui no hi ha ningú a l'oficina."
+          },
+          {
+            "cells": ["no ... mai / mai no", "no ... nunca", "No arribo mai tard. / Mai no perdo el tren."],
+            "pron": "[nó ə-rí-βu máj tárt]",
+            "es": "Nunca llego tarde. / Nunca pierdo el tren.",
+            "speak": "No arribo mai tard a les reunions."
+          },
+          {
+            "cells": ["no ... enlloc", "no ... en ningún sitio", "No trobo les ulleres enlloc."],
+            "pron": "[nó trɔ́-βu ləz u-ʎɛ́-rəz ən-ʎɔ́k]",
+            "es": "No encuentro las gafas en ningún sitio.",
+            "speak": "No trobo les claus enlloc."
+          },
+          {
+            "cells": ["no ... cap + nom", "no ... ningún / ninguna", "No tinc cap dubte. / No hi ha cap problema."],
+            "pron": "[nó tíŋ káb dúp-tə]",
+            "es": "No tengo ninguna duda. / No hay ningún problema.",
+            "speak": "No tinc cap dubte i no hi ha cap problema."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "Quina hora és? — Són dos quarts de nou, encara no és pas tard!",
+        "es": "¿Qué hora es? — Son las ocho y media, ¡todavía no es tarde en absoluto!",
+        "pron": "[kí-nə ɔ́-rə és? — són dós kwárts də nɔ́w əŋ-ká-rə nó és pás tárt!]",
+        "context": "Repaso horas y negación",
+        "note": "Recuerda: 'Quina hora és?' (nunca 'Què hora és?') + refuerzo 'no ... pas'.",
+        "speak": "Quina hora és? Són dos quarts de nou, encara no és pas tard!"
+      },
+      {
+        "ca": "Quin metro agafes per anar a l'oficina? — La línia verda fins a Diagonal.",
+        "es": "¿Qué metro coges para ir a la oficina? — La línea verde hasta Diagonal.",
+        "pron": "[kím mɛ́-tru ə-ɣá-fəs pər ə-ná ə lu-fi-sí-nə? — lə lí-ni-ə βɛ́r-ðə fínz ə ði-ə-ɣu-nál]",
+        "context": "Transporte (TMB)",
+        "note": "Delante de sustantivo masculino singular ('metro'), siempre 'quin'.",
+        "speak": "Quin metro agafes per anar a l'oficina? La línia verda fins a Diagonal."
+      },
+      {
+        "ca": "Per què no vens al sopar? — Perquè demà em llevo molt d'hora.",
+        "es": "¿Por qué no vienes a la cena? — Porque mañana me levanto muy temprano.",
+        "pron": "[pər kɛ́ nó βɛ́nz əl su-pá? — pər-kɛ́ ðə-má əm ʎɛ́-βu mól dɔ́-rə]",
+        "context": "Amigos",
+        "note": "Contraste ortográfico esencial: 'Per què' (pregunta) vs 'Perquè' (respuesta).",
+        "speak": "Per què no vens al sopar? Perquè demà em llevo molt d'hora."
+      },
+      {
+        "ca": "Que tens un bolígraf? No trobo el meu enlloc!",
+        "es": "¿Tienes un bolígrafo? ¡No encuentro el mío en ningún sitio!",
+        "pron": "[kə tɛ́nz um bu-lí-ɣrəf? nó trɔ́-βu əl mɛ́w ən-ʎɔ́k!]",
+        "context": "Clase / Oficina",
+        "note": "'Que' inicial átono para preguntas de sí/no + 'enlloc' en una sola palabra.",
+        "speak": "Que tens un bolígraf? No trobo el meu enlloc!"
+      },
+      {
+        "ca": "Avui no hi ha ningú al despatx perquè tothom treballa des de casa.",
+        "es": "Hoy no hay nadie en el despacho porque todo el mundo trabaja desde casa.",
+        "pron": "[ə-βúj nó j á niŋ-gú əl dəs-pátʃ pər-kɛ́ tu-tɔ́m trə-βá-ʎə ðɛ́z ðə ká-zə]",
+        "context": "Feina",
+        "note": "Combina 'no hi ha' + 'ningú' + verbo regular en -ar.",
+        "speak": "Avui no hi ha ningú al despatx perquè tothom treballa des de casa."
+      },
+      {
+        "ca": "Quants anys fa que vius a Barcelona? — Fa dos anys i m'agrada molt.",
+        "es": "¿Cuántos años hace que vives en Barcelona? — Hace dos años y me gusta mucho.",
+        "pron": "[kwánz áɲs fá kə βíwz ə bər-sə-ló-nə? — fá ðóz áɲz i mə-ɣrá-ðə mól]",
+        "context": "Presentación",
+        "note": "'Quants' sin tilde + 'fa' (fer) + 'm'agrada'.",
+        "speak": "Quants anys fa que vius a Barcelona? Fa dos anys i m'agrada molt."
+      },
+      {
+        "ca": "No ho sé pas, però puc preguntar-ho al veí del segon pis.",
+        "es": "Pues no lo sé, pero puedo preguntárselo al vecino del segundo piso.",
+        "pron": "[nó w sé pás pə-rɔ́ púk prə-ɣun-tá-ru əl βə-í ðəl sə-ɣóm pís]",
+        "context": "Comunidad",
+        "note": "'No ho sé pas' es una de las respuestas más genuinas del catalán hablado.",
+        "speak": "No ho sé pas, però puc preguntar-ho al veí del segon pis."
+      },
+      {
+        "ca": "Quan obre la farmàcia del barri? No tinc cap caixa de pastilles a casa.",
+        "es": "¿Cuándo abre la farmacia del barrio? No tengo ninguna caja de pastillas en casa.",
+        "pron": "[kwán ɔ́-βrə lə fər-má-sjə ðəl βá-ri? nó tíŋ káp ká-ʃə ðə pəs-tí-ʎəz ə ká-zə]",
+        "context": "Barrio",
+        "note": "'Quan' sin -d + 'obrir' puro ('obre') + 'cap' invariable ante femenino ('cap caixa').",
+        "speak": "Quan obre la farmàcia del barri? No tinc cap caixa de pastilles a casa."
+      },
+      {
+        "ca": "Què prefereixes per sopar? — M'és igual, jo no menjo mai carn però m'agrada tot el peix.",
+        "es": "¿Qué prefieres para cenar? — Me da igual, yo nunca como carne pero me gusta todo el pescado.",
+        "pron": "[kɛ́ prə-fə-rɛ́-ʃəs pər su-pá? — més i-ɣwál ʒɔ́ nó mɛ́n-ʒu máj kárn pə-rɔ́ mə-ɣrá-ðə tót əl pɛ́ʃ]",
+        "context": "Restaurant",
+        "note": "Repaso integrador: 'què', incoativo 'prefereixes', 'no ... mai', 'm'agrada' y 'peix'.",
+        "speak": "Què prefereixes per sopar? M'és igual, jo no menjo mai carn però m'agrada tot el peix."
+      },
+      {
+        "ca": "Com es diu això en català? No passa res si t'equivoques una mica!",
+        "es": "¿Cómo se dice esto en catalán? ¡No pasa nada si te equivocas un poco!",
+        "pron": "[kóm əz díw ə-ʃɔ́ əŋ kə-tə-lá? nó pá-sə rɛ́s sí tə-ki-βɔ́-kəz u-nə mí-kə!]",
+        "context": "Aprendizaje",
+        "note": "'Com' sin tilde + 'no passa res' + verbo reflexivo.",
+        "speak": "Com es diu això en català? No passa res si t'equivoques una mica!"
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "¿Què hora és? / Què dia és avui?",
+        "correct": "Quina hora és? / Quin dia és avui?",
+        "explanation": "1) En catalán NO se usa signo de apertura (¿). 2) Delante de sustantivo nunca se pone 'què', sino 'quin/quina/quins/quines'.",
+        "speak": "Quina hora és? Quin dia és avui?"
+      },
+      {
+        "wrong": "Quí ve? Ón vius? Quán arribes? Cóm et dius?",
+        "correct": "Qui ve? On vius? Quan arribes? Com et dius?",
+        "explanation": "A diferencia del español, 'qui, on, quan, com, quin, quant' NUNCA llevan tilde en catalán. Solo se acentúan 'què' y 'per què'.",
+        "speak": "Qui ve? On vius? Quan arribes? Com et dius?"
+      },
+      {
+        "wrong": "Quand obre el mercat? / No el trobo en lloc",
+        "correct": "Quan obre el mercat? / No el trobo enlloc",
+        "explanation": "'quan' (cuándo) nunca lleva -d final, y 'enlloc' (en ningún sitio) se escribe siempre en una sola palabra con doble l.",
+        "speak": "Quan obre el mercat? No trobo les claus enlloc."
+      },
+      {
+        "wrong": "No tinc ningun dubte / No hi ha ninguna farmàcia",
+        "correct": "No tinc cap dubte / No hi ha cap farmàcia",
+        "explanation": "Para 'ningún / ninguna' en negativo, el catalán usa siempre la palabra invariable 'cap' (nunca el castellanismo 'ningun/a').",
+        "speak": "No tinc cap dubte i no hi ha cap farmàcia oberta."
+      },
+      {
+        "wrong": "Perquè no vens? — Per què tinc feina.",
+        "correct": "Per què no vens? — Perquè tinc feina.",
+        "explanation": "Regla fácil: 'per què' (separado, con espacio) es para preguntar; 'perquè' (junto) es para responder la causa.",
+        "speak": "Per què no vens? Perquè tinc feina."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "què",
+        "pron": "[kɛ́]",
+        "translation": "qué (pronombre interrogativo)",
+        "pos": "pron. interr.",
+        "example": "Què voleu fer aquest cap de setmana?",
+        "exampleEs": "¿Qué queréis hacer este fin de semana?",
+        "speak": "què",
+        "speakExample": "Què voleu fer aquest cap de setmana?"
+      },
+      {
+        "term": "quin / quina",
+        "pron": "[kín] / [kí-nə]",
+        "translation": "qué (+ nombre) / cuál",
+        "pos": "det. / pron.",
+        "example": "Quin barri t'agrada més de Barcelona?",
+        "exampleEs": "¿Qué barrio te gusta más de Barcelona?",
+        "speak": "quin, quina",
+        "speakExample": "Quin barri t'agrada més de Barcelona?"
+      },
+      {
+        "term": "qui",
+        "pron": "[kí]",
+        "translation": "quién",
+        "pos": "pron. interr.",
+        "example": "Qui prepara el cafè avui?",
+        "exampleEs": "¿Quién prepara el café hoy?",
+        "speak": "qui",
+        "speakExample": "Qui prepara el cafè avui?"
+      },
+      {
+        "term": "on",
+        "pron": "[ón]",
+        "translation": "dónde",
+        "pos": "adv. interr.",
+        "example": "On és la parada de metro més propera?",
+        "exampleEs": "¿Dónde está la parada de metro más cercana?",
+        "speak": "on",
+        "speakExample": "On és la parada de metro més propera?"
+      },
+      {
+        "term": "quan",
+        "pron": "[kwán]",
+        "translation": "cuándo",
+        "pos": "adv. interr.",
+        "example": "Quan arriba el teu tren a Sants?",
+        "exampleEs": "¿Cuándo llega tu tren a Sants?",
+        "speak": "quan",
+        "speakExample": "Quan arriba el teu tren a Sants?"
+      },
+      {
+        "term": "per què",
+        "pron": "[pər kɛ́]",
+        "translation": "por qué (pregunta)",
+        "pos": "loc. interr.",
+        "example": "Per què prefereixes anar caminant?",
+        "exampleEs": "¿Por qué prefieres ir caminando?",
+        "speak": "per què",
+        "speakExample": "Per què prefereixes anar caminant?"
+      },
+      {
+        "term": "quant / quanta",
+        "pron": "[kwán] / [kwán-tə]",
+        "translation": "cuánto / cuánta",
+        "pos": "det. / adv.",
+        "example": "Quant val aquesta barra de pa?",
+        "exampleEs": "¿Cuánto vale esta barra de pan?",
+        "speak": "quant, quanta",
+        "speakExample": "Quant val aquesta barra de pa?"
+      },
+      {
+        "term": "no ... pas",
+        "pron": "[nó ... pás]",
+        "translation": "no ... en absoluto / pues no",
+        "pos": "adv. neg.",
+        "example": "No fa pas fred avui al carrer!",
+        "exampleEs": "¡No hace nada de frío hoy en la calle!",
+        "speak": "No fa pas fred",
+        "speakExample": "No fa pas fred avui al carrer!"
+      },
+      {
+        "term": "res",
+        "pron": "[rɛ́s]",
+        "translation": "nada",
+        "pos": "pron. indef.",
+        "example": "No passa res, arribem a temps.",
+        "exampleEs": "No pasa nada, llegamos a tiempo.",
+        "speak": "res",
+        "speakExample": "No passa res, arribem a temps."
+      },
+      {
+        "term": "ningú",
+        "pron": "[niŋ-gú]",
+        "translation": "nadie",
+        "pos": "pron. indef.",
+        "example": "No coneixem ningú en aquesta festa.",
+        "exampleEs": "No conocemos a nadie en esta fiesta.",
+        "speak": "ningú",
+        "speakExample": "No coneixem ningú en aquesta festa."
+      },
+      {
+        "term": "enlloc",
+        "pron": "[ən-ʎɔ́k]",
+        "translation": "en ningún sitio / a ninguna parte",
+        "pos": "adv.",
+        "example": "No trobo la targeta del metro enlloc.",
+        "exampleEs": "No encuentro la tarjeta del metro en ningún sitio.",
+        "speak": "enlloc",
+        "speakExample": "No trobo la targeta del metro enlloc."
+      },
+      {
+        "term": "cap",
+        "pron": "[káp]",
+        "translation": "ningún / ninguna",
+        "pos": "det. indef.",
+        "example": "No tinc cap problema per quedar demà.",
+        "exampleEs": "No tengo ningún problema para quedar mañana.",
+        "speak": "cap",
+        "speakExample": "No tinc cap problema per quedar demà."
+      }
+    ]
+  },
+  "reading": {
+    "title": "Un dissabte de proves superades a Barcelona",
+    "context": "Repaso integrador A1 · Una jornada completa hablando en catalán",
+    "paragraphs": [
+      {
+        "ca": "Avui fa tres mesos que visc a Barcelona i vull passar tot el dissabte parlant només en català. Em llevo a dos quarts de nou, em dutxo i baixo al forn del carrer. La fornera em saluda i em pregunta: 'Bon dia! Què et poso avui?' Jo responc amb un somriure: 'Voldria un pa de pagès tallat i una ensaïmada, si us plau. Quant és tot?'",
+        "es": "Hoy hace tres meses que vivo en Barcelona y quiero pasar todo el sábado hablando solo en catalán. Me levanto a las ocho y media, me ducho y bajo a la panadería de la calle. La panadera me saluda y me pregunta: '¡Buenos días! ¿Qué te pongo hoy?' Yo respondo con una sonrisa: 'Quisiera un pan de payés cortado y una ensaimada, por favor. ¿Cuánto es todo?'",
+        "speak": "Avui fa tres mesos que visc a Barcelona i vull passar tot el dissabte parlant només en català. Em llevo a dos quarts de nou, em dutxo i baixo al forn del carrer. La fornera em saluda i em pregunta: 'Bon dia! Què et poso avui?' Jo responc amb un somriure: 'Voldria un pa de pagès tallat i una ensaïmada, si us plau. Quant és tot?'"
+      },
+      {
+        "ca": "A mig matí agafo la línia vermella del metro per anar al Mercat de Sant Antoni, però de sobte no trobo la meva targeta de transport enlloc! Per sort, no tinc pas pressa i reviso la motxilla tranquil·lament fins que la trobo. Al mercat compro mig quilo de tomàquets, formatge curat i mitja dotzena d'ous, i no em fa vergonya preguntar com es diu cada verdura.",
+        "es": "A media mañana cojo la línea roja del metro para ir al Mercado de Sant Antoni, ¡pero de repente no encuentro mi tarjeta de transporte en ningún sitio! Por suerte, no tengo ninguna prisa y reviso la mochila tranquilamente hasta que la encuentro. En el mercado compro medio kilo de tomates, queso curado y media docena de huevos, y no me da vergüenza preguntar cómo se llama cada verdura.",
+        "speak": "A mig matí agafo la línia vermella del metro per anar al Mercat de Sant Antoni, però de sobte no trobo la meva targeta de transport enlloc! Per sort, no tinc pas pressa i reviso la motxilla tranquil·lament fins que la trobo. Al mercat compro mig quilo de tomàquets, formatge curat i mitja dotzena d'ous, i no em fa vergonya preguntar com es diu cada verdura."
+      },
+      {
+        "ca": "Al migdia dino amb una amiga catalana en un bar tranquil de l'Eixample on serveixen un menú casolà boníssim. Li explico que al principi tenia dubtes, però que ara ja no tinc cap por de parlar: si m'equivoco, no passa res i ningú no s'enfada. Ella riu i em diu que el meu català ja sona molt natural, i que aviat començo el nivell bàsic!",
+        "es": "Al mediodía como con una amiga catalana en un bar tranquilo del Eixample donde sirven un menú casero buenísimo. Le explico que al principio tenía dudas, pero que ahora ya no tengo ningún miedo de hablar: si me equivoco, no pasa nada y nadie se enfada. Ella se ríe y me dice que mi catalán ya suena muy natural, ¡y que pronto empiezo el nivel básico!",
+        "speak": "Al migdia dino amb una amiga catalana en un bar tranquil de l'Eixample on serveixen un menú casolà boníssim. Li explico que al principi tenia dubtes, però que ara ja no tinc cap por de parlar: si m'equivoco, no passa res i ningú no s'enfada. Ella riu i em diu que el meu català ja sona molt natural, i que aviat començo el nivell bàsic!"
+      }
+    ],
+    "glossary": [
+      { "word": "fa tres mesos", "meaning": "hace tres meses", "note": "El verbo 'fer' expresa tiempo transcurrido igual que 'hacer'." },
+      { "word": "de sobte", "meaning": "de repente", "note": "Expresión narrativa muy habitual; la 'b' se pronuncia ensordecida [sóp-tə]." },
+      { "word": "per sort", "meaning": "por suerte", "note": "'sort' (suerte) lleva o abierta [sɔ́rt]." },
+      { "word": "no tinc pas pressa", "meaning": "no tengo ninguna prisa", "note": "Uso natural del refuerzo negativo 'no ... pas'." },
+      { "word": "vergonya", "meaning": "vergüenza", "note": "Fíjate en la 'ny' [ɲ]: 'no em fa vergonya' = no me da vergüenza." },
+      { "word": "cap por", "meaning": "ningún miedo", "note": "'por' (miedo) es femenino en catalán ('tenir por', 'cap por')." }
+    ],
+    "comprehension": [
+      {
+        "id": "a1-u10-q1",
+        "question": "Quin petit imprevist té el protagonista abans d'entrar al metro?",
+        "options": ["Perd el tren de Rodalies", "No troba la targeta de transport enlloc durant un moment", "El forn de pa està tancat"],
+        "correctIndex": 1,
+        "explanation": "El segundo párrafo dice: 'de sobte no trobo la meva targeta de transport enlloc!'."
+      },
+      {
+        "id": "a1-u10-q2",
+        "question": "On dina el protagonista al migdia i amb qui?",
+        "options": ["A casa seva amb els companys de pis", "Al Mercat de Sant Antoni tot sol", "En un bar tranquil de l'Eixample amb una amiga catalana"],
+        "correctIndex": 2,
+        "explanation": "El tercer párrafo dice: 'dino amb una amiga catalana en un bar tranquil de l'Eixample'."
+      },
+      {
+        "id": "a1-u10-q3",
+        "question": "Quina conclusió treu el protagonista sobre parlar català al carrer?",
+        "options": ["Que ja no té cap por perquè si s'equivoca no passa res", "Que no vol parlar fins a saber totes les paraules", "Que només parla català a classe"],
+        "correctIndex": 0,
+        "explanation": "El texto dice: 'ara ja no tinc cap por de parlar: si m'equivoco, no passa res i ningú no s'enfada'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "a1-u10-mp1",
+        "instruction": "Escucha el contraste entre 'què' interrogativo [kɛ́] y 'que' átono [kə]",
+        "pair": [
+          { "text": "Què vols?", "pron": "[kɛ́ βɔ́ls?]", "meaning": "¿Qué quieres?", "speak": "Què vols?" },
+          { "text": "Que vols venir?", "pron": "[kə βɔ́lz βə-ní?]", "meaning": "¿Quieres venir? (sí/no)", "speak": "Que vols venir?" }
+        ],
+        "targetIndex": 0,
+        "explanation": "'Què' lleva golpe de voz y e abierta [ɛ́]; el 'Que' inicial de preguntas cerradas es átono con vocal neutra [ə]."
+      },
+      {
+        "id": "a1-u10-mp2",
+        "instruction": "Escucha la vocal abierta [ɛ] de 'res' frente a la cerrada [e] de 'més'",
+        "pair": [
+          { "text": "res", "pron": "[rɛ́s]", "meaning": "nada (e abierta)", "speak": "No vull res" },
+          { "text": "més", "pron": "[més]", "meaning": "más (e cerrada)", "speak": "En vull més" }
+        ],
+        "targetIndex": 0,
+        "explanation": "'res' lleva e abierta [ɛ́] (sin tilde); 'més' lleva e cerrada [é] y conserva tilde diacrítica."
+      },
+      {
+        "id": "a1-u10-mp3",
+        "instruction": "Escucha el contraste entre 'qui' (quién) y 'quin' (qué/cuál)",
+        "pair": [
+          { "text": "Qui ve?", "pron": "[kí βé?]", "meaning": "¿Quién viene?", "speak": "Qui ve avui?" },
+          { "text": "Quin autobús?", "pron": "[kín əw-tu-βús?]", "meaning": "¿Qué autobús?", "speak": "Quin autobús ve?" }
+        ],
+        "targetIndex": 1,
+        "explanation": "Fíjate en la nasal final de 'quin' frente a 'qui' acabado en vocal limpia."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "a1-u10-c1",
+        "context": "Entrevista breve de nivel en un centro del CPNL en Barcelona.",
+        "lines": [
+          {
+            "speaker": "Professora",
+            "gender": "f",
+            "text": "Hola! ___ temps fa que vius a Barcelona?",
+            "answer": "Quant",
+            "accepted": ["Quant", "quant"],
+            "hint": "Interrogativo para cantidad masculina ('cuánto', sin tilde)"
+          },
+          {
+            "speaker": "Estudiant",
+            "gender": "m",
+            "text": "Fa sis mesos. Visc a Gràcia i m'agrada molt! I ___ comença el curs de nivell bàsic?",
+            "answer": "quan",
+            "accepted": ["quan"],
+            "hint": "Interrogativo de tiempo ('cuándo', sin -d y sin tilde)"
+          },
+          {
+            "speaker": "Professora",
+            "gender": "f",
+            "text": "Dilluns que ve. ___ horari prefereixes, matí o tarda?",
+            "answer": "Quin",
+            "accepted": ["Quin", "quin"],
+            "hint": "Delante de sustantivo masculino ('horari'), nunca uses 'què'"
+          },
+          {
+            "speaker": "Estudiant",
+            "gender": "m",
+            "text": "Prefereixo la tarda, ___ al matí treballo a l'oficina.",
+            "answer": "perquè",
+            "accepted": ["perquè"],
+            "hint": "Conjunción causal para responder ('porque', junto y con è grave)"
+          }
+        ]
+      },
+      {
+        "id": "a1-u10-c2",
+        "context": "Buscando las llaves antes de salir de casa con un compañero de piso.",
+        "lines": [
+          {
+            "speaker": "Berta",
+            "gender": "f",
+            "text": "___ busques? Per què mires sota el sofà?",
+            "answer": "Què",
+            "accepted": ["Què", "què"],
+            "hint": "Pronombre interrogativo 'qué' (con acento grave diacrítico)"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Les claus del pis! No les trobo ___ i he de sortir ara.",
+            "answer": "enlloc",
+            "accepted": ["enlloc"],
+            "hint": "En ningún sitio (en una sola palabra)"
+          },
+          {
+            "speaker": "Berta",
+            "gender": "f",
+            "text": "Tranquil, no passa ___! Mira la taula de l'entrada, no és pas tard encara.",
+            "answer": "res",
+            "accepted": ["res"],
+            "hint": "Expresión 'no passa ...' (no pasa nada)"
+          },
+          {
+            "speaker": "Marc",
+            "gender": "m",
+            "text": "Tota la raó, són aquí! Gràcies, ja no tinc ___ problema.",
+            "answer": "cap",
+            "accepted": ["cap"],
+            "hint": "Ningún / ninguna en catalán (invariable)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "a1-u10-wt1",
+        "prompt": "¿Por qué no vienes? Porque hoy tengo mucha faena.",
+        "tiles": ["Per què", "avui tinc", "no vens?", "molta feina.", "Perquè"],
+        "answer": "Per què no vens? Perquè avui tinc molta feina.",
+        "speak": "Per què no vens? Perquè avui tinc molta feina."
+      },
+      {
+        "id": "a1-u10-wt2",
+        "prompt": "No encuentro las llaves en ningún sitio.",
+        "tiles": ["trobo", "enlloc.", "les claus", "No"],
+        "answer": "No trobo les claus enlloc.",
+        "speak": "No trobo les claus enlloc."
+      },
+      {
+        "id": "a1-u10-wt3",
+        "prompt": "¿Qué hora es? Todavía no es tarde en absoluto.",
+        "tiles": ["no és", "Quina hora és?", "pas tard.", "Encara"],
+        "answer": "Quina hora és? Encara no és pas tard.",
+        "speak": "Quina hora és? Encara no és pas tard."
+      },
+      {
+        "id": "a1-u10-wt4",
+        "prompt": "No hay nadie en la oficina ni ningún problema.",
+        "tiles": ["a l'oficina", "ningú", "No hi ha", "problema.", "ni cap"],
+        "answer": "No hi ha ningú a l'oficina ni cap problema.",
+        "speak": "No hi ha ningú a l'oficina ni cap problema."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "a1-u10-es1",
+        "sentence": "Perdona, què hora és ara mateix?",
+        "wrongSegment": "què hora",
+        "correction": "quina hora",
+        "accepted": ["quina hora"],
+        "explanation": "Delante de un sustantivo nunca se usa 'què', sino 'quin / quina / quins / quines': 'quina hora'."
+      },
+      {
+        "id": "a1-u10-es2",
+        "sentence": "Ón és l'estació de metro més propera?",
+        "wrongSegment": "Ón",
+        "correction": "On",
+        "accepted": ["On", "on"],
+        "explanation": "En catalán los interrogativos 'on, qui, quan, com, quin, quant' nunca llevan tilde."
+      },
+      {
+        "id": "a1-u10-es3",
+        "sentence": "Avui no tinc ningun dubte sobre la gramàtica.",
+        "wrongSegment": "ningun",
+        "correction": "cap",
+        "accepted": ["cap"],
+        "explanation": "'ningun' es un castellanismo. Para 'ningún/ninguna' se usa siempre 'cap'."
+      },
+      {
+        "id": "a1-u10-es4",
+        "sentence": "Perquè no vens al sopar de divendres?",
+        "wrongSegment": "Perquè",
+        "correction": "Per què",
+        "accepted": ["Per què", "per què"],
+        "explanation": "En preguntas directas siempre se escribe separado en dos palabras: 'Per què'."
+      }
+    ],
+    "transform": [
+      {
+        "id": "a1-u10-tr1",
+        "instruction": "Transforma la afirmación en negativa usando 'no ... ningú' y 'no ... res'",
+        "source": "Hi ha algú al bar i vull alguna cosa més.",
+        "target": "No hi ha ningú al bar i no vull res més.",
+        "accepted": [
+          "No hi ha ningú al bar i no vull res més.",
+          "No hi ha ningú al bar i no vull res més"
+        ],
+        "hint": "algú → no... ningú; alguna cosa → no... res",
+        "speak": "No hi ha ningú al bar i no vull res més."
+      },
+      {
+        "id": "a1-u10-tr2",
+        "instruction": "Añade el refuerzo negativo catalán 'pas' para sonar más enfático y natural",
+        "source": "El mercat no és lluny i no tinc pressa.",
+        "target": "El mercat no és pas lluny i no tinc pas pressa.",
+        "accepted": [
+          "El mercat no és pas lluny i no tinc pas pressa.",
+          "El mercat no és pas lluny i no tinc pas pressa"
+        ],
+        "hint": "Coloca 'pas' justo detrás de cada verbo negado.",
+        "speak": "El mercat no és pas lluny i no tinc pas pressa."
+      },
+      {
+        "id": "a1-u10-tr3",
+        "instruction": "Formula la pregunta exacta para obtener la respuesta dada usando 'Quin' y 'Quan'",
+        "source": "Resposta: Agafo el metro L3 i arribo a les nou.",
+        "target": "Quin metro agafes i quan arribes?",
+        "accepted": [
+          "Quin metro agafes i quan arribes?",
+          "Quin metro agafes i a quina hora arribes?"
+        ],
+        "hint": "Quin metro agafes + quan arribes?",
+        "speak": "Quin metro agafes i quan arribes?"
+      },
+      {
+        "id": "a1-u10-tr4",
+        "instruction": "Pasa a negativo absoluto cambiando 'algun' por 'cap' y 'sempre' por 'no ... mai'",
+        "source": "Sempre tinc algun problema i arribo tard.",
+        "target": "No tinc mai cap problema i no arribo mai tard.",
+        "accepted": [
+          "No tinc mai cap problema i no arribo mai tard.",
+          "Mai no tinc cap problema i no arribo mai tard.",
+          "No tinc cap problema i no arribo mai tard."
+        ],
+        "hint": "no ... cap + no ... mai",
+        "speak": "No tinc mai cap problema i no arribo mai tard."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "a1-u10-d1",
+        "audioText": "Quina hora és? Encara no és pas tard!",
+        "accepted": [
+          "Quina hora és? Encara no és pas tard!",
+          "Quina hora és? Encara no és pas tard.",
+          "Quina hora és? Encara no és pas tard"
+        ],
+        "hint": "Sin signo '¿', 'Quina' sin tilde y refuerzo 'no és pas'.",
+        "es": "¿Qué hora es? ¡Todavía no es tarde en absoluto!"
+      },
+      {
+        "id": "a1-u10-d2",
+        "audioText": "Per què no vens? Perquè no tinc temps avui.",
+        "accepted": [
+          "Per què no vens? Perquè no tinc temps avui.",
+          "Per què no vens? Perquè no tinc temps avui"
+        ],
+        "hint": "'Per què' separado en la pregunta; 'Perquè' junto en la respuesta.",
+        "es": "¿Por qué no vienes? Porque no tengo tiempo hoy."
+      },
+      {
+        "id": "a1-u10-d3",
+        "audioText": "No hi ha ningú a l'oficina i no trobo les claus enlloc.",
+        "accepted": [
+          "No hi ha ningú a l'oficina i no trobo les claus enlloc.",
+          "No hi ha ningú a l'oficina i no trobo les claus enlloc"
+        ],
+        "hint": "'ningú' con acento agudo y 'enlloc' en una sola palabra.",
+        "es": "No hay nadie en la oficina y no encuentro las llaves en ningún sitio."
+      },
+      {
+        "id": "a1-u10-d4",
+        "audioText": "Quan comença la classe i quants estudiants som?",
+        "accepted": [
+          "Quan comença la classe i quants estudiants som?",
+          "Quan comença la classe i quants estudiants som"
+        ],
+        "hint": "'Quan' (sin d, sin tilde) y 'quants' (con t, sin tilde).",
+        "es": "¿Cuándo empieza la clase y cuántos estudiantes somos?"
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "a1-u10-rt1",
+        "es": "¿Qué metro coges para ir al trabajo y cuánto tardas?",
+        "accepted": [
+          "Quin metro agafes per anar a la feina i quant trigues?",
+          "Quin metro agafes per anar a la feina i quant tardes?",
+          "Quin metro agafes per anar al treball i quant trigues?"
+        ],
+        "hint": "Quin metro agafes + quant trigues / tardes (sin tildes).",
+        "speak": "Quin metro agafes per anar a la feina i quant trigues?"
+      },
+      {
+        "id": "a1-u10-rt2",
+        "es": "No pasa nada, no tengo ninguna prisa hoy.",
+        "accepted": [
+          "No passa res, no tinc pas pressa avui.",
+          "No passa res, avui no tinc pas pressa.",
+          "No passa res, avui no tinc cap pressa.",
+          "No passa res, no tinc gens de pressa avui."
+        ],
+        "hint": "No passa res + no tinc pas pressa.",
+        "speak": "No passa res, avui no tinc pas pressa."
+      },
+      {
+        "id": "a1-u10-rt3",
+        "es": "¿Dónde está el mercado y cuándo abre los sábados?",
+        "accepted": [
+          "On és el mercat i quan obre els dissabtes?",
+          "On està el mercat i quan obre els dissabtes?",
+          "On és el mercat i quan obre els dissabtes"
+        ],
+        "hint": "On és (sin tilde) + quan obre (sin -d, sin -eix-).",
+        "speak": "On és el mercat i quan obre els dissabtes?"
+      },
+      {
+        "id": "a1-u10-rt4",
+        "es": "Nunca llego tarde y no conozco a nadie en este barrio.",
+        "accepted": [
+          "No arribo mai tard i no conec ningú en aquest barri.",
+          "Mai no arribo tard i no conec ningú en aquest barri.",
+          "No arribo mai tard i no conec a ningú en aquest barri."
+        ],
+        "hint": "no arribo mai tard + no conec ningú.",
+        "speak": "No arribo mai tard i no conec ningú en aquest barri."
+      },
+      {
+        "id": "a1-u10-rt5",
+        "es": "¿Quién viene a cenar? Pues no lo sé, todavía no tengo ningún mensaje.",
+        "accepted": [
+          "Qui ve a sopar? No ho sé pas, encara no tinc cap missatge.",
+          "Qui ve a sopar? Doncs no ho sé pas, encara no tinc cap missatge.",
+          "Qui ve a sopar? No ho sé, encara no tinc cap missatge."
+        ],
+        "hint": "Qui ve (sin tilde) + No ho sé pas + cap missatge.",
+        "speak": "Qui ve a sopar? No ho sé pas, encara no tinc cap missatge."
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Ei! Que tens un minut? On vas tan ràpid?",
+        "es": "¡Oye! ¿Tienes un minuto? ¿Adónde vas tan rápido?",
+        "pron": "[ɛ́j! kə tɛ́nz um mi-nút? óm bás tán rá-pit?]"
+      },
+      {
+        "speaker": "Lluís",
+        "gender": "m",
+        "text": "Hola, Gemma! Vaig al Mercat de Sant Antoni, però no tinc pas pressa. Com estàs?",
+        "es": "¡Hola, Gemma! Voy al Mercado de Sant Antoni, pero no tengo ninguna prisa. ¿Cómo estás?",
+        "pron": "[ɔ́-lə ʒɛ́m-mə! bátʃ əl mər-kát də sán ən-tɔ́-ni pə-rɔ́ nó tíŋ pás prɛ́-sə. kóm əs-tás?]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Molt bé! Quina hora és? Encara no he dinat i tinc molta gana.",
+        "es": "¡Muy bien! ¿Qué hora es? Todavía no he comido y tengo mucha hambre.",
+        "pron": "[mól bé! kí-nə ɔ́-rə és? əŋ-ká-rə nó ɛ ði-nát i tíŋ mól-tə ɣá-nə]"
+      },
+      {
+        "speaker": "Lluís",
+        "gender": "m",
+        "text": "Són dos quarts de dues. Per què no vens a dinar amb mi? Aquí al costat serveixen un menú boníssim.",
+        "es": "Son la una y media. ¿Por qué no vienes a comer conmigo? Aquí al lado sirven un menú buenísimo.",
+        "pron": "[són dós kwárts də ðú-əs. pər kɛ́ nó βɛ́nz ə ði-ná əm mí? ə-kí əl kus-tát sər-βɛ́-ʃən um mə-nú βu-ní-sim]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "Quina bona idea! Quant val el menú i qui més ve?",
+        "es": "¡Qué buena idea! ¿Cuánto vale el menú y quién más viene?",
+        "pron": "[kí-nə βɔ́-nə i-ðɛ́-ə! kwám bál əl mə-nú i kí méz bé?]"
+      },
+      {
+        "speaker": "Lluís",
+        "gender": "m",
+        "text": "Val tretze euros i avui no ve ningú més, anem tots dos. Que t'agrada el peix al forn?",
+        "es": "Vale trece euros y hoy no viene nadie más, vamos los dos. ¿Te gusta el pescado al horno?",
+        "pron": "[bál trɛ́d-zə ɛ́w-ruz i ə-βúj nó βé niŋ-gú més ə-nɛ́m tódz ðós. kə tə-ɣrá-ðə əl pɛ́ʃ əl fórn?]"
+      },
+      {
+        "speaker": "Gemma",
+        "gender": "f",
+        "text": "I tant, m'encanta! Però espera, no trobo la targeta enlloc... Ah, ja és aquí!",
+        "es": "¡Por supuesto, me encanta! Pero espera, no encuentro la tarjeta en ningún sitio... ¡Ah, ya está aquí!",
+        "pron": "[i tán məŋ-kán-tə! pə-rɔ́ əs-pɛ́-rə nó trɔ́-βu lə tər-ʒɛ́-tə ən-ʎɔ́k... á ʒá és ə-kí!]"
+      },
+      {
+        "speaker": "Lluís",
+        "gender": "m",
+        "text": "No passa res! Anem-hi ara, que no tinc cap dubte que avui fem un gran dinar.",
+        "es": "¡No pasa nada! Vamos allá ahora, que no tengo ninguna duda de que hoy hacemos una gran comida.",
+        "pron": "[nó pá-sə rɛ́s! ə-nɛ́-mi á-rə kə nó tíŋ káb dúp-tə kə ə-βúj fɛ́m uŋ ɣrán di-ná]"
+      }
+    ],
+    "shadowingTips": "Este diálogo integra todo el nivel A1: horas catalanas ('dos quarts de dues'), incoativos ('serveixen'), irregulares ('vaig, tinc, ve, anem, fem'), gustos ('m'encanta'), preguntas con 'Que' inicial ('Que tens un minut?') y negaciones ('no tinc pas pressa, no ve ningú, enlloc, no passa res, cap dubte'). Haz dos pasadas al 70% y una a velocidad real prestando atención a la curva musical de las preguntas.",
+    "ai_prompts": {
+      "roleplay": "Actúa como evaluador amable en una entrevista oral real de cierre de Nivel Inicial (A1) del CPNL en Barcelona. Hazme 8 preguntas variadas usando què, quin/a, on, quan, com, per què y quant sobre mi vida en Barcelona, mi rutina, mis gustos y compras. Cuando responda, anímame a usar negaciones naturales (no... pas, res, ningú, mai, enlloc, cap) y corrige brevemente en español al final de cada turno.",
+      "bilingual_quiz": "Hazme un examen express de 10 preguntas de repaso integrador A1 (interrogativos sin tildes erróneas, què vs quin/a, per què vs perquè, no... pas/res/ningú/mai/enlloc/cap, más verbos regulares/incoativos/irregulares, horas catalanas y agradar). Pregúntame una cada vez y llévame la puntuación sobre 10.",
+      "spoken_glossary": "Practiquemos en voz alta estos interrogativos y negativos clave: què, quin/quina, qui, on, quan, per què, quant, no... pas, res, ningú, enlloc, cap. Dime una mini-situación en Barcelona cada vez para que yo haga una pregunta o dé una respuesta negativa natural en catalán."
+    }
+  }
+}

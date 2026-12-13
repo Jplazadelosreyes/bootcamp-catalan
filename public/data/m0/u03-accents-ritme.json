@@ -1,0 +1,783 @@
+{
+  "id": "m0-u03",
+  "level": "M0",
+  "cpnlEquivalence": "Mòdul 0 · Fonètica central",
+  "unitNumber": 3,
+  "title": "Acento Diacrítico, Diéresis y Ritmo Natural",
+  "subtitle": "Cómo leer en voz alta con fluidez: elisiones, enlaces y diacríticos esenciales",
+  "estimatedMinutes": 20,
+  "objective": "Dominar la acentuación catalana, los 15 acentos diacríticos oficiales del IEC, los dos usos de la diéresis (ï, ü) y los enlaces sonoros y elisiones que dan fluidez real al hablar en Barcelona.",
+  "theory": {
+    "summary": "En catalán el acento gráfico no solo marca dónde cae el golpe de voz: también te dice si la 'e' o la 'o' es abierta (è, ò) o cerrada (é, ó). Además, la reforma ortográfica del IEC redujo los diacríticos a solo 15 monosílabos imprescindibles, la diéresis (ï, ü) rompe diptongos o activa la 'u', y al hablar enlazamos vocales y sonorizamos la '-s' final ante vocal.",
+    "phoneticFocus": {
+      "title": "Enlaces sonoros, elisiones y ritmo de frase",
+      "rule": "1) La '-s' final suena sonora [z] cuando la palabra siguiente empieza por vocal (els amics [əlz ə-míks], dos anys [dóz áɲs]). 2) Dos vocales neutras seguidas se funden en una sola (una amiga [u-nə-mí-ɣə]). 3) La diéresis marca hiato (veïna [bə-í-nə], països [pə-í-zus]) o hace sonar la 'u' (llengües [ʎɛ́ŋ-gwəs]).",
+      "examples": [
+        {
+          "ca": "els amics / dos anys",
+          "pron": "[əlz ə-míks] / [dóz áɲs]",
+          "es": "los amigos / dos años",
+          "note": "La '-s' final enlaza con la vocal siguiente vibrando como [z].",
+          "speak": "Els amics viuen aquí fa dos anys."
+        },
+        {
+          "ca": "la veïna / els països",
+          "pron": "[lə βə-í-nə] / [əls pə-í-zus]",
+          "es": "la vecina / los países",
+          "note": "La diéresis (ï) indica que la 'i' se pronuncia separada de la vocal anterior (hiato).",
+          "speak": "La meva veïna coneix molts països."
+        },
+        {
+          "ca": "parlar llengües",
+          "pron": "[pər-lá ʎɛ́ŋ-gwəs]",
+          "es": "hablar idiomas",
+          "note": "En 'güe/güi' y 'qüe/qüi', la diéresis (ü) obliga a pronunciar la 'u'.",
+          "speak": "M'agrada parlar diverses llengües."
+        },
+        {
+          "ca": "una altra hora",
+          "pron": "[u-n ál-tr ɔ́-rə]",
+          "es": "otra hora",
+          "note": "En habla natural de Barcelona, la vocal neutra final cae ante la vocal siguiente (elisión).",
+          "speak": "Podem quedar a una altra hora?"
+        },
+        {
+          "ca": "Sí que sé què té",
+          "pron": "[sí kə sé kɛ́ té]",
+          "es": "Sí que sé qué tiene",
+          "note": "Cuatro diacríticos oficiales en una sola frase: sí, sé, què, té.",
+          "speak": "Sí que sé què té."
+        }
+      ]
+    },
+    "tables": [
+      {
+        "id": "m0-u03-t1",
+        "title": "Los 15 acentos diacríticos oficiales (normativa IEC vigente)",
+        "headers": ["Con tilde (diacrítico)", "Significado", "Sin tilde", "Significado"],
+        "rows": [
+          {
+            "cells": ["és / són / té / sé", "es / son / tiene / sé (saber)", "es / son / te / se", "se / sueño / té (bebida) / se"],
+            "pron": "[és], [són], [té], [sé]",
+            "es": "Verbos clave con diacrítico obligatorio",
+            "speak": "No sé si és ell, però té molta son i vol un te."
+          },
+          {
+            "cells": ["què / sí / més / bé", "qué / sí / más / bien", "que / si / mes / be", "que / si / mes / cordero"],
+            "pron": "[kɛ́], [sí], [més], [bé]",
+            "es": "Palabras de uso constante en conversación",
+            "speak": "Sí, estic molt bé, però què vols fer aquest mes?"
+          },
+          {
+            "cells": ["mà / món / pèl / sòl", "mano / mundo / pelo / suelo", "ma / mon / pel / sol", "mi / mi / por el / sol o solo"],
+            "pron": "[má], [món], [pɛ́l], [sɔ́l]",
+            "es": "Sustantivos esenciales con tilde",
+            "speak": "Tot el món camina pel sòl sota el sol."
+          },
+          {
+            "cells": ["déu / ús / vós", "dios / uso / vos (trato formal)", "deu / us / vos", "diez o debe / os / os"],
+            "pron": "[déw], [ús], [bós]",
+            "es": "Completan la lista exacta de los 15 diacríticos",
+            "speak": "Vós en feu un bon ús cada deu dies."
+          },
+          {
+            "cells": ["Sin tilde desde 2016", "soc, dona, adeu, os, net", "(antes llevaban tilde)", "soy, da/mujer, adiós, oso/hueso, nieto/limpio"],
+            "pron": "[sók], [dó-nə], [ə-ðɛ́w]",
+            "es": "Ojo: hoy se escriben SIN tilde según el IEC",
+            "speak": "Adeu! Jo soc aquí i la dona em dona les claus."
+          }
+        ]
+      },
+      {
+        "id": "m0-u03-t2",
+        "title": "Acentuación general y los 2 usos de la diéresis (ï, ü)",
+        "headers": ["Regla", "Cuándo se aplica", "Ejemplos clave"],
+        "rows": [
+          {
+            "cells": ["Agudas", "Acaban en vocal, vocal+s, -en, -in", "català, cafè, estació, només, entén, veí"],
+            "pron": "[kə-tə-lá], [kə-fɛ́], [ən-tén]",
+            "es": "Nota: en catalán '-en' y '-in' SÍ llevan tilde",
+            "speak": "El meu veí català entén el francès."
+          },
+          {
+            "cells": ["Llanas y esdrújulas", "Llanas: no acaban como agudas · Esdrújulas: siempre", "fàcil, mòbil, telèfon, música, història, farmàcia"],
+            "pron": "[fá-sil], [mɔ́-βil], [fər-má-sjə]",
+            "es": "La 'a' siempre lleva acento grave (à); 'i/u', agudo (í/ú)",
+            "speak": "És fàcil buscar la farmàcia amb el mòbil."
+          },
+          {
+            "cells": ["Diéresis en gü/qü", "Para pronunciar la 'u' ante 'e/i'", "llengües, aigües, paraigües, pingüí, qüestió"],
+            "pron": "[ʎɛ́ŋ-gwəs], [pə-ráj-gwəs], [kwəs-tjó]",
+            "es": "Igual que en español, pero también con 'qüe/qüi'",
+            "speak": "Agafa el paraigües, és una qüestió de temps."
+          },
+          {
+            "cells": ["Diéresis de hiato (ï, ü)", "Separa una vocal débil cuando no toca tilde", "veïna, països, Suïssa, oïda, agraït, reduït"],
+            "pron": "[bə-í-nə], [pə-í-zus], [u-í-ðə]",
+            "es": "Si la regla pide tilde, gana la tilde: veí / veïna; país / països",
+            "speak": "La meva veïna ha visitat molts països."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "ca": "No sé què vol dir aquesta paraula, però sí que entenc la frase.",
+        "es": "No sé qué significa esta palabra, pero sí que entiendo la frase.",
+        "pron": "[nó sé kɛ́ βɔ́l dí ə-kɛ́s-tə pə-ráw-lə, pə-rɔ́ sí kə ən-tɛ́ŋ lə frá-zə]",
+        "context": "Clase de catalán",
+        "note": "Observa los diacríticos 'sé', 'què' y 'sí' frente a la conjunción átona 'que'.",
+        "speak": "No sé què vol dir aquesta paraula, però sí que entenc la frase."
+      },
+      {
+        "ca": "El meu veí és de Girona i la meva veïna és suïssa.",
+        "es": "Mi vecino es de Girona y mi vecina es suiza.",
+        "pron": "[əl mɛ́w βə-í éz də ʒi-ró-nə i lə mɛ́-βə βə-í-nə és su-í-sə]",
+        "context": "Escalera de vecinos",
+        "note": "'veí' lleva tilde (aguda acabada en vocal), mientras 'veïna' y 'suïssa' llevan diéresis (llanas acabadas en vocal).",
+        "speak": "El meu veí és de Girona i la meva veïna és suïssa."
+      },
+      {
+        "ca": "Vols una tassa de te o prefereixes un cafè?",
+        "es": "¿Quieres una taza de té o prefieres un café?",
+        "pron": "[bɔ́ls u-nə tá-sə ðə té u prə-fə-rɛ́-ʃəz uŋ kə-fɛ́?]",
+        "context": "Cafetería",
+        "note": "'te' (infusión) NO lleva tilde; el verbo 'té' (tiene) SÍ lleva tilde.",
+        "speak": "Vols una tassa de te o prefereixes un cafè?"
+      },
+      {
+        "ca": "Ell té molta son, però les seves germanes ja són despertes.",
+        "es": "Él tiene mucho sueño, pero sus hermanas ya están despiertas.",
+        "pron": "[éʎ té mól-tə sɔ́n, pə-rɔ́ ləs sɛ́-βəz ʒər-má-nəz ʒá són dəs-pɛ́r-təs]",
+        "context": "Familia",
+        "note": "Contraste perfecto: 'té' (verbo), 'son' (sueño, sin tilde) vs 'són' (verbo ser, con tilde).",
+        "speak": "Ell té molta son, però les seves germanes ja són despertes."
+      },
+      {
+        "ca": "Aquesta qüestió és més fàcil del que sembla.",
+        "es": "Esta cuestión es más fácil de lo que parece.",
+        "pron": "[ə-kɛ́s-tə kwəs-tjó éz més fá-sil dəl kə sɛ́m-blə]",
+        "context": "Trabajo",
+        "note": "En catalán 'qüestió' lleva diéresis para pronunciar la 'u' [kw].",
+        "speak": "Aquesta qüestió és més fàcil del que sembla."
+      },
+      {
+        "ca": "Avui plou: agafa el paraigües abans de sortir.",
+        "es": "Hoy llueve: coge el paraguas antes de salir.",
+        "pron": "[ə-βúj plɔ́w: ə-ɣá-fə əl pə-ráj-gwəz ə-βánz də sur-tí]",
+        "context": "Salir de casa",
+        "note": "'paraigües' lleva diéresis y enlaza su '-s' final sonora [z] con 'abans'.",
+        "speak": "Avui plou: agafa el paraigües abans de sortir."
+      },
+      {
+        "ca": "Els meus amics viuen a Barcelona des de fa tres mesos.",
+        "es": "Mis amigos viven en Barcelona desde hace tres meses.",
+        "pron": "[əlz mɛ́wz ə-mígz bí-wən ə βər-sə-ló-nə dɛ́z də fá trɛ́z mɛ́-zus]",
+        "context": "Amigos",
+        "note": "Escucha los enlaces sonoros: 'els meus amics' [əlz mɛ́wz əmíks] y 'tres mesos' [trɛ́z mɛ́zus].",
+        "speak": "Els meus amics viuen a Barcelona des de fa tres mesos."
+      },
+      {
+        "ca": "Aquest mes tinc més temps per practicar l'oïda.",
+        "es": "Este mes tengo más tiempo para practicar el oído.",
+        "pron": "[ə-kɛ́t més tíŋ més téms pər prək-ti-ká lu-í-ðə]",
+        "context": "Estudio",
+        "note": "'mes' (calendario, sin tilde) vs 'més' (cantidad, con tilde); 'oïda' con diéresis.",
+        "speak": "Aquest mes tinc més temps per practicar l'oïda."
+      },
+      {
+        "ca": "Adeu, fins demà! Jo soc a l'oficina fins a les sis.",
+        "es": "¡Adiós, hasta mañana! Yo estoy en la oficina hasta las seis.",
+        "pron": "[ə-ðɛ́w, finz də-má! ʒɔ́ sók ə lu-fi-sí-nə finz ə ləs sís]",
+        "context": "Despedida",
+        "note": "Normativa IEC vigente: ni 'adeu' ni 'soc' llevan tilde diacrítica.",
+        "speak": "Adeu, fins demà! Jo soc a l'oficina fins a les sis."
+      },
+      {
+        "ca": "El telèfon mòbil és sobre la taula, al costat de la mà esquerra.",
+        "es": "El teléfono móvil está sobre la mesa, al lado de la mano izquierda.",
+        "pron": "[əl tə-lɛ́-fum mɔ́-βil és só-βrə lə táw-lə, əl kus-tát də lə má əs-kɛ́-rə]",
+        "context": "Oficina",
+        "note": "'telèfon' y 'mòbil' llevan acento grave (vocal abierta); 'mà' lleva diacrítico.",
+        "speak": "El telèfon mòbil és sobre la taula, al costat de la mà esquerra."
+      }
+    ],
+    "traps": [
+      {
+        "wrong": "Escribir *sóc, *dóna, *adéu o *nét con tilde diacrítica",
+        "correct": "soc, dona, adeu, net (sin tilde desde la reforma IEC de 2016)",
+        "explanation": "El Institut d'Estudis Catalans simplificó los diacríticos a solo 15 palabras. Escribir 'sóc' o 'dóna' se considera hoy desactualizado en exámenes oficiales (CPNL/DGPL).",
+        "speak": "Adeu! Jo soc de Barcelona."
+      },
+      {
+        "wrong": "Poner tilde en 'te' (bebida) y quitarla en 'té' (verbo tener), por calco del español",
+        "correct": "Un te verd (sin tilde) / Ell té un pis (con tilde)",
+        "explanation": "¡Es exactamente al revés que en español! En catalán el verbo 'té' (tiene) lleva tilde y la bebida 'te' no lleva.",
+        "speak": "Ella té ganes de prendre un te calent."
+      },
+      {
+        "wrong": "Escribir acento agudo en la letra 'a' (*fácil, *farmácia, *música)",
+        "correct": "fàcil, farmàcia, pàgina, història (la 'a' SIEMPRE lleva acento grave `)",
+        "explanation": "En catalán la 'a' solo admite acento grave (à), mientras que 'i' y 'u' solo admiten acento agudo (í, ú).",
+        "speak": "La farmàcia és fàcil de trobar."
+      },
+      {
+        "wrong": "Olvidar la diéresis en 'qüe/qüi' (*questió, *freqüent → *frequent) o en hiatos (*veina, *paisos)",
+        "correct": "qüestió, freqüent, veïna, països, paraigües",
+        "explanation": "A diferencia del español (que escribe 'cuestión'), el catalán mantiene 'qü' con diéresis obligatoria para indicar que la 'u' se pronuncia.",
+        "speak": "És una qüestió freqüent en molts països."
+      },
+      {
+        "wrong": "Separar rígidamente cada palabra al leer en voz alta sin enlazar vocales ni '-s' sonora",
+        "correct": "els amics [əlz ə-míks] / les hores [ləz ɔ́-rəs] / tot el món [tód əl món]",
+        "explanation": "Si cortas cada palabra como en un dictado lento, suenas robótico. En catalán central el enlace sonoro entre palabras es continuo.",
+        "speak": "Els amics passen les hores parlant."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "veí / veïna",
+        "pron": "[bə-í] / [bə-í-nə]",
+        "translation": "vecino / vecina",
+        "pos": "nom m./f.",
+        "example": "La meva veïna sempre em saluda a l'escala.",
+        "exampleEs": "Mi vecina siempre me saluda en la escalera.",
+        "speak": "veïna",
+        "speakExample": "La meva veïna sempre em saluda a l'escala."
+      },
+      {
+        "term": "país / països",
+        "pron": "[pə-ís] / [pə-í-zus]",
+        "translation": "país / países",
+        "pos": "nom m.",
+        "example": "A Barcelona hi viu gent de molts països.",
+        "exampleEs": "En Barcelona vive gente de muchos países.",
+        "speak": "països",
+        "speakExample": "A Barcelona hi viu gent de molts països."
+      },
+      {
+        "term": "llengua / llengües",
+        "pron": "[ʎɛ́ŋ-gwə] / [ʎɛ́ŋ-gwəs]",
+        "translation": "lengua / idiomas",
+        "pos": "nom f.",
+        "example": "Parla tres llengües amb molta fluïdesa.",
+        "exampleEs": "Habla tres idiomas con mucha fluidez.",
+        "speak": "llengües",
+        "speakExample": "Parla tres llengües amb molta fluïdesa."
+      },
+      {
+        "term": "paraigües",
+        "pron": "[pə-ráj-gwəs]",
+        "translation": "paraguas",
+        "pos": "nom m.",
+        "example": "Sempre oblido el paraigües al metro.",
+        "exampleEs": "Siempre olvido el paraguas en el metro.",
+        "speak": "paraigües",
+        "speakExample": "Sempre oblido el paraigües al metro."
+      },
+      {
+        "term": "qüestió",
+        "pron": "[kwəs-tjó]",
+        "translation": "cuestión / asunto",
+        "pos": "nom f.",
+        "example": "És només una qüestió de pràctica diària.",
+        "exampleEs": "Es solo una cuestión de práctica diaria.",
+        "speak": "qüestió",
+        "speakExample": "És només una qüestió de pràctica diària."
+      },
+      {
+        "term": "oïda",
+        "pron": "[u-í-ðə]",
+        "translation": "oído (sentido)",
+        "pos": "nom f.",
+        "example": "Escoltar ràdio en català entrena molt l'oïda.",
+        "exampleEs": "Escuchar radio en catalán entrena mucho el oído.",
+        "speak": "oïda",
+        "speakExample": "Escoltar ràdio en català entrena molt l'oïda."
+      },
+      {
+        "term": "mòbil",
+        "pron": "[mɔ́-βil]",
+        "translation": "teléfono móvil",
+        "pos": "nom m.",
+        "example": "He posat el mòbil en català per practicar.",
+        "exampleEs": "He puesto el móvil en catalán para practicar.",
+        "speak": "mòbil",
+        "speakExample": "He posat el mòbil en català per practicar."
+      },
+      {
+        "term": "farmàcia",
+        "pron": "[fər-má-sjə]",
+        "translation": "farmacia",
+        "pos": "nom f.",
+        "example": "Hi ha una farmàcia oberta a la cantonada.",
+        "exampleEs": "Hay una farmacia abierta en la esquina.",
+        "speak": "farmàcia",
+        "speakExample": "Hi ha una farmàcia oberta a la cantonada."
+      },
+      {
+        "term": "mà",
+        "pron": "[má]",
+        "translation": "mano",
+        "pos": "nom f.",
+        "example": "Porta les bosses a la mà dreta.",
+        "exampleEs": "Lleva las bolsas en la mano derecha.",
+        "speak": "mà",
+        "speakExample": "Porta les bosses a la mà dreta."
+      },
+      {
+        "term": "món",
+        "pron": "[món]",
+        "translation": "mundo",
+        "pos": "nom m.",
+        "example": "Aquesta cançó la coneix tot el món.",
+        "exampleEs": "Esta canción la conoce todo el mundo.",
+        "speak": "món",
+        "speakExample": "Aquesta cançó la coneix tot el món."
+      },
+      {
+        "term": "te",
+        "pron": "[té]",
+        "translation": "té (infusión)",
+        "pos": "nom m.",
+        "example": "A la tarda prefereixo un te verd amb llimona.",
+        "exampleEs": "Por la tarde prefiero un té verde con limón.",
+        "speak": "te",
+        "speakExample": "A la tarda prefereixo un te verd amb llimona."
+      },
+      {
+        "term": "adeu",
+        "pron": "[ə-ðɛ́w]",
+        "translation": "adiós",
+        "pos": "interj.",
+        "example": "Adeu, que vagi molt bé la setmana!",
+        "exampleEs": "¡Adiós, que vaya muy bien la semana!",
+        "speak": "adeu",
+        "speakExample": "Adeu, que vagi molt bé la setmana!"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Una tarda de pluja a l'Eixample",
+    "context": "Cafetería · Eixample de Barcelona",
+    "paragraphs": [
+      {
+        "ca": "Aquest mes plou força a Barcelona i avui he sortit de casa sense paraigües. Per sort, entro en una cafeteria petita al costat de la farmàcia del meu carrer i em trobo la meva veïna, que llegeix un llibre tranquil·lament mentre pren un te calent.",
+        "es": "Este mes llueve bastante en Barcelona y hoy he salido de casa sin paraguas. Por suerte, entro en una cafetería pequeña al lado de la farmacia de mi calle y me encuentro a mi vecina, que lee un libro tranquilamente mientras toma un té caliente.",
+        "speak": "Aquest mes plou força a Barcelona i avui he sortit de casa sense paraigües. Per sort, entro en una cafeteria petita al costat de la farmàcia del meu carrer i em trobo la meva veïna, que llegeix un llibre tranquil·lament mentre pren un te calent."
+      },
+      {
+        "ca": "Ella parla quatre llengües perquè ha viscut en diversos països abans d'arribar aquí. M'explica que aprendre a parlar amb fluïdesa és només una qüestió de ritme i d'oïda: si escoltes el català real cada dia, els enllaços i les vocals surten sols.",
+        "es": "Ella habla cuatro idiomas porque ha vivido en varios países antes de llegar aquí. Me explica que aprender a hablar con fluidez es solo una cuestión de ritmo y de oído: si escuchas el catalán real cada día, los enlaces y las vocales salen solos.",
+        "speak": "Ella parla quatre llengües perquè ha viscut en diversos països abans d'arribar aquí. M'explica que aprendre a parlar amb fluïdesa és només una qüestió de ritme i d'oïda: si escoltes el català real cada dia, els enllaços i les vocals surten sols."
+      },
+      {
+        "ca": "Miro el mòbil i veig que ja són les set. Quan deixa de ploure, ens diem adeu a la porta i cadascú torna cap a casa. Sí que sé que aquest mes avançaré molt més!",
+        "es": "Miro el móvil y veo que ya son las siete. Cuando deja de llover, nos decimos adiós en la puerta y cada uno vuelve hacia casa. ¡Sí que sé que este mes avanzaré mucho más!",
+        "speak": "Miro el mòbil i veig que ja són les set. Quan deixa de ploure, ens diem adeu a la porta i cadascú torna cap a casa. Sí que sé que aquest mes avançaré molt més!"
+      }
+    ],
+    "glossary": [
+      { "word": "paraigües", "meaning": "paraguas", "note": "Diéresis en 'ü' para pronunciar la 'u' tras 'g'." },
+      { "word": "veïna", "meaning": "vecina", "note": "Diéresis de hiato [bə-í-nə]; masculino 'veí' lleva tilde." },
+      { "word": "te", "meaning": "té (bebida)", "note": "Sin tilde en catalán; el verbo 'té' (tiene) sí lleva." },
+      { "word": "llengües", "meaning": "lenguas / idiomas", "note": "Plural de 'llengua' con cambio -gua → -gües." },
+      { "word": "qüestió", "meaning": "cuestión", "note": "Con diéresis en 'qüe' para sonar [kw]." },
+      { "word": "oïda", "meaning": "oído", "note": "Diéresis obligatoria para separar [u-í-ðə]." }
+    ],
+    "comprehension": [
+      {
+        "id": "m0-u03-q1",
+        "question": "A qui es troba el protagonista dins la cafeteria?",
+        "options": ["Al seu company de feina", "A la seva veïna", "Al farmacèutic del carrer"],
+        "correctIndex": 1,
+        "explanation": "El primer párrafo dice: 'em trobo la meva veïna, que llegeix un llibre tranquil·lament'."
+      },
+      {
+        "id": "m0-u03-q2",
+        "question": "Segons la veïna, de què depèn parlar amb fluïdesa?",
+        "options": ["De memoritzar totes les regles escrites", "De ritme i d'oïda, escoltant català real cada dia", "De viure deu anys fora de Barcelona"],
+        "correctIndex": 1,
+        "explanation": "En el segundo párrafo explica: 'és només una qüestió de ritme i d'oïda: si escoltes el català real cada dia...'."
+      },
+      {
+        "id": "m0-u03-q3",
+        "question": "Quina hora és quan mira el mòbil?",
+        "options": ["Les sis", "Les set", "Les vuit"],
+        "correctIndex": 1,
+        "explanation": "El tercer párrafo dice: 'Miro el mòbil i veig que ja són les set'."
+      }
+    ]
+  },
+  "practice": {
+    "minimal_pairs": [
+      {
+        "id": "m0-u03-mp1",
+        "instruction": "Distingue la sílaba tónica y el sonido vocálico en 'més' vs 'mes'",
+        "pair": [
+          { "text": "més (más)", "pron": "[més]", "meaning": "adverbio de cantidad (con diacrítico)", "speak": "Vull més cafè" },
+          { "text": "mes (mes)", "pron": "[més]", "meaning": "unidad del calendario (sin tilde)", "speak": "Aquest mes plou" }
+        ],
+        "targetIndex": 0,
+        "explanation": "Se pronuncian igual [més], pero el contexto y el diacrítico distinguen 'més' (más) de 'mes' (mes del año)."
+      },
+      {
+        "id": "m0-u03-mp2",
+        "instruction": "Escucha el contraste de vocal abierta vs cerrada en 'sòl' vs 'sol'",
+        "pair": [
+          { "text": "sòl", "pron": "[sɔ́l]", "meaning": "suelo / terreno (ò abierta)", "speak": "El sòl està mullat" },
+          { "text": "sol", "pron": "[sɔ́l]", "meaning": "sol (astro) / solo (sin tilde)", "speak": "Avui fa molt sol" }
+        ],
+        "targetIndex": 1,
+        "explanation": "'sòl' (suelo) mantiene el diacrítico oficial para distinguirse de 'sol' (el astro o el adjetivo 'solo')."
+      },
+      {
+        "id": "m0-u03-mp3",
+        "instruction": "Escucha la diferencia entre 'són' (verbo ser, o cerrada) y 'son' (sueño, o abierta)",
+        "pair": [
+          { "text": "són", "pron": "[són]", "meaning": "son (verbo ser, ó cerrada)", "speak": "Ja són les set" },
+          { "text": "son", "pron": "[sɔ́n]", "meaning": "sueño (ò abierta, sin tilde)", "speak": "Tinc molta son" }
+        ],
+        "targetIndex": 0,
+        "explanation": "'són' suena cerrado [són] y lleva tilde diacrítica; 'son' (ganas de dormir) suena abierto [sɔ́n] y va sin tilde."
+      }
+    ],
+    "cloze": [
+      {
+        "id": "m0-u03-c1",
+        "context": "Conversación sobre el café y el cansancio en la oficina.",
+        "lines": [
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "Bon dia! ___ vols prendre, un cafè o un te verd?",
+            "answer": "Què",
+            "accepted": ["Què", "què"],
+            "hint": "Interrogativo 'qué' (lleva diacrítico grave)"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "Un cafè doble, si us plau! Avui tinc molta ___.",
+            "answer": "son",
+            "accepted": ["son"],
+            "hint": "Sueño (sustantivo femenino, sin tilde)"
+          },
+          {
+            "speaker": "Marta",
+            "gender": "f",
+            "text": "Jo tampoc ___ per què estic tan cansada aquest mes.",
+            "answer": "sé",
+            "accepted": ["sé"],
+            "hint": "Verbo saber, 1a persona singular (con diacrítico)"
+          },
+          {
+            "speaker": "Oriol",
+            "gender": "m",
+            "text": "Sí, ___ una qüestió de dormir una mica més aviat.",
+            "answer": "és",
+            "accepted": ["és"],
+            "hint": "Verbo ser, 3a persona singular (con diacrítico)"
+          }
+        ]
+      },
+      {
+        "id": "m0-u03-c2",
+        "context": "Hablando de idiomas y vecinos en Barcelona.",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "gender": "f",
+            "text": "La meva ___ parla quatre idiomes diferents.",
+            "answer": "veïna",
+            "accepted": ["veïna"],
+            "hint": "Vecina (lleva diéresis en la ï)"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "Que bé! A mi també m'agrada molt aprendre ___.",
+            "answer": "llengües",
+            "accepted": ["llengües"],
+            "hint": "Lenguas / idiomas (con diéresis en la ü)"
+          },
+          {
+            "speaker": "Elena",
+            "gender": "f",
+            "text": "Ella ha viatjat per molts ___ d'Europa i d'Amèrica.",
+            "answer": "països",
+            "accepted": ["països"],
+            "hint": "Países (lleva diéresis en la ï)"
+          },
+          {
+            "speaker": "Pol",
+            "gender": "m",
+            "text": "Això entrena molt l'___ per agafar el ritme de cada accent.",
+            "answer": "oïda",
+            "accepted": ["oïda"],
+            "hint": "Oído (lleva diéresis en la ï)"
+          }
+        ]
+      }
+    ],
+    "word_tiles": [
+      {
+        "id": "m0-u03-wt1",
+        "prompt": "No sé qué quiere decir esta palabra.",
+        "tiles": ["dir", "vol", "què", "No sé", "paraula.", "aquesta"],
+        "answer": "No sé què vol dir aquesta paraula.",
+        "speak": "No sé què vol dir aquesta paraula."
+      },
+      {
+        "id": "m0-u03-wt2",
+        "prompt": "Hoy llueve y no llevo paraguas.",
+        "tiles": ["porto", "i no", "plou", "paraigües.", "Avui"],
+        "answer": "Avui plou i no porto paraigües.",
+        "speak": "Avui plou i no porto paraigües."
+      },
+      {
+        "id": "m0-u03-wt3",
+        "prompt": "Mi vecina habla tres idiomas.",
+        "tiles": ["parla", "veïna", "La meva", "llengües.", "tres"],
+        "answer": "La meva veïna parla tres llengües.",
+        "speak": "La meva veïna parla tres llengües."
+      },
+      {
+        "id": "m0-u03-wt4",
+        "prompt": "Este mes tengo más tiempo libre.",
+        "tiles": ["més", "mes", "tinc", "temps lliure.", "Aquest"],
+        "answer": "Aquest mes tinc més temps lliure.",
+        "speak": "Aquest mes tinc més temps lliure."
+      }
+    ],
+    "error_spotter": [
+      {
+        "id": "m0-u03-es1",
+        "sentence": "Vols prendre un té verd amb mi aquesta tarda?",
+        "wrongSegment": "un té",
+        "correction": "un te",
+        "accepted": ["un te", "te"],
+        "explanation": "En catalán la infusión 'te' va SIN tilde; el que lleva tilde diacrítica es el verbo 'té' (tiene)."
+      },
+      {
+        "id": "m0-u03-es2",
+        "sentence": "Aquesta questió és molt fàcil de resoldre.",
+        "wrongSegment": "questió",
+        "correction": "qüestió",
+        "accepted": ["qüestió"],
+        "explanation": "Para pronunciar la 'u' en 'qüe/qüi' es obligatoria la diéresis: 'qüestió'."
+      },
+      {
+        "id": "m0-u03-es3",
+        "sentence": "La farmácia del meu carrer obre a les nou.",
+        "wrongSegment": "farmácia",
+        "correction": "farmàcia",
+        "accepted": ["farmàcia"],
+        "explanation": "En catalán la letra 'a' lleva SIEMPRE acento grave (`), nunca agudo (´)."
+      },
+      {
+        "id": "m0-u03-es4",
+        "sentence": "Jo soc de Barcelona i la meva veina és de València.",
+        "wrongSegment": "veina",
+        "correction": "veïna",
+        "accepted": ["veïna"],
+        "explanation": "'veïna' necesita diéresis (ï) para romper el diptongo y pronunciarse [bə-í-nə]."
+      }
+    ],
+    "transform": [
+      {
+        "id": "m0-u03-tr1",
+        "instruction": "Pasa 'veí' y 'suís' al femenino (recuerda sustituir la tilde por diéresis)",
+        "source": "El meu veí és suís.",
+        "target": "La meva veïna és suïssa.",
+        "accepted": ["La meva veïna és suïssa.", "La meva veïna és suïssa"],
+        "hint": "veí → veïna; suís → suïssa (doble ss + diéresis)",
+        "speak": "La meva veïna és suïssa."
+      },
+      {
+        "id": "m0-u03-tr2",
+        "instruction": "Pasa 'país' y 'llengua' al plural (recuerda las diéresis)",
+        "source": "En aquest país es parla una llengua.",
+        "target": "En aquests països es parlen dues llengües.",
+        "accepted": [
+          "En aquests països es parlen dues llengües.",
+          "En aquests països es parlen moltes llengües.",
+          "En aquests països es parlen unes llengües."
+        ],
+        "hint": "país → països; llengua → llengües (usa 'dues' para el plural de 'una')",
+        "speak": "En aquests països es parlen dues llengües."
+      },
+      {
+        "id": "m0-u03-tr3",
+        "instruction": "Actualiza esta frase a la normativa IEC vigente eliminando los diacríticos suprimidos",
+        "source": "Adéu! Jo sóc aquí i aquesta dóna m'ajuda molt.",
+        "target": "Adeu! Jo soc aquí i aquesta dona m'ajuda molt.",
+        "accepted": [
+          "Adeu! Jo soc aquí i aquesta dona m'ajuda molt.",
+          "Adeu! Jo soc aquí i aquesta dona m'ajuda molt"
+        ],
+        "hint": "adeu, soc y dona hoy se escriben sin tilde.",
+        "speak": "Adeu! Jo soc aquí i aquesta dona m'ajuda molt."
+      },
+      {
+        "id": "m0-u03-tr4",
+        "instruction": "Añade los 5 acentos diacríticos obligatorios a esta frase",
+        "source": "Si que se que te a la ma.",
+        "target": "Sí que sé què té a la mà.",
+        "accepted": [
+          "Sí que sé què té a la mà.",
+          "Sí que sé què té a la mà"
+        ],
+        "hint": "sí (afirmación), sé (saber), què (interrogativo), té (tener), mà (mano); el primer 'que' es conjunción sin tilde.",
+        "speak": "Sí que sé què té a la mà."
+      }
+    ],
+    "dictation": [
+      {
+        "id": "m0-u03-d1",
+        "audioText": "Aquesta qüestió és més fàcil del que sembla.",
+        "accepted": [
+          "Aquesta qüestió és més fàcil del que sembla",
+          "Aquesta qüestió és més fàcil del que sembla."
+        ],
+        "hint": "Diéresis en qüestió, grave en fàcil y diacríticos en és y més.",
+        "es": "Esta cuestión es más fácil de lo que parece."
+      },
+      {
+        "id": "m0-u03-d2",
+        "audioText": "La meva veïna parla tres llengües.",
+        "accepted": [
+          "La meva veïna parla tres llengües",
+          "La meva veïna parla tres llengües."
+        ],
+        "hint": "Dos diéresis: veïna (ï) y llengües (ü).",
+        "es": "Mi vecina habla tres idiomas."
+      },
+      {
+        "id": "m0-u03-d3",
+        "audioText": "Ell té molta son i pren un te calent.",
+        "accepted": [
+          "Ell té molta son i pren un te calent",
+          "Ell té molta son i pren un te calent."
+        ],
+        "hint": "Verbo 'té' con tilde; bebida 'te' y 'son' (sueño) sin tilde.",
+        "es": "Él tiene mucho sueño y toma un té caliente."
+      },
+      {
+        "id": "m0-u03-d4",
+        "audioText": "Agafa el paraigües abans de sortir de casa.",
+        "accepted": [
+          "Agafa el paraigües abans de sortir de casa",
+          "Agafa el paraigües abans de sortir de casa."
+        ],
+        "hint": "Diéresis en 'paraigües'.",
+        "es": "Coge el paraguas antes de salir de casa."
+      }
+    ],
+    "reverse_translation": [
+      {
+        "id": "m0-u03-rt1",
+        "es": "No sé qué significa esta palabra.",
+        "accepted": [
+          "No sé què vol dir aquesta paraula.",
+          "No sé què vol dir aquesta paraula",
+          "No sé què significa aquesta paraula."
+        ],
+        "hint": "Diacríticos en 'sé' y 'què'.",
+        "speak": "No sé què vol dir aquesta paraula."
+      },
+      {
+        "id": "m0-u03-rt2",
+        "es": "Mi vecina ha visitado muchos países.",
+        "accepted": [
+          "La meva veïna ha visitat molts països.",
+          "La meva veïna ha visitat molts països"
+        ],
+        "hint": "Diéresis en 'veïna' y 'països'.",
+        "speak": "La meva veïna ha visitat molts països."
+      },
+      {
+        "id": "m0-u03-rt3",
+        "es": "Es solo una cuestión de práctica diaria.",
+        "accepted": [
+          "És només una qüestió de pràctica diària.",
+          "És només una qüestió de pràctica diària"
+        ],
+        "hint": "és, només, qüestió, pràctica, diària.",
+        "speak": "És només una qüestió de pràctica diària."
+      },
+      {
+        "id": "m0-u03-rt4",
+        "es": "He puesto el móvil en catalán para practicar.",
+        "accepted": [
+          "He posat el mòbil en català per practicar.",
+          "He posat el mòbil en català per practicar"
+        ],
+        "hint": "mòbil (ò abierta), català (à grave).",
+        "speak": "He posat el mòbil en català per practicar."
+      },
+      {
+        "id": "m0-u03-rt5",
+        "es": "Adiós, ¡que vaya muy bien la semana!",
+        "accepted": [
+          "Adeu, que vagi molt bé la setmana!",
+          "Adeu, que vagi molt bé la setmana"
+        ],
+        "hint": "adeu (sin tilde) y bé (con diacrítico).",
+        "speak": "Adeu, que vagi molt bé la setmana!"
+      }
+    ]
+  },
+  "speaking": {
+    "dialogue": [
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Hola! Portes paraigües avui? Sembla que plourà més tard.",
+        "es": "¡Hola! ¿Llevas paraguas hoy? Parece que lloverá más tarde.",
+        "pron": "[ɔ́-lə! pɔ́r-təs pə-ráj-gwəz ə-βúj? sɛ́m-blə kə plɔw-rá més tárt]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "Sí, sí que en porto! Sempre el deixo al costat de la porta.",
+        "es": "¡Sí, sí que llevo! Siempre lo dejo al lado de la puerta.",
+        "pron": "[sí, sí kə əm pɔ́r-tu! sɛ́m-prə əl dɛ́-ʃu əl kus-tát də lə pɔ́r-tə]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Que bé! Vols passar un moment a prendre un te abans d'anar a classe?",
+        "es": "¡Qué bien! ¿Quieres pasar un momento a tomar un té antes de ir a clase?",
+        "pron": "[kə βé! bɔ́ls pə-sá um mu-mɛ́n ə prɛ́n-drə un té ə-βánz də-ná ə klá-sə?]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "M'encantaria! Aquest mes tinc més temps i vull practicar l'oïda parlant amb tu.",
+        "es": "¡Me encantaría! Este mes tengo más tiempo y quiero practicar el oído hablando contigo.",
+        "pron": "[məŋ-kən-tə-rí-ə! ə-kɛ́t més tíŋ més téms i βúʎ prək-ti-ká lu-í-ðə pər-lán əm tú]"
+      },
+      {
+        "speaker": "Laia",
+        "gender": "f",
+        "text": "Doncs vinga, que és només una qüestió de ritme. En dues setmanes ho notaràs!",
+        "es": "Pues venga, que es solo una cuestión de ritmo. ¡En dos semanas lo notarás!",
+        "pron": "[dɔ́nz βíŋ-gə, kə éz nu-méz u-nə kwəs-tjó ðə rím-mə. ən dú-əs səm-má-nəz u nu-tə-rás!]"
+      },
+      {
+        "speaker": "Marc",
+        "gender": "m",
+        "text": "Moltes gràcies! Si no ho entenc tot, t'ho dic. Adeu, fins ara!",
+        "es": "¡Muchas gracias! Si no lo entiendo todo, te lo digo. ¡Adiós, hasta ahora!",
+        "pron": "[mól-təz ɣrá-sjəs! si nó u ən-tɛ́ŋ tót, tu ðík. ə-ðɛ́w, finz á-rə!]"
+      }
+    ],
+    "shadowingTips": "No leas palabra por palabra: agrupa cada frase en bloques rítmicos y encadena la '-s' final sonora ante vocal ('paraigües avui' → [pərájgwəz əβúj], 'fins ara' → [finz árə]). Al principio repite al 60% marcando el golpe de voz solo en las sílabas tónicas.",
+    "ai_prompts": {
+      "roleplay": "Actúa como una vecina políglota de l'Eixample (Barcelona) con la que coincido en una cafetería un día de lluvia. Hagamos un diálogo de 6 turnos sobre el tiempo, los idiomas y cómo entrenar el oído. Al final de cada turno, señálame si fallé algún diacrítico oficial o alguna diéresis.",
+      "bilingual_quiz": "Hazme un test rápido de 6 preguntas sobre los 15 diacríticos vigentes del IEC (post-2016) y la diéresis (ï/ü). Ponme frases con hueco para elegir entre pares como te/té, son/són, mes/més, que/què, veí/veïna y dame feedback inmediato.",
+      "spoken_glossary": "Practiquemos en voz alta este vocabulario: veïna, països, llengües, paraigües, qüestió, oïda, mòbil, farmàcia, mà, món, te, adeu. Dime una palabra en español, espero a construir una frase natural en catalán enlazando bien las palabras y corrígeme el ritmo."
+    }
+  }
+}
